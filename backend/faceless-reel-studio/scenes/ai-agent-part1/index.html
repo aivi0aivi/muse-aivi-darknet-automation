@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="hi" data-resolution="landscape"><head><meta charset="UTF-8"/>
+<meta name="viewport" content="width=1920, height=1080"/>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:Cond;src:url(fonts/NotoSansDisplay-CondensedBold.ttf)}
+@font-face{font-family:Sans;src:url(fonts/NotoSans-Regular.ttf)}
+@font-face{font-family:SansB;src:url(fonts/NotoSans-Bold.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#020617;font-family:Sans,sans-serif}
+#root{position:relative;width:1920px;height:1080px;overflow:hidden;color:#F8FAFC;
+background:radial-gradient(1200px 800px at 90% 0%,rgba(239,68,68,.34) 0%,rgba(2,6,23,0) 55%),
+radial-gradient(1100px 900px at 0% 100%,rgba(37,99,235,.42) 0%,rgba(2,6,23,0) 55%),#020617}
+#progress{position:absolute;top:0;left:0;height:12px;width:1920px;background:linear-gradient(90deg,#EF4444,#38BDF8);box-shadow:0 0 24px #EF4444;transform-origin:left;z-index:60}
+#badge{position:absolute;top:40px;left:56px;z-index:60;font-family:SansB;font-size:38px;letter-spacing:2px;text-shadow:0 0 18px #38BDF8}
+#badge i{display:inline-block;width:22px;height:22px;border-radius:50%;background:#EF4444;box-shadow:0 0 18px #EF4444;margin-right:14px}
+#topic{position:absolute;top:36px;right:56px;z-index:60;font-family:SansB;font-size:30px;color:#FCA5A5;background:rgba(127,29,29,.6);border:2px solid #EF4444;padding:12px 28px;border-radius:999px}
+.scene{position:absolute;inset:0;opacity:0;z-index:5}
+.title{position:absolute;font-family:Cond,sans-serif;color:#F8FAFC;letter-spacing:1px;text-align:center;line-height:1.05;
+text-shadow:0 0 30px rgba(56,189,248,.75),0 0 64px rgba(239,68,68,.4);z-index:20}
+.t2{color:#F87171}
+.visual{position:absolute;z-index:10}
+.vsvg{width:100%;height:100%}
+.obj,.bdg,.ring{transform-box:fill-box;transform-origin:center}
+.vlabel{position:absolute;left:0;right:0;text-align:center;z-index:20;font-family:SansB;font-size:36px;letter-spacing:4px}
+.vlabel::before,.vlabel::after{content:"";display:inline-block;width:120px;height:4px;background:currentColor;vertical-align:middle;margin:0 26px;opacity:.7}
+.caption{position:absolute;left:0;right:0;text-align:center;z-index:40}
+.caption span{display:inline-block;background:#020617;border:3px solid rgba(56,189,248,.65);color:#F8FAFC;
+font-family:SansB;line-height:1.32;padding:18px 42px;border-radius:28px;max-width:1500px;box-shadow:0 0 34px rgba(2,6,23,.8)}
+.caption b{color:#FDE047}
+.dbar{flex:1;border-radius:10px 10px 0 0;opacity:.34}
+.title{top:108px;left:110px;width:1700px}
+.visual{top:258px;left:60px;width:1800px;height:446px}
+.vlabel{top:656px}
+.caption{top:720px;padding:0 120px}
+#deco{position:absolute;left:0;right:0;bottom:0;height:150px;z-index:1;display:flex;align-items:flex-end;gap:14px;padding:0 60px}
+
+.vlabel{display:none !important}
+.mv{position:absolute;left:110px;top:6px;width:1580px;height:392px;z-index:15}
+.mv .win{position:absolute;inset:0;background:rgba(2,6,23,.92);border:4px solid #38BDF8;border-radius:30px;overflow:hidden;box-shadow:0 0 44px rgba(56,189,248,.35)}
+.mv .winbar{position:absolute;top:0;left:0;right:0;height:58px;background:rgba(15,23,42,.95);border-bottom:3px solid rgba(56,189,248,.5)}
+.mv .dot{position:absolute;top:19px;width:20px;height:20px;border-radius:50%}
+.mv .wintitle{position:absolute;top:12px;left:150px;font-family:SansB;font-size:30px;color:#7DD3FC;letter-spacing:2px}
+.mv .tline{position:absolute;left:56px;font-family:monospace;font-size:36px;color:#E2E8F0;white-space:nowrap}
+.mv .tline b{color:#FDE047}.mv .tline i{color:#22C55E;font-style:normal}.mv .tline u{color:#F87171;text-decoration:none}
+.mv .pbar{position:absolute;left:56px;bottom:34px;width:1468px;height:18px;border-radius:9px;background:rgba(56,189,248,.18)}
+.mv .pfill{height:100%;width:100%;border-radius:9px;background:linear-gradient(90deg,#38BDF8,#22C55E);transform-origin:left}
+.mv .cursor{display:inline-block;width:20px;height:38px;background:#FDE047;vertical-align:-6px}
+.mv .node{position:absolute;top:96px;width:300px;text-align:center}
+.mv .node .circ{width:168px;height:168px;margin:0 auto;border-radius:50%;background:#0B1226;border:6px solid #38BDF8;display:flex;align-items:center;justify-content:center;font-family:Cond;font-size:64px;color:#FDE047;box-shadow:0 0 34px rgba(56,189,248,.5)}
+.mv .node .nl{margin-top:16px;font-family:SansB;font-size:31px;color:#F8FAFC}
+.mv .conn{position:absolute;top:200px;left:330px;width:920px;height:10px;border-radius:5px;background:repeating-linear-gradient(90deg,#38BDF8 0 34px,transparent 34px 56px);transform-origin:left}
+.mv .packet{position:absolute;top:186px;left:330px;width:38px;height:38px;border-radius:50%;background:#FDE047;box-shadow:0 0 26px #FDE047;z-index:3}
+.mv .row{position:absolute;left:190px;width:1200px;height:96px;background:rgba(15,23,42,.92);border:3px solid rgba(56,189,248,.55);border-radius:22px;overflow:hidden}
+.mv .box{position:absolute;left:34px;top:22px;width:52px;height:52px;border:5px solid #38BDF8;border-radius:12px;color:#22C55E;font-size:48px;line-height:46px;text-align:center;font-family:SansB}
+.mv .row .rl{position:absolute;left:126px;top:24px;font-family:SansB;font-size:40px;color:#F8FAFC}
+.mv .sweep{position:absolute;left:0;top:0;width:190px;height:100%;background:linear-gradient(90deg,transparent,rgba(253,224,71,.30),transparent)}
+.mv .url{position:absolute;top:11px;left:170px;width:980px;height:38px;border-radius:19px;background:rgba(56,189,248,.14);color:#BAE6FD;font-family:monospace;font-size:27px;padding:4px 26px}
+.mv .skl{position:absolute;left:70px;height:30px;border-radius:15px;background:rgba(148,163,184,.35)}
+.mv .scanline{position:absolute;left:40px;width:1500px;height:8px;border-radius:4px;background:#FDE047;box-shadow:0 0 24px #FDE047}
+.mv .warnbadge{position:absolute;right:64px;bottom:52px;background:#7F1D1D;border:4px solid #EF4444;color:#FECACA;font-family:SansB;font-size:38px;padding:18px 34px;border-radius:22px}
+.mv .bubble{position:absolute;width:640px;padding:34px 40px;border-radius:34px;font-family:SansB;font-size:42px;line-height:1.25}
+.mv .bub-l{left:90px;top:56px;background:#0B1226;border:4px solid #38BDF8;color:#E0F2FE;border-bottom-left-radius:8px}
+.mv .bub-r{right:90px;bottom:56px;background:#14532D;border:4px solid #22C55E;color:#DCFCE7;border-bottom-right-radius:8px}
+.mv .tdots{position:absolute;left:150px;bottom:74px}
+.mv .tdot{display:inline-block;width:26px;height:26px;margin-right:14px;border-radius:50%;background:#38BDF8}
+.mv .barwrap{position:absolute;bottom:96px;width:220px;text-align:center}
+.mv .bar{margin:0 auto;width:150px;border-radius:18px 18px 0 0;background:linear-gradient(180deg,#F87171,#38BDF8);transform-origin:bottom}
+.mv .barlab{margin-top:18px;font-family:SansB;font-size:34px;color:#F8FAFC}
+.mv .baseline{position:absolute;left:120px;right:120px;bottom:96px;height:6px;background:rgba(56,189,248,.6)}
+.mv .pill{position:absolute;background:#0B1226;border:4px solid #22C55E;color:#BBF7D0;font-family:SansB;font-size:38px;padding:20px 36px;border-radius:999px}
+.mv .cline{position:absolute;left:70px;font-family:monospace;font-size:37px;white-space:nowrap;color:#E2E8F0}
+.mv .cline b{color:#F472B6}.mv .cline i{color:#7DD3FC;font-style:normal}.mv .cline u{color:#FDE047;text-decoration:none}
+.mv .hl{position:absolute;left:36px;width:1508px;height:62px;border-radius:14px;background:rgba(253,224,71,.16);border-left:8px solid #FDE047}
+.mv .orbit-ring{position:absolute;left:560px;top:-24px;width:460px;height:460px;border:5px dashed rgba(56,189,248,.65);border-radius:50%}
+.mv .center-node{position:absolute;left:665px;top:86px;width:250px;height:250px;border-radius:50%;background:#0B1226;border:6px solid #FDE047;display:flex;align-items:center;justify-content:center;text-align:center;font-family:Cond;font-size:52px;color:#FDE047;padding:20px;box-shadow:0 0 40px rgba(253,224,71,.4)}
+.mv .sat{position:absolute;background:#0B1226;border:4px solid #38BDF8;color:#E0F2FE;font-family:SansB;font-size:36px;padding:16px 30px;border-radius:999px;white-space:nowrap}
+.mv .cell{position:absolute;width:300px;height:96px;border-radius:20px;background:rgba(15,23,42,.9);border:3px solid rgba(56,189,248,.4)}
+.mv .cell .cl{position:absolute;left:0;right:0;top:26px;text-align:center;font-family:SansB;font-size:34px;color:#CBD5E1}
+.mv .mag{position:absolute;width:190px;height:190px;border:9px solid #FDE047;border-radius:50%;box-shadow:0 0 30px rgba(253,224,71,.55);z-index:4}
+.mv .mag:after{content:"";position:absolute;right:-64px;bottom:-30px;width:110px;height:20px;border-radius:10px;background:#FDE047;transform:rotate(42deg)}
+
+.tp{position:absolute;background:rgba(2,6,23,.94);border:4px solid #38BDF8;border-radius:28px;box-shadow:0 0 44px rgba(56,189,248,.35);overflow:hidden}
+.tp .tpbar{position:absolute;top:0;left:0;right:0;height:56px;background:rgba(15,23,42,.97);border-bottom:3px solid rgba(56,189,248,.5);font-family:SansB;font-size:29px;color:#7DD3FC;letter-spacing:2px;padding:11px 0 0 150px}
+.tp .tpdot{position:absolute;top:18px;width:20px;height:20px;border-radius:50%}
+.tprow{position:absolute;left:44px;right:44px;height:58px;background:rgba(15,23,42,.95);border:3px solid rgba(56,189,248,.45);border-radius:16px;font-family:monospace;font-size:31px;color:#E2E8F0;padding:10px 26px;white-space:nowrap;overflow:hidden}
+.tprow b{color:#FDE047}.tprow i{color:#22C55E;font-style:normal}.tprow u{color:#F87171;text-decoration:none}
+.tpnode{position:absolute;width:340px;height:150px;background:rgba(15,23,42,.96);border:4px solid #38BDF8;border-radius:26px;text-align:center;font-family:SansB;font-size:38px;color:#F8FAFC;padding-top:34px;box-shadow:0 0 36px rgba(56,189,248,.4)}
+.tpnode small{display:block;font-size:26px;color:#7DD3FC;margin-top:6px;letter-spacing:2px}
+.tphub{position:absolute;width:380px;height:190px;background:rgba(30,27,75,.96);border:5px solid #FACC15;border-radius:50%;text-align:center;font-family:SansB;font-size:52px;color:#FDE047;padding-top:52px;box-shadow:0 0 54px rgba(250,204,21,.45)}
+.tphub small{display:block;font-size:25px;color:#F8FAFC;letter-spacing:3px}
+.tpcable{position:absolute;height:10px;border-radius:5px;background:repeating-linear-gradient(90deg,#38BDF8 0 34px,transparent 34px 56px);transform-origin:left}
+.tppacket{position:absolute;width:38px;height:38px;border-radius:50%;background:#FDE047;box-shadow:0 0 26px #FDE047;z-index:3}
+.tpdoc{position:absolute;background:rgba(248,250,252,.97);border-radius:22px;box-shadow:0 0 44px rgba(56,189,248,.35);overflow:hidden}
+.tpdoc .tpdhead{height:64px;background:#1D4ED8;color:#fff;font-family:SansB;font-size:32px;padding:14px 34px;letter-spacing:1px}
+.tpdoc .tpdline{height:26px;margin:30px 44px 0;border-radius:13px;background:rgba(15,23,42,.28)}
+.tpchip{position:absolute;background:rgba(20,83,45,.95);border:3px solid #22C55E;color:#BBF7D0;font-family:SansB;font-size:32px;border-radius:999px;padding:14px 34px;box-shadow:0 0 30px rgba(34,197,94,.4)}
+</style></head><body>
+<div id="root" data-style="dark-neon" data-composition-id="main" data-start="0" data-duration="289.89" data-width="1920" data-height="1080">
+<div id="progress"></div><div id="badge"><i></i>AIVI DARKNET</div><div id="topic">AI AGENT HACKING</div>
+<div id="deco"><span class="dbar" style="height:38%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="dbar" style="height:62%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="dbar" style="height:45%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="dbar" style="height:80%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="dbar" style="height:55%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="dbar" style="height:92%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="dbar" style="height:48%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="dbar" style="height:70%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="dbar" style="height:85%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="dbar" style="height:52%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="dbar" style="height:66%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="dbar" style="height:95%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="dbar" style="height:58%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="dbar" style="height:74%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="dbar" style="height:88%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="dbar" style="height:44%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="dbar" style="height:60%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="dbar" style="height:78%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="dbar" style="height:50%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="dbar" style="height:84%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="dbar" style="height:42%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="dbar" style="height:68%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="dbar" style="height:90%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="dbar" style="height:56%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span></div>
+<section class="scene clip" id="sc1" data-start="0.00" data-duration="4.65" data-track-index="0">
+<div class="title" id="ti1" style="font-size:104px">CHATBOT SIRF BOLTA HAI</div>
+<div class="visual" id="vi1"><div class="mv" id="mv1"><div class="bubble bub-l">chatbot?</div><div class="bubble bub-r">agent &#10003;</div><div class="tdots"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span></div></div></div>
+<div class="vlabel" id="lb1" style="border-color:#38BDF8;color:#38BDF8">CHAT VS AGENT</div>
+<div class="caption"><span style="font-size:40px">Chatbot sirf jawab deta hai, <b>agent</b> khud kaam karke dikhata hai</span></div>
+</section>
+<section class="scene clip" id="sc2" data-start="4.65" data-duration="4.18" data-track-index="0">
+<div class="title" id="ti2" style="font-size:104px">AI AGENT HACKING MEIN</div>
+<div class="visual" id="vi2"><div class="mv" id="mv2"><div class="win"><div class="winbar"><span class="dot" style="left:34px;background:#EF4444"></span><span class="dot" style="left:72px;background:#FACC15"></span><span class="dot" style="left:110px;background:#22C55E"></span><div class="url">ai-agent.lab / hacking</div></div><div class="skl" style="top:120px;width:980px"></div><div class="skl" style="top:182px;width:760px"></div><div class="skl" style="top:244px;width:1120px"></div><div class="skl" style="top:306px;width:620px"></div><div class="scanline" style="top:96px"></div><div class="warnbadge">asal</div></div></div></div>
+<div class="vlabel" id="lb2" style="border-color:#EF4444;color:#EF4444">AI AGENT</div>
+<div class="caption"><span style="font-size:40px">Aaj samjho <b>AI agent</b> hacking ki duniya mein asal mein karta kya hai</span></div>
+</section>
+<section class="scene clip" id="sc3" data-start="8.83" data-duration="4.78" data-track-index="0">
+<div class="title" id="ti3" style="font-size:104px">KOI MAGIC NAHI HAI</div>
+<div class="visual" id="vi3"><div class="mv" id="mv3"><div class="win"><div class="winbar"><span class="dot" style="left:34px;background:#EF4444"></span><span class="dot" style="left:72px;background:#FACC15"></span><span class="dot" style="left:110px;background:#22C55E"></span><div class="wintitle">SKILL / CODE</div></div><div class="hl" style="top:74px"></div><div class="cline" style="top:86px"><b>agent</b>.<i>magic_nahi</i>(<u>lab</u>)</div><div class="cline" style="top:154px"><b>tool</b>.<i>system</i>(<u>lab</u>)</div><div class="cline" style="top:222px"><b>check</b>.<i>pehle</i>(<u>lab</u>)</div><div class="cline" style="top:290px"><b>result</b>.<i>saaf</i>(<u>lab</u>)</div></div></div></div>
+<div class="vlabel" id="lb3" style="border-color:#38BDF8;color:#38BDF8">NO MAGIC</div>
+<div class="caption"><span style="font-size:40px">Pehle saaf sun lo, isme koi <b>magic</b> nahi, sirf ek smart system hai</span></div>
+</section>
+<section class="scene clip" id="sc4" data-start="13.61" data-duration="3.79" data-track-index="0">
+<div class="title" id="ti4" style="font-size:104px">TEEN HISSE SAMJHO</div>
+<div class="visual" id="vi4"><div class="mv" id="mv4"><div class="orbit-ring"></div><div class="center-node">3 HISSE</div><div class="sat" style="left:90px;top:40px">dimaag</div><div class="sat" style="left:1210px;top:40px">haath</div><div class="sat" style="left:90px;top:300px">loop</div><div class="sat" style="left:1210px;top:300px">Poori</div></div></div>
+<div class="vlabel" id="lb4" style="border-color:#38BDF8;color:#38BDF8">3 HISSE</div>
+<div class="caption"><span style="font-size:44px">Poori baat teen hisso mein hai, <b>dimaag</b>, haath aur loop</span></div>
+</section>
+<section class="scene clip" id="sc5" data-start="17.40" data-duration="3.92" data-track-index="0">
+<div class="title" id="ti5" style="font-size:104px">ETHICAL FRAME PEHLE</div>
+<div class="visual" id="vi5"><div class="mv" id="mv5"><svg style="position:absolute;left:600px;top:6px" width="380" height="380" viewBox="0 0 380 380"><path class="shpath" d="M190 18 L330 70 V190 C330 285 268 340 190 364 C112 340 50 285 50 190 V70 Z" fill="rgba(56,189,248,.16)" stroke="#38BDF8" stroke-width="10"/><path class="shcheck" d="M118 196 L172 252 L272 128" fill="none" stroke="#22C55E" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="pill" style="left:110px;top:70px">permission</div><div class="pill" style="right:110px;top:70px;border-color:#38BDF8;color:#BAE6FD">lab</div><div class="pill" style="left:110px;bottom:44px;border-color:#FDE047;color:#FEF08A">ethical</div><div class="pill" style="right:110px;bottom:44px">Har</div></div></div>
+<div class="vlabel" id="lb5" style="border-color:#38BDF8;color:#38BDF8">PERMISSION FIRST</div>
+<div class="caption"><span style="font-size:40px">Har baat sirf <b>permission</b> aur apne lab ke andar hi samjhenge</span></div>
+</section>
+<section class="scene clip" id="sc6" data-start="21.32" data-duration="3.77" data-track-index="0">
+<div class="title" id="ti6" style="font-size:104px">CHATBOT KA KAAM</div>
+<div class="visual" id="vi6"><div class="mv" id="mv6"><div class="bubble bub-l">chatbot?</div><div class="bubble bub-r">text &#10003;</div><div class="tdots"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span></div></div></div>
+<div class="vlabel" id="lb6" style="border-color:#38BDF8;color:#38BDF8">CHATBOT</div>
+<div class="caption"><span style="font-size:44px">Chatbot se puchho toh woh <b>text jawab</b> likhkar ruk jata hai</span></div>
+</section>
+<section class="scene clip" id="sc7" data-start="25.09" data-duration="4.29" data-track-index="0">
+<div class="title" id="ti7" style="font-size:104px">AGENT KA KAAM</div>
+<div class="visual" id="vi7"><div class="mv" id="mv7"><div class="conn"></div><div class="packet"></div><div class="node" style="left:90px"><div class="circ">1</div><div class="nl">agent</div></div><div class="node" style="left:650px"><div class="circ">2</div><div class="nl">kadam</div></div><div class="node" style="left:1210px"><div class="circ">3</div><div class="nl">natija</div></div></div></div>
+<div class="vlabel" id="lb7" style="border-color:#38BDF8;color:#38BDF8">AGENT ACTION</div>
+<div class="caption"><span style="font-size:40px">Agent ko kaam do toh woh <b>kadam</b> uthata hai, natija bhi dekhta hai</span></div>
+</section>
+<section class="scene clip" id="sc8" data-start="29.38" data-duration="4.84" data-track-index="0">
+<div class="title" id="ti8" style="font-size:104px">FARAK EK LINE MEIN</div>
+<div class="visual" id="vi8"><div class="mv" id="mv8"><div class="bubble bub-l">salaah?</div><div class="bubble bub-r">amal &#10003;</div><div class="tdots"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span></div></div></div>
+<div class="vlabel" id="lb8" style="border-color:#38BDF8;color:#38BDF8">FARAK</div>
+<div class="caption"><span style="font-size:40px">Chatbot <b>salaah</b> deta hai, agent salaah par amal bhi karta hai</span></div>
+</section>
+<section class="scene clip" id="sc9" data-start="34.22" data-duration="5.00" data-track-index="0">
+<div class="title" id="ti9" style="font-size:104px">SOCHNE WALA HISSA</div>
+<div class="visual" id="vi9"><div class="mv" id="mv9"><div class="tpnode" style="left:90px;top:60px;width:560px;height:230px;font-size:52px;padding-top:56px">LLM<small>BADA LANGUAGE MODEL</small></div><div class="tpcable" style="left:660px;top:170px;width:260px"></div><div class="tppacket" style="left:660px;top:156px"></div><div class="tpnode" style="left:930px;top:60px;width:560px;height:230px;font-size:52px;padding-top:56px;border-color:#EF4444">DIMAAG<small>SOCHNE WALA HISSA</small></div></div></div>
+<div class="vlabel" id="lb9" style="border-color:#38BDF8;color:#38BDF8">LLM = BRAIN</div>
+<div class="caption"><span style="font-size:44px">Agent ka sochne wala hissa <b>LLM</b> hai, bada language model</span></div>
+</section>
+<section class="scene clip" id="sc10" data-start="39.22" data-duration="3.20" data-track-index="0">
+<div class="title" id="ti10" style="font-size:104px">LLM DIMAAG HAI</div>
+<div class="visual" id="vi10"><div class="mv" id="mv10"><div class="tpnode" style="left:90px;top:60px;width:560px;height:230px;font-size:52px;padding-top:56px">LLM<small>MODEL</small></div><div class="tpcable" style="left:660px;top:170px;width:260px"></div><div class="tppacket" style="left:660px;top:156px"></div><div class="tpnode" style="left:930px;top:60px;width:560px;height:230px;font-size:52px;padding-top:56px;border-color:#EF4444">DIMAAG<small>AASAN BOLI MEIN</small></div></div></div>
+<div class="vlabel" id="lb10" style="border-color:#38BDF8;color:#38BDF8">DIMAAG</div>
+<div class="caption"><span style="font-size:44px">Ise aasan bhasha mein agent ka <b>dimaag</b> samajh lo</span></div>
+</section>
+<section class="scene clip" id="sc11" data-start="42.42" data-duration="4.61" data-track-index="0">
+<div class="title" id="ti11" style="font-size:104px">DIMAAG KYA KARTA</div>
+<div class="visual" id="vi11"><div class="mv" id="mv11"><div class="row" style="top:26px"><div class="sweep"></div><div class="box">&#10003;</div><div class="rl">samajh</div></div><div class="row" style="top:148px"><div class="sweep"></div><div class="box">&#10003;</div><div class="rl">plan</div></div><div class="row" style="top:270px"><div class="sweep"></div><div class="box">&#10003;</div><div class="rl">kadam</div></div></div></div>
+<div class="vlabel" id="lb11" style="border-color:#38BDF8;color:#38BDF8">PLAN</div>
+<div class="caption"><span style="font-size:40px">Yeh dimaag baat samajhta hai, <b>plan</b> banata hai, agla kadam chunta hai</span></div>
+</section>
+<section class="scene clip" id="sc12" data-start="47.03" data-duration="4.55" data-track-index="0">
+<div class="title" id="ti12" style="font-size:104px">DIMAAG AKELA ADHURA</div>
+<div class="visual" id="vi12"><div class="mv" id="mv12"><div class="orbit-ring"></div><div class="center-node">HAATH CHAHIYE</div><div class="sat" style="left:90px;top:40px">dimaag</div><div class="sat" style="left:1210px;top:40px">haath</div><div class="sat" style="left:90px;top:300px">adhura</div><div class="sat" style="left:1210px;top:300px">Sirf</div></div></div>
+<div class="vlabel" id="lb12" style="border-color:#38BDF8;color:#38BDF8">HAATH CHAHIYE</div>
+<div class="caption"><span style="font-size:44px">Sirf dimaag se kaam nahi hoga, use <b>haath</b> bhi chahiye honge</span></div>
+</section>
+<section class="scene clip" id="sc13" data-start="51.58" data-duration="5.14" data-track-index="0">
+<div class="title" id="ti13" style="font-size:104px">TOOLS HI HAATH</div>
+<div class="visual" id="vi13"><div class="mv" id="mv13"><div class="tpcable" style="left:360px;top:96px;width:250px"></div><div class="tpcable" style="left:970px;top:96px;width:250px"></div><div class="tpcable" style="left:360px;top:300px;width:250px"></div><div class="tpcable" style="left:970px;top:300px;width:250px"></div><div class="tppacket" style="left:360px;top:82px"></div><div class="tppacket" style="left:1180px;top:286px"></div><div class="tphub" style="left:600px;top:100px">TOOLS<small>TOOL PLUG</small></div><div class="tpnode" style="left:20px;top:20px">FILE<small>PADHNA</small></div><div class="tpnode" style="left:1220px;top:20px">BROWSER<small>WEBSITE</small></div><div class="tpnode" style="left:20px;top:232px">SCAN<small>LAB CHECK</small></div><div class="tpnode" style="left:1220px;top:232px">REPORT<small>NATIJA</small></div></div></div>
+<div class="vlabel" id="lb13" style="border-color:#38BDF8;color:#38BDF8">TOOLS = HAATH</div>
+<div class="caption"><span style="font-size:40px">Wahi haath hain <b>tools</b>, chhote program jo asal kaam karte hain</span></div>
+</section>
+<section class="scene clip" id="sc14" data-start="56.72" data-duration="5.74" data-track-index="0">
+<div class="title" id="ti14" style="font-size:104px">TOOL KI MISAL</div>
+<div class="visual" id="vi14"><div class="mv" id="mv14"><div class="tp" style="inset:0"><div class="tpbar"><span class="tpdot" style="left:34px;background:#EF4444"></span><span class="tpdot" style="left:72px;background:#FACC15"></span><span class="tpdot" style="left:110px;background:#22C55E"></span>TOOL KI MISAL</div><div class="tprow" style="top:86px"><b>File</b> padhna &nbsp;<i>&#10003;</i></div><div class="tprow" style="top:158px"><b>Website</b> kholna &nbsp;<i>&#10003;</i></div><div class="tprow" style="top:230px"><b>Lab scan</b> chalana &nbsp;<i>&#10003;</i></div><div class="tprow" style="top:302px">ye sab <b>tool</b> hai</div></div></div></div>
+<div class="vlabel" id="lb14" style="border-color:#38BDF8;color:#38BDF8">TOOL MISAL</div>
+<div class="caption"><span style="font-size:40px">File padhna, website kholna, lab mein <b>scan</b> chalana, sab tool hai</span></div>
+</section>
+<section class="scene clip" id="sc15" data-start="62.46" data-duration="4.76" data-track-index="0">
+<div class="title" id="ti15" style="font-size:104px">DIMAAG ORDER DETA</div>
+<div class="visual" id="vi15"><div class="mv" id="mv15"><div class="tpnode" style="left:90px;top:60px;width:560px;height:230px;font-size:52px;padding-top:56px">DIMAAG<small>ORDER DETA HAI</small></div><div class="tpcable" style="left:660px;top:170px;width:260px"></div><div class="tppacket" style="left:660px;top:156px"></div><div class="tpnode" style="left:930px;top:60px;width:560px;height:230px;font-size:52px;padding-top:56px;border-color:#EF4444">TOOL<small>KAAM KARTA HAI</small></div></div></div>
+<div class="vlabel" id="lb15" style="border-color:#38BDF8;color:#38BDF8">TOOL CHUNNA</div>
+<div class="caption"><span style="font-size:40px">Dimaag tay karta hai kaun sa <b>tool</b>, kab aur kis kaam ke liye chalega</span></div>
+</section>
+<section class="scene clip" id="sc16" data-start="67.22" data-duration="4.26" data-track-index="0">
+<div class="title" id="ti16" style="font-size:104px">TOOL RESULT LATA</div>
+<div class="visual" id="vi16"><div class="mv" id="mv16"><div class="tpnode" style="left:90px;top:60px;width:560px;height:230px;font-size:52px;padding-top:56px">TOOL<small>NATIJA LATA HAI</small></div><div class="tpcable" style="left:660px;top:170px;width:260px"></div><div class="tppacket" style="left:660px;top:156px"></div><div class="tpnode" style="left:930px;top:60px;width:560px;height:230px;font-size:52px;padding-top:56px;border-color:#EF4444">DIMAAG<small>AGLA STEP SOCHTA HAI</small></div></div></div>
+<div class="vlabel" id="lb16" style="border-color:#38BDF8;color:#38BDF8">RESULT WAPAS</div>
+<div class="caption"><span style="font-size:44px">Tool apna kaam karke <b>natija</b> wapas dimaag ko de deta hai</span></div>
+</section>
+<section class="scene clip" id="sc17" data-start="71.48" data-duration="5.35" data-track-index="0">
+<div class="title" id="ti17" style="font-size:104px">YAHI LOOP HAI</div>
+<div class="visual" id="vi17"><div class="mv" id="mv17"><div class="win"><div class="winbar"><span class="dot" style="left:34px;background:#EF4444"></span><span class="dot" style="left:72px;background:#FACC15"></span><span class="dot" style="left:110px;background:#22C55E"></span><div class="wintitle">SKILL / CODE</div></div><div class="hl" style="top:74px"></div><div class="cline" style="top:86px"><b>agent</b>.<i>loop</i>(<u>lab</u>)</div><div class="cline" style="top:154px"><b>tool</b>.<i>socho</i>(<u>lab</u>)</div><div class="cline" style="top:222px"><b>check</b>.<i>tool</i>(<u>lab</u>)</div><div class="cline" style="top:290px"><b>result</b>.<i>chalao</i>(<u>lab</u>)</div></div></div></div>
+<div class="vlabel" id="lb17" style="border-color:#38BDF8;color:#38BDF8">AGENT LOOP</div>
+<div class="caption"><span style="font-size:40px">Socho, tool chalao, natija dekho, agla kadam, yahi <b>agent loop</b> hai</span></div>
+</section>
+<section class="scene clip" id="sc18" data-start="76.83" data-duration="4.24" data-track-index="0">
+<div class="title" id="ti18" style="font-size:104px">STEP EK SOCHO</div>
+<div class="visual" id="vi18"><div class="mv" id="mv18"><div class="bubble bub-l">socho?</div><div class="bubble bub-r">shuruaat &#10003;</div><div class="tdots"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span></div></div></div>
+<div class="vlabel" id="lb18" style="border-color:#38BDF8;color:#38BDF8">STEP 1 SOCHO</div>
+<div class="caption"><span style="font-size:44px">Pehla kadam <b>socho</b>, kaam kya hai aur shuruaat kahan se hogi</span></div>
+</section>
+<section class="scene clip" id="sc19" data-start="81.07" data-duration="4.41" data-track-index="0">
+<div class="title" id="ti19" style="font-size:104px">STEP DO TOOL</div>
+<div class="visual" id="vi19"><div class="mv" id="mv19"><div class="win"><div class="winbar"><span class="dot" style="left:34px;background:#EF4444"></span><span class="dot" style="left:72px;background:#FACC15"></span><span class="dot" style="left:110px;background:#22C55E"></span><div class="wintitle">SKILL / CODE</div></div><div class="hl" style="top:74px"></div><div class="cline" style="top:86px"><b>agent</b>.<i>tool_chalao</i>(<u>lab</u>)</div><div class="cline" style="top:154px"><b>tool</b>.<i>kaam</i>(<u>lab</u>)</div><div class="cline" style="top:222px"><b>check</b>.<i>doosra</i>(<u>lab</u>)</div><div class="cline" style="top:290px"><b>result</b>.<i>kadam</i>(<u>lab</u>)</div></div></div></div>
+<div class="vlabel" id="lb19" style="border-color:#38BDF8;color:#38BDF8">STEP 2 TOOL</div>
+<div class="caption"><span style="font-size:44px">Doosra kadam <b>tool chalao</b>, chuna hua kaam asal mein karwao</span></div>
+</section>
+<section class="scene clip" id="sc20" data-start="85.48" data-duration="5.13" data-track-index="0">
+<div class="title" id="ti20" style="font-size:104px">STEP TEEN RESULT</div>
+<div class="visual" id="vi20"><div class="mv" id="mv20"><div class="cell" style="left:150px;top:40px;width:400px"><div class="cl">natija</div></div><div class="cell" style="left:610px;top:40px;width:400px"><div class="cl">padho</div></div><div class="cell" style="left:1070px;top:40px;width:400px"><div class="cl">Teesra</div></div><div class="cell" style="left:150px;top:220px;width:400px"><div class="cl">kadam</div></div><div class="cell" style="left:610px;top:220px;width:400px"><div class="cl">dekho</div></div><div class="cell" style="left:1070px;top:220px;width:400px"><div class="cl">tool</div></div><div class="mag" style="left:120px;top:20px"></div></div></div>
+<div class="vlabel" id="lb20" style="border-color:#38BDF8;color:#38BDF8">STEP 3 RESULT</div>
+<div class="caption"><span style="font-size:40px">Teesra kadam <b>natija dekho</b>, tool ne kya bataya dhyaan se padho</span></div>
+</section>
+<section class="scene clip" id="sc21" data-start="90.61" data-duration="4.77" data-track-index="0">
+<div class="title" id="ti21" style="font-size:104px">STEP CHAAR FAISLA</div>
+<div class="visual" id="vi21"><div class="mv" id="mv21"><div class="conn"></div><div class="packet"></div><div class="node" style="left:90px"><div class="circ">1</div><div class="nl">agla</div></div><div class="node" style="left:650px"><div class="circ">2</div><div class="nl">faisla</div></div><div class="node" style="left:1210px"><div class="circ">3</div><div class="nl">Chautha</div></div></div></div>
+<div class="vlabel" id="lb21" style="border-color:#38BDF8;color:#38BDF8">STEP 4 FAISLA</div>
+<div class="caption"><span style="font-size:44px">Chautha kadam <b>agla faisla</b>, ab aage kya karna hai tay karo</span></div>
+</section>
+<section class="scene clip" id="sc22" data-start="95.38" data-duration="3.60" data-track-index="0">
+<div class="title" id="ti22" style="font-size:104px">LOOP GHUMTA REHTA</div>
+<div class="visual" id="vi22"><div class="mv" id="mv22"><div class="row" style="top:26px"><div class="sweep"></div><div class="box">&#10003;</div><div class="rl">loop</div></div><div class="row" style="top:148px"><div class="sweep"></div><div class="box">&#10003;</div><div class="rl">kaam poora</div></div><div class="row" style="top:270px"><div class="sweep"></div><div class="box">&#10003;</div><div class="rl">Yeh</div></div></div></div>
+<div class="vlabel" id="lb22" style="border-color:#38BDF8;color:#38BDF8">LOOP CHALTA</div>
+<div class="caption"><span style="font-size:44px">Yeh <b>loop</b> tab tak ghumta hai jab tak kaam poora na ho jaye</span></div>
+</section>
+<section class="scene clip" id="sc23" data-start="98.98" data-duration="3.13" data-track-index="0">
+<div class="title" id="ti23" style="font-size:104px">INSAN BEECH MEIN</div>
+<div class="visual" id="vi23"><div class="mv" id="mv23"><svg style="position:absolute;left:600px;top:6px" width="380" height="380" viewBox="0 0 380 380"><path class="shpath" d="M190 18 L330 70 V190 C330 285 268 340 190 364 C112 340 50 285 50 190 V70 Z" fill="rgba(56,189,248,.16)" stroke="#38BDF8" stroke-width="10"/><path class="shcheck" d="M118 196 L172 252 L272 128" fill="none" stroke="#22C55E" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="pill" style="left:110px;top:70px">insaan</div><div class="pill" style="right:110px;top:70px;border-color:#38BDF8;color:#BAE6FD">control</div><div class="pill" style="left:110px;bottom:44px;border-color:#FDE047;color:#FEF08A">dekhna</div><div class="pill" style="right:110px;bottom:44px">Samajhdaar</div></div></div>
+<div class="vlabel" id="lb23" style="border-color:#38BDF8;color:#38BDF8">HUMAN CONTROL</div>
+<div class="caption"><span style="font-size:40px">Samajhdaar setup mein <b>insaan</b> beech mein rehta hai, bada kadam dekhta hai</span></div>
+</section>
+<section class="scene clip" id="sc24" data-start="102.11" data-duration="4.88" data-track-index="0">
+<div class="title" id="ti24" style="font-size:104px">LAB KI MISAL</div>
+<div class="visual" id="vi24"><div class="mv" id="mv24"><div class="win"><div class="winbar"><span class="dot" style="left:34px;background:#EF4444"></span><span class="dot" style="left:72px;background:#FACC15"></span><span class="dot" style="left:110px;background:#22C55E"></span><div class="url">lab.lab / website</div></div><div class="skl" style="top:120px;width:980px"></div><div class="skl" style="top:182px;width:760px"></div><div class="skl" style="top:244px;width:1120px"></div><div class="skl" style="top:306px;width:620px"></div><div class="scanline" style="top:96px"></div><div class="warnbadge">misal</div></div></div></div>
+<div class="vlabel" id="lb24" style="border-color:#38BDF8;color:#38BDF8">LAB MISAL</div>
+<div class="caption"><span style="font-size:40px">Ab apne <b>lab</b> ki ek chhoti website se poori baat samajhte hain</span></div>
+</section>
+<section class="scene clip" id="sc25" data-start="106.99" data-duration="5.05" data-track-index="0">
+<div class="title" id="ti25" style="font-size:104px">GOAL DIYA GAYA</div>
+<div class="visual" id="vi25"><div class="mv" id="mv25"><svg style="position:absolute;left:600px;top:6px" width="380" height="380" viewBox="0 0 380 380"><path class="shpath" d="M190 18 L330 70 V190 C330 285 268 340 190 364 C112 340 50 285 50 190 V70 Z" fill="rgba(56,189,248,.16)" stroke="#38BDF8" stroke-width="10"/><path class="shcheck" d="M118 196 L172 252 L272 128" fill="none" stroke="#22C55E" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="pill" style="left:110px;top:70px">goal</div><div class="pill" style="right:110px;top:70px;border-color:#38BDF8;color:#BAE6FD">suraksha</div><div class="pill" style="left:110px;bottom:44px;border-color:#FDE047;color:#FEF08A">jaanch</div><div class="pill" style="right:110px;bottom:44px">Maan</div></div></div>
+<div class="vlabel" id="lb25" style="border-color:#38BDF8;color:#38BDF8">GOAL</div>
+<div class="caption"><span style="font-size:40px">Maan lo tumne kaha, meri lab site ki <b>suraksha jaanch</b> karke batao</span></div>
+</section>
+<section class="scene clip" id="sc26" data-start="112.04" data-duration="5.35" data-track-index="0">
+<div class="title" id="ti26" style="font-size:104px">AGENT NE SOCHA</div>
+<div class="visual" id="vi26"><div class="mv" id="mv26"><div class="row" style="top:26px"><div class="sweep"></div><div class="box">&#10003;</div><div class="rl">soch</div></div><div class="row" style="top:148px"><div class="sweep"></div><div class="box">&#10003;</div><div class="rl">page</div></div><div class="row" style="top:270px"><div class="sweep"></div><div class="box">&#10003;</div><div class="rl">header</div></div></div></div>
+<div class="vlabel" id="lb26" style="border-color:#38BDF8;color:#38BDF8">AGENT SOCH</div>
+<div class="caption"><span style="font-size:40px">Agent sochega, pehle page dekhoon, phir <b>header</b> aur form ki jaankari loon</span></div>
+</section>
+<section class="scene clip" id="sc27" data-start="117.39" data-duration="4.19" data-track-index="0">
+<div class="title" id="ti27" style="font-size:104px">TOOL CHALA PEHLA</div>
+<div class="visual" id="vi27"><div class="mv" id="mv27"><div class="tp" style="inset:0"><div class="tpbar"><span class="tpdot" style="left:34px;background:#EF4444"></span><span class="tpdot" style="left:72px;background:#FACC15"></span><span class="tpdot" style="left:110px;background:#22C55E"></span>LAB TERMINAL &bull; PEHLA TOOL</div><div class="tprow" style="top:86px">$ agent tool chalao</div><div class="tprow" style="top:158px">&gt; lab page khula &nbsp;<i>OK</i></div><div class="tprow" style="top:230px">&gt; bunyadi jaankari mili &nbsp;<i>&#10003;</i></div><div class="tprow" style="top:302px">&gt; natija dimaag ko gaya</div></div></div></div>
+<div class="vlabel" id="lb27" style="border-color:#38BDF8;color:#38BDF8">TOOL CHALA</div>
+<div class="caption"><span style="font-size:40px">Phir woh tool chalakar lab page ki <b>bunyadi jaankari</b> le aayega</span></div>
+</section>
+<section class="scene clip" id="sc28" data-start="121.58" data-duration="4.90" data-track-index="0">
+<div class="title" id="ti28" style="font-size:104px">RESULT PADHA GAYA</div>
+<div class="visual" id="vi28"><div class="mv" id="mv28"><div class="row" style="top:26px"><div class="sweep"></div><div class="box">&#10003;</div><div class="rl">header gayab</div></div><div class="row" style="top:148px"><div class="sweep"></div><div class="box">&#10003;</div><div class="rl">note</div></div><div class="row" style="top:270px"><div class="sweep"></div><div class="box">&#10003;</div><div class="rl">Natije</div></div></div></div>
+<div class="vlabel" id="lb28" style="border-color:#38BDF8;color:#38BDF8">HEADER GAYAB</div>
+<div class="caption"><span style="font-size:40px">Natije mein dikha ek <b>security header</b> gayab hai, yeh note hua</span></div>
+</section>
+<section class="scene clip" id="sc29" data-start="126.48" data-duration="4.85" data-track-index="0">
+<div class="title" id="ti29" style="font-size:104px">AGLA KADAM CHUNA</div>
+<div class="visual" id="vi29"><div class="mv" id="mv29"><div class="orbit-ring"></div><div class="center-node">AGLA KADAM</div><div class="sat" style="left:90px;top:40px">agla kadam</div><div class="sat" style="left:1210px;top:40px">form</div><div class="sat" style="left:90px;top:300px">agent</div><div class="sat" style="left:1210px;top:300px">agla</div></div></div>
+<div class="vlabel" id="lb29" style="border-color:#38BDF8;color:#38BDF8">AGLA KADAM</div>
+<div class="caption"><span style="font-size:40px">Ab agent <b>agla kadam</b> chunega, form wale hisse ko dhyaan se dekhega</span></div>
+</section>
+<section class="scene clip" id="sc30" data-start="131.33" data-duration="4.35" data-track-index="0">
+<div class="title" id="ti30" style="font-size:104px">REPORT BANTI GAYI</div>
+<div class="visual" id="vi30"><div class="mv" id="mv30"><div class="tpdoc" style="left:390px;top:8px;width:800px;height:376px"><div class="tpdhead">REPORT &mdash; HAR NATIJA JUDA</div><div class="tpdline" style="width:78%"></div><div class="tpdline" style="width:62%"></div><div class="tpdline" style="width:84%"></div><div class="tpdline" style="width:52%"></div></div><div class="tpchip" style="left:860px;top:300px">saaf report &#10003;</div></div></div>
+<div class="vlabel" id="lb30" style="border-color:#38BDF8;color:#38BDF8">REPORT</div>
+<div class="caption"><span style="font-size:40px">Har natija judta gaya aur aakhir mein ek <b>saaf report</b> ban gayi</span></div>
+</section>
+<section class="scene clip" id="sc31" data-start="135.68" data-duration="4.62" data-track-index="0">
+<div class="title" id="ti31" style="font-size:104px">TUMNE KYA DEKHA</div>
+<div class="visual" id="vi31"><div class="mv" id="mv31"><div class="row" style="top:26px"><div class="sweep"></div><div class="box">&#10003;</div><div class="rl">kram</div></div><div class="row" style="top:148px"><div class="sweep"></div><div class="box">&#10003;</div><div class="rl">khud</div></div><div class="row" style="top:270px"><div class="sweep"></div><div class="box">&#10003;</div><div class="rl">agent</div></div></div></div>
+<div class="vlabel" id="lb31" style="border-color:#38BDF8;color:#38BDF8">KHUD KRAM</div>
+<div class="caption"><span style="font-size:40px">Tumne dekha, agent ne khud <b>kram</b> banaya, tumne har kadam nahi bataya</span></div>
+</section>
+<section class="scene clip" id="sc32" data-start="140.30" data-duration="5.51" data-track-index="0">
+<div class="title" id="ti32" style="font-size:104px">YAHI ASAL TAKAT</div>
+<div class="visual" id="vi32"><div class="mv" id="mv32"><svg style="position:absolute;left:600px;top:6px" width="380" height="380" viewBox="0 0 380 380"><path class="shpath" d="M190 18 L330 70 V190 C330 285 268 340 190 364 C112 340 50 285 50 190 V70 Z" fill="rgba(56,189,248,.16)" stroke="#38BDF8" stroke-width="10"/><path class="shcheck" d="M118 196 L172 252 L272 128" fill="none" stroke="#22C55E" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="pill" style="left:110px;top:70px">takat</div><div class="pill" style="right:110px;top:70px;border-color:#38BDF8;color:#BAE6FD">chhote kadam</div><div class="pill" style="left:110px;bottom:44px;border-color:#FDE047;color:#FEF08A">Yahi</div><div class="pill" style="right:110px;bottom:44px">agent</div></div></div>
+<div class="vlabel" id="lb32" style="border-color:#38BDF8;color:#38BDF8">ASAL TAKAT</div>
+<div class="caption"><span style="font-size:40px">Yahi agent ki asal <b>takat</b> hai, lambe kaam ko chhote kadmo mein todna</span></div>
+</section>
+<section class="scene clip" id="sc33" data-start="145.81" data-duration="5.16" data-track-index="0">
+<div class="title" id="ti33" style="font-size:104px">LEKIN GALTI BHI</div>
+<div class="visual" id="vi33"><div class="mv" id="mv33"><div class="row" style="top:26px"><div class="sweep"></div><div class="box">&#10003;</div><div class="rl">galti</div></div><div class="row" style="top:148px"><div class="sweep"></div><div class="box">&#10003;</div><div class="rl">hamesha nahi</div></div><div class="row" style="top:270px"><div class="sweep"></div><div class="box">&#10003;</div><div class="rl">Lekin</div></div></div></div>
+<div class="vlabel" id="lb33" style="border-color:#22C55E;color:#22C55E">GALTI BHI</div>
+<div class="caption"><span style="font-size:40px">Lekin suno, agent <b>galti</b> bhi karta hai, hamesha sahi nahi hota</span></div>
+</section>
+<section class="scene clip" id="sc34" data-start="150.97" data-duration="4.49" data-track-index="0">
+<div class="title" id="ti34" style="font-size:104px">GALAT SAMAJH SAKTA</div>
+<div class="visual" id="vi34"><div class="mv" id="mv34"><div class="bubble bub-l">galat samajh?</div><div class="bubble bub-r">tool &#10003;</div><div class="tdots"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span></div></div></div>
+<div class="vlabel" id="lb34" style="border-color:#EF4444;color:#EF4444">GALAT CHUNAV</div>
+<div class="caption"><span style="font-size:40px">Woh natije ko <b>galat</b> samajh sakta hai ya galat tool chun sakta hai</span></div>
+</section>
+<section class="scene clip" id="sc35" data-start="155.46" data-duration="3.86" data-track-index="0">
+<div class="title" id="ti35" style="font-size:104px">JHUTHI BAAT BHI</div>
+<div class="visual" id="vi35"><div class="mv" id="mv35"><div class="bubble bub-l">jhuthi baat?</div><div class="bubble bub-r">sach &#10003;</div><div class="tdots"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span></div></div></div>
+<div class="vlabel" id="lb35" style="border-color:#38BDF8;color:#38BDF8">FACT CHECK</div>
+<div class="caption"><span style="font-size:40px">Kabhi kabhi woh aisi baat bhi bol deta hai jo <b>sach</b> nahi hoti</span></div>
+</section>
+<section class="scene clip" id="sc36" data-start="159.32" data-duration="5.40" data-track-index="0">
+<div class="title" id="ti36" style="font-size:104px">ISLIYE CHECK ZARURI</div>
+<div class="visual" id="vi36"><div class="mv" id="mv36"><div class="cell" style="left:150px;top:40px;width:400px"><div class="cl">jaanch</div></div><div class="cell" style="left:610px;top:40px;width:400px"><div class="cl">insaan</div></div><div class="cell" style="left:1070px;top:40px;width:400px"><div class="cl">check</div></div><div class="cell" style="left:150px;top:220px;width:400px"><div class="cl">Isiliye</div></div><div class="cell" style="left:610px;top:220px;width:400px"><div class="cl">har</div></div><div class="cell" style="left:1070px;top:220px;width:400px"><div class="cl">natija</div></div><div class="mag" style="left:120px;top:20px"></div></div></div>
+<div class="vlabel" id="lb36" style="border-color:#22C55E;color:#22C55E">CHECK ZARURI</div>
+<div class="caption"><span style="font-size:44px">Isiliye har natija <b>insaan</b> ko khud jaanchna padta hai</span></div>
+</section>
+<section class="scene clip" id="sc37" data-start="164.72" data-duration="4.69" data-track-index="0">
+<div class="title" id="ti37" style="font-size:104px">PERMISSION BINA NAHI</div>
+<div class="visual" id="vi37"><div class="mv" id="mv37"><svg style="position:absolute;left:600px;top:6px" width="380" height="380" viewBox="0 0 380 380"><path class="shpath" d="M190 18 L330 70 V190 C330 285 268 340 190 364 C112 340 50 285 50 190 V70 Z" fill="rgba(56,189,248,.16)" stroke="#38BDF8" stroke-width="10"/><path class="shcheck" d="M118 196 L172 252 L272 128" fill="none" stroke="#22C55E" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="pill" style="left:110px;top:70px">permission</div><div class="pill" style="right:110px;top:70px;border-color:#38BDF8;color:#BAE6FD">galat</div><div class="pill" style="left:110px;bottom:44px;border-color:#FDE047;color:#FEF08A">Bina</div><div class="pill" style="right:110px;bottom:44px">kisi</div></div></div>
+<div class="vlabel" id="lb37" style="border-color:#EF4444;color:#EF4444">PERMISSION BINA NAHI</div>
+<div class="caption"><span style="font-size:40px">Bina <b>permission</b> kisi aur ki site ya system ko chhuna bilkul galat hai</span></div>
+</section>
+<section class="scene clip" id="sc38" data-start="169.41" data-duration="4.12" data-track-index="0">
+<div class="title" id="ti38" style="font-size:104px">APNA LAB BANAO</div>
+<div class="visual" id="vi38"><div class="mv" id="mv38"><svg style="position:absolute;left:600px;top:6px" width="380" height="380" viewBox="0 0 380 380"><path class="shpath" d="M190 18 L330 70 V190 C330 285 268 340 190 364 C112 340 50 285 50 190 V70 Z" fill="rgba(56,189,248,.16)" stroke="#38BDF8" stroke-width="10"/><path class="shcheck" d="M118 196 L172 252 L272 128" fill="none" stroke="#22C55E" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="pill" style="left:110px;top:70px">lab</div><div class="pill" style="right:110px;top:70px;border-color:#38BDF8;color:#BAE6FD">abhyaas</div><div class="pill" style="left:110px;bottom:44px;border-color:#FDE047;color:#FEF08A">seekhna</div><div class="pill" style="right:110px;bottom:44px">hai</div></div></div>
+<div class="vlabel" id="lb38" style="border-color:#38BDF8;color:#38BDF8">APNA LAB</div>
+<div class="caption"><span style="font-size:44px">Seekhna hai toh apna <b>lab</b> banao, wahin abhyaas karo</span></div>
+</section>
+<section class="scene clip" id="sc39" data-start="173.53" data-duration="4.54" data-track-index="0">
+<div class="title" id="ti39" style="font-size:104px">TOOL KO LIMIT DO</div>
+<div class="visual" id="vi39"><div class="mv" id="mv39"><div class="conn"></div><div class="packet"></div><div class="node" style="left:90px"><div class="circ">1</div><div class="nl">seemit</div></div><div class="node" style="left:650px"><div class="circ">2</div><div class="nl">tool</div></div><div class="node" style="left:1210px"><div class="circ">3</div><div class="nl">chhoot</div></div></div></div>
+<div class="vlabel" id="lb39" style="border-color:#38BDF8;color:#38BDF8">TOOL LIMIT</div>
+<div class="caption"><span style="font-size:40px">Agent ko <b>seemit tool</b> do, har cheez ki khuli chhoot kabhi mat do</span></div>
+</section>
+<section class="scene clip" id="sc40" data-start="178.07" data-duration="4.72" data-track-index="0">
+<div class="title" id="ti40" style="font-size:104px">DATA SAMBHAL KAR</div>
+<div class="visual" id="vi40"><div class="mv" id="mv40"><div class="win"><div class="winbar"><span class="dot" style="left:34px;background:#EF4444"></span><span class="dot" style="left:72px;background:#FACC15"></span><span class="dot" style="left:110px;background:#22C55E"></span><div class="wintitle">AGENT TERMINAL</div></div><div class="tline" style="top:92px">$ <b>password</b> chalao </div><div class="tline" style="top:158px">&gt; <b>niji</b> ... </div><div class="tline" style="top:224px">&gt; <b>socho</b> ... <i>OK</i></div><div class="tline" style="top:290px">&gt; <u>aur</u> <span class="cursor"></span></div><div class="pbar"><div class="pfill"></div></div></div></div></div>
+<div class="vlabel" id="lb40" style="border-color:#38BDF8;color:#38BDF8">DATA SAMBHAL</div>
+<div class="caption"><span style="font-size:40px">Password aur <b>niji jaankari</b> agent ko dene se pehle dus baar socho</span></div>
+</section>
+<section class="scene clip" id="sc41" data-start="182.79" data-duration="5.11" data-track-index="0">
+<div class="title" id="ti41" style="font-size:104px">LOG DEKHTE RAHO</div>
+<div class="visual" id="vi41"><div class="mv" id="mv41"><div class="win"><div class="winbar"><span class="dot" style="left:34px;background:#EF4444"></span><span class="dot" style="left:72px;background:#FACC15"></span><span class="dot" style="left:110px;background:#22C55E"></span><div class="wintitle">AGENT TERMINAL</div></div><div class="tline" style="top:92px">$ <b>record</b> chalao </div><div class="tline" style="top:158px">&gt; <b>log</b> ... </div><div class="tline" style="top:224px">&gt; <b>bharosa</b> ... <i>OK</i></div><div class="tline" style="top:290px">&gt; <u>Agent</u> <span class="cursor"></span></div><div class="pbar"><div class="pfill"></div></div></div></div></div>
+<div class="vlabel" id="lb41" style="border-color:#38BDF8;color:#38BDF8">LOG DEKHO</div>
+<div class="caption"><span style="font-size:40px">Agent kya kar raha hai, uska <b>record</b> dekhte raho, andha bharosa nahi</span></div>
+</section>
+<section class="scene clip" id="sc42" data-start="187.90" data-duration="4.36" data-track-index="0">
+<div class="title" id="ti42" style="font-size:104px">CHHOTA KAAM PEHLE</div>
+<div class="visual" id="vi42"><div class="mv" id="mv42"><div class="barwrap" style="left:170px"><div class="bar" style="height:120px"></div><div class="barlab">chhota kaam</div></div><div class="barwrap" style="left:530px"><div class="bar" style="height:210px"></div><div class="barlab">shuruaat</div></div><div class="barwrap" style="left:890px"><div class="bar" style="height:160px"></div><div class="barlab">chhote</div></div><div class="barwrap" style="left:1250px"><div class="bar" style="height:260px"></div><div class="barlab">kaam</div></div><div class="baseline"></div></div></div>
+<div class="vlabel" id="lb42" style="border-color:#38BDF8;color:#38BDF8">CHHOTA KAAM</div>
+<div class="caption"><span style="font-size:40px">Shuruaat <b>chhote kaam</b> se karo, bada kaam ekdum se mat saunpo</span></div>
+</section>
+<section class="scene clip" id="sc43" data-start="192.26" data-duration="4.62" data-track-index="0">
+<div class="title" id="ti43" style="font-size:104px">DEFENDER KE LIYE</div>
+<div class="visual" id="vi43"><div class="mv" id="mv43"><div class="win"><div class="winbar"><span class="dot" style="left:34px;background:#EF4444"></span><span class="dot" style="left:72px;background:#FACC15"></span><span class="dot" style="left:110px;background:#22C55E"></span><div class="wintitle">AGENT TERMINAL</div></div><div class="tline" style="top:92px">$ <b>defender</b> chalao </div><div class="tline" style="top:158px">&gt; <b>jaanch</b> ... </div><div class="tline" style="top:224px">&gt; <b>samay</b> ... <i>OK</i></div><div class="tline" style="top:290px">&gt; <u>Suraksha</u> <span class="cursor"></span></div><div class="pbar"><div class="pfill"></div></div></div></div></div>
+<div class="vlabel" id="lb43" style="border-color:#38BDF8;color:#38BDF8">DEFENDER FAYDA</div>
+<div class="caption"><span style="font-size:40px">Suraksha team ke liye agent <b>jaanch aur report</b> mein samay bacha sakta hai</span></div>
+</section>
+<section class="scene clip" id="sc44" data-start="196.88" data-duration="5.55" data-track-index="0">
+<div class="title" id="ti44" style="font-size:104px">HAMLAWAR BHI SOCHEGA</div>
+<div class="visual" id="vi44"><div class="mv" id="mv44"><div class="cell" style="left:150px;top:40px;width:400px"><div class="cl">satark</div></div><div class="cell" style="left:610px;top:40px;width:400px"><div class="cl">galat istemaal</div></div><div class="cell" style="left:1070px;top:40px;width:400px"><div class="cl">Galat</div></div><div class="cell" style="left:150px;top:220px;width:400px"><div class="cl">log</div></div><div class="cell" style="left:610px;top:220px;width:400px"><div class="cl">bhi</div></div><div class="cell" style="left:1070px;top:220px;width:400px"><div class="cl">aisi</div></div><div class="mag" style="left:120px;top:20px"></div></div></div>
+<div class="vlabel" id="lb44" style="border-color:#EF4444;color:#EF4444">SATARK RAHO</div>
+<div class="caption"><span style="font-size:40px">Galat log bhi aisi takneek ka <b>galat istemaal</b> soch sakte hain, satark raho</span></div>
+</section>
+<section class="scene clip" id="sc45" data-start="202.43" data-duration="5.28" data-track-index="0">
+<div class="title" id="ti45" style="font-size:104px">BACHAO KI SOCH</div>
+<div class="visual" id="vi45"><div class="mv" id="mv45"><div class="barwrap" style="left:170px"><div class="bar" style="height:120px"></div><div class="barlab">bachao</div></div><div class="barwrap" style="left:530px"><div class="bar" style="height:210px"></div><div class="barlab">update</div></div><div class="barwrap" style="left:890px"><div class="bar" style="height:160px"></div><div class="barlab">password</div></div><div class="barwrap" style="left:1250px"><div class="bar" style="height:260px"></div><div class="barlab">soch</div></div><div class="baseline"></div></div></div>
+<div class="vlabel" id="lb45" style="border-color:#22C55E;color:#22C55E">BACHAO</div>
+<div class="caption"><span style="font-size:40px">Bachao ki soch rakho, <b>update</b>, mazboot password aur dohri suraksha lagao</span></div>
+</section>
+<section class="scene clip" id="sc46" data-start="207.71" data-duration="4.56" data-track-index="0">
+<div class="title" id="ti46" style="font-size:104px">DOHRI SURAKSHA</div>
+<div class="visual" id="vi46"><div class="mv" id="mv46"><div class="conn"></div><div class="packet"></div><div class="node" style="left:90px"><div class="circ">1</div><div class="nl">code</div></div><div class="node" style="left:650px"><div class="circ">2</div><div class="nl">Dohri</div></div><div class="node" style="left:1210px"><div class="circ">3</div><div class="nl">suraksha</div></div></div></div>
+<div class="vlabel" id="lb46" style="border-color:#38BDF8;color:#38BDF8">2FA</div>
+<div class="caption"><span style="font-size:40px">Dohri suraksha matlab password ke baad ek aur <b>code</b>, khata zyada surakshit</span></div>
+</section>
+<section class="scene clip" id="sc47" data-start="212.27" data-duration="4.15" data-track-index="0">
+<div class="title" id="ti47" style="font-size:104px">UPDATE KYUN ZARURI</div>
+<div class="visual" id="vi47"><div class="mv" id="mv47"><div class="barwrap" style="left:170px"><div class="bar" style="height:120px"></div><div class="barlab">update</div></div><div class="barwrap" style="left:530px"><div class="bar" style="height:210px"></div><div class="barlab">kamzori</div></div><div class="barwrap" style="left:890px"><div class="bar" style="height:160px"></div><div class="barlab">purani</div></div><div class="barwrap" style="left:1250px"><div class="bar" style="height:260px"></div><div class="barlab">kamzoriyon</div></div><div class="baseline"></div></div></div>
+<div class="vlabel" id="lb47" style="border-color:#22C55E;color:#22C55E">UPDATE</div>
+<div class="caption"><span style="font-size:40px">Update purani <b>kamzoriyon</b> ko band karta hai, ise taalna theek nahi</span></div>
+</section>
+<section class="scene clip" id="sc48" data-start="216.42" data-duration="5.39" data-track-index="0">
+<div class="title" id="ti48" style="font-size:104px">AGENT VS SCRIPT</div>
+<div class="visual" id="vi48"><div class="mv" id="mv48"><div class="conn"></div><div class="packet"></div><div class="node" style="left:90px"><div class="circ">1</div><div class="nl">script</div></div><div class="node" style="left:650px"><div class="circ">2</div><div class="nl">agent</div></div><div class="node" style="left:1210px"><div class="circ">3</div><div class="nl">raasta</div></div></div></div>
+<div class="vlabel" id="lb48" style="border-color:#38BDF8;color:#38BDF8">AGENT VS SCRIPT</div>
+<div class="caption"><span style="font-size:40px">Purani script tay raaste chalti hai, agent <b>natija dekhkar</b> raasta badalta hai</span></div>
+</section>
+<section class="scene clip" id="sc49" data-start="221.81" data-duration="4.77" data-track-index="0">
+<div class="title" id="ti49" style="font-size:104px">AGENT VS INSAN</div>
+<div class="visual" id="vi49"><div class="mv" id="mv49"><div class="orbit-ring"></div><div class="center-node">ZIMMEDARI</div><div class="sat" style="left:90px;top:40px">faisla</div><div class="sat" style="left:1210px;top:40px">zimmedari</div><div class="sat" style="left:90px;top:300px">insaan</div><div class="sat" style="left:1210px;top:300px">Agent</div></div></div>
+<div class="vlabel" id="lb49" style="border-color:#38BDF8;color:#38BDF8">ZIMMEDARI</div>
+<div class="caption"><span style="font-size:40px">Agent tez hai, lekin <b>faisla aur zimmedari</b> hamesha insaan ki rahegi</span></div>
+</section>
+<section class="scene clip" id="sc50" data-start="226.58" data-duration="4.76" data-track-index="0">
+<div class="title" id="ti50" style="font-size:104px">EK LINE RECAP</div>
+<div class="visual" id="vi50"><div class="mv" id="mv50"><div class="win"><div class="winbar"><span class="dot" style="left:34px;background:#EF4444"></span><span class="dot" style="left:72px;background:#FACC15"></span><span class="dot" style="left:110px;background:#22C55E"></span><div class="wintitle">AGENT TERMINAL</div></div><div class="tline" style="top:92px">$ <b>LLM</b> chalao </div><div class="tline" style="top:158px">&gt; <b>tools</b> ... </div><div class="tline" style="top:224px">&gt; <b>loop</b> ... <i>OK</i></div><div class="tline" style="top:290px">&gt; <u>Yaad</u> <span class="cursor"></span></div><div class="pbar"><div class="pfill"></div></div></div></div></div>
+<div class="vlabel" id="lb50" style="border-color:#38BDF8;color:#38BDF8">RECAP</div>
+<div class="caption"><span style="font-size:40px">Yaad rakho, dimaag <b>LLM</b>, haath tools, beech mein ghumta loop</span></div>
+</section>
+<section class="scene clip" id="sc51" data-start="231.34" data-duration="4.23" data-track-index="0">
+<div class="title" id="ti51" style="font-size:104px">GOAL SAAF RAKHO</div>
+<div class="visual" id="vi51"><div class="mv" id="mv51"><div class="orbit-ring"></div><div class="center-node">GOAL SAAF</div><div class="sat" style="left:90px;top:40px">saaf goal</div><div class="sat" style="left:1210px;top:40px">kadam</div><div class="sat" style="left:90px;top:300px">Kaam</div><div class="sat" style="left:1210px;top:300px">jitna</div></div></div>
+<div class="vlabel" id="lb51" style="border-color:#22C55E;color:#22C55E">GOAL SAAF</div>
+<div class="caption"><span style="font-size:44px">Kaam jitna <b>saaf</b> bataoge, agent utna sahi kadam uthayega</span></div>
+</section>
+<section class="scene clip" id="sc52" data-start="235.57" data-duration="4.52" data-track-index="0">
+<div class="title" id="ti52" style="font-size:104px">CONTEXT BHI CHAHIYE</div>
+<div class="visual" id="vi52"><div class="mv" id="mv52"><div class="cell" style="left:150px;top:40px;width:400px"><div class="cl">jaankari</div></div><div class="cell" style="left:610px;top:40px;width:400px"><div class="cl">andaza</div></div><div class="cell" style="left:1070px;top:40px;width:400px"><div class="cl">Agent</div></div><div class="cell" style="left:150px;top:220px;width:400px"><div class="cl">sahi</div></div><div class="cell" style="left:610px;top:220px;width:400px"><div class="cl">adhoori</div></div><div class="cell" style="left:1070px;top:220px;width:400px"><div class="cl">baat</div></div><div class="mag" style="left:120px;top:20px"></div></div></div>
+<div class="vlabel" id="lb52" style="border-color:#22C55E;color:#22C55E">CONTEXT</div>
+<div class="caption"><span style="font-size:40px">Agent ko sahi <b>jaankari</b> do, adhoori baat par woh andaza lagayega</span></div>
+</section>
+<section class="scene clip" id="sc53" data-start="240.09" data-duration="4.94" data-track-index="0">
+<div class="title" id="ti53" style="font-size:104px">STOP BUTTON RAKHO</div>
+<div class="visual" id="vi53"><div class="mv" id="mv53"><div class="win"><div class="winbar"><span class="dot" style="left:34px;background:#EF4444"></span><span class="dot" style="left:72px;background:#FACC15"></span><span class="dot" style="left:110px;background:#22C55E"></span><div class="wintitle">AGENT TERMINAL</div></div><div class="tline" style="top:92px">$ <b>stop</b> chalao </div><div class="tline" style="top:158px">&gt; <b>control</b> ... </div><div class="tline" style="top:224px">&gt; <b>Hamesha</b> ... <i>OK</i></div><div class="tline" style="top:290px">&gt; <u>rokne</u> <span class="cursor"></span></div><div class="pbar"><div class="pfill"></div></div></div></div></div>
+<div class="vlabel" id="lb53" style="border-color:#38BDF8;color:#38BDF8">STOP CONTROL</div>
+<div class="caption"><span style="font-size:44px">Hamesha <b>rokne ka button</b> apne haath mein rakho</span></div>
+</section>
+<section class="scene clip" id="sc54" data-start="245.03" data-duration="4.47" data-track-index="0">
+<div class="title" id="ti54" style="font-size:104px">SAMAY AUR KHARCH</div>
+<div class="visual" id="vi54"><div class="mv" id="mv54"><div class="barwrap" style="left:170px"><div class="bar" style="height:120px"></div><div class="barlab">samay</div></div><div class="barwrap" style="left:530px"><div class="bar" style="height:210px"></div><div class="barlab">kharch</div></div><div class="barwrap" style="left:890px"><div class="bar" style="height:160px"></div><div class="barlab">Agent</div></div><div class="barwrap" style="left:1250px"><div class="bar" style="height:260px"></div><div class="barlab">bachata</div></div><div class="baseline"></div></div></div>
+<div class="vlabel" id="lb54" style="border-color:#38BDF8;color:#38BDF8">SAMAY KHARCH</div>
+<div class="caption"><span style="font-size:40px">Agent samay bachata hai, lekin har kadam par <b>kharch</b> bhi judta hai</span></div>
+</section>
+<section class="scene clip" id="sc55" data-start="249.50" data-duration="4.84" data-track-index="0">
+<div class="title" id="ti55" style="font-size:104px">PEHLE TEST KARO</div>
+<div class="visual" id="vi55"><div class="mv" id="mv55"><div class="cell" style="left:150px;top:40px;width:400px"><div class="cl">test</div></div><div class="cell" style="left:610px;top:40px;width:400px"><div class="cl">natija</div></div><div class="cell" style="left:1070px;top:40px;width:400px"><div class="cl">Bada</div></div><div class="cell" style="left:150px;top:220px;width:400px"><div class="cl">kaam</div></div><div class="cell" style="left:610px;top:220px;width:400px"><div class="cl">dene</div></div><div class="cell" style="left:1070px;top:220px;width:400px"><div class="cl">pehle</div></div><div class="mag" style="left:120px;top:20px"></div></div></div>
+<div class="vlabel" id="lb55" style="border-color:#38BDF8;color:#38BDF8">PEHLE TEST</div>
+<div class="caption"><span style="font-size:40px">Bada kaam dene se pehle chhota <b>parikshan</b> karke natija dekho</span></div>
+</section>
+<section class="scene clip" id="sc56" data-start="254.34" data-duration="5.44" data-track-index="0">
+<div class="title" id="ti56" style="font-size:104px">REPORT PADHNA SEEKHO</div>
+<div class="visual" id="vi56"><div class="mv" id="mv56"><div class="tpdoc" style="left:390px;top:8px;width:800px;height:376px"><div class="tpdhead">REPORT PADHNA SEEKHO</div><div class="tpdline" style="width:78%"></div><div class="tpdline" style="width:62%"></div><div class="tpdline" style="width:84%"></div><div class="tpdline" style="width:52%"></div></div><div class="tpchip" style="left:860px;top:300px">samjho, phir maano</div></div></div>
+<div class="vlabel" id="lb56" style="border-color:#38BDF8;color:#38BDF8">REPORT PADHO</div>
+<div class="caption"><span style="font-size:40px">Report sirf banana kaafi nahi, use <b>padhna</b> aur samajhna bhi seekho</span></div>
+</section>
+<section class="scene clip" id="sc57" data-start="259.78" data-duration="4.57" data-track-index="0">
+<div class="title" id="ti57" style="font-size:104px">SAWAL PUCHTE RAHO</div>
+<div class="visual" id="vi57"><div class="mv" id="mv57"><div class="conn"></div><div class="packet"></div><div class="node" style="left:90px"><div class="circ">1</div><div class="nl">kaaran</div></div><div class="node" style="left:650px"><div class="circ">2</div><div class="nl">sawal</div></div><div class="node" style="left:1210px"><div class="circ">3</div><div class="nl">baat</div></div></div></div>
+<div class="vlabel" id="lb57" style="border-color:#38BDF8;color:#38BDF8">KAARAN PUCHHO</div>
+<div class="caption"><span style="font-size:44px">Jo baat samajh na aaye, agent se uska <b>kaaran</b> zaroor puchho</span></div>
+</section>
+<section class="scene clip" id="sc58" data-start="264.35" data-duration="4.76" data-track-index="0">
+<div class="title" id="ti58" style="font-size:104px">CHATBOT AGENT RECAP</div>
+<div class="visual" id="vi58"><div class="mv" id="mv58"><div class="win"><div class="winbar"><span class="dot" style="left:34px;background:#EF4444"></span><span class="dot" style="left:72px;background:#FACC15"></span><span class="dot" style="left:110px;background:#22C55E"></span><div class="wintitle">AGENT TERMINAL</div></div><div class="tline" style="top:92px">$ <b>chatbot</b> chalao </div><div class="tline" style="top:158px">&gt; <b>agent</b> ... </div><div class="tline" style="top:224px">&gt; <b>kadam</b> ... <i>OK</i></div><div class="tline" style="top:290px">&gt; <u>jawab</u> <span class="cursor"></span></div><div class="pbar"><div class="pfill"></div></div></div></div></div>
+<div class="vlabel" id="lb58" style="border-color:#38BDF8;color:#38BDF8">FARAK RECAP</div>
+<div class="caption"><span style="font-size:40px">Chatbot jawab deta hai, agent <b>kadam uthakar</b> natija bhi jaanchta hai</span></div>
+</section>
+<section class="scene clip" id="sc59" data-start="269.11" data-duration="6.20" data-track-index="0">
+<div class="title" id="ti59" style="font-size:104px">SAFETY RECAP</div>
+<div class="visual" id="vi59"><div class="mv" id="mv59"><div class="win"><div class="winbar"><span class="dot" style="left:34px;background:#EF4444"></span><span class="dot" style="left:72px;background:#FACC15"></span><span class="dot" style="left:110px;background:#22C55E"></span><div class="url">permission.lab / lab</div></div><div class="skl" style="top:120px;width:980px"></div><div class="skl" style="top:182px;width:760px"></div><div class="skl" style="top:244px;width:1120px"></div><div class="skl" style="top:306px;width:620px"></div><div class="scanline" style="top:96px"></div><div class="warnbadge">jaanch</div></div></div></div>
+<div class="vlabel" id="lb59" style="border-color:#22C55E;color:#22C55E">SAFETY RECAP</div>
+<div class="caption"><span style="font-size:36px">Permission, apna lab, seemit tool aur <b>insaani jaanch</b>, yahi surakshit tareeka hai</span></div>
+</section>
+<section class="scene clip" id="sc60" data-start="275.31" data-duration="5.28" data-track-index="0">
+<div class="title" id="ti60" style="font-size:104px">AGLI VIDEO TEASER</div>
+<div class="visual" id="vi60"><div class="mv" id="mv60"><div class="barwrap" style="left:170px"><div class="bar" style="height:120px"></div><div class="barlab">agla hissa</div></div><div class="barwrap" style="left:530px"><div class="bar" style="height:210px"></div><div class="barlab">lab</div></div><div class="barwrap" style="left:890px"><div class="bar" style="height:160px"></div><div class="barlab">Agle</div></div><div class="barwrap" style="left:1250px"><div class="bar" style="height:260px"></div><div class="barlab">hisse</div></div><div class="baseline"></div></div></div>
+<div class="vlabel" id="lb60" style="border-color:#38BDF8;color:#38BDF8">PART 2 TEASER</div>
+<div class="caption"><span style="font-size:40px">Agle hisse mein dekhenge agent asal <b>lab kaam</b> mein kaise kadam badhata hai</span></div>
+</section>
+<section class="scene clip" id="sc61" data-start="280.59" data-duration="4.80" data-track-index="0">
+<div class="title" id="ti61" style="font-size:104px">COMMENT MEIN BATAO</div>
+<div class="visual" id="vi61"><div class="mv" id="mv61"><div class="conn"></div><div class="packet"></div><div class="node" style="left:90px"><div class="circ">1</div><div class="nl">comment</div></div><div class="node" style="left:650px"><div class="circ">2</div><div class="nl">chhota kaam</div></div><div class="node" style="left:1210px"><div class="circ">3</div><div class="nl">mein</div></div></div></div>
+<div class="vlabel" id="lb61" style="border-color:#38BDF8;color:#38BDF8">COMMENT KARO</div>
+<div class="caption"><span style="font-size:40px">Comment mein batao, tum agent ko pehla <b>chhota kaam</b> kaun sa doge</span></div>
+</section>
+<section class="scene clip" id="sc62" data-start="285.39" data-duration="4.50" data-track-index="0">
+<div class="title" id="ti62" style="font-size:104px">CHANNEL SE JUDE RAHO</div>
+<div class="visual" id="vi62"><div class="mv" id="mv62"><div class="row" style="top:26px"><div class="sweep"></div><div class="box">&#10003;</div><div class="rl">channel</div></div><div class="row" style="top:148px"><div class="sweep"></div><div class="box">&#10003;</div><div class="rl">suraksha</div></div><div class="row" style="top:270px"><div class="sweep"></div><div class="box">&#10003;</div><div class="rl">jude</div></div></div></div>
+<div class="vlabel" id="lb62" style="border-color:#38BDF8;color:#38BDF8">JUDE RAHO</div>
+<div class="caption"><span style="font-size:44px">Aisi aasan suraksha jaankari ke liye <b>channel</b> se jude raho</span></div>
+</section>
+</div>
+<script>
+window.__timelines=window.__timelines||{};
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#progress",{scaleX:0},{scaleX:1,duration:289.89,ease:"none"},0);
+tl.fromTo("#sc1",{opacity:0},{opacity:1,duration:.3},0.00);tl.fromTo("#ti1",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},0.00);tl.fromTo("#vi1",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},0.00);tl.fromTo("#lb1",{y:34},{y:0,duration:.4,ease:"power2.out"},0.00);tl.fromTo("#sc1 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},0.00);tl.fromTo("#sc1 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:7,ease:"sine.inOut"},0.00);tl.fromTo("#sc1 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},0.00);tl.to("#sc1",{opacity:0,duration:.28,ease:"power2.in"},5.25);
+tl.fromTo("#sc2",{opacity:0},{opacity:1,duration:.3},4.50);tl.fromTo("#ti2",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},4.65);tl.fromTo("#vi2",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},4.65);tl.fromTo("#lb2",{y:34},{y:0,duration:.4,ease:"power2.out"},4.65);tl.fromTo("#sc2 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:4,ease:"sine.inOut"},4.65);tl.fromTo("#sc2 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},4.65);tl.fromTo("#sc2 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:3,ease:"sine.inOut"},4.65);tl.to("#sc2",{opacity:0,duration:.28,ease:"power2.in"},8.88);
+tl.fromTo("#sc3",{opacity:0},{opacity:1,duration:.3},8.68);tl.fromTo("#ti3",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},8.83);tl.fromTo("#vi3",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},8.83);tl.fromTo("#lb3",{y:34},{y:0,duration:.4,ease:"power2.out"},8.83);tl.fromTo("#sc3 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},8.83);tl.fromTo("#sc3 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},8.83);tl.fromTo("#sc3 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:3,ease:"sine.inOut"},8.83);tl.to("#sc3",{opacity:0,duration:.28,ease:"power2.in"},13.24);
+tl.fromTo("#sc4",{opacity:0},{opacity:1,duration:.3},13.46);tl.fromTo("#ti4",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},13.61);tl.fromTo("#vi4",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},13.61);tl.fromTo("#lb4",{y:34},{y:0,duration:.4,ease:"power2.out"},13.61);tl.fromTo("#sc4 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:4,ease:"sine.inOut"},13.61);tl.fromTo("#sc4 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},13.61);tl.fromTo("#sc4 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:3,ease:"sine.inOut"},13.61);tl.to("#sc4",{opacity:0,duration:.28,ease:"power2.in"},17.85);
+tl.fromTo("#sc5",{opacity:0},{opacity:1,duration:.3},17.25);tl.fromTo("#ti5",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},17.40);tl.fromTo("#vi5",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},17.40);tl.fromTo("#lb5",{y:34},{y:0,duration:.4,ease:"power2.out"},17.40);tl.fromTo("#sc5 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:4,ease:"sine.inOut"},17.40);tl.fromTo("#sc5 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:5,ease:"sine.inOut"},17.40);tl.fromTo("#sc5 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:3,ease:"sine.inOut"},17.40);tl.to("#sc5",{opacity:0,duration:.28,ease:"power2.in"},21.30);
+tl.fromTo("#sc6",{opacity:0},{opacity:1,duration:.3},21.17);tl.fromTo("#ti6",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},21.32);tl.fromTo("#vi6",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},21.32);tl.fromTo("#lb6",{y:34},{y:0,duration:.4,ease:"power2.out"},21.32);tl.fromTo("#sc6 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},21.32);tl.fromTo("#sc6 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},21.32);tl.fromTo("#sc6 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:3,ease:"sine.inOut"},21.32);tl.to("#sc6",{opacity:0,duration:.28,ease:"power2.in"},25.76);
+tl.fromTo("#sc7",{opacity:0},{opacity:1,duration:.3},24.94);tl.fromTo("#ti7",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},25.09);tl.fromTo("#vi7",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},25.09);tl.fromTo("#lb7",{y:34},{y:0,duration:.4,ease:"power2.out"},25.09);tl.fromTo("#sc7 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},25.09);tl.fromTo("#sc7 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},25.09);tl.fromTo("#sc7 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:3,ease:"sine.inOut"},25.09);tl.to("#sc7",{opacity:0,duration:.28,ease:"power2.in"},29.58);
+tl.fromTo("#sc8",{opacity:0},{opacity:1,duration:.3},29.23);tl.fromTo("#ti8",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},29.38);tl.fromTo("#vi8",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},29.38);tl.fromTo("#lb8",{y:34},{y:0,duration:.4,ease:"power2.out"},29.38);tl.fromTo("#sc8 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},29.38);tl.fromTo("#sc8 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},29.38);tl.fromTo("#sc8 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},29.38);tl.to("#sc8",{opacity:0,duration:.28,ease:"power2.in"},34.00);
+tl.fromTo("#sc9",{opacity:0},{opacity:1,duration:.3},34.07);tl.fromTo("#ti9",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},34.22);tl.fromTo("#vi9",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},34.22);tl.fromTo("#lb9",{y:34},{y:0,duration:.4,ease:"power2.out"},34.22);tl.fromTo("#sc9 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},34.22);tl.fromTo("#sc9 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:7,ease:"sine.inOut"},34.22);tl.fromTo("#sc9 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},34.22);tl.to("#sc9",{opacity:0,duration:.28,ease:"power2.in"},39.59);
+tl.fromTo("#sc10",{opacity:0},{opacity:1,duration:.3},39.07);tl.fromTo("#ti10",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},39.22);tl.fromTo("#vi10",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},39.22);tl.fromTo("#lb10",{y:34},{y:0,duration:.4,ease:"power2.out"},39.22);tl.fromTo("#sc10 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:4,ease:"sine.inOut"},39.22);tl.fromTo("#sc10 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:4,ease:"sine.inOut"},39.22);tl.fromTo("#sc10 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:3,ease:"sine.inOut"},39.22);tl.to("#sc10",{opacity:0,duration:.28,ease:"power2.in"},42.45);
+tl.fromTo("#sc11",{opacity:0},{opacity:1,duration:.3},42.27);tl.fromTo("#ti11",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},42.42);tl.fromTo("#vi11",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},42.42);tl.fromTo("#lb11",{y:34},{y:0,duration:.4,ease:"power2.out"},42.42);tl.fromTo("#sc11 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},42.42);tl.fromTo("#sc11 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:7,ease:"sine.inOut"},42.42);tl.fromTo("#sc11 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},42.42);tl.to("#sc11",{opacity:0,duration:.28,ease:"power2.in"},47.54);
+tl.fromTo("#sc12",{opacity:0},{opacity:1,duration:.3},46.88);tl.fromTo("#ti12",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},47.03);tl.fromTo("#vi12",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},47.03);tl.fromTo("#lb12",{y:34},{y:0,duration:.4,ease:"power2.out"},47.03);tl.fromTo("#sc12 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},47.03);tl.fromTo("#sc12 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},47.03);tl.fromTo("#sc12 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},47.03);tl.to("#sc12",{opacity:0,duration:.28,ease:"power2.in"},51.56);
+tl.fromTo("#sc13",{opacity:0},{opacity:1,duration:.3},51.43);tl.fromTo("#ti13",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},51.58);tl.fromTo("#vi13",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},51.58);tl.fromTo("#lb13",{y:34},{y:0,duration:.4,ease:"power2.out"},51.58);tl.fromTo("#sc13 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},51.58);tl.fromTo("#sc13 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},51.58);tl.fromTo("#sc13 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},51.58);tl.to("#sc13",{opacity:0,duration:.28,ease:"power2.in"},56.16);
+tl.fromTo("#sc14",{opacity:0},{opacity:1,duration:.3},56.57);tl.fromTo("#ti14",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},56.72);tl.fromTo("#vi14",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},56.72);tl.fromTo("#lb14",{y:34},{y:0,duration:.4,ease:"power2.out"},56.72);tl.fromTo("#sc14 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:6,ease:"sine.inOut"},56.72);tl.fromTo("#sc14 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:7,ease:"sine.inOut"},56.72);tl.fromTo("#sc14 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},56.72);tl.to("#sc14",{opacity:0,duration:.28,ease:"power2.in"},62.60);
+tl.fromTo("#sc15",{opacity:0},{opacity:1,duration:.3},62.31);tl.fromTo("#ti15",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},62.46);tl.fromTo("#vi15",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},62.46);tl.fromTo("#lb15",{y:34},{y:0,duration:.4,ease:"power2.out"},62.46);tl.fromTo("#sc15 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},62.46);tl.fromTo("#sc15 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},62.46);tl.fromTo("#sc15 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},62.46);tl.to("#sc15",{opacity:0,duration:.28,ease:"power2.in"},67.20);
+tl.fromTo("#sc16",{opacity:0},{opacity:1,duration:.3},67.07);tl.fromTo("#ti16",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},67.22);tl.fromTo("#vi16",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},67.22);tl.fromTo("#lb16",{y:34},{y:0,duration:.4,ease:"power2.out"},67.22);tl.fromTo("#sc16 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},67.22);tl.fromTo("#sc16 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},67.22);tl.fromTo("#sc16 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:3,ease:"sine.inOut"},67.22);tl.to("#sc16",{opacity:0,duration:.28,ease:"power2.in"},71.62);
+tl.fromTo("#sc17",{opacity:0},{opacity:1,duration:.3},71.33);tl.fromTo("#ti17",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},71.48);tl.fromTo("#vi17",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},71.48);tl.fromTo("#lb17",{y:34},{y:0,duration:.4,ease:"power2.out"},71.48);tl.fromTo("#sc17 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},71.48);tl.fromTo("#sc17 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:7,ease:"sine.inOut"},71.48);tl.fromTo("#sc17 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},71.48);tl.to("#sc17",{opacity:0,duration:.28,ease:"power2.in"},76.82);
+tl.fromTo("#sc18",{opacity:0},{opacity:1,duration:.3},76.68);tl.fromTo("#ti18",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},76.83);tl.fromTo("#vi18",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},76.83);tl.fromTo("#lb18",{y:34},{y:0,duration:.4,ease:"power2.out"},76.83);tl.fromTo("#sc18 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},76.83);tl.fromTo("#sc18 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},76.83);tl.fromTo("#sc18 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},76.83);tl.to("#sc18",{opacity:0,duration:.28,ease:"power2.in"},81.44);
+tl.fromTo("#sc19",{opacity:0},{opacity:1,duration:.3},80.92);tl.fromTo("#ti19",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},81.07);tl.fromTo("#vi19",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},81.07);tl.fromTo("#lb19",{y:34},{y:0,duration:.4,ease:"power2.out"},81.07);tl.fromTo("#sc19 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},81.07);tl.fromTo("#sc19 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},81.07);tl.fromTo("#sc19 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},81.07);tl.to("#sc19",{opacity:0,duration:.28,ease:"power2.in"},85.77);
+tl.fromTo("#sc20",{opacity:0},{opacity:1,duration:.3},85.33);tl.fromTo("#ti20",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},85.48);tl.fromTo("#vi20",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},85.48);tl.fromTo("#lb20",{y:34},{y:0,duration:.4,ease:"power2.out"},85.48);tl.fromTo("#sc20 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},85.48);tl.fromTo("#sc20 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:7,ease:"sine.inOut"},85.48);tl.fromTo("#sc20 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},85.48);tl.to("#sc20",{opacity:0,duration:.28,ease:"power2.in"},90.77);
+tl.fromTo("#sc21",{opacity:0},{opacity:1,duration:.3},90.46);tl.fromTo("#ti21",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},90.61);tl.fromTo("#vi21",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},90.61);tl.fromTo("#lb21",{y:34},{y:0,duration:.4,ease:"power2.out"},90.61);tl.fromTo("#sc21 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},90.61);tl.fromTo("#sc21 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},90.61);tl.fromTo("#sc21 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},90.61);tl.to("#sc21",{opacity:0,duration:.28,ease:"power2.in"},95.35);
+tl.fromTo("#sc22",{opacity:0},{opacity:1,duration:.3},95.23);tl.fromTo("#ti22",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},95.38);tl.fromTo("#vi22",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},95.38);tl.fromTo("#lb22",{y:34},{y:0,duration:.4,ease:"power2.out"},95.38);tl.fromTo("#sc22 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:4,ease:"sine.inOut"},95.38);tl.fromTo("#sc22 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},95.38);tl.fromTo("#sc22 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:3,ease:"sine.inOut"},95.38);tl.to("#sc22",{opacity:0,duration:.28,ease:"power2.in"},99.62);
+tl.fromTo("#sc23",{opacity:0},{opacity:1,duration:.3},98.83);tl.fromTo("#ti23",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},98.98);tl.fromTo("#vi23",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},98.98);tl.fromTo("#lb23",{y:34},{y:0,duration:.4,ease:"power2.out"},98.98);tl.fromTo("#sc23 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:4,ease:"sine.inOut"},98.98);tl.fromTo("#sc23 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:5,ease:"sine.inOut"},98.98);tl.fromTo("#sc23 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:3,ease:"sine.inOut"},98.98);tl.to("#sc23",{opacity:0,duration:.28,ease:"power2.in"},102.97);
+tl.fromTo("#sc24",{opacity:0},{opacity:1,duration:.3},101.96);tl.fromTo("#ti24",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},102.11);tl.fromTo("#vi24",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},102.11);tl.fromTo("#lb24",{y:34},{y:0,duration:.4,ease:"power2.out"},102.11);tl.fromTo("#sc24 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},102.11);tl.fromTo("#sc24 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},102.11);tl.fromTo("#sc24 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},102.11);tl.to("#sc24",{opacity:0,duration:.28,ease:"power2.in"},106.72);
+tl.fromTo("#sc25",{opacity:0},{opacity:1,duration:.3},106.84);tl.fromTo("#ti25",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},106.99);tl.fromTo("#vi25",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},106.99);tl.fromTo("#lb25",{y:34},{y:0,duration:.4,ease:"power2.out"},106.99);tl.fromTo("#sc25 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},106.99);tl.fromTo("#sc25 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},106.99);tl.fromTo("#sc25 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},106.99);tl.to("#sc25",{opacity:0,duration:.28,ease:"power2.in"},111.82);
+tl.fromTo("#sc26",{opacity:0},{opacity:1,duration:.3},111.89);tl.fromTo("#ti26",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},112.04);tl.fromTo("#vi26",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},112.04);tl.fromTo("#lb26",{y:34},{y:0,duration:.4,ease:"power2.out"},112.04);tl.fromTo("#sc26 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},112.04);tl.fromTo("#sc26 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:7,ease:"sine.inOut"},112.04);tl.fromTo("#sc26 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},112.04);tl.to("#sc26",{opacity:0,duration:.28,ease:"power2.in"},117.33);
+tl.fromTo("#sc27",{opacity:0},{opacity:1,duration:.3},117.24);tl.fromTo("#ti27",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},117.39);tl.fromTo("#vi27",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},117.39);tl.fromTo("#lb27",{y:34},{y:0,duration:.4,ease:"power2.out"},117.39);tl.fromTo("#sc27 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},117.39);tl.fromTo("#sc27 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},117.39);tl.fromTo("#sc27 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:3,ease:"sine.inOut"},117.39);tl.to("#sc27",{opacity:0,duration:.28,ease:"power2.in"},121.84);
+tl.fromTo("#sc28",{opacity:0},{opacity:1,duration:.3},121.43);tl.fromTo("#ti28",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},121.58);tl.fromTo("#vi28",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},121.58);tl.fromTo("#lb28",{y:34},{y:0,duration:.4,ease:"power2.out"},121.58);tl.fromTo("#sc28 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},121.58);tl.fromTo("#sc28 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},121.58);tl.fromTo("#sc28 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},121.58);tl.to("#sc28",{opacity:0,duration:.28,ease:"power2.in"},126.32);
+tl.fromTo("#sc29",{opacity:0},{opacity:1,duration:.3},126.33);tl.fromTo("#ti29",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},126.48);tl.fromTo("#vi29",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},126.48);tl.fromTo("#lb29",{y:34},{y:0,duration:.4,ease:"power2.out"},126.48);tl.fromTo("#sc29 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},126.48);tl.fromTo("#sc29 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:7,ease:"sine.inOut"},126.48);tl.fromTo("#sc29 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},126.48);tl.to("#sc29",{opacity:0,duration:.28,ease:"power2.in"},131.60);
+tl.fromTo("#sc30",{opacity:0},{opacity:1,duration:.3},131.18);tl.fromTo("#ti30",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},131.33);tl.fromTo("#vi30",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},131.33);tl.fromTo("#lb30",{y:34},{y:0,duration:.4,ease:"power2.out"},131.33);tl.fromTo("#sc30 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},131.33);tl.fromTo("#sc30 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},131.33);tl.fromTo("#sc30 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},131.33);tl.to("#sc30",{opacity:0,duration:.28,ease:"power2.in"},135.90);
+tl.fromTo("#sc31",{opacity:0},{opacity:1,duration:.3},135.53);tl.fromTo("#ti31",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},135.68);tl.fromTo("#vi31",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},135.68);tl.fromTo("#lb31",{y:34},{y:0,duration:.4,ease:"power2.out"},135.68);tl.fromTo("#sc31 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},135.68);tl.fromTo("#sc31 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},135.68);tl.fromTo("#sc31 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},135.68);tl.to("#sc31",{opacity:0,duration:.28,ease:"power2.in"},140.76);
+tl.fromTo("#sc32",{opacity:0},{opacity:1,duration:.3},140.15);tl.fromTo("#ti32",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},140.30);tl.fromTo("#vi32",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},140.30);tl.fromTo("#lb32",{y:34},{y:0,duration:.4,ease:"power2.out"},140.30);tl.fromTo("#sc32 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},140.30);tl.fromTo("#sc32 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:7,ease:"sine.inOut"},140.30);tl.fromTo("#sc32 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},140.30);tl.to("#sc32",{opacity:0,duration:.28,ease:"power2.in"},145.51);
+tl.fromTo("#sc33",{opacity:0},{opacity:1,duration:.3},145.66);tl.fromTo("#ti33",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},145.81);tl.fromTo("#vi33",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},145.81);tl.fromTo("#lb33",{y:34},{y:0,duration:.4,ease:"power2.out"},145.81);tl.fromTo("#sc33 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},145.81);tl.fromTo("#sc33 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},145.81);tl.fromTo("#sc33 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},145.81);tl.to("#sc33",{opacity:0,duration:.28,ease:"power2.in"},150.68);
+tl.fromTo("#sc34",{opacity:0},{opacity:1,duration:.3},150.82);tl.fromTo("#ti34",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},150.97);tl.fromTo("#vi34",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},150.97);tl.fromTo("#lb34",{y:34},{y:0,duration:.4,ease:"power2.out"},150.97);tl.fromTo("#sc34 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},150.97);tl.fromTo("#sc34 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},150.97);tl.fromTo("#sc34 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},150.97);tl.to("#sc34",{opacity:0,duration:.28,ease:"power2.in"},155.71);
+tl.fromTo("#sc35",{opacity:0},{opacity:1,duration:.3},155.31);tl.fromTo("#ti35",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},155.46);tl.fromTo("#vi35",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},155.46);tl.fromTo("#lb35",{y:34},{y:0,duration:.4,ease:"power2.out"},155.46);tl.fromTo("#sc35 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:4,ease:"sine.inOut"},155.46);tl.fromTo("#sc35 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},155.46);tl.fromTo("#sc35 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:3,ease:"sine.inOut"},155.46);tl.to("#sc35",{opacity:0,duration:.28,ease:"power2.in"},159.74);
+tl.fromTo("#sc36",{opacity:0},{opacity:1,duration:.3},159.17);tl.fromTo("#ti36",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},159.32);tl.fromTo("#vi36",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},159.32);tl.fromTo("#lb36",{y:34},{y:0,duration:.4,ease:"power2.out"},159.32);tl.fromTo("#sc36 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},159.32);tl.fromTo("#sc36 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},159.32);tl.fromTo("#sc36 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},159.32);tl.to("#sc36",{opacity:0,duration:.28,ease:"power2.in"},164.19);
+tl.fromTo("#sc37",{opacity:0},{opacity:1,duration:.3},164.57);tl.fromTo("#ti37",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},164.72);tl.fromTo("#vi37",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},164.72);tl.fromTo("#lb37",{y:34},{y:0,duration:.4,ease:"power2.out"},164.72);tl.fromTo("#sc37 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},164.72);tl.fromTo("#sc37 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},164.72);tl.fromTo("#sc37 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},164.72);tl.to("#sc37",{opacity:0,duration:.28,ease:"power2.in"},169.42);
+tl.fromTo("#sc38",{opacity:0},{opacity:1,duration:.3},169.26);tl.fromTo("#ti38",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},169.41);tl.fromTo("#vi38",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},169.41);tl.fromTo("#lb38",{y:34},{y:0,duration:.4,ease:"power2.out"},169.41);tl.fromTo("#sc38 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},169.41);tl.fromTo("#sc38 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},169.41);tl.fromTo("#sc38 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:3,ease:"sine.inOut"},169.41);tl.to("#sc38",{opacity:0,duration:.28,ease:"power2.in"},173.85);
+tl.fromTo("#sc39",{opacity:0},{opacity:1,duration:.3},173.38);tl.fromTo("#ti39",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},173.53);tl.fromTo("#vi39",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},173.53);tl.fromTo("#lb39",{y:34},{y:0,duration:.4,ease:"power2.out"},173.53);tl.fromTo("#sc39 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},173.53);tl.fromTo("#sc39 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},173.53);tl.fromTo("#sc39 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:3,ease:"sine.inOut"},173.53);tl.to("#sc39",{opacity:0,duration:.28,ease:"power2.in"},178.02);
+tl.fromTo("#sc40",{opacity:0},{opacity:1,duration:.3},177.92);tl.fromTo("#ti40",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},178.07);tl.fromTo("#vi40",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},178.07);tl.fromTo("#lb40",{y:34},{y:0,duration:.4,ease:"power2.out"},178.07);tl.fromTo("#sc40 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},178.07);tl.fromTo("#sc40 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},178.07);tl.fromTo("#sc40 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},178.07);tl.to("#sc40",{opacity:0,duration:.28,ease:"power2.in"},182.98);
+tl.fromTo("#sc41",{opacity:0},{opacity:1,duration:.3},182.64);tl.fromTo("#ti41",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},182.79);tl.fromTo("#vi41",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},182.79);tl.fromTo("#lb41",{y:34},{y:0,duration:.4,ease:"power2.out"},182.79);tl.fromTo("#sc41 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},182.79);tl.fromTo("#sc41 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},182.79);tl.fromTo("#sc41 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},182.79);tl.to("#sc41",{opacity:0,duration:.28,ease:"power2.in"},187.50);
+tl.fromTo("#sc42",{opacity:0},{opacity:1,duration:.3},187.75);tl.fromTo("#ti42",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},187.90);tl.fromTo("#vi42",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},187.90);tl.fromTo("#lb42",{y:34},{y:0,duration:.4,ease:"power2.out"},187.90);tl.fromTo("#sc42 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},187.90);tl.fromTo("#sc42 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},187.90);tl.fromTo("#sc42 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:3,ease:"sine.inOut"},187.90);tl.to("#sc42",{opacity:0,duration:.28,ease:"power2.in"},192.22);
+tl.fromTo("#sc43",{opacity:0},{opacity:1,duration:.3},192.11);tl.fromTo("#ti43",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},192.26);tl.fromTo("#vi43",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},192.26);tl.fromTo("#lb43",{y:34},{y:0,duration:.4,ease:"power2.out"},192.26);tl.fromTo("#sc43 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},192.26);tl.fromTo("#sc43 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},192.26);tl.fromTo("#sc43 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},192.26);tl.to("#sc43",{opacity:0,duration:.28,ease:"power2.in"},197.12);
+tl.fromTo("#sc44",{opacity:0},{opacity:1,duration:.3},196.73);tl.fromTo("#ti44",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},196.88);tl.fromTo("#vi44",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},196.88);tl.fromTo("#lb44",{y:34},{y:0,duration:.4,ease:"power2.out"},196.88);tl.fromTo("#sc44 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},196.88);tl.fromTo("#sc44 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:7,ease:"sine.inOut"},196.88);tl.fromTo("#sc44 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},196.88);tl.to("#sc44",{opacity:0,duration:.28,ease:"power2.in"},202.01);
+tl.fromTo("#sc45",{opacity:0},{opacity:1,duration:.3},202.28);tl.fromTo("#ti45",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},202.43);tl.fromTo("#vi45",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},202.43);tl.fromTo("#lb45",{y:34},{y:0,duration:.4,ease:"power2.out"},202.43);tl.fromTo("#sc45 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:6,ease:"sine.inOut"},202.43);tl.fromTo("#sc45 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:7,ease:"sine.inOut"},202.43);tl.fromTo("#sc45 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},202.43);tl.to("#sc45",{opacity:0,duration:.28,ease:"power2.in"},207.97);
+tl.fromTo("#sc46",{opacity:0},{opacity:1,duration:.3},207.56);tl.fromTo("#ti46",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},207.71);tl.fromTo("#vi46",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},207.71);tl.fromTo("#lb46",{y:34},{y:0,duration:.4,ease:"power2.out"},207.71);tl.fromTo("#sc46 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},207.71);tl.fromTo("#sc46 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:7,ease:"sine.inOut"},207.71);tl.fromTo("#sc46 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},207.71);tl.to("#sc46",{opacity:0,duration:.28,ease:"power2.in"},212.91);
+tl.fromTo("#sc47",{opacity:0},{opacity:1,duration:.3},212.12);tl.fromTo("#ti47",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},212.27);tl.fromTo("#vi47",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},212.27);tl.fromTo("#lb47",{y:34},{y:0,duration:.4,ease:"power2.out"},212.27);tl.fromTo("#sc47 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},212.27);tl.fromTo("#sc47 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},212.27);tl.fromTo("#sc47 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:3,ease:"sine.inOut"},212.27);tl.to("#sc47",{opacity:0,duration:.28,ease:"power2.in"},216.64);
+tl.fromTo("#sc48",{opacity:0},{opacity:1,duration:.3},216.27);tl.fromTo("#ti48",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},216.42);tl.fromTo("#vi48",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},216.42);tl.fromTo("#lb48",{y:34},{y:0,duration:.4,ease:"power2.out"},216.42);tl.fromTo("#sc48 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},216.42);tl.fromTo("#sc48 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:7,ease:"sine.inOut"},216.42);tl.fromTo("#sc48 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},216.42);tl.to("#sc48",{opacity:0,duration:.28,ease:"power2.in"},221.79);
+tl.fromTo("#sc49",{opacity:0},{opacity:1,duration:.3},221.66);tl.fromTo("#ti49",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},221.81);tl.fromTo("#vi49",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},221.81);tl.fromTo("#lb49",{y:34},{y:0,duration:.4,ease:"power2.out"},221.81);tl.fromTo("#sc49 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},221.81);tl.fromTo("#sc49 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:7,ease:"sine.inOut"},221.81);tl.fromTo("#sc49 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},221.81);tl.to("#sc49",{opacity:0,duration:.28,ease:"power2.in"},227.06);
+tl.fromTo("#sc50",{opacity:0},{opacity:1,duration:.3},226.43);tl.fromTo("#ti50",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},226.58);tl.fromTo("#vi50",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},226.58);tl.fromTo("#lb50",{y:34},{y:0,duration:.4,ease:"power2.out"},226.58);tl.fromTo("#sc50 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},226.58);tl.fromTo("#sc50 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:7,ease:"sine.inOut"},226.58);tl.fromTo("#sc50 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},226.58);tl.to("#sc50",{opacity:0,duration:.28,ease:"power2.in"},231.83);
+tl.fromTo("#sc51",{opacity:0},{opacity:1,duration:.3},231.19);tl.fromTo("#ti51",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},231.34);tl.fromTo("#vi51",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},231.34);tl.fromTo("#lb51",{y:34},{y:0,duration:.4,ease:"power2.out"},231.34);tl.fromTo("#sc51 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},231.34);tl.fromTo("#sc51 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},231.34);tl.fromTo("#sc51 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},231.34);tl.to("#sc51",{opacity:0,duration:.28,ease:"power2.in"},235.91);
+tl.fromTo("#sc52",{opacity:0},{opacity:1,duration:.3},235.42);tl.fromTo("#ti52",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},235.57);tl.fromTo("#vi52",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},235.57);tl.fromTo("#lb52",{y:34},{y:0,duration:.4,ease:"power2.out"},235.57);tl.fromTo("#sc52 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},235.57);tl.fromTo("#sc52 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},235.57);tl.fromTo("#sc52 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},235.57);tl.to("#sc52",{opacity:0,duration:.28,ease:"power2.in"},240.35);
+tl.fromTo("#sc53",{opacity:0},{opacity:1,duration:.3},239.94);tl.fromTo("#ti53",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},240.09);tl.fromTo("#vi53",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},240.09);tl.fromTo("#lb53",{y:34},{y:0,duration:.4,ease:"power2.out"},240.09);tl.fromTo("#sc53 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},240.09);tl.fromTo("#sc53 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:7,ease:"sine.inOut"},240.09);tl.fromTo("#sc53 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},240.09);tl.to("#sc53",{opacity:0,duration:.28,ease:"power2.in"},245.30);
+tl.fromTo("#sc54",{opacity:0},{opacity:1,duration:.3},244.88);tl.fromTo("#ti54",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},245.03);tl.fromTo("#vi54",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},245.03);tl.fromTo("#lb54",{y:34},{y:0,duration:.4,ease:"power2.out"},245.03);tl.fromTo("#sc54 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},245.03);tl.fromTo("#sc54 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},245.03);tl.fromTo("#sc54 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},245.03);tl.to("#sc54",{opacity:0,duration:.28,ease:"power2.in"},249.65);
+tl.fromTo("#sc55",{opacity:0},{opacity:1,duration:.3},249.35);tl.fromTo("#ti55",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},249.50);tl.fromTo("#vi55",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},249.50);tl.fromTo("#lb55",{y:34},{y:0,duration:.4,ease:"power2.out"},249.50);tl.fromTo("#sc55 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},249.50);tl.fromTo("#sc55 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},249.50);tl.fromTo("#sc55 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},249.50);tl.to("#sc55",{opacity:0,duration:.28,ease:"power2.in"},254.11);
+tl.fromTo("#sc56",{opacity:0},{opacity:1,duration:.3},254.19);tl.fromTo("#ti56",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},254.34);tl.fromTo("#vi56",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},254.34);tl.fromTo("#lb56",{y:34},{y:0,duration:.4,ease:"power2.out"},254.34);tl.fromTo("#sc56 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},254.34);tl.fromTo("#sc56 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},254.34);tl.fromTo("#sc56 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},254.34);tl.to("#sc56",{opacity:0,duration:.28,ease:"power2.in"},259.25);
+tl.fromTo("#sc57",{opacity:0},{opacity:1,duration:.3},259.63);tl.fromTo("#ti57",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},259.78);tl.fromTo("#vi57",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},259.78);tl.fromTo("#lb57",{y:34},{y:0,duration:.4,ease:"power2.out"},259.78);tl.fromTo("#sc57 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},259.78);tl.fromTo("#sc57 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},259.78);tl.fromTo("#sc57 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:3,ease:"sine.inOut"},259.78);tl.to("#sc57",{opacity:0,duration:.28,ease:"power2.in"},264.10);
+tl.fromTo("#sc58",{opacity:0},{opacity:1,duration:.3},264.20);tl.fromTo("#ti58",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},264.35);tl.fromTo("#vi58",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},264.35);tl.fromTo("#lb58",{y:34},{y:0,duration:.4,ease:"power2.out"},264.35);tl.fromTo("#sc58 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},264.35);tl.fromTo("#sc58 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},264.35);tl.fromTo("#sc58 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},264.35);tl.to("#sc58",{opacity:0,duration:.28,ease:"power2.in"},269.01);
+tl.fromTo("#sc59",{opacity:0},{opacity:1,duration:.3},268.96);tl.fromTo("#ti59",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},269.11);tl.fromTo("#vi59",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},269.11);tl.fromTo("#lb59",{y:34},{y:0,duration:.4,ease:"power2.out"},269.11);tl.fromTo("#sc59 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:6,ease:"sine.inOut"},269.11);tl.fromTo("#sc59 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:8,ease:"sine.inOut"},269.11);tl.fromTo("#sc59 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:5,ease:"sine.inOut"},269.11);tl.to("#sc59",{opacity:0,duration:.28,ease:"power2.in"},275.33);
+tl.fromTo("#sc60",{opacity:0},{opacity:1,duration:.3},275.16);tl.fromTo("#ti60",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},275.31);tl.fromTo("#vi60",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},275.31);tl.fromTo("#lb60",{y:34},{y:0,duration:.4,ease:"power2.out"},275.31);tl.fromTo("#sc60 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},275.31);tl.fromTo("#sc60 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},275.31);tl.fromTo("#sc60 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:4,ease:"sine.inOut"},275.31);tl.to("#sc60",{opacity:0,duration:.28,ease:"power2.in"},279.97);
+tl.fromTo("#sc61",{opacity:0},{opacity:1,duration:.3},280.44);tl.fromTo("#ti61",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},280.59);tl.fromTo("#vi61",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},280.59);tl.fromTo("#lb61",{y:34},{y:0,duration:.4,ease:"power2.out"},280.59);tl.fromTo("#sc61 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},280.59);tl.fromTo("#sc61 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:6,ease:"sine.inOut"},280.59);tl.fromTo("#sc61 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:3,ease:"sine.inOut"},280.59);tl.to("#sc61",{opacity:0,duration:.28,ease:"power2.in"},285.08);
+tl.fromTo("#sc62",{opacity:0},{opacity:1,duration:.3},285.24);tl.fromTo("#ti62",{y:-52,scale:.86},{y:0,scale:1,duration:.45,ease:"back.out(1.9)"},285.39);tl.fromTo("#vi62",{y:44,scale:.97},{y:0,scale:1,duration:.55,ease:"power3.out"},285.39);tl.fromTo("#lb62",{y:34},{y:0,duration:.4,ease:"power2.out"},285.39);tl.fromTo("#sc62 .obj",{y:18,scale:.96},{y:-18,scale:1.04,duration:1.15,yoyo:true,repeat:4,ease:"sine.inOut"},285.39);tl.fromTo("#sc62 .bdg",{scale:.9,rotation:-7},{scale:1.1,rotation:7,duration:.9,yoyo:true,repeat:5,ease:"sine.inOut"},285.39);tl.fromTo("#sc62 .ring",{rotation:-6},{rotation:6,duration:1.6,yoyo:true,repeat:3,ease:"sine.inOut"},285.39);
+tl.fromTo("#mv1 .bub-l",{x:-120,opacity:0},{x:0,opacity:1,duration:.55,ease:"power2.out"},0.00);
+tl.fromTo("#mv1 .tdot",{y:0},{y:-24,duration:.38,yoyo:true,repeat:12,stagger:.14,ease:"sine.inOut"},0.50);
+tl.fromTo("#mv1 .bub-r",{x:120,opacity:0,scale:.85},{x:0,opacity:1,scale:1,duration:.55,ease:"back.out(1.6)"},0.75);
+tl.fromTo("#mv1 .bubble",{y:0},{y:-14,duration:1,yoyo:true,repeat:6,stagger:.4,ease:"sine.inOut"},1.90);
+tl.fromTo("#mv2 .skl",{scaleX:0,transformOrigin:"left"},{scaleX:1,duration:.6,stagger:.3,ease:"power2.out"},4.65);
+tl.fromTo("#mv2 .scanline",{y:0},{y:262,duration:1.7,yoyo:true,repeat:5,ease:"sine.inOut"},5.05);
+tl.fromTo("#mv2 .warnbadge",{scale:0,rotate:-8},{scale:1,rotate:0,duration:.5,ease:"back.out(2)"},5.75);
+tl.fromTo("#mv2 .warnbadge",{scale:1},{scale:1.09,duration:.6,yoyo:true,repeat:5,ease:"sine.inOut"},6.45);
+tl.fromTo("#mv3 .cline",{x:-80,opacity:0},{x:0,opacity:1,duration:.5,stagger:.38,ease:"power2.out"},8.83);
+tl.fromTo("#mv3 .hl",{y:0},{y:204,duration:1.8,yoyo:true,repeat:5,ease:"steps(3)"},9.43);
+tl.fromTo("#mv3 .win",{y:22},{y:-8,duration:1.1,yoyo:true,repeat:5,ease:"sine.inOut"},9.33);
+tl.fromTo("#mv4 .orbit-ring",{rotate:0},{rotate:180,duration:3.52,ease:"none"},13.61);
+tl.fromTo("#mv4 .sat",{scale:0,opacity:0},{scale:1,opacity:1,duration:.5,stagger:.32,ease:"back.out(2)"},13.91);
+tl.fromTo("#mv4 .center-node",{scale:.8},{scale:1.07,duration:.85,yoyo:true,repeat:5,ease:"sine.inOut"},14.11);
+tl.fromTo("#mv4 .sat",{y:0},{y:-18,duration:.95,yoyo:true,repeat:5,stagger:.28,ease:"sine.inOut"},15.21);
+tl.fromTo("#mv5 .shpath",{strokeDasharray:1200,strokeDashoffset:420},{strokeDashoffset:0,duration:1.2,ease:"power2.inOut"},17.40);
+tl.fromTo("#mv5 .shcheck",{strokeDasharray:260,strokeDashoffset:130},{strokeDashoffset:0,duration:.7,ease:"power2.out"},18.10);
+tl.fromTo("#mv5 .pill",{scale:0,opacity:0},{scale:1,opacity:1,duration:.5,stagger:.35,ease:"back.out(2)"},17.80);
+tl.fromTo("#mv5 .pill",{y:0,x:0},{y:-16,x:14,duration:.73,yoyo:true,repeat:7,stagger:.25,ease:"sine.inOut"},19.30);
+tl.fromTo("#mv5 svg",{scale:1,rotate:0},{scale:1.06,rotate:2.5,duration:.83,yoyo:true,repeat:7,ease:"sine.inOut"},18.60);
+tl.fromTo("#mv6 .bub-l",{x:-120,opacity:0},{x:0,opacity:1,duration:.55,ease:"power2.out"},21.32);
+tl.fromTo("#mv6 .tdot",{y:0},{y:-24,duration:.38,yoyo:true,repeat:10,stagger:.14,ease:"sine.inOut"},21.82);
+tl.fromTo("#mv6 .bub-r",{x:120,opacity:0,scale:.85},{x:0,opacity:1,scale:1,duration:.55,ease:"back.out(1.6)"},22.07);
+tl.fromTo("#mv6 .bubble",{y:0},{y:-14,duration:1,yoyo:true,repeat:5,stagger:.4,ease:"sine.inOut"},23.22);
+tl.fromTo("#mv7 .node",{y:80,scale:.7,opacity:0},{y:0,scale:1,opacity:1,duration:.55,stagger:.45,ease:"back.out(1.7)"},25.09);
+tl.fromTo("#mv7 .conn",{scaleX:0},{scaleX:1,duration:1.3,ease:"power2.inOut"},25.29);
+tl.fromTo("#mv7 .packet",{x:0},{x:920,duration:1.6,yoyo:true,repeat:5,ease:"sine.inOut"},25.89);
+tl.fromTo("#mv7 .circ",{scale:1},{scale:1.12,duration:.7,yoyo:true,repeat:5,stagger:.3,ease:"sine.inOut"},26.49);
+tl.fromTo("#mv8 .bub-l",{x:-120,opacity:0},{x:0,opacity:1,duration:.55,ease:"power2.out"},29.38);
+tl.fromTo("#mv8 .tdot",{y:0},{y:-24,duration:.38,yoyo:true,repeat:10,stagger:.14,ease:"sine.inOut"},29.88);
+tl.fromTo("#mv8 .bub-r",{x:120,opacity:0,scale:.85},{x:0,opacity:1,scale:1,duration:.55,ease:"back.out(1.6)"},30.13);
+tl.fromTo("#mv8 .bubble",{y:0},{y:-14,duration:1,yoyo:true,repeat:5,stagger:.4,ease:"sine.inOut"},31.28);
+tl.fromTo("#mv11 .row",{x:-110,opacity:0},{x:0,opacity:1,duration:.5,stagger:.42,ease:"power2.out"},42.42);
+tl.fromTo("#mv11 .box",{scale:0,rotate:-40},{scale:1,rotate:0,duration:.45,stagger:.42,ease:"back.out(2.2)"},42.87);
+tl.fromTo("#mv11 .sweep",{x:-220},{x:1250,duration:1.5,yoyo:true,repeat:6,stagger:.35,ease:"sine.inOut"},43.62);
+tl.fromTo("#mv12 .orbit-ring",{rotate:0},{rotate:180,duration:3.81,ease:"none"},47.03);
+tl.fromTo("#mv12 .sat",{scale:0,opacity:0},{scale:1,opacity:1,duration:.5,stagger:.32,ease:"back.out(2)"},47.33);
+tl.fromTo("#mv12 .center-node",{scale:.8},{scale:1.07,duration:.85,yoyo:true,repeat:5,ease:"sine.inOut"},47.53);
+tl.fromTo("#mv12 .sat",{y:0},{y:-18,duration:.95,yoyo:true,repeat:5,stagger:.28,ease:"sine.inOut"},48.63);
+tl.fromTo("#mv17 .cline",{x:-80,opacity:0},{x:0,opacity:1,duration:.5,stagger:.38,ease:"power2.out"},71.48);
+tl.fromTo("#mv17 .hl",{y:0},{y:204,duration:1.8,yoyo:true,repeat:6,ease:"steps(3)"},72.08);
+tl.fromTo("#mv17 .win",{y:22},{y:-8,duration:1.1,yoyo:true,repeat:6,ease:"sine.inOut"},71.98);
+tl.fromTo("#mv18 .bub-l",{x:-120,opacity:0},{x:0,opacity:1,duration:.55,ease:"power2.out"},76.83);
+tl.fromTo("#mv18 .tdot",{y:0},{y:-24,duration:.38,yoyo:true,repeat:10,stagger:.14,ease:"sine.inOut"},77.33);
+tl.fromTo("#mv18 .bub-r",{x:120,opacity:0,scale:.85},{x:0,opacity:1,scale:1,duration:.55,ease:"back.out(1.6)"},77.58);
+tl.fromTo("#mv18 .bubble",{y:0},{y:-14,duration:1,yoyo:true,repeat:5,stagger:.4,ease:"sine.inOut"},78.73);
+tl.fromTo("#mv19 .cline",{x:-80,opacity:0},{x:0,opacity:1,duration:.5,stagger:.38,ease:"power2.out"},81.07);
+tl.fromTo("#mv19 .hl",{y:0},{y:204,duration:1.8,yoyo:true,repeat:5,ease:"steps(3)"},81.67);
+tl.fromTo("#mv19 .win",{y:22},{y:-8,duration:1.1,yoyo:true,repeat:5,ease:"sine.inOut"},81.57);
+tl.fromTo("#mv20 .cell",{scale:.8,opacity:.25},{scale:1,opacity:1,duration:.45,stagger:.22,ease:"back.out(1.6)"},85.48);
+tl.fromTo("#mv20 .mag",{x:0,y:0},{x:1080,y:150,duration:2,yoyo:true,repeat:6,ease:"sine.inOut"},86.18);
+tl.fromTo("#mv20 .cell",{borderColor:"rgba(56,189,248,.4)",y:0},{borderColor:"#FDE047",y:-16,duration:.71,yoyo:true,repeat:10,stagger:.27},86.88);
+tl.fromTo("#mv21 .node",{y:80,scale:.7,opacity:0},{y:0,scale:1,opacity:1,duration:.55,stagger:.45,ease:"back.out(1.7)"},90.61);
+tl.fromTo("#mv21 .conn",{scaleX:0},{scaleX:1,duration:1.3,ease:"power2.inOut"},90.81);
+tl.fromTo("#mv21 .packet",{x:0},{x:920,duration:1.6,yoyo:true,repeat:5,ease:"sine.inOut"},91.41);
+tl.fromTo("#mv21 .circ",{scale:1},{scale:1.12,duration:.7,yoyo:true,repeat:5,stagger:.3,ease:"sine.inOut"},92.01);
+tl.fromTo("#mv22 .row",{x:-110,opacity:0},{x:0,opacity:1,duration:.5,stagger:.42,ease:"power2.out"},95.38);
+tl.fromTo("#mv22 .box",{scale:0,rotate:-40},{scale:1,rotate:0,duration:.45,stagger:.42,ease:"back.out(2.2)"},95.83);
+tl.fromTo("#mv22 .sweep",{x:-220},{x:1250,duration:1.5,yoyo:true,repeat:5,stagger:.35,ease:"sine.inOut"},96.58);
+tl.fromTo("#mv23 .shpath",{strokeDasharray:1200,strokeDashoffset:420},{strokeDashoffset:0,duration:1.2,ease:"power2.inOut"},98.98);
+tl.fromTo("#mv23 .shcheck",{strokeDasharray:260,strokeDashoffset:130},{strokeDashoffset:0,duration:.7,ease:"power2.out"},99.68);
+tl.fromTo("#mv23 .pill",{scale:0,opacity:0},{scale:1,opacity:1,duration:.5,stagger:.35,ease:"back.out(2)"},99.38);
+tl.fromTo("#mv23 .pill",{y:0,x:0},{y:-16,x:14,duration:.73,yoyo:true,repeat:7,stagger:.25,ease:"sine.inOut"},100.88);
+tl.fromTo("#mv23 svg",{scale:1,rotate:0},{scale:1.06,rotate:2.5,duration:.83,yoyo:true,repeat:7,ease:"sine.inOut"},100.18);
+tl.fromTo("#mv24 .skl",{scaleX:0,transformOrigin:"left"},{scaleX:1,duration:.6,stagger:.3,ease:"power2.out"},102.11);
+tl.fromTo("#mv24 .scanline",{y:0},{y:262,duration:1.7,yoyo:true,repeat:5,ease:"sine.inOut"},102.51);
+tl.fromTo("#mv24 .warnbadge",{scale:0,rotate:-8},{scale:1,rotate:0,duration:.5,ease:"back.out(2)"},103.21);
+tl.fromTo("#mv24 .warnbadge",{scale:1},{scale:1.09,duration:.6,yoyo:true,repeat:5,ease:"sine.inOut"},103.91);
+tl.fromTo("#mv25 .shpath",{strokeDasharray:1200,strokeDashoffset:420},{strokeDashoffset:0,duration:1.2,ease:"power2.inOut"},106.99);
+tl.fromTo("#mv25 .shcheck",{strokeDasharray:260,strokeDashoffset:130},{strokeDashoffset:0,duration:.7,ease:"power2.out"},107.69);
+tl.fromTo("#mv25 .pill",{scale:0,opacity:0},{scale:1,opacity:1,duration:.5,stagger:.35,ease:"back.out(2)"},107.39);
+tl.fromTo("#mv25 .pill",{y:0,x:0},{y:-16,x:14,duration:.73,yoyo:true,repeat:8,stagger:.25,ease:"sine.inOut"},108.89);
+tl.fromTo("#mv25 svg",{scale:1,rotate:0},{scale:1.06,rotate:2.5,duration:.83,yoyo:true,repeat:8,ease:"sine.inOut"},108.19);
+tl.fromTo("#mv26 .row",{x:-110,opacity:0},{x:0,opacity:1,duration:.5,stagger:.42,ease:"power2.out"},112.04);
+tl.fromTo("#mv26 .box",{scale:0,rotate:-40},{scale:1,rotate:0,duration:.45,stagger:.42,ease:"back.out(2.2)"},112.49);
+tl.fromTo("#mv26 .sweep",{x:-220},{x:1250,duration:1.5,yoyo:true,repeat:6,stagger:.35,ease:"sine.inOut"},113.24);
+tl.fromTo("#mv28 .row",{x:-110,opacity:0},{x:0,opacity:1,duration:.5,stagger:.42,ease:"power2.out"},121.58);
+tl.fromTo("#mv28 .box",{scale:0,rotate:-40},{scale:1,rotate:0,duration:.45,stagger:.42,ease:"back.out(2.2)"},122.03);
+tl.fromTo("#mv28 .sweep",{x:-220},{x:1250,duration:1.5,yoyo:true,repeat:5,stagger:.35,ease:"sine.inOut"},122.78);
+tl.fromTo("#mv29 .orbit-ring",{rotate:0},{rotate:180,duration:4.40,ease:"none"},126.48);
+tl.fromTo("#mv29 .sat",{scale:0,opacity:0},{scale:1,opacity:1,duration:.5,stagger:.32,ease:"back.out(2)"},126.78);
+tl.fromTo("#mv29 .center-node",{scale:.8},{scale:1.07,duration:.85,yoyo:true,repeat:6,ease:"sine.inOut"},126.98);
+tl.fromTo("#mv29 .sat",{y:0},{y:-18,duration:.95,yoyo:true,repeat:6,stagger:.28,ease:"sine.inOut"},128.08);
+tl.fromTo("#mv31 .row",{x:-110,opacity:0},{x:0,opacity:1,duration:.5,stagger:.42,ease:"power2.out"},135.68);
+tl.fromTo("#mv31 .box",{scale:0,rotate:-40},{scale:1,rotate:0,duration:.45,stagger:.42,ease:"back.out(2.2)"},136.13);
+tl.fromTo("#mv31 .sweep",{x:-220},{x:1250,duration:1.5,yoyo:true,repeat:5,stagger:.35,ease:"sine.inOut"},136.88);
+tl.fromTo("#mv32 .shpath",{strokeDasharray:1200,strokeDashoffset:420},{strokeDashoffset:0,duration:1.2,ease:"power2.inOut"},140.30);
+tl.fromTo("#mv32 .shcheck",{strokeDasharray:260,strokeDashoffset:130},{strokeDashoffset:0,duration:.7,ease:"power2.out"},141.00);
+tl.fromTo("#mv32 .pill",{scale:0,opacity:0},{scale:1,opacity:1,duration:.5,stagger:.35,ease:"back.out(2)"},140.70);
+tl.fromTo("#mv32 .pill",{y:0,x:0},{y:-16,x:14,duration:.73,yoyo:true,repeat:9,stagger:.25,ease:"sine.inOut"},142.20);
+tl.fromTo("#mv32 svg",{scale:1,rotate:0},{scale:1.06,rotate:2.5,duration:.83,yoyo:true,repeat:9,ease:"sine.inOut"},141.50);
+tl.fromTo("#mv33 .row",{x:-110,opacity:0},{x:0,opacity:1,duration:.5,stagger:.42,ease:"power2.out"},145.81);
+tl.fromTo("#mv33 .box",{scale:0,rotate:-40},{scale:1,rotate:0,duration:.45,stagger:.42,ease:"back.out(2.2)"},146.26);
+tl.fromTo("#mv33 .sweep",{x:-220},{x:1250,duration:1.5,yoyo:true,repeat:5,stagger:.35,ease:"sine.inOut"},147.01);
+tl.fromTo("#mv34 .bub-l",{x:-120,opacity:0},{x:0,opacity:1,duration:.55,ease:"power2.out"},150.97);
+tl.fromTo("#mv34 .tdot",{y:0},{y:-24,duration:.38,yoyo:true,repeat:10,stagger:.14,ease:"sine.inOut"},151.47);
+tl.fromTo("#mv34 .bub-r",{x:120,opacity:0,scale:.85},{x:0,opacity:1,scale:1,duration:.55,ease:"back.out(1.6)"},151.72);
+tl.fromTo("#mv34 .bubble",{y:0},{y:-14,duration:1,yoyo:true,repeat:5,stagger:.4,ease:"sine.inOut"},152.87);
+tl.fromTo("#mv35 .bub-l",{x:-120,opacity:0},{x:0,opacity:1,duration:.55,ease:"power2.out"},155.46);
+tl.fromTo("#mv35 .tdot",{y:0},{y:-24,duration:.38,yoyo:true,repeat:10,stagger:.14,ease:"sine.inOut"},155.96);
+tl.fromTo("#mv35 .bub-r",{x:120,opacity:0,scale:.85},{x:0,opacity:1,scale:1,duration:.55,ease:"back.out(1.6)"},156.21);
+tl.fromTo("#mv35 .bubble",{y:0},{y:-14,duration:1,yoyo:true,repeat:5,stagger:.4,ease:"sine.inOut"},157.36);
+tl.fromTo("#mv36 .cell",{scale:.8,opacity:.25},{scale:1,opacity:1,duration:.45,stagger:.22,ease:"back.out(1.6)"},159.32);
+tl.fromTo("#mv36 .mag",{x:0,y:0},{x:1080,y:150,duration:2,yoyo:true,repeat:5,ease:"sine.inOut"},160.02);
+tl.fromTo("#mv36 .cell",{borderColor:"rgba(56,189,248,.4)",y:0},{borderColor:"#FDE047",y:-16,duration:.71,yoyo:true,repeat:9,stagger:.27},160.72);
+tl.fromTo("#mv37 .shpath",{strokeDasharray:1200,strokeDashoffset:420},{strokeDashoffset:0,duration:1.2,ease:"power2.inOut"},164.72);
+tl.fromTo("#mv37 .shcheck",{strokeDasharray:260,strokeDashoffset:130},{strokeDashoffset:0,duration:.7,ease:"power2.out"},165.42);
+tl.fromTo("#mv37 .pill",{scale:0,opacity:0},{scale:1,opacity:1,duration:.5,stagger:.35,ease:"back.out(2)"},165.12);
+tl.fromTo("#mv37 .pill",{y:0,x:0},{y:-16,x:14,duration:.73,yoyo:true,repeat:8,stagger:.25,ease:"sine.inOut"},166.62);
+tl.fromTo("#mv37 svg",{scale:1,rotate:0},{scale:1.06,rotate:2.5,duration:.83,yoyo:true,repeat:8,ease:"sine.inOut"},165.92);
+tl.fromTo("#mv38 .shpath",{strokeDasharray:1200,strokeDashoffset:420},{strokeDashoffset:0,duration:1.2,ease:"power2.inOut"},169.41);
+tl.fromTo("#mv38 .shcheck",{strokeDasharray:260,strokeDashoffset:130},{strokeDashoffset:0,duration:.7,ease:"power2.out"},170.11);
+tl.fromTo("#mv38 .pill",{scale:0,opacity:0},{scale:1,opacity:1,duration:.5,stagger:.35,ease:"back.out(2)"},169.81);
+tl.fromTo("#mv38 .pill",{y:0,x:0},{y:-16,x:14,duration:.73,yoyo:true,repeat:8,stagger:.25,ease:"sine.inOut"},171.31);
+tl.fromTo("#mv38 svg",{scale:1,rotate:0},{scale:1.06,rotate:2.5,duration:.83,yoyo:true,repeat:8,ease:"sine.inOut"},170.61);
+tl.fromTo("#mv39 .node",{y:80,scale:.7,opacity:0},{y:0,scale:1,opacity:1,duration:.55,stagger:.45,ease:"back.out(1.7)"},173.53);
+tl.fromTo("#mv39 .conn",{scaleX:0},{scaleX:1,duration:1.3,ease:"power2.inOut"},173.73);
+tl.fromTo("#mv39 .packet",{x:0},{x:920,duration:1.6,yoyo:true,repeat:5,ease:"sine.inOut"},174.33);
+tl.fromTo("#mv39 .circ",{scale:1},{scale:1.12,duration:.7,yoyo:true,repeat:5,stagger:.3,ease:"sine.inOut"},174.93);
+tl.fromTo("#mv40 .tline",{x:-70,opacity:0},{x:0,opacity:1,duration:.5,stagger:.4,ease:"power2.out"},178.07);
+tl.fromTo("#mv40 .pfill",{scaleX:0},{scaleX:1,duration:4.19,ease:"power1.inOut"},178.37);
+tl.fromTo("#mv40 .cursor",{opacity:1},{opacity:0,duration:.4,yoyo:true,repeat:10},178.07);
+tl.fromTo("#mv40 .win",{y:26},{y:-10,duration:1.1,yoyo:true,repeat:5,ease:"sine.inOut"},178.67);
+tl.fromTo("#mv41 .tline",{x:-70,opacity:0},{x:0,opacity:1,duration:.5,stagger:.4,ease:"power2.out"},182.79);
+tl.fromTo("#mv41 .pfill",{scaleX:0},{scaleX:1,duration:3.99,ease:"power1.inOut"},183.09);
+tl.fromTo("#mv41 .cursor",{opacity:1},{opacity:0,duration:.4,yoyo:true,repeat:10},182.79);
+tl.fromTo("#mv41 .win",{y:26},{y:-10,duration:1.1,yoyo:true,repeat:5,ease:"sine.inOut"},183.39);
+tl.fromTo("#mv42 .bar",{scaleY:0},{scaleY:1,duration:.8,stagger:.32,ease:"back.out(1.4)"},187.90);
+tl.fromTo("#mv42 .bar",{scaleY:1},{scaleY:.78,duration:.67,yoyo:true,repeat:9,stagger:.19,ease:"sine.inOut"},189.40);
+tl.fromTo("#mv42 .barwrap",{y:0},{y:-18,duration:.79,yoyo:true,repeat:9,stagger:.23,ease:"sine.inOut"},189.50);
+tl.fromTo("#mv42 .barlab",{y:24,opacity:0},{y:0,opacity:1,duration:.5,stagger:.32},188.20);
+tl.fromTo("#mv43 .tline",{x:-70,opacity:0},{x:0,opacity:1,duration:.5,stagger:.4,ease:"power2.out"},192.26);
+tl.fromTo("#mv43 .pfill",{scaleX:0},{scaleX:1,duration:4.14,ease:"power1.inOut"},192.56);
+tl.fromTo("#mv43 .cursor",{opacity:1},{opacity:0,duration:.4,yoyo:true,repeat:10},192.26);
+tl.fromTo("#mv43 .win",{y:26},{y:-10,duration:1.1,yoyo:true,repeat:5,ease:"sine.inOut"},192.86);
+tl.fromTo("#mv44 .cell",{scale:.8,opacity:.25},{scale:1,opacity:1,duration:.45,stagger:.22,ease:"back.out(1.6)"},196.88);
+tl.fromTo("#mv44 .mag",{x:0,y:0},{x:1080,y:150,duration:2,yoyo:true,repeat:6,ease:"sine.inOut"},197.58);
+tl.fromTo("#mv44 .cell",{borderColor:"rgba(56,189,248,.4)",y:0},{borderColor:"#FDE047",y:-16,duration:.71,yoyo:true,repeat:10,stagger:.27},198.28);
+tl.fromTo("#mv45 .bar",{scaleY:0},{scaleY:1,duration:.8,stagger:.32,ease:"back.out(1.4)"},202.43);
+tl.fromTo("#mv45 .bar",{scaleY:1},{scaleY:.78,duration:.67,yoyo:true,repeat:10,stagger:.19,ease:"sine.inOut"},203.93);
+tl.fromTo("#mv45 .barwrap",{y:0},{y:-18,duration:.79,yoyo:true,repeat:10,stagger:.23,ease:"sine.inOut"},204.03);
+tl.fromTo("#mv45 .barlab",{y:24,opacity:0},{y:0,opacity:1,duration:.5,stagger:.32},202.73);
+tl.fromTo("#mv46 .node",{y:80,scale:.7,opacity:0},{y:0,scale:1,opacity:1,duration:.55,stagger:.45,ease:"back.out(1.7)"},207.71);
+tl.fromTo("#mv46 .conn",{scaleX:0},{scaleX:1,duration:1.3,ease:"power2.inOut"},207.91);
+tl.fromTo("#mv46 .packet",{x:0},{x:920,duration:1.6,yoyo:true,repeat:6,ease:"sine.inOut"},208.51);
+tl.fromTo("#mv46 .circ",{scale:1},{scale:1.12,duration:.7,yoyo:true,repeat:6,stagger:.3,ease:"sine.inOut"},209.11);
+tl.fromTo("#mv47 .bar",{scaleY:0},{scaleY:1,duration:.8,stagger:.32,ease:"back.out(1.4)"},212.27);
+tl.fromTo("#mv47 .bar",{scaleY:1},{scaleY:.78,duration:.67,yoyo:true,repeat:9,stagger:.19,ease:"sine.inOut"},213.77);
+tl.fromTo("#mv47 .barwrap",{y:0},{y:-18,duration:.79,yoyo:true,repeat:9,stagger:.23,ease:"sine.inOut"},213.87);
+tl.fromTo("#mv47 .barlab",{y:24,opacity:0},{y:0,opacity:1,duration:.5,stagger:.32},212.57);
+tl.fromTo("#mv48 .node",{y:80,scale:.7,opacity:0},{y:0,scale:1,opacity:1,duration:.55,stagger:.45,ease:"back.out(1.7)"},216.42);
+tl.fromTo("#mv48 .conn",{scaleX:0},{scaleX:1,duration:1.3,ease:"power2.inOut"},216.62);
+tl.fromTo("#mv48 .packet",{x:0},{x:920,duration:1.6,yoyo:true,repeat:6,ease:"sine.inOut"},217.22);
+tl.fromTo("#mv48 .circ",{scale:1},{scale:1.12,duration:.7,yoyo:true,repeat:6,stagger:.3,ease:"sine.inOut"},217.82);
+tl.fromTo("#mv49 .orbit-ring",{rotate:0},{rotate:180,duration:4.53,ease:"none"},221.81);
+tl.fromTo("#mv49 .sat",{scale:0,opacity:0},{scale:1,opacity:1,duration:.5,stagger:.32,ease:"back.out(2)"},222.11);
+tl.fromTo("#mv49 .center-node",{scale:.8},{scale:1.07,duration:.85,yoyo:true,repeat:6,ease:"sine.inOut"},222.31);
+tl.fromTo("#mv49 .sat",{y:0},{y:-18,duration:.95,yoyo:true,repeat:6,stagger:.28,ease:"sine.inOut"},223.41);
+tl.fromTo("#mv50 .tline",{x:-70,opacity:0},{x:0,opacity:1,duration:.5,stagger:.4,ease:"power2.out"},226.58);
+tl.fromTo("#mv50 .pfill",{scaleX:0},{scaleX:1,duration:4.53,ease:"power1.inOut"},226.88);
+tl.fromTo("#mv50 .cursor",{opacity:1},{opacity:0,duration:.4,yoyo:true,repeat:12},226.58);
+tl.fromTo("#mv50 .win",{y:26},{y:-10,duration:1.1,yoyo:true,repeat:6,ease:"sine.inOut"},227.18);
+tl.fromTo("#mv51 .orbit-ring",{rotate:0},{rotate:180,duration:3.85,ease:"none"},231.34);
+tl.fromTo("#mv51 .sat",{scale:0,opacity:0},{scale:1,opacity:1,duration:.5,stagger:.32,ease:"back.out(2)"},231.64);
+tl.fromTo("#mv51 .center-node",{scale:.8},{scale:1.07,duration:.85,yoyo:true,repeat:5,ease:"sine.inOut"},231.84);
+tl.fromTo("#mv51 .sat",{y:0},{y:-18,duration:.95,yoyo:true,repeat:5,stagger:.28,ease:"sine.inOut"},232.94);
+tl.fromTo("#mv52 .cell",{scale:.8,opacity:.25},{scale:1,opacity:1,duration:.45,stagger:.22,ease:"back.out(1.6)"},235.57);
+tl.fromTo("#mv52 .mag",{x:0,y:0},{x:1080,y:150,duration:2,yoyo:true,repeat:5,ease:"sine.inOut"},236.27);
+tl.fromTo("#mv52 .cell",{borderColor:"rgba(56,189,248,.4)",y:0},{borderColor:"#FDE047",y:-16,duration:.71,yoyo:true,repeat:9,stagger:.27},236.97);
+tl.fromTo("#mv53 .tline",{x:-70,opacity:0},{x:0,opacity:1,duration:.5,stagger:.4,ease:"power2.out"},240.09);
+tl.fromTo("#mv53 .pfill",{scaleX:0},{scaleX:1,duration:4.49,ease:"power1.inOut"},240.39);
+tl.fromTo("#mv53 .cursor",{opacity:1},{opacity:0,duration:.4,yoyo:true,repeat:12},240.09);
+tl.fromTo("#mv53 .win",{y:26},{y:-10,duration:1.1,yoyo:true,repeat:6,ease:"sine.inOut"},240.69);
+tl.fromTo("#mv54 .bar",{scaleY:0},{scaleY:1,duration:.8,stagger:.32,ease:"back.out(1.4)"},245.03);
+tl.fromTo("#mv54 .bar",{scaleY:1},{scaleY:.78,duration:.67,yoyo:true,repeat:9,stagger:.19,ease:"sine.inOut"},246.53);
+tl.fromTo("#mv54 .barwrap",{y:0},{y:-18,duration:.79,yoyo:true,repeat:9,stagger:.23,ease:"sine.inOut"},246.63);
+tl.fromTo("#mv54 .barlab",{y:24,opacity:0},{y:0,opacity:1,duration:.5,stagger:.32},245.33);
+tl.fromTo("#mv55 .cell",{scale:.8,opacity:.25},{scale:1,opacity:1,duration:.45,stagger:.22,ease:"back.out(1.6)"},249.50);
+tl.fromTo("#mv55 .mag",{x:0,y:0},{x:1080,y:150,duration:2,yoyo:true,repeat:5,ease:"sine.inOut"},250.20);
+tl.fromTo("#mv55 .cell",{borderColor:"rgba(56,189,248,.4)",y:0},{borderColor:"#FDE047",y:-16,duration:.71,yoyo:true,repeat:9,stagger:.27},250.90);
+tl.fromTo("#mv57 .node",{y:80,scale:.7,opacity:0},{y:0,scale:1,opacity:1,duration:.55,stagger:.45,ease:"back.out(1.7)"},259.78);
+tl.fromTo("#mv57 .conn",{scaleX:0},{scaleX:1,duration:1.3,ease:"power2.inOut"},259.98);
+tl.fromTo("#mv57 .packet",{x:0},{x:920,duration:1.6,yoyo:true,repeat:5,ease:"sine.inOut"},260.58);
+tl.fromTo("#mv57 .circ",{scale:1},{scale:1.12,duration:.7,yoyo:true,repeat:5,stagger:.3,ease:"sine.inOut"},261.18);
+tl.fromTo("#mv58 .tline",{x:-70,opacity:0},{x:0,opacity:1,duration:.5,stagger:.4,ease:"power2.out"},264.35);
+tl.fromTo("#mv58 .pfill",{scaleX:0},{scaleX:1,duration:3.94,ease:"power1.inOut"},264.65);
+tl.fromTo("#mv58 .cursor",{opacity:1},{opacity:0,duration:.4,yoyo:true,repeat:10},264.35);
+tl.fromTo("#mv58 .win",{y:26},{y:-10,duration:1.1,yoyo:true,repeat:5,ease:"sine.inOut"},264.95);
+tl.fromTo("#mv59 .skl",{scaleX:0,transformOrigin:"left"},{scaleX:1,duration:.6,stagger:.3,ease:"power2.out"},269.11);
+tl.fromTo("#mv59 .scanline",{y:0},{y:262,duration:1.7,yoyo:true,repeat:7,ease:"sine.inOut"},269.51);
+tl.fromTo("#mv59 .warnbadge",{scale:0,rotate:-8},{scale:1,rotate:0,duration:.5,ease:"back.out(2)"},270.21);
+tl.fromTo("#mv59 .warnbadge",{scale:1},{scale:1.09,duration:.6,yoyo:true,repeat:7,ease:"sine.inOut"},270.91);
+tl.fromTo("#mv60 .bar",{scaleY:0},{scaleY:1,duration:.8,stagger:.32,ease:"back.out(1.4)"},275.31);
+tl.fromTo("#mv60 .bar",{scaleY:1},{scaleY:.78,duration:.67,yoyo:true,repeat:9,stagger:.19,ease:"sine.inOut"},276.81);
+tl.fromTo("#mv60 .barwrap",{y:0},{y:-18,duration:.79,yoyo:true,repeat:9,stagger:.23,ease:"sine.inOut"},276.91);
+tl.fromTo("#mv60 .barlab",{y:24,opacity:0},{y:0,opacity:1,duration:.5,stagger:.32},275.61);
+tl.fromTo("#mv61 .node",{y:80,scale:.7,opacity:0},{y:0,scale:1,opacity:1,duration:.55,stagger:.45,ease:"back.out(1.7)"},280.59);
+tl.fromTo("#mv61 .conn",{scaleX:0},{scaleX:1,duration:1.3,ease:"power2.inOut"},280.79);
+tl.fromTo("#mv61 .packet",{x:0},{x:920,duration:1.6,yoyo:true,repeat:5,ease:"sine.inOut"},281.39);
+tl.fromTo("#mv61 .circ",{scale:1},{scale:1.12,duration:.7,yoyo:true,repeat:5,stagger:.3,ease:"sine.inOut"},281.99);
+tl.fromTo("#mv62 .row",{x:-110,opacity:0},{x:0,opacity:1,duration:.5,stagger:.42,ease:"power2.out"},285.39);
+tl.fromTo("#mv62 .box",{scale:0,rotate:-40},{scale:1,rotate:0,duration:.45,stagger:.42,ease:"back.out(2.2)"},285.84);
+tl.fromTo("#mv62 .sweep",{x:-220},{x:1250,duration:1.5,yoyo:true,repeat:4,stagger:.35,ease:"sine.inOut"},286.59);
+tl.fromTo("#mv9 .tp, #mv9 .tpdoc",{y:60,opacity:0},{y:0,opacity:1,duration:.55,ease:"power2.out"},34.22);
+tl.fromTo("#mv9 .tprow",{x:-90,opacity:0},{x:0,opacity:1,duration:.5,stagger:.42,ease:"power2.out"},34.47);
+tl.fromTo("#mv9 .tpnode, #mv9 .tphub",{y:70,scale:.75,opacity:0},{y:0,scale:1,opacity:1,duration:.55,stagger:.4,ease:"back.out(1.7)"},34.37);
+tl.fromTo("#mv9 .tpcable",{scaleX:0},{scaleX:1,duration:1.1,stagger:.25,ease:"power2.inOut"},34.77);
+tl.fromTo("#mv9 .tppacket",{x:0},{x:230,duration:1.3,yoyo:true,repeat:5,ease:"sine.inOut"},35.02);
+tl.fromTo("#mv9 .tpdline",{scaleX:0,transformOrigin:"left"},{scaleX:1,duration:.55,stagger:.35,ease:"power2.out"},34.62);
+tl.fromTo("#mv9 .tpchip",{scale:0,rotate:-8},{scale:1,rotate:0,duration:.5,ease:"back.out(2)"},35.72);
+tl.fromTo("#mv9 .tpchip",{scale:1},{scale:1.08,duration:.6,yoyo:true,repeat:6,ease:"sine.inOut"},36.32);
+tl.fromTo("#mv10 .tp, #mv10 .tpdoc",{y:60,opacity:0},{y:0,opacity:1,duration:.55,ease:"power2.out"},39.22);
+tl.fromTo("#mv10 .tprow",{x:-90,opacity:0},{x:0,opacity:1,duration:.5,stagger:.42,ease:"power2.out"},39.47);
+tl.fromTo("#mv10 .tpnode, #mv10 .tphub",{y:70,scale:.75,opacity:0},{y:0,scale:1,opacity:1,duration:.55,stagger:.4,ease:"back.out(1.7)"},39.37);
+tl.fromTo("#mv10 .tpcable",{scaleX:0},{scaleX:1,duration:1.1,stagger:.25,ease:"power2.inOut"},39.77);
+tl.fromTo("#mv10 .tppacket",{x:0},{x:230,duration:1.3,yoyo:true,repeat:5,ease:"sine.inOut"},40.02);
+tl.fromTo("#mv10 .tpdline",{scaleX:0,transformOrigin:"left"},{scaleX:1,duration:.55,stagger:.35,ease:"power2.out"},39.62);
+tl.fromTo("#mv10 .tpchip",{scale:0,rotate:-8},{scale:1,rotate:0,duration:.5,ease:"back.out(2)"},40.72);
+tl.fromTo("#mv10 .tpchip",{scale:1},{scale:1.08,duration:.6,yoyo:true,repeat:6,ease:"sine.inOut"},41.32);
+tl.fromTo("#mv13 .tp, #mv13 .tpdoc",{y:60,opacity:0},{y:0,opacity:1,duration:.55,ease:"power2.out"},51.58);
+tl.fromTo("#mv13 .tprow",{x:-90,opacity:0},{x:0,opacity:1,duration:.5,stagger:.42,ease:"power2.out"},51.83);
+tl.fromTo("#mv13 .tpnode, #mv13 .tphub",{y:70,scale:.75,opacity:0},{y:0,scale:1,opacity:1,duration:.55,stagger:.4,ease:"back.out(1.7)"},51.73);
+tl.fromTo("#mv13 .tpcable",{scaleX:0},{scaleX:1,duration:1.1,stagger:.25,ease:"power2.inOut"},52.13);
+tl.fromTo("#mv13 .tppacket",{x:0},{x:230,duration:1.3,yoyo:true,repeat:5,ease:"sine.inOut"},52.38);
+tl.fromTo("#mv13 .tpdline",{scaleX:0,transformOrigin:"left"},{scaleX:1,duration:.55,stagger:.35,ease:"power2.out"},51.98);
+tl.fromTo("#mv13 .tpchip",{scale:0,rotate:-8},{scale:1,rotate:0,duration:.5,ease:"back.out(2)"},53.08);
+tl.fromTo("#mv13 .tpchip",{scale:1},{scale:1.08,duration:.6,yoyo:true,repeat:6,ease:"sine.inOut"},53.68);
+tl.fromTo("#mv14 .tp, #mv14 .tpdoc",{y:60,opacity:0},{y:0,opacity:1,duration:.55,ease:"power2.out"},56.72);
+tl.fromTo("#mv14 .tprow",{x:-90,opacity:0},{x:0,opacity:1,duration:.5,stagger:.42,ease:"power2.out"},56.97);
+tl.fromTo("#mv14 .tpnode, #mv14 .tphub",{y:70,scale:.75,opacity:0},{y:0,scale:1,opacity:1,duration:.55,stagger:.4,ease:"back.out(1.7)"},56.87);
+tl.fromTo("#mv14 .tpcable",{scaleX:0},{scaleX:1,duration:1.1,stagger:.25,ease:"power2.inOut"},57.27);
+tl.fromTo("#mv14 .tppacket",{x:0},{x:230,duration:1.3,yoyo:true,repeat:5,ease:"sine.inOut"},57.52);
+tl.fromTo("#mv14 .tpdline",{scaleX:0,transformOrigin:"left"},{scaleX:1,duration:.55,stagger:.35,ease:"power2.out"},57.12);
+tl.fromTo("#mv14 .tpchip",{scale:0,rotate:-8},{scale:1,rotate:0,duration:.5,ease:"back.out(2)"},58.22);
+tl.fromTo("#mv14 .tpchip",{scale:1},{scale:1.08,duration:.6,yoyo:true,repeat:6,ease:"sine.inOut"},58.82);
+tl.fromTo("#mv15 .tp, #mv15 .tpdoc",{y:60,opacity:0},{y:0,opacity:1,duration:.55,ease:"power2.out"},62.46);
+tl.fromTo("#mv15 .tprow",{x:-90,opacity:0},{x:0,opacity:1,duration:.5,stagger:.42,ease:"power2.out"},62.71);
+tl.fromTo("#mv15 .tpnode, #mv15 .tphub",{y:70,scale:.75,opacity:0},{y:0,scale:1,opacity:1,duration:.55,stagger:.4,ease:"back.out(1.7)"},62.61);
+tl.fromTo("#mv15 .tpcable",{scaleX:0},{scaleX:1,duration:1.1,stagger:.25,ease:"power2.inOut"},63.01);
+tl.fromTo("#mv15 .tppacket",{x:0},{x:230,duration:1.3,yoyo:true,repeat:5,ease:"sine.inOut"},63.26);
+tl.fromTo("#mv15 .tpdline",{scaleX:0,transformOrigin:"left"},{scaleX:1,duration:.55,stagger:.35,ease:"power2.out"},62.86);
+tl.fromTo("#mv15 .tpchip",{scale:0,rotate:-8},{scale:1,rotate:0,duration:.5,ease:"back.out(2)"},63.96);
+tl.fromTo("#mv15 .tpchip",{scale:1},{scale:1.08,duration:.6,yoyo:true,repeat:6,ease:"sine.inOut"},64.56);
+tl.fromTo("#mv16 .tp, #mv16 .tpdoc",{y:60,opacity:0},{y:0,opacity:1,duration:.55,ease:"power2.out"},67.22);
+tl.fromTo("#mv16 .tprow",{x:-90,opacity:0},{x:0,opacity:1,duration:.5,stagger:.42,ease:"power2.out"},67.47);
+tl.fromTo("#mv16 .tpnode, #mv16 .tphub",{y:70,scale:.75,opacity:0},{y:0,scale:1,opacity:1,duration:.55,stagger:.4,ease:"back.out(1.7)"},67.37);
+tl.fromTo("#mv16 .tpcable",{scaleX:0},{scaleX:1,duration:1.1,stagger:.25,ease:"power2.inOut"},67.77);
+tl.fromTo("#mv16 .tppacket",{x:0},{x:230,duration:1.3,yoyo:true,repeat:5,ease:"sine.inOut"},68.02);
+tl.fromTo("#mv16 .tpdline",{scaleX:0,transformOrigin:"left"},{scaleX:1,duration:.55,stagger:.35,ease:"power2.out"},67.62);
+tl.fromTo("#mv16 .tpchip",{scale:0,rotate:-8},{scale:1,rotate:0,duration:.5,ease:"back.out(2)"},68.72);
+tl.fromTo("#mv16 .tpchip",{scale:1},{scale:1.08,duration:.6,yoyo:true,repeat:6,ease:"sine.inOut"},69.32);
+tl.fromTo("#mv27 .tp, #mv27 .tpdoc",{y:60,opacity:0},{y:0,opacity:1,duration:.55,ease:"power2.out"},117.39);
+tl.fromTo("#mv27 .tprow",{x:-90,opacity:0},{x:0,opacity:1,duration:.5,stagger:.42,ease:"power2.out"},117.64);
+tl.fromTo("#mv27 .tpnode, #mv27 .tphub",{y:70,scale:.75,opacity:0},{y:0,scale:1,opacity:1,duration:.55,stagger:.4,ease:"back.out(1.7)"},117.54);
+tl.fromTo("#mv27 .tpcable",{scaleX:0},{scaleX:1,duration:1.1,stagger:.25,ease:"power2.inOut"},117.94);
+tl.fromTo("#mv27 .tppacket",{x:0},{x:230,duration:1.3,yoyo:true,repeat:5,ease:"sine.inOut"},118.19);
+tl.fromTo("#mv27 .tpdline",{scaleX:0,transformOrigin:"left"},{scaleX:1,duration:.55,stagger:.35,ease:"power2.out"},117.79);
+tl.fromTo("#mv27 .tpchip",{scale:0,rotate:-8},{scale:1,rotate:0,duration:.5,ease:"back.out(2)"},118.89);
+tl.fromTo("#mv27 .tpchip",{scale:1},{scale:1.08,duration:.6,yoyo:true,repeat:6,ease:"sine.inOut"},119.49);
+tl.fromTo("#mv30 .tp, #mv30 .tpdoc",{y:60,opacity:0},{y:0,opacity:1,duration:.55,ease:"power2.out"},131.33);
+tl.fromTo("#mv30 .tprow",{x:-90,opacity:0},{x:0,opacity:1,duration:.5,stagger:.42,ease:"power2.out"},131.58);
+tl.fromTo("#mv30 .tpnode, #mv30 .tphub",{y:70,scale:.75,opacity:0},{y:0,scale:1,opacity:1,duration:.55,stagger:.4,ease:"back.out(1.7)"},131.48);
+tl.fromTo("#mv30 .tpcable",{scaleX:0},{scaleX:1,duration:1.1,stagger:.25,ease:"power2.inOut"},131.88);
+tl.fromTo("#mv30 .tppacket",{x:0},{x:230,duration:1.3,yoyo:true,repeat:5,ease:"sine.inOut"},132.13);
+tl.fromTo("#mv30 .tpdline",{scaleX:0,transformOrigin:"left"},{scaleX:1,duration:.55,stagger:.35,ease:"power2.out"},131.73);
+tl.fromTo("#mv30 .tpchip",{scale:0,rotate:-8},{scale:1,rotate:0,duration:.5,ease:"back.out(2)"},132.83);
+tl.fromTo("#mv30 .tpchip",{scale:1},{scale:1.08,duration:.6,yoyo:true,repeat:6,ease:"sine.inOut"},133.43);
+tl.fromTo("#mv56 .tp, #mv56 .tpdoc",{y:60,opacity:0},{y:0,opacity:1,duration:.55,ease:"power2.out"},254.34);
+tl.fromTo("#mv56 .tprow",{x:-90,opacity:0},{x:0,opacity:1,duration:.5,stagger:.42,ease:"power2.out"},254.59);
+tl.fromTo("#mv56 .tpnode, #mv56 .tphub",{y:70,scale:.75,opacity:0},{y:0,scale:1,opacity:1,duration:.55,stagger:.4,ease:"back.out(1.7)"},254.49);
+tl.fromTo("#mv56 .tpcable",{scaleX:0},{scaleX:1,duration:1.1,stagger:.25,ease:"power2.inOut"},254.89);
+tl.fromTo("#mv56 .tppacket",{x:0},{x:230,duration:1.3,yoyo:true,repeat:5,ease:"sine.inOut"},255.14);
+tl.fromTo("#mv56 .tpdline",{scaleX:0,transformOrigin:"left"},{scaleX:1,duration:.55,stagger:.35,ease:"power2.out"},254.74);
+tl.fromTo("#mv56 .tpchip",{scale:0,rotate:-8},{scale:1,rotate:0,duration:.5,ease:"back.out(2)"},255.84);
+tl.fromTo("#mv56 .tpchip",{scale:1},{scale:1.08,duration:.6,yoyo:true,repeat:6,ease:"sine.inOut"},256.44);
+window.__timelines["main"]=tl;tl.seek(0);
+</script></body></html>
