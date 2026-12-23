@@ -20,6 +20,45 @@ Instagram @aivi0aivi
 > (Roman Hindi mixed with English, with some Devanagari TTS text), because
 > that is the content language of the AIVI DARKNET channels.
 
+## How to use this repository with Muse
+
+1. Connect GitHub in Muse and select this repository, or simply give
+   Muse the public repository link:
+   `https://github.com/aivi0aivi/muse-aivi-darknet-automation`
+2. Give Muse this starter instruction:
+
+   ```text
+   Read this GitHub repository:
+   https://github.com/aivi0aivi/muse-aivi-darknet-automation
+   Follow README.md, SETUP.md and SECURITY.md, and set up the complete
+   system in my workspace: backend, frontend, scripts and skills.
+   Keep the video scripts, subtitles, narration/TTS text and channel copy
+   in Hinglish, and keep all documentation in English.
+   Follow the pipeline lock for every batch:
+   Script Writer -> Visual Reference -> Animation -> Video QA ->
+   Render -> Video QA again -> Final Check.
+   Never put any secret, password or API key in the repository.
+   Wherever a credential is needed, ask me for it securely.
+   First make a small demo and show it to me, then run a full batch.
+   ```
+
+3. Add your own credentials (see [SETUP.md](SETUP.md)): create your own
+   Google Cloud project, enable YouTube Data API v3, create Desktop OAuth
+   credentials and place `client_secret.json` locally at
+   `backend/youtube-uploader/client_secret.json` — never commit it.
+   Connect Instagram, Google Drive and Gmail through Muse's connectors
+   using your own accounts.
+4. Ask Muse to check/install the tools: Python, FFmpeg, Node.js,
+   HyperFrames and faster-whisper, then run the QA gate test:
+   `node backend/faceless-reel-studio/qa/aivi-qa.mjs <scene-dir> --first3`
+5. Test first: make a demo video and run an uploader dry-run before
+   turning on any live schedule.
+
+> **Important:** the repository link alone does not automatically create
+> agents or schedules. You must give Muse the setup instruction above;
+> Muse then creates the agent chats, batch schedules and upload
+> schedules for you.
+
 ## Screenshots
 
 ### AIVI Uploader Workspace — connected accounts
