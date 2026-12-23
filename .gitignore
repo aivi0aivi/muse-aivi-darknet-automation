@@ -1,4 +1,4 @@
-# Secrets — kabhi commit nahi
+# Secrets — never commit. Add your own credentials locally (see SETUP.md).
 .env
 .env.*
 *.env
@@ -17,7 +17,7 @@ cookies*.txt
 *.muse-github-snapshot-sync.json
 *.muse-github-snapshot-sync.json.tmp-*
 
-# Media / badi files — Drive par rehti hain
+# Media / large files — keep them in your own storage (e.g. Drive)
 *.mp4
 *.mov
 *.mkv
@@ -34,7 +34,7 @@ cookies*.txt
 *.db
 *.sqlite
 
-# Build / cache / deps
+# Build output / caches / dependencies
 node_modules/
 .venv/
 __pycache__/

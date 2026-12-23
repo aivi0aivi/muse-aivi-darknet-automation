@@ -1,13 +1,40 @@
 # AIVI YouTube Uploader
 
-Apna khud ka uploader, YouTube Data API v3 (official). Koi third party nahi.
+Our own uploader, built on the official YouTube Data API v3.
+No third-party upload service is used.
 
-- `upload.py` — main script (auth, dry-run, upload, schedule publishAt, thumbnail)
-- `.venv/` — Python libraries (google-api-python-client, google-auth-oauthlib)
-- `client_secret.json` — user Google Cloud se laayega (SECRET, guide dekho)
-- `token.json` — pehle login ke baad banta hai (SECRET)
-- `uploaded-log.txt` — upload record
+- `upload.py` — main script (auth, dry-run, upload, scheduled
+  `publishAt`, thumbnail)
+- `auth_manual.py` — manual auth helper
+- `client_secret.example.json` — credential file format example
 
-Setup guide: goal files `AIVI-Apna-YouTube-Uploader-Guide.md`
-Dry-run test pass: 21 Dec 2026 (title/description/tags/category 27/language hi/made-for-kids No/AI disclosure Yes/publishAt schedule sab sahi).
-Asal upload abhi nahi hua — user ke Google Cloud setup ke baad hoga.
+## Add your own credentials
+
+This folder intentionally contains **no credentials**.
+
+1. Create your own Google Cloud project and enable YouTube Data API v3.
+2. Create OAuth client ID credentials (Desktop app) and download the JSON.
+3. Save it here as `client_secret.json` (never commit it).
+4. Install dependencies:
+   `pip install google-api-python-client google-auth-oauthlib`
+5. Log in once: `python upload.py --auth`
+   Your personal `token.json` is created locally (never commit it).
+
+## Usage
+
+```bash
+# Dry run (no real upload, only shows the plan)
+python upload.py --dry-run --video video.mp4 --title "Title" --description "Desc"
+
+# Upload now
+python upload.py --video video.mp4 --title "Title" \
+    --description-file desc.txt --tags "cyber security,hindi,shorts" \
+    --thumbnail thumb.jpg
+
+# Schedule (video stays private until the publish time)
+python upload.py --video video.mp4 --title "Title" \
+    --description-file desc.txt --publish-at "2026-12-22T19:30:00+05:30"
+```
+
+Full setup guide: `../../SETUP.md` and
+`../../docs/AIVI-Apna-YouTube-Uploader-Guide.md`.
