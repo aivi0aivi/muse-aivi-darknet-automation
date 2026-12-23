@@ -65,6 +65,160 @@ This is the recommended way to set the system up.
 > Muse then reads the repository and creates the agent chats, batch
 > schedules and upload schedules in your workspace.
 
+## Step-by-step setup commands for Muse
+
+The user only needs to say this one short prompt:
+
+```text
+Set up this GitHub repo in my workspace: https://github.com/aivi0aivi/muse-aivi-darknet-automation — follow README.md and SETUP.md.
+```
+
+When Muse receives that prompt, Muse must follow the numbered steps
+below **in order**, run each command exactly as written, and report
+every step as PASS or FAIL before moving to the next one. Muse stops
+and asks the user only where a credential or a confirmation is needed
+(for example the safety-warning confirmation described above).
+Muse never asks the user to paste a password, API key or token into
+chat, and never puts any secret into the repository.
+
+### Step 1 — Clone the repository into the workspace
+
+```bash
+git clone https://github.com/aivi0aivi/muse-aivi-darknet-automation.git
+cd muse-aivi-darknet-automation
+```
+
+Success: the clone finishes and the folder contains `README.md`,
+`SETUP.md`, `SECURITY.md`, `setup.py`, `backend/`, `frontend/`,
+`docs/`, `scripts/` and `skills/`.
+If it fails: check the internet connection and that Git is installed
+(`git --version`), then retry. If the folder already exists, enter it
+and run `git pull` instead of cloning again.
+
+### Step 2 — Read the guides
+
+Read `README.md`, `SETUP.md` and `SECURITY.md` completely before
+running anything else.
+
+Success: Muse can state the rules back: documentation in English,
+video scripts/subtitles/TTS/channel copy in Hinglish, no secrets in
+the repository, pipeline lock for every batch.
+If it fails: if a file is missing, the clone is incomplete — go back
+to Step 1.
+
+### Step 3 — Run the environment check
+
+```bash
+python setup.py
+```
+
+Success: exit code 0, and the output reports the Python version and
+finds Node.js and FFmpeg, then prints the next steps.
+If it fails: install whatever is missing (Python 3, Node.js, FFmpeg),
+then run `python setup.py` again. Do not continue until it passes.
+
+### Step 4 — Install dependencies
+
+```bash
+pip install google-api-python-client google-auth-oauthlib
+node --version
+ffmpeg -version
+npx hyperframes --version
+```
+
+Success: the pip install finishes without errors, and Node.js, FFmpeg
+and HyperFrames each print a version.
+If it fails: use a virtual environment (`python -m venv .venv`, then
+activate it) and retry the pip install. If `npx` is missing, install
+Node.js first. faster-whisper is only needed for captions; install it
+with `pip install faster-whisper` when making videos.
+
+### Step 5 — Verify structure and that no secrets are present
+
+```bash
+ls backend frontend docs scripts skills
+ls backend/youtube-uploader
+```
+
+Success: `backend/` contains `faceless-reel-studio/` and
+`youtube-uploader/`; the uploader folder contains only
+`client_secret.example.json` (a placeholder) — there is **no** real
+`client_secret.json`, `token.json` or `.env` file in the clone.
+If it fails: if a real credential file is found, stop and tell the
+user; never commit or share it.
+
+### Step 6 — Uploader dry-run (no real upload)
+
+```bash
+python backend/youtube-uploader/upload.py --dry-run --video video.mp4 --title "Title" --description "Desc"
+```
+
+Success: the uploader prints the upload plan and exits without
+uploading anything and without needing a login.
+If it fails: a missing-module error means Step 4 did not finish;
+re-run the pip install. A missing video file is fine for a dry-run
+plan check only if the script still prints the plan — otherwise point
+`--video` at any small local `.mp4` file.
+
+### Step 7 — QA gate test
+
+```bash
+node backend/faceless-reel-studio/qa/aivi-qa.mjs backend/faceless-reel-studio/scenes/batch1-keenadu-short --first3
+```
+
+Success: the QA gate runs and prints a PASS/FAIL report for the first
+three scenes. Exit code 0 = PASS; exit code 1 = the gate found scene
+defects (that still proves the gate works — report the defects).
+If it fails to start: check Node.js is installed and the scene folder
+path exists. Scenes load the GSAP library from a CDN, so an internet
+connection is needed for a fair QA result.
+
+### Step 8 — Ask the user for their own credentials (securely)
+
+Stop here and ask the user. The user creates their **own** Google
+Cloud project, enables YouTube Data API v3, adds their own account
+under OAuth consent screen **Test users**, creates Desktop OAuth
+credentials and saves the file locally as
+`backend/youtube-uploader/client_secret.json` (full screen-by-screen
+steps in SETUP.md section 1). Instagram, Google Drive and Gmail are
+connected through Muse's connectors with the user's own accounts.
+
+Success: `client_secret.json` exists locally (never committed), then
+the first login works:
+
+```bash
+python backend/youtube-uploader/upload.py --auth
+```
+
+If it fails: "access blocked" almost always means the user's account
+is missing from the OAuth **Test users** list. Never ask the user to
+paste the credential file or any password/key into chat.
+
+### Step 9 — Make one demo video first
+
+Make one small demo (a Short is enough) following the pipeline lock:
+Script Writer -> Visual Reference -> Animation -> Video QA
+(pre-render, `--first3` first) -> Render -> Video QA again ->
+Final Check. Show the demo to the user and wait for their approval.
+
+Success: the demo renders, QA passes, Final Check approves, and the
+user says it looks right.
+If it fails: fix only the rejected scene(s), re-run QA on the whole
+video, and show the demo again. Do not start full batches yet.
+
+### Step 10 — Create agent chats and schedules (only after the demo passes)
+
+Only now create the agent chats (Content Research, Script Writer,
+Hook Writer, Shorts Scripter, Visual Reference, Animation, Render,
+Video QA, Final Check, and the rest of the team) and the batch and
+upload schedules. Every batch follows the pipeline lock in Step 9,
+with no step skipped. Only Final Check APPROVED videos are uploaded.
+
+Success: agent chats exist, schedules are set, and the first batch
+runs through the full pipeline.
+If it fails: if the demo has not passed yet, go back to Step 9 —
+schedules must never be created before a working demo.
+
 ## 1. YouTube uploader credentials (add your own)
 
 This is the biggest step for a new user. Take it one screen at a time;
