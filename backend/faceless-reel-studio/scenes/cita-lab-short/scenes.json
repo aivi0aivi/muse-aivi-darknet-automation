@@ -1,0 +1,191 @@
+[
+ {
+  "scene": 1,
+  "sentence": "फेक कंपनी, फेक इंटरव्यू!",
+  "subtitle": "Fake <b>company</b>, fake interview!",
+  "title": "FAKE COMPANY, FAKE INTERVIEW!",
+  "kind": "fakeoffice+fallingsign"
+ },
+ {
+  "scene": 2,
+  "sentence": "कोड टेस्ट में मैलवेयर का जाल!",
+  "subtitle": "Code test mein <b>malware</b> ka jaal!",
+  "title": "CODE TEST MEIN MALWARE JAAL!",
+  "kind": "laptop+rednet"
+ },
+ {
+  "scene": 3,
+  "sentence": "एफबीआई ने चेतावनी दी है, ट्रेडरट्रेटर समूह ने नकली ब्लॉकचेन कंपनी बनाई।",
+  "subtitle": "FBI ne warning di, TraderTraitor ne <b>nakli company</b> banayi.",
+  "title": "FBI WARNING",
+  "kind": "warningboard+office"
+ },
+ {
+  "scene": 4,
+  "sentence": "उस नकली कंपनी का नाम था सीआईटीए लैब।",
+  "subtitle": "Nakli company ka naam <b>CITA Lab</b> tha.",
+  "title": "NAAM THA CITA LAB",
+  "kind": "sign+darkroom"
+ },
+ {
+  "scene": 5,
+  "sentence": "रिपोर्ट में समूह नॉर्थ कोरिया से जुड़ा बताया गया है।",
+  "subtitle": "Report mein group <b>North Korea</b> se juda bataya gaya.",
+  "title": "LINK BATAYA GAYA",
+  "kind": "map+reportzoom"
+ },
+ {
+  "scene": 6,
+  "sentence": "कंपनी खुद को सिंगापुर की बताती थी।",
+  "subtitle": "Company khud ko <b>Singapore</b> ki batati thi.",
+  "title": "SINGAPORE KA DAWA",
+  "kind": "skylineposter+emptyroom"
+ },
+ {
+  "scene": 7,
+  "sentence": "लिंक्डइन समेत कई जॉब प्लेटफ़ॉर्म पर नौकरियों की लिस्टिंग डाली गई।",
+  "subtitle": "LinkedIn par <b>naukri listing</b> daali gayi.",
+  "title": "NAUKRI LISTING JAAL",
+  "kind": "jobcards+web"
+ },
+ {
+  "scene": 8,
+  "sentence": "निशाना ख़ास तौर पर डेवऑप्स कर्मचारी थे।",
+  "subtitle": "Nishana khaas taur par <b>DevOps</b> log the.",
+  "title": "DEVOPS NISHANA",
+  "kind": "dashboard+target"
+ },
+ {
+  "scene": 9,
+  "sentence": "डेवऑप्स वाले के पास अक्सर सर्वर की अहम पहुँच होती है।",
+  "subtitle": "DevOps ke paas <b>server access</b> hota hai.",
+  "title": "SERVER ACCESS",
+  "kind": "serverrack+keys"
+ },
+ {
+  "scene": 10,
+  "sentence": "एक कर्मचारी की गलती पूरी कंपनी को भारी पड़ सकती है।",
+  "subtitle": "Ek galti <b>poori company</b> ko bhaari pad sakti hai.",
+  "title": "EK GALTI, POORI COMPANY",
+  "kind": "domino+building"
+ },
+ {
+  "scene": 11,
+  "sentence": "इंटरव्यू सामान्य लगा, असली जाल टेस्ट में था।",
+  "subtitle": "Interview normal, jaal <b>test</b> mein tha.",
+  "title": "JAAL TEST MEIN THA",
+  "kind": "table+hiddennet"
+ },
+ {
+  "scene": 12,
+  "sentence": "उम्मीदवार को कोड रिव्यू टेस्ट दिया गया।",
+  "subtitle": "Candidate ko <b>code test</b> diya gaya.",
+  "title": "CODE TEST DIYA GAYA",
+  "kind": "codepaper+redmark"
+ },
+ {
+  "scene": 13,
+  "sentence": "उनके गिट सर्वर से रिपॉज़िटरी क्लोन करने को कहा गया।",
+  "subtitle": "Unke server se <b>repo clone</b> karne ko kaha.",
+  "title": "REPO CLONE KARO?",
+  "kind": "gitserver+packet"
+ },
+ {
+  "scene": 14,
+  "sentence": "फिर उस कोड को चलाने को कहा गया।",
+  "subtitle": "Phir code <b>chalane</b> ko kaha gaya.",
+  "title": "CODE CHALAO?",
+  "kind": "runbutton+shadow"
+ },
+ {
+  "scene": 15,
+  "sentence": "रिपोर्ट कहती है, repo चलते ही कंप्यूटर पर मैलवेयर आ गया।",
+  "subtitle": "Repo chalte hi <b>malware</b> aa gaya.",
+  "title": "MALWARE AA GAYA",
+  "kind": "codelines+redspread"
+ },
+ {
+  "scene": 16,
+  "sentence": "उसके बाद क्रेडेंशियल चोरी का रास्ता खुल सकता था।",
+  "subtitle": "Phir <b>credential chori</b> ka raasta khul sakta tha.",
+  "title": "CREDENTIAL CHORI?",
+  "kind": "vault+door"
+ },
+ {
+  "scene": 17,
+  "sentence": "वेबसाइट और लिस्टिंग असली जैसी लग सकती है।",
+  "subtitle": "Website <b>asli jaisi</b> lag sakti hai.",
+  "title": "ASLI JAISI WEBSITE",
+  "kind": "website+mask"
+ },
+ {
+  "scene": 18,
+  "sentence": "प्रोफ़ाइल होना ही असली कंपनी का सबूत नहीं है।",
+  "subtitle": "Profile hona <b>saboot nahi</b> hai.",
+  "title": "PROFILE = SABOOT NAHI",
+  "kind": "profilecard+emptyback"
+ },
+ {
+  "scene": 19,
+  "sentence": "ब्लूमबर्ग रिपोर्टिंग में इसे छह दशमलव तीन अरब डॉलर चोरी से जोड़ा गया।",
+  "subtitle": "Bloomberg reporting mein <b>$6.3B</b> se joda gaya.",
+  "title": "$6.3B REPORTING LINK",
+  "kind": "bignumber+reporttag"
+ },
+ {
+  "scene": 20,
+  "sentence": "नॉर्थ कोरिया ने पीछे होने से इनकार किया है।",
+  "subtitle": "North Korea ne <b>inkaar</b> kiya hai.",
+  "title": "INKAAR BHI HAI",
+  "kind": "deniedboard+question"
+ },
+ {
+  "scene": 21,
+  "sentence": "नाम बदलकर यह तरीका फिर आ सकता है।",
+  "subtitle": "Naam badalkar ye <b>phir aa sakta</b> hai.",
+  "title": "NAAM BADALKAR PHIR?",
+  "kind": "sign+newname"
+ },
+ {
+  "scene": 22,
+  "sentence": "पहले कंपनी का डोमेन ध्यान से जाँचिए।",
+  "subtitle": "Pehle company ka <b>domain</b> jaancho.",
+  "title": "DOMAIN JAANCHO",
+  "kind": "domain+magnifier"
+ },
+ {
+  "scene": 23,
+  "sentence": "भर्ती करने वाले को आधिकारिक चैनल से सत्यापित कीजिए।",
+  "subtitle": "Recruiter ko <b>official channel</b> se verify karo.",
+  "title": "OFFICIAL CHANNEL SE VERIFY",
+  "kind": "officialcall+tick"
+ },
+ {
+  "scene": 24,
+  "sentence": "इंटरव्यू का कोड काम वाले लैपटॉप पर मत चलाइए।",
+  "subtitle": "Code <b>kaam wale laptop</b> par mat chalao.",
+  "title": "WORK LAPTOP PAR NAHI",
+  "kind": "worklaptop+redcross"
+ },
+ {
+  "scene": 25,
+  "sentence": "अलग टेस्ट मशीन या वर्चुअल मशीन रखिए।",
+  "subtitle": "Alag <b>test machine</b> rakho.",
+  "title": "ALAG TEST MACHINE",
+  "kind": "vmbox+codeinside"
+ },
+ {
+  "scene": 26,
+  "sentence": "गलती से चल जाए तो पहले नेट बंद कीजिए।",
+  "subtitle": "Chal jaye toh pehle <b>net band</b> karo.",
+  "title": "PEHLE NET BAND",
+  "kind": "wifi+switch"
+ },
+ {
+  "scene": 27,
+  "sentence": "साफ़ डिवाइस से पासवर्ड बदलिए, टीम को तुरंत बताइए।",
+  "subtitle": "Saaf device se <b>password badlo</b>, team ko batao.",
+  "title": "SAAF DEVICE, TEAM KO BATAO",
+  "kind": "cleanphone+teambell"
+ }
+]

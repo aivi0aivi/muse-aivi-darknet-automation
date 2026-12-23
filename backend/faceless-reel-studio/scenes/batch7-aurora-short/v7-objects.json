@@ -1,0 +1,272 @@
+[
+ {
+  "scene": 1,
+  "objects": [
+   "phone",
+   "graph",
+   "eye"
+  ],
+  "layout": "diagonal",
+  "number": null
+ },
+ {
+  "scene": 2,
+  "objects": [
+   "phone",
+   "chains",
+   "key"
+  ],
+  "layout": "triangle",
+  "number": null
+ },
+ {
+  "scene": 3,
+  "objects": [
+   "stamp",
+   "warning",
+   "document"
+  ],
+  "layout": "horizontal-flow",
+  "number": null
+ },
+ {
+  "scene": 4,
+  "objects": [
+   "chat",
+   "download",
+   "phone"
+  ],
+  "layout": "vertical-flow",
+  "number": null
+ },
+ {
+  "scene": 5,
+  "objects": [
+   "graph",
+   "phone",
+   "target"
+  ],
+  "layout": "center-big",
+  "number": null
+ },
+ {
+  "scene": 6,
+  "objects": [
+   "phone",
+   "ghost",
+   "eye"
+  ],
+  "layout": "arc-grid",
+  "number": null
+ },
+ {
+  "scene": 7,
+  "objects": [
+   "key",
+   "phone",
+   "lock"
+  ],
+  "layout": "diagonal",
+  "number": null
+ },
+ {
+  "scene": 8,
+  "objects": [
+   "key",
+   "phone",
+   "crown"
+  ],
+  "layout": "triangle",
+  "number": null
+ },
+ {
+  "scene": 9,
+  "objects": [
+   "phone",
+   "screen",
+   "eye"
+  ],
+  "layout": "horizontal-flow",
+  "number": null
+ },
+ {
+  "scene": 10,
+  "objects": [
+   "otp",
+   "eye",
+   "screen"
+  ],
+  "layout": "vertical-flow",
+  "number": null
+ },
+ {
+  "scene": 11,
+  "objects": [
+   "phone",
+   "sword",
+   "eye"
+  ],
+  "layout": "center-big",
+  "number": null
+ },
+ {
+  "scene": 12,
+  "objects": [
+   "tunnel",
+   "shadow",
+   "eye"
+  ],
+  "layout": "arc-grid",
+  "number": null
+ },
+ {
+  "scene": 13,
+  "objects": [
+   "counter",
+   "grid",
+   "wallet"
+  ],
+  "layout": "diagonal",
+  "number": "150+"
+ },
+ {
+  "scene": 14,
+  "objects": [
+   "question",
+   "map",
+   "eye"
+  ],
+  "layout": "triangle",
+  "number": null
+ },
+ {
+  "scene": 15,
+  "objects": [
+   "question",
+   "eye",
+   "magnifier"
+  ],
+  "layout": "horizontal-flow",
+  "number": null
+ },
+ {
+  "scene": 16,
+  "objects": [
+   "shield",
+   "warning",
+   "checklist"
+  ],
+  "layout": "vertical-flow",
+  "number": null
+ },
+ {
+  "scene": 17,
+  "objects": [
+   "stop",
+   "download",
+   "warning"
+  ],
+  "layout": "center-big",
+  "number": null
+ },
+ {
+  "scene": 18,
+  "objects": [
+   "store",
+   "download",
+   "checklist"
+  ],
+  "layout": "arc-grid",
+  "number": null
+ },
+ {
+  "scene": 19,
+  "objects": [
+   "browser",
+   "download",
+   "warning"
+  ],
+  "layout": "diagonal",
+  "number": null
+ },
+ {
+  "scene": 20,
+  "objects": [
+   "update",
+   "shield",
+   "phone"
+  ],
+  "layout": "triangle",
+  "number": null
+ },
+ {
+  "scene": 21,
+  "objects": [
+   "popup",
+   "stop",
+   "toggles"
+  ],
+  "layout": "horizontal-flow",
+  "number": null
+ },
+ {
+  "scene": 22,
+  "objects": [
+   "admin",
+   "stop",
+   "shield"
+  ],
+  "layout": "vertical-flow",
+  "number": null
+ },
+ {
+  "scene": 23,
+  "objects": [
+   "bank",
+   "phone",
+   "door"
+  ],
+  "layout": "center-big",
+  "number": null
+ },
+ {
+  "scene": 24,
+  "objects": [
+   "shield",
+   "phone",
+   "coin"
+  ],
+  "layout": "arc-grid",
+  "number": null
+ },
+ {
+  "scene": 25,
+  "objects": [
+   "call",
+   "warning",
+   "bank"
+  ],
+  "layout": "diagonal",
+  "number": null
+ },
+ {
+  "scene": 26,
+  "objects": [
+   "graph",
+   "trap",
+   "coin"
+  ],
+  "layout": "triangle",
+  "number": null
+ },
+ {
+  "scene": 27,
+  "objects": [
+   "video",
+   "share",
+   "checklist"
+  ],
+  "layout": "horizontal-flow",
+  "number": null
+ }
+]

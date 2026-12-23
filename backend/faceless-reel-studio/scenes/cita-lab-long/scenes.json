@@ -1,0 +1,622 @@
+[
+ {
+  "n": 1,
+  "sentence": "फेक कंपनी, फेक इंटरव्यू — और एक कोड टेस्ट ने अरबों डॉलर का रास्ता खोल दिया!",
+  "subtitle": "Fake company, fake interview — aur ek code test ne arabon dollar ka raasta khol diya!",
+  "cap": "Fake company, fake interview — aur ek <b>code test</b> ne arabon dollar ka raasta khol diya!",
+  "title": "FAKE INTERVIEW!",
+  "kind": "cita-fakeoffice+vault+r0",
+  "label": "FAKE INTERVIEW",
+  "visual": "Ek chamakti nakli office building ke saamne interview table aur laptop par laal code-test warning, peeche bada vault dheere dheere khulta hai"
+ },
+ {
+  "n": 2,
+  "sentence": "दोस्तों, आज की कहानी नौकरी खोजने वाले हर डेवलपर के लिए ज़रूरी है।",
+  "subtitle": "Doston, aaj ki kahani naukri dhoondhne wale har developer ke liye zaroori hai.",
+  "cap": "Doston, aaj ki kahani naukri dhoondhne wale har <b>developer</b> ke liye zaroori hai.",
+  "title": "DEVELOPER DHYAAN DO",
+  "kind": "cita-jobboard+devs+r1",
+  "label": "DEVELOPER",
+  "visual": "Alag alag developer silhouettes apne laptop ke saath neon job board ke saamne khade hain"
+ },
+ {
+  "n": 3,
+  "sentence": "एफबीआई ने चेतावनी दी है कि ट्रेडरट्रेटर नाम के समूह ने एक नकली ब्लॉकचेन कंपनी बनाई।",
+  "subtitle": "FBI ne warning di hai ki TraderTraitor group ne ek nakli blockchain company banayi.",
+  "cap": "FBI ne warning di hai ki TraderTraitor group ne ek <b>nakli blockchain company</b> banayi.",
+  "title": "FBI WARNING",
+  "kind": "cita-warningboard+flickersign+r2",
+  "label": "FBI WARNING",
+  "visual": "Neon FBI warning board ke peeche nakli company ka board flicker karke band hota hai"
+ },
+ {
+  "n": 4,
+  "sentence": "इस नकली कंपनी का नाम था सीआईटीए लैब।",
+  "subtitle": "Is nakli company ka naam tha CITA Lab.",
+  "cap": "Is nakli company ka naam tha <b>CITA Lab</b>.",
+  "title": "CITA LAB",
+  "kind": "cita-sign+peel+r0",
+  "label": "CITA LAB",
+  "visual": "Bade neon aksharon mein CITA LAB board banta hai, phir uski parat utar kar andar khaali kamra dikhta hai"
+ },
+ {
+  "n": 5,
+  "sentence": "रिपोर्ट के मुताबिक यह समूह नॉर्थ कोरिया से जुड़ा बताया गया है।",
+  "subtitle": "Report ke mutabik ye group North Korea se juda bataya gaya hai.",
+  "cap": "Report ke mutabik ye group <b>North Korea</b> se juda bataya gaya hai.",
+  "title": "LINK BATAYA GAYA",
+  "kind": "cita-map+dottedline+r1",
+  "label": "LINK?",
+  "visual": "Map par ek dotted line ek anjaan server tak jaati hai, saath mein question mark glow karta hai"
+ },
+ {
+  "n": 6,
+  "sentence": "कंपनी कम से कम जुलाई दो हज़ार छब्बीस के आख़िर से सक्रिय थी।",
+  "subtitle": "Company kam se kam late July 2026 se active thi.",
+  "cap": "Company kam se kam <b>late July 2026</b> se active thi.",
+  "title": "JULY SE ACTIVE",
+  "kind": "cita-calendar+circle+r2",
+  "label": "JULY SE",
+  "visual": "Calendar ke page palat kar July ke aakhir par laal circle banta hai aur nakli office ki light jalti hai"
+ },
+ {
+  "n": 7,
+  "sentence": "वह खुद को सिंगापुर की कंपनी बताती थी।",
+  "subtitle": "Woh khud ko Singapore ki company batati thi.",
+  "cap": "Woh khud ko <b>Singapore</b> ki company batati thi.",
+  "title": "SINGAPORE KA DAWA",
+  "kind": "cita-skyline+pin+r0",
+  "label": "NAKLI PIN",
+  "visual": "Singapore skyline ke upar nakli location pin girta hai aur pin ke andar khaali mask dikhta hai"
+ },
+ {
+  "n": 8,
+  "sentence": "उसका दावा था कि कंपनी अप्रैल दो हज़ार छब्बीस में बनी थी।",
+  "subtitle": "Uska dawa tha ki company April 2026 mein bani thi.",
+  "cap": "Uska dawa tha ki company <b>April 2026</b> mein bani thi.",
+  "title": "APRIL KA DAWA",
+  "kind": "cita-calendar+stamp+r1",
+  "label": "APRIL DAWA",
+  "visual": "April calendar page par nayi company ki mohar lagti hai, mohar ke neeche daraar padti hai"
+ },
+ {
+  "n": 9,
+  "sentence": "लिंक्डइन समेत कई जॉब प्लेटफ़ॉर्म पर नौकरियों की लिस्टिंग डाली गई।",
+  "subtitle": "LinkedIn samet kai job platforms par job listings daali gayi.",
+  "cap": "LinkedIn samet kai job platforms par <b>job listings</b> daali gayi.",
+  "title": "JOB LISTING JAL",
+  "kind": "cita-jobcards+web+r2",
+  "label": "JOB JAAL",
+  "visual": "Kai job cards screen par aate hain aur ek jaal ki tarah aapas mein jud jaate hain"
+ },
+ {
+  "n": 10,
+  "sentence": "भर्ती करने वालों के भेष में लोगों से संपर्क किया गया।",
+  "subtitle": "Recruiters ke bhesh mein logon se contact kiya gaya.",
+  "cap": "Recruiters ke bhesh mein logon se <b>contact</b> kiya gaya.",
+  "title": "RECRUITER KA BHESH",
+  "kind": "cita-mask+terminal+r0",
+  "label": "RECRUITER BHESH",
+  "visual": "Recruiter ka chehra mask ki tarah utarta hai, peeche andhera terminal dikhta hai"
+ },
+ {
+  "n": 11,
+  "sentence": "निशाना ख़ास तौर पर ब्लॉकचेन और क्रिप्टो कंपनियों के डेवऑप्स कर्मचारी थे।",
+  "subtitle": "Nishana khaas taur par blockchain aur crypto companies ke DevOps employees the.",
+  "cap": "Nishana khaas taur par blockchain aur crypto companies ke <b>DevOps employees</b> the.",
+  "title": "DEVOPS NISHANA",
+  "kind": "cita-engineer+rings+r1",
+  "label": "DEVOPS",
+  "visual": "DevOps engineer ke chaaron or server, cloud aur crypto vault ke neon ghare bante hain"
+ },
+ {
+  "n": 12,
+  "sentence": "सोचिए, डेवऑप्स वाले के पास अक्सर सर्वर और सिस्टम की अहम पहुँच होती है।",
+  "subtitle": "Sochiye, DevOps wale ke paas aksar server access ki aham pahunch hoti hai.",
+  "cap": "Sochiye, DevOps wale ke paas aksar <b>server access</b> ki aham pahunch hoti hai.",
+  "title": "SERVER KI PAHUNCH",
+  "kind": "cita-key+doors+r2",
+  "label": "SERVER PAHUNCH",
+  "visual": "Ek engineer ki chaabi se kai server darwaze ek ke baad ek khulte hain"
+ },
+ {
+  "n": 13,
+  "sentence": "इसीलिए एक कर्मचारी की गलती पूरी कंपनी को भारी पड़ सकती है।",
+  "subtitle": "Isiliye ek employee ki galti poori company ko bhaari pad sakti hai.",
+  "cap": "Isiliye ek employee ki galti <b>poori company</b> ko bhaari pad sakti hai.",
+  "title": "EK GALTI, BADA NUKSAN",
+  "kind": "cita-reddot+building+r0",
+  "label": "EK GALTI",
+  "visual": "Ek chhoti laal bindu se poori company building par laal network phailta hai"
+ },
+ {
+  "n": 14,
+  "sentence": "इंटरव्यू सामान्य बातचीत जैसा शुरू हुआ होगा, लेकिन असली जाल टेस्ट में था।",
+  "subtitle": "Interview aam baatcheet jaisa laga hoga, lekin asli jaal test mein tha.",
+  "cap": "Interview aam baatcheet jaisa laga hoga, lekin asli jaal <b>test</b> mein tha.",
+  "title": "JAAL TEST MEIN THA",
+  "kind": "cita-table+net+r1",
+  "label": "TEST JAAL",
+  "visual": "Interview table ke neeche se jaal uth kar laptop ko gher leta hai"
+ },
+ {
+  "n": 15,
+  "sentence": "उम्मीदवार को स्किल या कोड रिव्यू टेस्ट दिया गया।",
+  "subtitle": "Candidate ko skills ya code-review test diya gaya.",
+  "cap": "Candidate ko <b>skills ya code-review test</b> diya gaya.",
+  "title": "CODE REVIEW TEST",
+  "kind": "cita-codelines+redline+r2",
+  "label": "CODE TEST",
+  "visual": "Code ki lines bade frame mein scroll hoti hain aur ek line laal glow karti hai"
+ },
+ {
+  "n": 16,
+  "sentence": "उसे उनके गिट सर्वर से रिपॉज़िटरी क्लोन करने को कहा गया।",
+  "subtitle": "Use unke git server se repository clone karne ko kaha gaya.",
+  "cap": "Use unke git server se <b>repository clone</b> karne ko kaha gaya.",
+  "title": "REPO CLONE KARO",
+  "kind": "cita-gitserver+packet+r0",
+  "label": "REPO CLONE",
+  "visual": "Anjaan git server se repository ka packet laptop ki taraf aata hai"
+ },
+ {
+  "n": 17,
+  "sentence": "फिर उस कोड को चलाने को कहा गया।",
+  "subtitle": "Phir us code ko chalane ko kaha gaya.",
+  "cap": "Phir us <b>code ko chalane</b> ko kaha gaya.",
+  "title": "CODE CHALAO?",
+  "kind": "cita-runbutton+shadow+r1",
+  "label": "CODE CHALAO?",
+  "visual": "Run button bada hota hai, uske peeche chhupa laal saaya hilta hai"
+ },
+ {
+  "n": 18,
+  "sentence": "रिपोर्ट कहती है कि repo चलते ही कंप्यूटर पर मैलवेयर आ गया।",
+  "subtitle": "Report kehti hai ki repo chalte hi computer par malware aa gaya.",
+  "cap": "Report kehti hai ki repo chalte hi computer par <b>malware</b> aa gaya.",
+  "title": "MALWARE ANDAR",
+  "kind": "cita-laptop+redspread+r2",
+  "label": "MALWARE",
+  "visual": "Laptop screen ke andar laal keede jaisi roshni phailti hai, bina koi step dikhaye"
+ },
+ {
+  "n": 19,
+  "sentence": "उसके बाद क्रेडेंशियल चोरी का रास्ता खुल सकता था।",
+  "subtitle": "Uske baad credentials chori ka raasta khul sakta tha.",
+  "cap": "Uske baad <b>credentials chori</b> ka raasta khul sakta tha.",
+  "title": "CREDENTIALS RISK",
+  "kind": "cita-keys+tunnel+r0",
+  "label": "CREDENTIALS",
+  "visual": "Password aur session chaabiyan laptop se nikal kar andhere tunnel mein jaati hain"
+ },
+ {
+  "n": 20,
+  "sentence": "और क्रिप्टो चोरी तक पहुँचने का खतरा बन गया।",
+  "subtitle": "Aur crypto theft tak pahunchne ka khatra ban gaya.",
+  "cap": "Aur <b>crypto theft</b> tak pahunchne ka khatra ban gaya.",
+  "title": "CRYPTO TAK KHATRA",
+  "kind": "cita-keys+vaultlock+r1",
+  "label": "CRYPTO KHATRA",
+  "visual": "Chaabiyon ki line bade crypto vault ke taale tak pahunchti hai"
+ },
+ {
+  "n": 21,
+  "sentence": "यहाँ सबसे डरावनी बात है कि वेबसाइट और नौकरी की लिस्टिंग असली जैसी लग सकती है।",
+  "subtitle": "Sabse darawni baat hai ki website aur job listing asli jaisi lag sakti hai.",
+  "cap": "Sabse darawni baat hai ki website aur job listing <b>asli jaisi</b> lag sakti hai.",
+  "title": "ASLI JAISI NAKLI",
+  "kind": "cita-website+emptyoffice+r2",
+  "label": "ASLI JAISI",
+  "visual": "Chamkati website ki parat ke peeche khaali nakli office dikhta hai"
+ },
+ {
+  "n": 22,
+  "sentence": "कॉन्फ़्रेंस में दिखना या प्रोफ़ाइल होना ही असली कंपनी का सबूत नहीं है।",
+  "subtitle": "Conference mein dikhna ya profile hona hi asli company ka proof nahi hai.",
+  "cap": "Conference mein dikhna ya profile hona hi <b>asli company ka proof</b> nahi hai.",
+  "title": "PROFILE = PROOF NAHI",
+  "kind": "cita-badge+questionstamp+r0",
+  "label": "PROOF NAHI",
+  "visual": "Conference badge aur profile card par bada question mark stamp lagta hai"
+ },
+ {
+  "n": 23,
+  "sentence": "अब वह बड़ी रकम वाली बात समझिए, लेकिन उसकी हद के साथ।",
+  "subtitle": "Ab woh badi rakam wali baat samjhiye, lekin uski hadd ke saath.",
+  "cap": "Ab woh <b>badi rakam</b> wali baat samjhiye, lekin uski hadd ke saath.",
+  "title": "RAKAM KI HADD",
+  "kind": "cita-vault+boundary+r1",
+  "label": "HADD",
+  "visual": "Bada dollar vault dikhta hai, uske saamne saaf seema rekha banti hai"
+ },
+ {
+  "n": 24,
+  "sentence": "ब्लूमबर्ग की रिपोर्टिंग के मुताबिक इसी तरीके से एक बाइनेंस सॉफ़्टवेयर इंजीनियर को फेक इंटरव्यू में मैलवेयर डाउनलोड करवाया गया।",
+  "subtitle": "Bloomberg reporting ke mutabik isi tareeke se ek Binance engineer ko fake interview mein malware download karwaya gaya.",
+  "cap": "Bloomberg reporting ke mutabik isi tareeke se ek Binance engineer ko fake interview mein <b>malware download</b> karwaya gaya.",
+  "title": "BLOOMBERG REPORTING",
+  "kind": "cita-headline+download+r2",
+  "label": "REPORTING",
+  "visual": "Akhbaar jaisi neon headline ke neeche engineer aur download arrow dikhta hai"
+ },
+ {
+  "n": 25,
+  "sentence": "उसे अक्टूबर दो हज़ार छब्बीस की छह दशमलव तीन अरब डॉलर चोरी से जुड़ा बताया गया।",
+  "subtitle": "Use October 2026 ki $6.3 billion theft se juda bataya gaya.",
+  "cap": "Use October 2026 ki <b>$6.3 billion theft</b> se juda bataya gaya.",
+  "title": "$6.3 BILLION LINK",
+  "kind": "cita-calendar+dottedvault+r0",
+  "label": "$6.3B LINK?",
+  "visual": "October calendar se dotted line bade vault tak jaati hai, line par 'reported link' chamakta hai"
+ },
+ {
+  "n": 26,
+  "sentence": "ध्यान रहे, यह छह दशमलव तीन अरब वाला संबंध ब्लूमबर्ग की रिपोर्टिंग है।",
+  "subtitle": "Dhyaan rahe, ye $6.3 billion wala sambandh Bloomberg reporting hai.",
+  "cap": "Dhyaan rahe, ye $6.3 billion wala sambandh <b>Bloomberg reporting</b> hai.",
+  "title": "YE REPORTING HAI",
+  "kind": "cita-newspaper+vault+r1",
+  "label": "REPORTING HAI",
+  "visual": "Vault ke upar akhbaar ka page aata hai aur pakke saboot wala stamp nahi lagta"
+ },
+ {
+  "n": 27,
+  "sentence": "नॉर्थ कोरिया ने इस चोरी के पीछे होने से इनकार किया है।",
+  "subtitle": "North Korea ne is theft ke peeche hone se inkaar kiya hai.",
+  "cap": "North Korea ne is theft ke peeche hone se <b>inkaar</b> kiya hai.",
+  "title": "INKAAR BHI HAI",
+  "kind": "cita-map+deniedboard+r2",
+  "label": "INKAAR",
+  "visual": "Map ke saamne bada 'denied' board aata hai, dono taraf sawal bane rehte hain"
+ },
+ {
+  "n": 28,
+  "sentence": "सीआईटीए लैब का ढाँचा अक्टूबर दो हज़ार छब्बीस तक ऑफ़लाइन हो चुका था।",
+  "subtitle": "CITA Lab ka infrastructure October 2026 tak offline ho chuka tha.",
+  "cap": "CITA Lab ka infrastructure <b>October 2026</b> tak offline ho chuka tha.",
+  "title": "AB OFFLINE",
+  "kind": "cita-office+lightsoff+r0",
+  "label": "OFFLINE",
+  "visual": "Nakli office ki neon lights ek ek karke bujh jaati hain"
+ },
+ {
+  "n": 29,
+  "sentence": "लेकिन तरीका पुराना नहीं हुआ, नाम बदलकर फिर आ सकता है।",
+  "subtitle": "Lekin tareeka purana nahi hua, naam badalkar phir aa sakta hai.",
+  "cap": "Lekin tareeka purana nahi hua, <b>naam badalkar</b> phir aa sakta hai.",
+  "title": "NAAM BADAL SAKTA HAI",
+  "kind": "cita-sign+newname+r1",
+  "label": "NAYA NAAM",
+  "visual": "Band board par naya naam likha jaata hai, peeche wahi jaal dikhta hai"
+ },
+ {
+  "n": 30,
+  "sentence": "एक और बात अलग से समझनी ज़रूरी है।",
+  "subtitle": "Ek aur baat alag se samajhni zaroori hai.",
+  "cap": "Ek aur baat <b>alag se</b> samajhni zaroori hai.",
+  "title": "ALAG CAMPAIGN",
+  "kind": "cita-split+line+r2",
+  "label": "ALAG",
+  "visual": "Screen do hisson mein bantti hai, beech mein saaf alag rekha banti hai"
+ },
+ {
+  "n": 31,
+  "sentence": "कंटेजियस इंटरव्यू नाम की एक अलग मुहिम की भी रिपोर्ट है।",
+  "subtitle": "Contagious Interview naam ki ek alag campaign ki bhi report hai.",
+  "cap": "Contagious Interview naam ki ek <b>alag campaign</b> ki bhi report hai.",
+  "title": "CONTAGIOUS INTERVIEW",
+  "kind": "cita-table+nameboard+r0",
+  "label": "ALAG CAMPAIGN",
+  "visual": "Doosri taraf alag interview table aur alag naam board aata hai"
+ },
+ {
+  "n": 32,
+  "sentence": "उसमें मध्यम भरोसे के साथ कहा गया कि सिर्फ़ गिट स्टेटस जैसे पढ़ने वाले कमांड से भी मैलवेयर चल सकता था।",
+  "subtitle": "Usmein moderate confidence ke saath kaha gaya ki sirf git status jaise read-only command se bhi malware chal sakta tha.",
+  "cap": "Usmein moderate confidence ke saath kaha gaya ki sirf <b>git status</b> jaise read-only command se bhi malware chal sakta tha.",
+  "title": "GIT STATUS BHI?",
+  "kind": "cita-terminal+meter+r1",
+  "label": "GIT STATUS",
+  "visual": "Terminal par git status shabd aata hai, paas mein moderate confidence ka meter aadha bhara hai"
+ },
+ {
+  "n": 33,
+  "sentence": "यह सीआईटीए लैब से अलग मुहिम है, दोनों को एक मत समझिए।",
+  "subtitle": "Ye CITA Lab se alag campaign hai, dono ko ek mat samjhiye.",
+  "cap": "Ye CITA Lab se <b>alag campaign</b> hai, dono ko ek mat samjhiye.",
+  "title": "DONO ALAG HAIN",
+  "kind": "cita-signs+apart+r2",
+  "label": "DONO ALAG",
+  "visual": "Do board alag alag disha mein khisak jaate hain"
+ },
+ {
+  "n": 34,
+  "sentence": "सीख साफ़ है, इंटरव्यू का कोड भी अनजान फ़ाइल जैसा ही मानिए।",
+  "subtitle": "Seekh saaf hai, interview ka code bhi anjaan file jaisa hi maaniye.",
+  "cap": "Seekh saaf hai, interview ka code bhi <b>anjaan file</b> jaisa hi maaniye.",
+  "title": "CODE = ANJAAN FILE",
+  "kind": "cita-folder+warningtag+r0",
+  "label": "ANJAAN FILE",
+  "visual": "Code folder par anjaan file wala peela warning tag lagta hai"
+ },
+ {
+  "n": 35,
+  "sentence": "अब बचाव की बात करते हैं, यही हिस्सा सबसे काम का है।",
+  "subtitle": "Ab bachav ki baat karte hain, yahi hissa sabse kaam ka hai.",
+  "cap": "Ab <b>bachav</b> ki baat karte hain, yahi hissa sabse kaam ka hai.",
+  "title": "AB BACHAV",
+  "kind": "cita-checklist+board+r1",
+  "label": "BACHAV",
+  "visual": "Neon dhaal nahi, ek saaf checklist board poore frame mein khulta hai"
+ },
+ {
+  "n": 36,
+  "sentence": "पहले कंपनी का डोमेन ध्यान से जाँचिए।",
+  "subtitle": "Pehle company ka domain dhyaan se jaanchiye.",
+  "cap": "Pehle company ka <b>domain</b> dhyaan se jaanchiye.",
+  "title": "DOMAIN CHECK KARO",
+  "kind": "cita-domain+magnifier+r2",
+  "label": "DOMAIN CHECK",
+  "visual": "Domain naam bada hota hai, ek ek akshar par magnifier ghoomta hai"
+ },
+ {
+  "n": 37,
+  "sentence": "भर्ती करने वाले को आधिकारिक चैनल से सत्यापित कीजिए।",
+  "subtitle": "Recruiter ko official channel se verify kijiye.",
+  "cap": "Recruiter ko <b>official channel</b> se verify kijiye.",
+  "title": "RECRUITER VERIFY",
+  "kind": "cita-card+officialdoor+r0",
+  "label": "VERIFY KARO",
+  "visual": "Recruiter card se line official website ke darwaze tak jaati hai"
+ },
+ {
+  "n": 38,
+  "sentence": "सिर्फ़ उसी ईमेल या नंबर पर भरोसा मत कीजिए जो सामने वाले ने दिया है।",
+  "subtitle": "Sirf usi email ya number par bharosa mat kijiye jo saamne wale ne diya hai.",
+  "cap": "Sirf usi email ya number par bharosa mat kijiye jo <b>saamne wale</b> ne diya hai.",
+  "title": "DIYA NUMBER = SABOOT NAHI",
+  "kind": "cita-numbercard+search+r1",
+  "label": "SABOOT NAHI",
+  "visual": "Diya gaya number card alag rakha jaata hai, doosra official number dhoondha jaata hai"
+ },
+ {
+  "n": 39,
+  "sentence": "शक हो तो टेस्ट रोककर कंपनी को दूसरे आधिकारिक नंबर या ईमेल पर पुष्टि कीजिए।",
+  "subtitle": "Shak ho toh test rok kar company ko doosre official number ya email par confirm kijiye.",
+  "cap": "Shak ho toh test rok kar company ko doosre <b>official number ya email</b> par confirm kijiye.",
+  "title": "SHAK HO TOH RUKO",
+  "kind": "cita-pause+phone+r2",
+  "label": "RUKO",
+  "visual": "Pause button dabta hai aur phone official number ki taraf ghoomta hai"
+ },
+ {
+  "n": 40,
+  "sentence": "इंटरव्यू का कोड अपने काम वाले लैपटॉप पर बिल्कुल मत चलाइए।",
+  "subtitle": "Interview ka code apne kaam wale laptop par bilkul mat chalaiye.",
+  "cap": "Interview ka code apne <b>kaam wale laptop</b> par bilkul mat chalaiye.",
+  "title": "WORK LAPTOP ALAG",
+  "kind": "cita-laptop+safering+r0",
+  "label": "WORK LAPTOP",
+  "visual": "Kaam wala laptop surakshit ghare mein band hota hai, test code bahar rukta hai"
+ },
+ {
+  "n": 41,
+  "sentence": "अलग टेस्ट मशीन या वर्चुअल मशीन रखिए।",
+  "subtitle": "Alag test machine ya VM rakhiye.",
+  "cap": "Alag <b>test machine ya VM</b> rakhiye.",
+  "title": "VM MEIN TEST",
+  "kind": "cita-vmroom+laptop+r1",
+  "label": "VM TEST",
+  "visual": "Ek alag virtual kamra banta hai jisme test laptop akela rakha hai"
+ },
+ {
+  "n": 42,
+  "sentence": "उस मशीन में कंपनी के खाते, पासवर्ड और निजी फ़ाइलें मत रखिए।",
+  "subtitle": "Us machine mein company accounts, passwords aur personal files mat rakhiye.",
+  "cap": "Us machine mein company accounts, passwords aur <b>personal files</b> mat rakhiye.",
+  "title": "TEST MACHINE KHAALI",
+  "kind": "cita-machine+locker+r2",
+  "label": "KHAALI MACHINE",
+  "visual": "Test machine se chaabiyan aur files bahar nikal kar alag locker mein jaati hain"
+ },
+ {
+  "n": 43,
+  "sentence": "रिपॉज़िटरी की फ़ाइलें पहले बिना चलाए देखिए।",
+  "subtitle": "Repository ki files pehle bina chalaye dekhiye.",
+  "cap": "Repository ki files pehle <b>bina chalaye</b> dekhiye.",
+  "title": "PEHLE DEKHO, CHALAO NAHI",
+  "kind": "cita-folder+runlocked+r0",
+  "label": "PEHLE DEKHO",
+  "visual": "Folder khulta hai, files sirf dikhti hain, run button band rehta hai"
+ },
+ {
+  "n": 44,
+  "sentence": "अजीब स्क्रिप्ट, छिपी फ़ाइल या जल्दबाज़ी का दबाव दिखे तो रुक जाइए।",
+  "subtitle": "Ajeeb script, chhupi file ya jaldbaazi ka dabav dikhe toh ruk jaiye.",
+  "cap": "Ajeeb script, chhupi file ya <b>jaldbaazi ka dabav</b> dikhe toh ruk jaiye.",
+  "title": "DABAV DIKHE TOH RUKO",
+  "kind": "cita-clock+stopsign+r1",
+  "label": "DABAV = RUKO",
+  "visual": "Ghari tez ghoomti hai, phir bada stop sign use rok deta hai"
+ },
+ {
+  "n": 45,
+  "sentence": "असली कंपनी सुरक्षा सवाल पर नाराज़ नहीं होगी।",
+  "subtitle": "Asli company security sawal par naraaz nahi hogi.",
+  "cap": "Asli company <b>security sawal</b> par naraaz nahi hogi.",
+  "title": "SAWAL PUCHHO",
+  "kind": "cita-candidate+answerboard+r2",
+  "label": "SAWAL PUCHHO",
+  "visual": "Candidate sawal puchhta hai, saamne shant official jawab board aata hai"
+ },
+ {
+  "n": 46,
+  "sentence": "स्टार्टअप के लिए नियम बनाइए कि बाहरी कोड सिर्फ़ अलग माहौल में चलेगा।",
+  "subtitle": "Startup ke liye rule banaiye ki bahari code sirf alag environment mein chalega.",
+  "cap": "Startup ke liye rule banaiye ki bahari code sirf <b>alag environment</b> mein chalega.",
+  "title": "STARTUP RULE BANAO",
+  "kind": "cita-ruleboard+room+r0",
+  "label": "STARTUP RULE",
+  "visual": "Company rule board par bahari code ke liye alag kamra banta hai"
+ },
+ {
+  "n": 47,
+  "sentence": "एक ही डेवऑप्स कर्मचारी पर सारी अहम पहुँच मत छोड़िए।",
+  "subtitle": "Ek hi DevOps employee par saari aham pahunch mat chhodiye.",
+  "cap": "Ek hi DevOps employee par <b>saari aham pahunch</b> mat chhodiye.",
+  "title": "PAHUNCH BAANTO",
+  "kind": "cita-key+split+r1",
+  "label": "PAHUNCH BAANTO",
+  "visual": "Ek chaabi kai chhoti chaabiyon mein bant kar alag logon tak jaati hai"
+ },
+ {
+  "n": 48,
+  "sentence": "अब मान लीजिए गलती से कोड चल ही गया, तो क्या करें?",
+  "subtitle": "Ab maan lijiye galti se code chal hi gaya, toh kya karein?",
+  "cap": "Ab maan lijiye galti se code chal hi gaya, toh <b>kya karein?</b>",
+  "title": "GALTI HO GAYI TOH?",
+  "kind": "cita-laptop+recovery+r2",
+  "label": "GALTI HO GAYI",
+  "visual": "Laptop par laal warning aati hai, ghadi rukti hai aur recovery raasta khulta hai"
+ },
+ {
+  "n": 49,
+  "sentence": "सबसे पहले उस मशीन का नेट बंद कीजिए।",
+  "subtitle": "Sabse pehle us machine ka net band kijiye.",
+  "cap": "Sabse pehle us machine ka <b>net band</b> kijiye.",
+  "title": "PEHLE NET BAND",
+  "kind": "cita-wifi+cut+r0",
+  "label": "NET BAND",
+  "visual": "Wi-Fi signal ki lines kat kar laptop akela ho jaata hai"
+ },
+ {
+  "n": 50,
+  "sentence": "उसी मशीन से पासवर्ड बदलने की कोशिश मत कीजिए।",
+  "subtitle": "Usi machine se password badalne ki koshish mat kijiye.",
+  "cap": "Usi machine se <b>password badalne</b> ki koshish mat kijiye.",
+  "title": "USI MACHINE SE NAHI",
+  "kind": "cita-hand+cleandevice+r1",
+  "label": "USI SE NAHI",
+  "visual": "Password badalne wala haath usi laptop se hat kar saaf device ki taraf jaata hai"
+ },
+ {
+  "n": 51,
+  "sentence": "दूसरे साफ़ डिवाइस से पासवर्ड और सेशन बदलिए।",
+  "subtitle": "Doosre saaf device se password aur session badliye.",
+  "cap": "Doosre <b>saaf device</b> se password aur session badliye.",
+  "title": "SAAF DEVICE SE BADLO",
+  "kind": "cita-phone+newkey+r2",
+  "label": "SAAF DEVICE",
+  "visual": "Saaf phone par nayi chaabi banti hai, purane session band hote hain"
+ },
+ {
+  "n": 52,
+  "sentence": "अपनी कंपनी की आईटी या सुरक्षा टीम को तुरंत बताइए।",
+  "subtitle": "Apni company ki IT ya security team ko turant bataiye.",
+  "cap": "Apni company ki <b>IT ya security team</b> ko turant bataiye.",
+  "title": "TEAM KO TURANT BATAO",
+  "kind": "cita-alarm+teamboard+r0",
+  "label": "TEAM KO BATAO",
+  "visual": "Alarm bell se line seedha security team ke board tak jaati hai"
+ },
+ {
+  "n": 53,
+  "sentence": "छिपाने से नुकसान बढ़ता है, जल्दी बताने से रास्ता बंद हो सकता है।",
+  "subtitle": "Chhipane se nuksan badhta hai, jaldi batane se raasta band ho sakta hai.",
+  "cap": "Chhipane se nuksan badhta hai, <b>jaldi batane</b> se raasta band ho sakta hai.",
+  "title": "CHHIPAO MAT",
+  "kind": "cita-darkpath+light+r1",
+  "label": "CHHIPAO MAT",
+  "visual": "Andhere mein badhta laal raasta roshni aate hi band hota hai"
+ },
+ {
+  "n": 54,
+  "sentence": "कौन से खाते उस मशीन पर खुले थे, उनकी सूची बनाइए।",
+  "subtitle": "Kaun se accounts us machine par khule the, unki list banaiye.",
+  "cap": "Kaun se accounts us machine par khule the, unki <b>list</b> banaiye.",
+  "title": "ACCOUNT LIST BANAO",
+  "kind": "cita-accountcards+list+r2",
+  "label": "ACCOUNT LIST",
+  "visual": "Khule account cards ek saaf list mein sajte hain"
+ },
+ {
+  "n": 55,
+  "sentence": "क्रिप्टो या पैसे से जुड़ी पहुँच हो तो संबंधित टीम को भी तुरंत खबर कीजिए।",
+  "subtitle": "Crypto ya paise se judi pahunch ho toh sambandhit team ko bhi turant khabar kijiye.",
+  "cap": "Crypto ya paise se judi pahunch ho toh sambandhit team ko bhi <b>turant khabar</b> kijiye.",
+  "title": "PAISE WALI PAHUNCH",
+  "kind": "cita-vault+alarm+r0",
+  "label": "PAISA PAHUNCH",
+  "visual": "Crypto vault ke paas alarm bajta hai aur team ki line judti hai"
+ },
+ {
+  "n": 56,
+  "sentence": "मशीन को विशेषज्ञ जाँच के बिना काम में वापस मत लाइए।",
+  "subtitle": "Machine ko expert jaanch ke bina kaam mein wapas mat laiye.",
+  "cap": "Machine ko <b>expert jaanch</b> ke bina kaam mein wapas mat laiye.",
+  "title": "JAANCH KE BINA NAHI",
+  "kind": "cita-laptop+checktag+r1",
+  "label": "EXPERT JAANCH",
+  "visual": "Laptop par jaanch wala tag lagta hai, kaam wala darwaza band rehta hai"
+ },
+ {
+  "n": 57,
+  "sentence": "पूरी बात का सार एक लाइन में है।",
+  "subtitle": "Poori baat ka saar ek line mein hai.",
+  "cap": "Poori baat ka saar <b>ek line</b> mein hai.",
+  "title": "EK LINE MEIN SEEKH",
+  "kind": "cita-scenes+line+r2",
+  "label": "EK LINE",
+  "visual": "Saari kahani ke chhote drishya ek seedhi neon line mein judte hain"
+ },
+ {
+  "n": 58,
+  "sentence": "नौकरी का मौका कितना भी बड़ा लगे, अनजान कोड को अपने असली सिस्टम की चाबी मत दीजिए।",
+  "subtitle": "Naukri ka mauka kitna bhi bada lage, anjaan code ko apne asli system ki chaabi mat dijiye.",
+  "cap": "Naukri ka mauka kitna bhi bada lage, anjaan code ko apne <b>asli system ki chaabi</b> mat dijiye.",
+  "title": "CHABHI MAT DO",
+  "kind": "cita-jobboard+handkey+r0",
+  "label": "CHABHI MAT DO",
+  "visual": "Badi naukri ka board peeche hai, saamne haath system chaabi rokta hai"
+ },
+ {
+  "n": 59,
+  "sentence": "कंपनी जाँचिए, कोड अलग मशीन में रखिए, और शक हो तो रुक जाइए।",
+  "subtitle": "Company jaanchiye, code alag machine mein rakhiye, aur shak ho toh ruk jaiye.",
+  "cap": "Company jaanchiye, code <b>alag machine</b> mein rakhiye, aur shak ho toh ruk jaiye.",
+  "title": "JAANCHO, ALAG RAKHO, RUKO",
+  "kind": "cita-steps+stop+r1",
+  "label": "JAANCHO RUKO",
+  "visual": "Teen neon kadam ek ke baad ek jalte hain: jaanch, alag machine, stop"
+ },
+ {
+  "n": 60,
+  "sentence": "अगर आप डेवलपर हैं तो यह वीडियो अपने दोस्तों तक ज़रूर पहुँचाइए।",
+  "subtitle": "Agar aap developer hain toh ye video apne doston tak zaroor pahunchaiye.",
+  "cap": "Agar aap developer hain toh ye video apne <b>doston</b> tak zaroor pahunchaiye.",
+  "title": "DOSTON KO BHEJO",
+  "kind": "cita-phone+friends+r2",
+  "label": "DOSTON KO",
+  "visual": "Ek phone se kai developer doston tak suraksha sandesh jaata hai"
+ },
+ {
+  "n": 61,
+  "sentence": "ऐसी ही आसान भाषा में साइबर सुरक्षा सीखने के लिए एआईवीआई डार्कनेट से जुड़िए।",
+  "subtitle": "Aisi hi aasan bhasha mein cyber security seekhne ke liye AIVI DARKNET se judiye.",
+  "cap": "Aisi hi aasan bhasha mein cyber security seekhne ke liye <b>AIVI DARKNET</b> se judiye.",
+  "title": "AIVI DARKNET SE JUDIYE",
+  "kind": "cita-board+learners+r0",
+  "label": "JUDIYE",
+  "visual": "AIVI DARKNET neon board ke neeche seekhne walon ki line judti hai"
+ },
+ {
+  "n": 62,
+  "sentence": "मिलते हैं अगली वीडियो में, तब तक सतर्क रहिए और सुरक्षित रहिए।",
+  "subtitle": "Milte hain agli video mein, tab tak satark aur surakshit rahiye.",
+  "cap": "Milte hain agli video mein, tab tak <b>satark aur surakshit</b> rahiye.",
+  "title": "SATARK RAHIYE",
+  "kind": "cita-ring+board+r1",
+  "label": "SATARK RAHO",
+  "visual": "Neon suraksha ghara band hota hai aur AIVI DARKNET board shant glow karta hai"
+ }
+]

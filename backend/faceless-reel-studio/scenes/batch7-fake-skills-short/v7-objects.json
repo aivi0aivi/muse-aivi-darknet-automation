@@ -1,0 +1,272 @@
+[
+ {
+  "scene": 1,
+  "objects": [
+   "robot",
+   "terminal",
+   "script"
+  ],
+  "layout": "diagonal",
+  "number": null
+ },
+ {
+  "scene": 2,
+  "objects": [
+   "popup",
+   "stop",
+   "toggles"
+  ],
+  "layout": "triangle",
+  "number": null
+ },
+ {
+  "scene": 3,
+  "objects": [
+   "counter",
+   "store",
+   "grid"
+  ],
+  "layout": "horizontal-flow",
+  "number": "5,000"
+ },
+ {
+  "scene": 4,
+  "objects": [
+   "counter",
+   "browser",
+   "grid"
+  ],
+  "layout": "vertical-flow",
+  "number": "3,778"
+ },
+ {
+  "scene": 5,
+  "objects": [
+   "counter",
+   "repolist",
+   "grid"
+  ],
+  "layout": "center-big",
+  "number": "1,200"
+ },
+ {
+  "scene": 6,
+  "objects": [
+   "counter",
+   "robot",
+   "grid"
+  ],
+  "layout": "arc-grid",
+  "number": "101.4M"
+ },
+ {
+  "scene": 7,
+  "objects": [
+   "document",
+   "robot",
+   "magnifier"
+  ],
+  "layout": "diagonal",
+  "number": null
+ },
+ {
+  "scene": 8,
+  "objects": [
+   "document",
+   "magnifier",
+   "shield"
+  ],
+  "layout": "triangle",
+  "number": null
+ },
+ {
+  "scene": 9,
+  "objects": [
+   "script",
+   "play",
+   "terminal"
+  ],
+  "layout": "horizontal-flow",
+  "number": null
+ },
+ {
+  "scene": 10,
+  "objects": [
+   "chat",
+   "script",
+   "door"
+  ],
+  "layout": "vertical-flow",
+  "number": null
+ },
+ {
+  "scene": 11,
+  "objects": [
+   "agentcard",
+   "robot",
+   "target"
+  ],
+  "layout": "center-big",
+  "number": null
+ },
+ {
+  "scene": 12,
+  "objects": [
+   "agentcard",
+   "repolist",
+   "target"
+  ],
+  "layout": "arc-grid",
+  "number": null
+ },
+ {
+  "scene": 13,
+  "objects": [
+   "robot",
+   "document",
+   "shadow"
+  ],
+  "layout": "diagonal",
+  "number": null
+ },
+ {
+  "scene": 14,
+  "objects": [
+   "windows",
+   "shadow",
+   "terminal"
+  ],
+  "layout": "triangle",
+  "number": null
+ },
+ {
+  "scene": 15,
+  "objects": [
+   "exe",
+   "graph",
+   "shadow"
+  ],
+  "layout": "horizontal-flow",
+  "number": null
+ },
+ {
+  "scene": 16,
+  "objects": [
+   "browser",
+   "key",
+   "cookie"
+  ],
+  "layout": "vertical-flow",
+  "number": null
+ },
+ {
+  "scene": 17,
+  "objects": [
+   "wallet",
+   "gamepad",
+   "target"
+  ],
+  "layout": "center-big",
+  "number": null
+ },
+ {
+  "scene": 18,
+  "objects": [
+   "clipboard",
+   "screen",
+   "eye"
+  ],
+  "layout": "arc-grid",
+  "number": null
+ },
+ {
+  "scene": 19,
+  "objects": [
+   "counter",
+   "repolist",
+   "question"
+  ],
+  "layout": "diagonal",
+  "number": "0"
+ },
+ {
+  "scene": 20,
+  "objects": [
+   "grid",
+   "magnifier",
+   "target"
+  ],
+  "layout": "triangle",
+  "number": null
+ },
+ {
+  "scene": 21,
+  "objects": [
+   "scanner",
+   "document",
+   "shield"
+  ],
+  "layout": "horizontal-flow",
+  "number": null
+ },
+ {
+  "scene": 22,
+  "objects": [
+   "document",
+   "eye",
+   "shield"
+  ],
+  "layout": "vertical-flow",
+  "number": null
+ },
+ {
+  "scene": 23,
+  "objects": [
+   "script",
+   "folder",
+   "stop"
+  ],
+  "layout": "center-big",
+  "number": null
+ },
+ {
+  "scene": 24,
+  "objects": [
+   "folder",
+   "magnifier",
+   "exe"
+  ],
+  "layout": "arc-grid",
+  "number": null
+ },
+ {
+  "scene": 25,
+  "objects": [
+   "shield",
+   "phone",
+   "key"
+  ],
+  "layout": "diagonal",
+  "number": null
+ },
+ {
+  "scene": 26,
+  "objects": [
+   "token",
+   "trash",
+   "lock"
+  ],
+  "layout": "triangle",
+  "number": null
+ },
+ {
+  "scene": 27,
+  "objects": [
+   "counter",
+   "document",
+   "shield"
+  ],
+  "layout": "horizontal-flow",
+  "number": "INSTALLS"
+ }
+]
