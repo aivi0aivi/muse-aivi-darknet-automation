@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="hi" data-resolution="portrait"><head><meta charset="UTF-8"/>
+<meta name="viewport" content="width=1080, height=1920"/>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:Cond;src:url(fonts/NotoSansDisplay-CondensedBold.ttf)}
+@font-face{font-family:DevCond;src:url(fonts/NotoSansDevanagari-ExtraCondensedBold.ttf)}
+@font-face{font-family:SerifIt;src:url(fonts/NotoSerifDisplay-Italic.ttf)}
+@font-face{font-family:Sans;src:url(fonts/NotoSans-Regular.ttf)}
+@font-face{font-family:SansB;src:url(fonts/NotoSans-Bold.ttf)}
+@font-face{font-family:Dev;src:url(fonts/NotoSansDevanagari-Regular.ttf)}
+@font-face{font-family:DevB;src:url(fonts/NotoSansDevanagari-Bold.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#020617;font-family:Sans,Dev,sans-serif}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(1100px 800px at 88% 5%,rgba(239,68,68,.35) 0%,rgba(2,6,23,0) 55%),radial-gradient(1000px 900px at 5% 95%,rgba(37,99,235,.40) 0%,rgba(2,6,23,0) 55%),#020617;color:#F8FAFC}
+.clip{position:absolute;inset:0}
+#progress{position:absolute;top:0;left:0;height:12px;width:1080px;background:linear-gradient(90deg,#EF4444,#38BDF8);box-shadow:0 0 24px #EF4444;transform-origin:left;z-index:50}
+#badge{position:absolute;top:52px;left:60px;z-index:50;font-family:SansB;font-size:36px;letter-spacing:2px;color:#F8FAFC;text-shadow:0 0 18px #38BDF8}
+#badge i{display:inline-block;width:22px;height:22px;border-radius:50%;background:#EF4444;box-shadow:0 0 18px #EF4444;margin-right:14px}
+.decor{position:absolute;border:5px dashed rgba(56,189,248,.55);border-radius:50%;opacity:.65}
+.scene{position:absolute;inset:0;opacity:0}
+.kick{font-size:64px;color:#38BDF8;text-shadow:0 0 22px rgba(56,189,248,.8);margin-bottom:12px}
+.big{font-family:Cond,DevCond,DevB,sans-serif;line-height:1.04;letter-spacing:0;color:#F8FAFC;text-shadow:0 0 28px rgba(56,189,248,.65),0 0 60px rgba(239,68,68,.35)}
+.serif{font-family:SerifIt,Dev,serif;font-style:italic}
+.card{background:rgba(15,23,42,.92);border:3px solid rgba(56,189,248,.75);border-radius:42px;box-shadow:0 0 55px rgba(37,99,235,.55),0 0 90px rgba(239,68,68,.30),inset 0 0 40px rgba(56,189,248,.12);text-align:center;position:absolute}
+.emoji{font-size:150px;line-height:1.12}
+.cardlabel{font-family:SansB,DevB;font-size:52px;color:#F8FAFC;text-shadow:0 0 20px rgba(239,68,68,.8);margin-top:16px;letter-spacing:1px}
+.cardsub{font-family:Sans,Dev;font-size:38px;color:#CBD5E1;margin-top:10px;line-height:1.3}
+.minibars{margin-top:24px;display:flex;flex-direction:column;gap:12px;align-items:center}
+.minibar{display:block;height:14px;width:62%;border-radius:999px;background:linear-gradient(90deg,#EF4444,#38BDF8);transform-origin:left}
+.minibar:nth-child(2){width:48%;background:linear-gradient(90deg,#FACC15,#22C55E)}
+.minibar:nth-child(3){width:56%;background:linear-gradient(90deg,#EF4444,#F97316)}
+.pill{display:inline-block;border-radius:999px;padding:15px 38px;font-family:SansB,DevB;color:#fff;font-size:40px;margin-top:28px}
+.beats{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:30px}
+.beat{width:34px;height:34px;border-radius:50%;background:#38BDF8;box-shadow:0 0 18px #38BDF8;opacity:.25;display:inline-block}
+.beatbar{height:14px;width:470px;border-radius:999px;background:linear-gradient(90deg,#EF4444,#38BDF8);transform-origin:left;display:inline-block}
+.caption span{display:inline-block;background:rgba(2,6,23,.88);border:2px solid rgba(56,189,248,.6);color:#F8FAFC;font-family:SansB,DevB;line-height:1.3;padding:18px 40px;border-radius:28px;max-width:920px}
+.caption b{color:#FDE047}
+.termbar{display:flex;align-items:center;gap:14px;border-bottom:2px solid rgba(56,189,248,.45);padding-bottom:16px;margin-bottom:10px}
+.dot{width:24px;height:24px;border-radius:50%;display:inline-block}
+.termtitle{font-family:SansB,DevB;font-size:34px;letter-spacing:2px;color:#7DD3FC;margin-left:14px}
+.visualrow{display:flex;align-items:center;justify-content:center;gap:44px}
+.diagram{display:flex;align-items:center;gap:26px}
+.node{font-family:Cond,DevCond,DevB,sans-serif;font-size:64px;color:#F8FAFC;background:rgba(37,99,235,.28);border:3px solid #38BDF8;border-radius:24px;padding:22px 34px;box-shadow:0 0 34px rgba(56,189,248,.55);max-width:460px}
+.node.hot{background:rgba(220,38,38,.30);border-color:#F87171;box-shadow:0 0 34px rgba(239,68,68,.6)}
+.arrow{font-size:64px;color:#FDE047;text-shadow:0 0 22px rgba(253,224,71,.8)}
+
+.textside{position:absolute;left:54px;top:230px;width:972px;text-align:center}
+.card{position:absolute;left:34px;top:660px;width:1012px;padding:20px 30px 22px}
+.emoji{font-size:170px}
+.minibars{margin-top:16px}
+.pill{margin-top:20px}
+.caption{position:absolute;top:1235px;left:0;right:0;text-align:center;z-index:40;padding:0 48px}
+.scenenum{position:absolute;right:56px;top:150px;font-family:Cond;font-size:72px;color:#38BDF8;z-index:5}
+#topic{position:absolute;top:132px;left:56px;z-index:50;font-family:SansB,DevB;font-size:30px;color:#FCA5A5;background:rgba(127,29,29,.55);border:2px solid #EF4444;padding:12px 28px;border-radius:999px}
+#footer{display:none}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="122.02" data-width="1080" data-height="1920">
+<div id="progress"></div><div id="badge"><i></i>AIVI DARKNET</div><div id="topic">GITLAB EXIFTOOL</div>
+<div class="decor" id="decor1" style="width:560px;height:560px;right:-260px;top:150px"></div>
+<div class="decor" id="decor2" style="width:420px;height:420px;left:-210px;bottom:90px"></div>
+
+<section class="scene clip" id="sc1" data-start="0.00" data-duration="4.31" data-track-index="0">
+  <div class="scenenum">1</div>
+  <div class="textside">
+    <div class="serif kick" id="k1">socho zara…</div>
+    <div class="big" id="b1a" style="font-size:158px">PHOTO SE</div>
+    <div class="big" id="b1b" style="font-size:158px;color:#38BDF8">HACK?</div>
+    <div class="beats"><span class="beat" id="beat1a"></span><span class="beat" id="beat1b"></span><span class="beat" id="beat1c"></span><span class="beatbar" id="beatbar1"></span></div>
+  </div>
+  <div class="card" id="card1" style="transform:rotate(-3deg)">
+    <div class="termbar"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="termtitle">PHOTO SE HACK?</span></div>
+    <svg class="scene-svg" viewBox="0 0 940 420" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="60" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="180" cy="330" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="830" cy="70" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="760" cy="340" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="40" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="90" cy="200" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="820" cy="210" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><path d="M70 60 L450 40 L830 70 M90 200 L180 330 L760 340 L820 210" stroke="#2563EB" stroke-width="3" fill="none" opacity=".45" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path><rect x="300" y="55" width="300" height="240" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="7"/><circle cx="375" cy="125" r="34" fill="#FDE047"/><path d="M315 280 L425 165 L500 235 L545 195 L590 280 Z" fill="#2563EB"/><path d="M330 90 L570 270" stroke="#EF4444" stroke-width="10" stroke-linecap="round" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></path><rect x="620" y="90" width="170" height="52" rx="14" fill="rgba(220,38,38,.85)"/><text x="705" y="126" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">CHHUPA CODE</text><text x="470" y="408" text-anchor="middle" font-size="34" font-weight="bold" letter-spacing="3" fill="#FDE047">PHOTO UPLOAD</text></svg>
+    <div class="flow"><span class="fchip" id="fc1a">Ek photo upload</span><span class="farrow">➜</span><span class="fchip" id="fc1b">ki, aur server</span><span class="farrow">➜</span><span class="fchip" id="fc1c">par code chal gaya?</span></div>
+    <div class="cardsub">Ek photo upload ki, aur server par code chal gaya?</div>
+    <div class="minibars"><span class="minibar" id="mb1a"></span><span class="minibar" id="mb1b"></span><span class="minibar" id="mb1c"></span></div>
+    <div class="pill" id="pill1" style="background:#2563EB">DHYAAN DO</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">Ek <b>photo upload</b> ki, aur server par code chal gaya?</span></div>
+</section>
+<section class="scene clip" id="sc2" data-start="4.31" data-duration="4.51" data-track-index="0">
+  <div class="scenenum">2</div>
+  <div class="textside">
+    <div class="serif kick" id="k2">asal baat ye hai</div>
+    <div class="big" id="b2a" style="font-size:129px">PHOTO BHI</div>
+    <div class="big" id="b2b" style="font-size:158px;color:#F87171">KHATRA</div>
+    <div class="beats"><span class="beat" id="beat2a"></span><span class="beat" id="beat2b"></span><span class="beat" id="beat2c"></span><span class="beatbar" id="beatbar2"></span></div>
+  </div>
+  <div class="card" id="card2" style="transform:rotate(2deg)">
+    <div class="termbar"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="termtitle">PHOTO BHI KHATRA</span></div>
+    <svg class="scene-svg" viewBox="0 0 940 420" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="60" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="180" cy="330" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="830" cy="70" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="760" cy="340" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="40" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="90" cy="200" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="820" cy="210" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><path d="M70 60 L450 40 L830 70 M90 200 L180 330 L760 340 L820 210" stroke="#2563EB" stroke-width="3" fill="none" opacity=".45" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path><rect x="300" y="55" width="300" height="240" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="7"/><circle cx="375" cy="125" r="34" fill="#FDE047"/><path d="M315 280 L425 165 L500 235 L545 195 L590 280 Z" fill="#2563EB"/><path d="M330 90 L570 270" stroke="#EF4444" stroke-width="10" stroke-linecap="round" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></path><rect x="620" y="90" width="170" height="52" rx="14" fill="rgba(220,38,38,.85)"/><text x="705" y="126" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">CHHUPA CODE</text><text x="470" y="408" text-anchor="middle" font-size="34" font-weight="bold" letter-spacing="3" fill="#FDE047">TASVEER</text></svg>
+    <div class="flow"><span class="fchip" id="fc2a">Socho, tasveer jaisi</span><span class="farrow">➜</span><span class="fchip" id="fc2b">simple file bhi</span><span class="farrow">➜</span><span class="fchip" id="fc2c">khatra ban jaye.</span></div>
+    <div class="cardsub">Socho, tasveer jaisi simple file bhi khatra ban jaye.</div>
+    <div class="minibars"><span class="minibar" id="mb2a"></span><span class="minibar" id="mb2b"></span><span class="minibar" id="mb2c"></span></div>
+    <div class="pill" id="pill2" style="background:#DC2626">WARNING</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">Socho, <b>tasveer</b> jaisi simple file bhi khatra ban jaye.</span></div>
+</section>
+<section class="scene clip" id="sc3" data-start="8.82" data-duration="4.27" data-track-index="0">
+  <div class="scenenum">3</div>
+  <div class="textside">
+    <div class="serif kick" id="k3">dhyaan se suno</div>
+    <div class="big" id="b3a" style="font-size:129px">GITLAB KI</div>
+    <div class="big" id="b3b" style="font-size:158px;color:#38BDF8">KHABAR</div>
+    <div class="beats"><span class="beat" id="beat3a"></span><span class="beat" id="beat3b"></span><span class="beat" id="beat3c"></span><span class="beatbar" id="beatbar3"></span></div>
+  </div>
+  <div class="card" id="card3" style="transform:rotate(-2deg)">
+    <div class="termbar"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="termtitle">GITLAB KI KHABAR</span></div>
+    <svg class="scene-svg" viewBox="0 0 940 420" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="60" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="180" cy="330" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="830" cy="70" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="760" cy="340" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="40" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="90" cy="200" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="820" cy="210" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><path d="M70 60 L450 40 L830 70 M90 200 L180 330 L760 340 L820 210" stroke="#2563EB" stroke-width="3" fill="none" opacity=".45" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path><rect x="300" y="55" width="300" height="240" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="7"/><circle cx="375" cy="125" r="34" fill="#FDE047"/><path d="M315 280 L425 165 L500 235 L545 195 L590 280 Z" fill="#2563EB"/><path d="M330 90 L570 270" stroke="#EF4444" stroke-width="10" stroke-linecap="round" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></path><rect x="620" y="90" width="170" height="52" rx="14" fill="rgba(220,38,38,.85)"/><text x="705" y="126" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">CHHUPA CODE</text><text x="470" y="408" text-anchor="middle" font-size="34" font-weight="bold" letter-spacing="3" fill="#FDE047">GITLAB</text></svg>
+    <div class="flow"><span class="fchip" id="fc3a">Ye khabar GitLab</span><span class="farrow">➜</span><span class="fchip" id="fc3b">use karne wali</span><span class="farrow">➜</span><span class="fchip" id="fc3c">teams ke liye hai.</span></div>
+    <div class="cardsub">Ye khabar GitLab use karne wali teams ke liye hai.</div>
+    <div class="minibars"><span class="minibar" id="mb3a"></span><span class="minibar" id="mb3b"></span><span class="minibar" id="mb3c"></span></div>
+    <div class="pill" id="pill3" style="background:#2563EB">DHYAAN DO</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">Ye khabar <b>GitLab</b> use karne wali teams ke liye hai.</span></div>
+</section>
+<section class="scene clip" id="sc4" data-start="13.09" data-duration="5.19" data-track-index="0">
+  <div class="scenenum">4</div>
+  <div class="textside">
+    <div class="serif kick" id="k4">sach ye hai</div>
+    <div class="big" id="b4a" style="font-size:129px">EXIFTOOL KYA</div>
+    <div class="big" id="b4b" style="font-size:158px;color:#4ADE80">HAI</div>
+    <div class="beats"><span class="beat" id="beat4a"></span><span class="beat" id="beat4b"></span><span class="beat" id="beat4c"></span><span class="beatbar" id="beatbar4"></span></div>
+  </div>
+  <div class="card" id="card4" style="transform:rotate(3deg)">
+    <div class="termbar"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="termtitle">EXIFTOOL KYA HAI</span></div>
+    <svg class="scene-svg" viewBox="0 0 940 420" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="60" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="180" cy="330" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="830" cy="70" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="760" cy="340" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="40" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="90" cy="200" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="820" cy="210" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><path d="M70 60 L450 40 L830 70 M90 200 L180 330 L760 340 L820 210" stroke="#2563EB" stroke-width="3" fill="none" opacity=".45" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path><rect x="300" y="55" width="300" height="240" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="7"/><circle cx="375" cy="125" r="34" fill="#FDE047"/><path d="M315 280 L425 165 L500 235 L545 195 L590 280 Z" fill="#2563EB"/><path d="M330 90 L570 270" stroke="#EF4444" stroke-width="10" stroke-linecap="round" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></path><rect x="620" y="90" width="170" height="52" rx="14" fill="rgba(220,38,38,.85)"/><text x="705" y="126" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">CHHUPA CODE</text><text x="470" y="408" text-anchor="middle" font-size="34" font-weight="bold" letter-spacing="3" fill="#FDE047">JAANKARI SAAF</text></svg>
+    <div class="flow"><span class="fchip" id="fc4a">GitLab photo ki jaankari</span><span class="farrow">➜</span><span class="fchip" id="fc4b">saaf karne ke liye</span><span class="farrow">➜</span><span class="fchip" id="fc4c">ek tool chalata hai.</span></div>
+    <div class="cardsub">GitLab photo ki jaankari saaf karne ke liye ek tool chalata hai.</div>
+    <div class="minibars"><span class="minibar" id="mb4a"></span><span class="minibar" id="mb4b"></span><span class="minibar" id="mb4c"></span></div>
+    <div class="pill" id="pill4" style="background:#16A34A">SAFE STEP</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">GitLab photo ki <b>jaankari saaf</b> karne ke liye ek tool chalata hai.</span></div>
+</section>
+<section class="scene clip" id="sc5" data-start="18.28" data-duration="4.60" data-track-index="0">
+  <div class="scenenum">5</div>
+  <div class="textside">
+    <div class="serif kick" id="k5">ab samjho</div>
+    <div class="big" id="b5a" style="font-size:129px">TOOL MEIN</div>
+    <div class="big" id="b5b" style="font-size:158px;color:#F87171">KHAMI</div>
+    <div class="beats"><span class="beat" id="beat5a"></span><span class="beat" id="beat5b"></span><span class="beat" id="beat5c"></span><span class="beatbar" id="beatbar5"></span></div>
+  </div>
+  <div class="card" id="card5" style="transform:rotate(-3deg)">
+    <div class="termbar"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="termtitle">TOOL MEIN KHAMI</span></div>
+    <svg class="scene-svg" viewBox="0 0 940 420" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="60" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="180" cy="330" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="830" cy="70" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="760" cy="340" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="40" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="90" cy="200" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="820" cy="210" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><path d="M70 60 L450 40 L830 70 M90 200 L180 330 L760 340 L820 210" stroke="#2563EB" stroke-width="3" fill="none" opacity=".45" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path><rect x="300" y="55" width="300" height="240" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="7"/><circle cx="375" cy="125" r="34" fill="#FDE047"/><path d="M315 280 L425 165 L500 235 L545 195 L590 280 Z" fill="#2563EB"/><path d="M330 90 L570 270" stroke="#EF4444" stroke-width="10" stroke-linecap="round" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></path><rect x="620" y="90" width="170" height="52" rx="14" fill="rgba(220,38,38,.85)"/><text x="705" y="126" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">CHHUPA CODE</text><text x="470" y="408" text-anchor="middle" font-size="34" font-weight="bold" letter-spacing="3" fill="#FDE047">EXIFTOOL</text></svg>
+    <div class="flow"><span class="fchip" id="fc5a">Usi tool, ExifTool,</span><span class="farrow">➜</span><span class="fchip" id="fc5b">mein ek gambhir</span><span class="farrow">➜</span><span class="fchip" id="fc5c">khami mili hai.</span></div>
+    <div class="cardsub">Usi tool, ExifTool, mein ek gambhir khami mili hai.</div>
+    <div class="minibars"><span class="minibar" id="mb5a"></span><span class="minibar" id="mb5b"></span><span class="minibar" id="mb5c"></span></div>
+    <div class="pill" id="pill5" style="background:#DC2626">WARNING</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">Usi tool, <b>ExifTool</b>, mein ek gambhir khami mili hai.</span></div>
+</section>
+<section class="scene clip" id="sc6" data-start="22.88" data-duration="6.92" data-track-index="0">
+  <div class="scenenum">6</div>
+  <div class="textside">
+    <div class="serif kick" id="k6">ye point important hai</div>
+    <div class="big" id="b6a" style="font-size:158px">CVE</div>
+    <div class="big" id="b6b" style="font-size:158px;color:#38BDF8">NUMBER</div>
+    <div class="beats"><span class="beat" id="beat6a"></span><span class="beat" id="beat6b"></span><span class="beat" id="beat6c"></span><span class="beatbar" id="beatbar6"></span></div>
+  </div>
+  <div class="card" id="card6" style="transform:rotate(2deg)">
+    <div class="termbar"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="termtitle">CVE NUMBER</span></div>
+    <svg class="scene-svg" viewBox="0 0 940 420" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="60" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="180" cy="330" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="830" cy="70" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="760" cy="340" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="40" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="90" cy="200" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="820" cy="210" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><path d="M70 60 L450 40 L830 70 M90 200 L180 330 L760 340 L820 210" stroke="#2563EB" stroke-width="3" fill="none" opacity=".45" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path><rect x="300" y="55" width="300" height="240" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="7"/><circle cx="375" cy="125" r="34" fill="#FDE047"/><path d="M315 280 L425 165 L500 235 L545 195 L590 280 Z" fill="#2563EB"/><path d="M330 90 L570 270" stroke="#EF4444" stroke-width="10" stroke-linecap="round" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></path><rect x="620" y="90" width="170" height="52" rx="14" fill="rgba(220,38,38,.85)"/><text x="705" y="126" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">CHHUPA CODE</text><text x="470" y="408" text-anchor="middle" font-size="34" font-weight="bold" letter-spacing="3" fill="#FDE047">CVE-2026-151084</text></svg>
+    <div class="flow"><span class="fchip" id="fc6a">Is khami</span><span class="farrow">➜</span><span class="fchip" id="fc6b">ka number</span><span class="farrow">➜</span><span class="fchip" id="fc6c">hai CVE-2026-151084.</span></div>
+    <div class="cardsub">Is khami ka number hai CVE-2026-151084.</div>
+    <div class="minibars"><span class="minibar" id="mb6a"></span><span class="minibar" id="mb6b"></span><span class="minibar" id="mb6c"></span></div>
+    <div class="pill" id="pill6" style="background:#2563EB">DHYAAN DO</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">Is khami ka number hai <b>CVE-2026-151084</b>.</span></div>
+</section>
+<section class="scene clip" id="sc7" data-start="29.80" data-duration="4.81" data-track-index="0">
+  <div class="scenenum">7</div>
+  <div class="textside">
+    <div class="serif kick" id="k7">aage badho</div>
+    <div class="big" id="b7a" style="font-size:158px">CHHUPA</div>
+    <div class="big" id="b7b" style="font-size:158px;color:#38BDF8">CODE</div>
+    <div class="beats"><span class="beat" id="beat7a"></span><span class="beat" id="beat7b"></span><span class="beat" id="beat7c"></span><span class="beatbar" id="beatbar7"></span></div>
+  </div>
+  <div class="card" id="card7" style="transform:rotate(-2deg)">
+    <div class="termbar"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="termtitle">CHHUPA CODE</span></div>
+    <svg class="scene-svg" viewBox="0 0 940 420" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="60" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="180" cy="330" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="830" cy="70" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="760" cy="340" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="40" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="90" cy="200" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="820" cy="210" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><path d="M70 60 L450 40 L830 70 M90 200 L180 330 L760 340 L820 210" stroke="#2563EB" stroke-width="3" fill="none" opacity=".45" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path><rect x="300" y="55" width="300" height="240" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="7"/><circle cx="375" cy="125" r="34" fill="#FDE047"/><path d="M315 280 L425 165 L500 235 L545 195 L590 280 Z" fill="#2563EB"/><path d="M330 90 L570 270" stroke="#EF4444" stroke-width="10" stroke-linecap="round" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></path><rect x="620" y="90" width="170" height="52" rx="14" fill="rgba(220,38,38,.85)"/><text x="705" y="126" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">CHHUPA CODE</text><text x="470" y="408" text-anchor="middle" font-size="34" font-weight="bold" letter-spacing="3" fill="#FDE047">CHHUPA CODE</text></svg>
+    <div class="flow"><span class="fchip" id="fc7a">Khaas banayi gayi photo</span><span class="farrow">➜</span><span class="fchip" id="fc7b">ki jaankari mein chhupa</span><span class="farrow">➜</span><span class="fchip" id="fc7c">code ho sakta tha.</span></div>
+    <div class="cardsub">Khaas banayi gayi photo ki jaankari mein chhupa code ho sakta…</div>
+    <div class="minibars"><span class="minibar" id="mb7a"></span><span class="minibar" id="mb7b"></span><span class="minibar" id="mb7c"></span></div>
+    <div class="pill" id="pill7" style="background:#2563EB">DHYAAN DO</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">Khaas banayi gayi photo ki jaankari mein <b>chhupa code</b> ho sakta tha.</span></div>
+</section>
+<section class="scene clip" id="sc8" data-start="34.61" data-duration="4.01" data-track-index="0">
+  <div class="scenenum">8</div>
+  <div class="textside">
+    <div class="serif kick" id="k8">seedhi baat</div>
+    <div class="big" id="b8a" style="font-size:129px">SAFAI MEIN</div>
+    <div class="big" id="b8b" style="font-size:129px;color:#38BDF8">CODE CHALA</div>
+    <div class="beats"><span class="beat" id="beat8a"></span><span class="beat" id="beat8b"></span><span class="beat" id="beat8c"></span><span class="beatbar" id="beatbar8"></span></div>
+  </div>
+  <div class="card" id="card8" style="transform:rotate(3deg)">
+    <div class="termbar"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="termtitle">SAFAI MEIN CODE CHALA</span></div>
+    <svg class="scene-svg" viewBox="0 0 940 420" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="60" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="180" cy="330" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="830" cy="70" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="760" cy="340" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="40" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="90" cy="200" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="820" cy="210" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><path d="M70 60 L450 40 L830 70 M90 200 L180 330 L760 340 L820 210" stroke="#2563EB" stroke-width="3" fill="none" opacity=".45" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path><rect x="300" y="55" width="300" height="240" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="7"/><circle cx="375" cy="125" r="34" fill="#FDE047"/><path d="M315 280 L425 165 L500 235 L545 195 L590 280 Z" fill="#2563EB"/><path d="M330 90 L570 270" stroke="#EF4444" stroke-width="10" stroke-linecap="round" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></path><rect x="620" y="90" width="170" height="52" rx="14" fill="rgba(220,38,38,.85)"/><text x="705" y="126" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">CHHUPA CODE</text><text x="470" y="408" text-anchor="middle" font-size="34" font-weight="bold" letter-spacing="3" fill="#FDE047">CHHUPA CODE</text></svg>
+    <div class="flow"><span class="fchip" id="fc8a">Aur safai ke</span><span class="farrow">➜</span><span class="fchip" id="fc8b">samay wahi chhupa</span><span class="farrow">➜</span><span class="fchip" id="fc8c">code chal sakta tha.</span></div>
+    <div class="cardsub">Aur safai ke samay wahi chhupa code chal sakta tha.</div>
+    <div class="minibars"><span class="minibar" id="mb8a"></span><span class="minibar" id="mb8b"></span><span class="minibar" id="mb8c"></span></div>
+    <div class="pill" id="pill8" style="background:#2563EB">DHYAAN DO</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">Aur safai ke samay wahi <b>chhupa code</b> chal sakta tha.</span></div>
+</section>
+<section class="scene clip" id="sc9" data-start="38.62" data-duration="4.18" data-track-index="0">
+  <div class="scenenum">9</div>
+  <div class="textside">
+    <div class="serif kick" id="k9">socho zara…</div>
+    <div class="big" id="b9a" style="font-size:107px">SERVER KHATRE</div>
+    <div class="big" id="b9b" style="font-size:158px;color:#38BDF8">MEIN</div>
+    <div class="beats"><span class="beat" id="beat9a"></span><span class="beat" id="beat9b"></span><span class="beat" id="beat9c"></span><span class="beatbar" id="beatbar9"></span></div>
+  </div>
+  <div class="card" id="card9" style="transform:rotate(-3deg)">
+    <div class="termbar"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="termtitle">SERVER KHATRE MEIN</span></div>
+    <svg class="scene-svg" viewBox="0 0 940 420" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="60" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="180" cy="330" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="830" cy="70" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="760" cy="340" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="40" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="90" cy="200" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="820" cy="210" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><path d="M70 60 L450 40 L830 70 M90 200 L180 330 L760 340 L820 210" stroke="#2563EB" stroke-width="3" fill="none" opacity=".45" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path><rect x="300" y="55" width="300" height="240" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="7"/><circle cx="375" cy="125" r="34" fill="#FDE047"/><path d="M315 280 L425 165 L500 235 L545 195 L590 280 Z" fill="#2563EB"/><path d="M330 90 L570 270" stroke="#EF4444" stroke-width="10" stroke-linecap="round" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></path><rect x="620" y="90" width="170" height="52" rx="14" fill="rgba(220,38,38,.85)"/><text x="705" y="126" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">CHHUPA CODE</text><text x="470" y="408" text-anchor="middle" font-size="34" font-weight="bold" letter-spacing="3" fill="#FDE047">SERVER</text></svg>
+    <div class="flow"><span class="fchip" id="fc9a">Matlab photo daalne</span><span class="farrow">➜</span><span class="fchip" id="fc9b">wala server tak</span><span class="farrow">➜</span><span class="fchip" id="fc9c">pahunch sakta tha.</span></div>
+    <div class="cardsub">Matlab photo daalne wala server tak pahunch sakta tha.</div>
+    <div class="minibars"><span class="minibar" id="mb9a"></span><span class="minibar" id="mb9b"></span><span class="minibar" id="mb9c"></span></div>
+    <div class="pill" id="pill9" style="background:#2563EB">DHYAAN DO</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">Matlab photo daalne wala <b>server</b> tak pahunch sakta tha.</span></div>
+</section>
+<section class="scene clip" id="sc10" data-start="42.80" data-duration="4.64" data-track-index="0">
+  <div class="scenenum">10</div>
+  <div class="textside">
+    <div class="serif kick" id="k10">asal baat ye hai</div>
+    <div class="big" id="b10a" style="font-size:158px">KISKO</div>
+    <div class="big" id="b10b" style="font-size:158px;color:#F87171">KHATRA</div>
+    <div class="beats"><span class="beat" id="beat10a"></span><span class="beat" id="beat10b"></span><span class="beat" id="beat10c"></span><span class="beatbar" id="beatbar10"></span></div>
+  </div>
+  <div class="card" id="card10" style="transform:rotate(2deg)">
+    <div class="termbar"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="termtitle">KISKO KHATRA</span></div>
+    <svg class="scene-svg" viewBox="0 0 940 420" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="60" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="180" cy="330" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="830" cy="70" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="760" cy="340" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="40" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="90" cy="200" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="820" cy="210" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><path d="M70 60 L450 40 L830 70 M90 200 L180 330 L760 340 L820 210" stroke="#2563EB" stroke-width="3" fill="none" opacity=".45" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path><rect x="300" y="55" width="300" height="240" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="7"/><circle cx="375" cy="125" r="34" fill="#FDE047"/><path d="M315 280 L425 165 L500 235 L545 195 L590 280 Z" fill="#2563EB"/><path d="M330 90 L570 270" stroke="#EF4444" stroke-width="10" stroke-linecap="round" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></path><rect x="620" y="90" width="170" height="52" rx="14" fill="rgba(220,38,38,.85)"/><text x="705" y="126" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">CHHUPA CODE</text><text x="470" y="408" text-anchor="middle" font-size="34" font-weight="bold" letter-spacing="3" fill="#FDE047">GITLAB SERVER</text></svg>
+    <div class="flow"><span class="fchip" id="fc10a">Khatra unko hai</span><span class="farrow">➜</span><span class="fchip" id="fc10b">jo apna GitLab</span><span class="farrow">➜</span><span class="fchip" id="fc10c">server khud chalate hain.</span></div>
+    <div class="cardsub">Khatra unko hai jo apna GitLab server khud chalate hain.</div>
+    <div class="minibars"><span class="minibar" id="mb10a"></span><span class="minibar" id="mb10b"></span><span class="minibar" id="mb10c"></span></div>
+    <div class="pill" id="pill10" style="background:#DC2626">WARNING</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">Khatra unko hai jo apna <b>GitLab server</b> khud chalate hain.</span></div>
+</section>
+<section class="scene clip" id="sc11" data-start="47.44" data-duration="4.14" data-track-index="0">
+  <div class="scenenum">11</div>
+  <div class="textside">
+    <div class="serif kick" id="k11">dhyaan se suno</div>
+    <div class="big" id="b11a" style="font-size:129px">GITLAB.COM</div>
+    <div class="big" id="b11b" style="font-size:158px;color:#38BDF8">SAFE</div>
+    <div class="beats"><span class="beat" id="beat11a"></span><span class="beat" id="beat11b"></span><span class="beat" id="beat11c"></span><span class="beatbar" id="beatbar11"></span></div>
+  </div>
+  <div class="card" id="card11" style="transform:rotate(-2deg)">
+    <div class="termbar"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="termtitle">GITLAB.COM SAFE</span></div>
+    <svg class="scene-svg" viewBox="0 0 940 420" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="60" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="180" cy="330" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="830" cy="70" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="760" cy="340" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="40" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="90" cy="200" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="820" cy="210" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><path d="M70 60 L450 40 L830 70 M90 200 L180 330 L760 340 L820 210" stroke="#2563EB" stroke-width="3" fill="none" opacity=".45" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path><rect x="300" y="55" width="300" height="240" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="7"/><circle cx="375" cy="125" r="34" fill="#FDE047"/><path d="M315 280 L425 165 L500 235 L545 195 L590 280 Z" fill="#2563EB"/><path d="M330 90 L570 270" stroke="#EF4444" stroke-width="10" stroke-linecap="round" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></path><rect x="620" y="90" width="170" height="52" rx="14" fill="rgba(220,38,38,.85)"/><text x="705" y="126" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">CHHUPA CODE</text><text x="470" y="408" text-anchor="middle" font-size="34" font-weight="bold" letter-spacing="3" fill="#FDE047">GITLAB.COM</text></svg>
+    <div class="flow"><span class="fchip" id="fc11a">GitLab.com pehle</span><span class="farrow">➜</span><span class="fchip" id="fc11b">se theek</span><span class="farrow">➜</span><span class="fchip" id="fc11c">kiya ja chuka hai.</span></div>
+    <div class="cardsub">GitLab.com pehle se theek kiya ja chuka hai.</div>
+    <div class="minibars"><span class="minibar" id="mb11a"></span><span class="minibar" id="mb11b"></span><span class="minibar" id="mb11c"></span></div>
+    <div class="pill" id="pill11" style="background:#2563EB">DHYAAN DO</div>
+  </div>
+  <div class="caption"><span style="font-size:40px"><b>GitLab.com</b> pehle se theek kiya ja chuka hai.</span></div>
+</section>
+<section class="scene clip" id="sc12" data-start="51.58" data-duration="4.77" data-track-index="0">
+  <div class="scenenum">12</div>
+  <div class="textside">
+    <div class="serif kick" id="k12">sach ye hai</div>
+    <div class="big" id="b12a" style="font-size:158px">CRITICAL</div>
+    <div class="big" id="b12b" style="font-size:158px;color:#38BDF8">KHAMI</div>
+    <div class="beats"><span class="beat" id="beat12a"></span><span class="beat" id="beat12b"></span><span class="beat" id="beat12c"></span><span class="beatbar" id="beatbar12"></span></div>
+  </div>
+  <div class="card" id="card12" style="transform:rotate(3deg)">
+    <div class="termbar"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="termtitle">CRITICAL KHAMI</span></div>
+    <svg class="scene-svg" viewBox="0 0 940 420" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="60" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="180" cy="330" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="830" cy="70" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="760" cy="340" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="40" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="90" cy="200" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="820" cy="210" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><path d="M70 60 L450 40 L830 70 M90 200 L180 330 L760 340 L820 210" stroke="#2563EB" stroke-width="3" fill="none" opacity=".45" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path><rect x="300" y="55" width="300" height="240" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="7"/><circle cx="375" cy="125" r="34" fill="#FDE047"/><path d="M315 280 L425 165 L500 235 L545 195 L590 280 Z" fill="#2563EB"/><path d="M330 90 L570 270" stroke="#EF4444" stroke-width="10" stroke-linecap="round" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></path><rect x="620" y="90" width="170" height="52" rx="14" fill="rgba(220,38,38,.85)"/><text x="705" y="126" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">CHHUPA CODE</text><text x="470" y="408" text-anchor="middle" font-size="34" font-weight="bold" letter-spacing="3" fill="#FDE047">CRITICAL</text></svg>
+    <div class="flow"><span class="fchip" id="fc12a">GitLab ne ise</span><span class="farrow">➜</span><span class="fchip" id="fc12b">Critical, yani sabse</span><span class="farrow">➜</span><span class="fchip" id="fc12c">gambhir, bataya hai.</span></div>
+    <div class="cardsub">GitLab ne ise Critical, yani sabse gambhir, bataya hai.</div>
+    <div class="minibars"><span class="minibar" id="mb12a"></span><span class="minibar" id="mb12b"></span><span class="minibar" id="mb12c"></span></div>
+    <div class="pill" id="pill12" style="background:#2563EB">DHYAAN DO</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">GitLab ne ise <b>Critical</b>, yani sabse gambhir, bataya hai.</span></div>
+</section>
+<section class="scene clip" id="sc13" data-start="56.35" data-duration="4.18" data-track-index="0">
+  <div class="scenenum">13</div>
+  <div class="textside">
+    <div class="serif kick" id="k13">ab samjho</div>
+    <div class="big" id="b13a" style="font-size:158px">FIX AA</div>
+    <div class="big" id="b13b" style="font-size:158px;color:#38BDF8">GAYA</div>
+    <div class="beats"><span class="beat" id="beat13a"></span><span class="beat" id="beat13b"></span><span class="beat" id="beat13c"></span><span class="beatbar" id="beatbar13"></span></div>
+  </div>
+  <div class="card" id="card13" style="transform:rotate(-3deg)">
+    <div class="termbar"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="termtitle">FIX AA GAYA</span></div>
+    <svg class="scene-svg" viewBox="0 0 940 420" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="60" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="180" cy="330" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="830" cy="70" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="760" cy="340" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="40" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="90" cy="200" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="820" cy="210" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><path d="M70 60 L450 40 L830 70 M90 200 L180 330 L760 340 L820 210" stroke="#2563EB" stroke-width="3" fill="none" opacity=".45" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path><rect x="300" y="55" width="300" height="240" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="7"/><circle cx="375" cy="125" r="34" fill="#FDE047"/><path d="M315 280 L425 165 L500 235 L545 195 L590 280 Z" fill="#2563EB"/><path d="M330 90 L570 270" stroke="#EF4444" stroke-width="10" stroke-linecap="round" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></path><rect x="620" y="90" width="170" height="52" rx="14" fill="rgba(220,38,38,.85)"/><text x="705" y="126" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">CHHUPA CODE</text><text x="470" y="408" text-anchor="middle" font-size="34" font-weight="bold" letter-spacing="3" fill="#FDE047">THEEK KIYA GAYA VERSION</text></svg>
+    <div class="flow"><span class="fchip" id="fc13a">Acchi baat, theek</span><span class="farrow">➜</span><span class="fchip" id="fc13b">kiya gaya version</span><span class="farrow">➜</span><span class="fchip" id="fc13c">aa chuka hai.</span></div>
+    <div class="cardsub">Acchi baat, theek kiya gaya version aa chuka hai.</div>
+    <div class="minibars"><span class="minibar" id="mb13a"></span><span class="minibar" id="mb13b"></span><span class="minibar" id="mb13c"></span></div>
+    <div class="pill" id="pill13" style="background:#2563EB">DHYAAN DO</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">Acchi baat, <b>theek kiya gaya version</b> aa chuka hai.</span></div>
+</section>
+<section class="scene clip" id="sc14" data-start="60.53" data-duration="4.35" data-track-index="0">
+  <div class="scenenum">14</div>
+  <div class="textside">
+    <div class="serif kick" id="k14">ye point important hai</div>
+    <div class="big" id="b14a" style="font-size:158px">FIX</div>
+    <div class="big" id="b14b" style="font-size:158px;color:#38BDF8">19.6.4</div>
+    <div class="beats"><span class="beat" id="beat14a"></span><span class="beat" id="beat14b"></span><span class="beat" id="beat14c"></span><span class="beatbar" id="beatbar14"></span></div>
+  </div>
+  <div class="card" id="card14" style="transform:rotate(2deg)">
+    <div class="termbar"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="termtitle">FIX 19.6.4</span></div>
+    <svg class="scene-svg" viewBox="0 0 940 420" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="60" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="180" cy="330" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="830" cy="70" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="760" cy="340" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="40" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="90" cy="200" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="820" cy="210" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><path d="M70 60 L450 40 L830 70 M90 200 L180 330 L760 340 L820 210" stroke="#2563EB" stroke-width="3" fill="none" opacity=".45" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path><rect x="300" y="55" width="300" height="240" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="7"/><circle cx="375" cy="125" r="34" fill="#FDE047"/><path d="M315 280 L425 165 L500 235 L545 195 L590 280 Z" fill="#2563EB"/><path d="M330 90 L570 270" stroke="#EF4444" stroke-width="10" stroke-linecap="round" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></path><rect x="620" y="90" width="170" height="52" rx="14" fill="rgba(220,38,38,.85)"/><text x="705" y="126" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">CHHUPA CODE</text><text x="470" y="408" text-anchor="middle" font-size="34" font-weight="bold" letter-spacing="3" fill="#FDE047">19.6.4</text></svg>
+    <div class="flow"><span class="fchip" id="fc14a">19.6 wali</span><span class="farrow">➜</span><span class="fchip" id="fc14b">line ke</span><span class="farrow">➜</span><span class="fchip" id="fc14c">liye 19.6.4 lagao.</span></div>
+    <div class="cardsub">19.6 wali line ke liye 19.6.4 lagao.</div>
+    <div class="minibars"><span class="minibar" id="mb14a"></span><span class="minibar" id="mb14b"></span><span class="minibar" id="mb14c"></span></div>
+    <div class="pill" id="pill14" style="background:#2563EB">DHYAAN DO</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">19.6 wali line ke liye <b>19.6.4</b> lagao.</span></div>
+</section>
+<section class="scene clip" id="sc15" data-start="64.88" data-duration="4.64" data-track-index="0">
+  <div class="scenenum">15</div>
+  <div class="textside">
+    <div class="serif kick" id="k15">aage badho</div>
+    <div class="big" id="b15a" style="font-size:158px">FIX</div>
+    <div class="big" id="b15b" style="font-size:158px;color:#38BDF8">19.5.11</div>
+    <div class="beats"><span class="beat" id="beat15a"></span><span class="beat" id="beat15b"></span><span class="beat" id="beat15c"></span><span class="beatbar" id="beatbar15"></span></div>
+  </div>
+  <div class="card" id="card15" style="transform:rotate(-2deg)">
+    <div class="termbar"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="termtitle">FIX 19.5.11</span></div>
+    <svg class="scene-svg" viewBox="0 0 940 420" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="60" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="180" cy="330" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="830" cy="70" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="760" cy="340" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="40" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="90" cy="200" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="820" cy="210" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><path d="M70 60 L450 40 L830 70 M90 200 L180 330 L760 340 L820 210" stroke="#2563EB" stroke-width="3" fill="none" opacity=".45" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path><rect x="300" y="55" width="300" height="240" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="7"/><circle cx="375" cy="125" r="34" fill="#FDE047"/><path d="M315 280 L425 165 L500 235 L545 195 L590 280 Z" fill="#2563EB"/><path d="M330 90 L570 270" stroke="#EF4444" stroke-width="10" stroke-linecap="round" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></path><rect x="620" y="90" width="170" height="52" rx="14" fill="rgba(220,38,38,.85)"/><text x="705" y="126" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">CHHUPA CODE</text><text x="470" y="408" text-anchor="middle" font-size="34" font-weight="bold" letter-spacing="3" fill="#FDE047">19.5.11</text></svg>
+    <div class="flow"><span class="fchip" id="fc15a">19.5 wali</span><span class="farrow">➜</span><span class="fchip" id="fc15b">line ke</span><span class="farrow">➜</span><span class="fchip" id="fc15c">liye 19.5.11 hai.</span></div>
+    <div class="cardsub">19.5 wali line ke liye 19.5.11 hai.</div>
+    <div class="minibars"><span class="minibar" id="mb15a"></span><span class="minibar" id="mb15b"></span><span class="minibar" id="mb15c"></span></div>
+    <div class="pill" id="pill15" style="background:#2563EB">DHYAAN DO</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">19.5 wali line ke liye <b>19.5.11</b> hai.</span></div>
+</section>
+<section class="scene clip" id="sc16" data-start="69.52" data-duration="4.23" data-track-index="0">
+  <div class="scenenum">16</div>
+  <div class="textside">
+    <div class="serif kick" id="k16">seedhi baat</div>
+    <div class="big" id="b16a" style="font-size:158px">FIX</div>
+    <div class="big" id="b16b" style="font-size:158px;color:#38BDF8">19.4.13</div>
+    <div class="beats"><span class="beat" id="beat16a"></span><span class="beat" id="beat16b"></span><span class="beat" id="beat16c"></span><span class="beatbar" id="beatbar16"></span></div>
+  </div>
+  <div class="card" id="card16" style="transform:rotate(3deg)">
+    <div class="termbar"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="termtitle">FIX 19.4.13</span></div>
+    <svg class="scene-svg" viewBox="0 0 940 420" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="60" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="180" cy="330" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="830" cy="70" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="760" cy="340" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="40" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="90" cy="200" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="820" cy="210" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><path d="M70 60 L450 40 L830 70 M90 200 L180 330 L760 340 L820 210" stroke="#2563EB" stroke-width="3" fill="none" opacity=".45" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path><rect x="300" y="55" width="300" height="240" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="7"/><circle cx="375" cy="125" r="34" fill="#FDE047"/><path d="M315 280 L425 165 L500 235 L545 195 L590 280 Z" fill="#2563EB"/><path d="M330 90 L570 270" stroke="#EF4444" stroke-width="10" stroke-linecap="round" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></path><rect x="620" y="90" width="170" height="52" rx="14" fill="rgba(220,38,38,.85)"/><text x="705" y="126" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">CHHUPA CODE</text><text x="470" y="408" text-anchor="middle" font-size="34" font-weight="bold" letter-spacing="3" fill="#FDE047">19.4.13</text></svg>
+    <div class="flow"><span class="fchip" id="fc16a">19.4 wali</span><span class="farrow">➜</span><span class="fchip" id="fc16b">line ke</span><span class="farrow">➜</span><span class="fchip" id="fc16c">liye 19.4.13 hai.</span></div>
+    <div class="cardsub">19.4 wali line ke liye 19.4.13 hai.</div>
+    <div class="minibars"><span class="minibar" id="mb16a"></span><span class="minibar" id="mb16b"></span><span class="minibar" id="mb16c"></span></div>
+    <div class="pill" id="pill16" style="background:#2563EB">DHYAAN DO</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">19.4 wali line ke liye <b>19.4.13</b> hai.</span></div>
+</section>
+<section class="scene clip" id="sc17" data-start="73.75" data-duration="4.72" data-track-index="0">
+  <div class="scenenum">17</div>
+  <div class="textside">
+    <div class="serif kick" id="k17">socho zara…</div>
+    <div class="big" id="b17a" style="font-size:158px">EXIFTOOL</div>
+    <div class="big" id="b17b" style="font-size:158px;color:#38BDF8">13.68</div>
+    <div class="beats"><span class="beat" id="beat17a"></span><span class="beat" id="beat17b"></span><span class="beat" id="beat17c"></span><span class="beatbar" id="beatbar17"></span></div>
+  </div>
+  <div class="card" id="card17" style="transform:rotate(-3deg)">
+    <div class="termbar"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="termtitle">EXIFTOOL 13.68</span></div>
+    <svg class="scene-svg" viewBox="0 0 940 420" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="60" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="180" cy="330" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="830" cy="70" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="760" cy="340" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="40" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="90" cy="200" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="820" cy="210" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><path d="M70 60 L450 40 L830 70 M90 200 L180 330 L760 340 L820 210" stroke="#2563EB" stroke-width="3" fill="none" opacity=".45" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path><rect x="300" y="55" width="300" height="240" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="7"/><circle cx="375" cy="125" r="34" fill="#FDE047"/><path d="M315 280 L425 165 L500 235 L545 195 L590 280 Z" fill="#2563EB"/><path d="M330 90 L570 270" stroke="#EF4444" stroke-width="10" stroke-linecap="round" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></path><rect x="620" y="90" width="170" height="52" rx="14" fill="rgba(220,38,38,.85)"/><text x="705" y="126" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">CHHUPA CODE</text><text x="470" y="408" text-anchor="middle" font-size="34" font-weight="bold" letter-spacing="3" fill="#FDE047">13.68</text></svg>
+    <div class="flow"><span class="fchip" id="fc17a">Saath mein ExifTool</span><span class="farrow">➜</span><span class="fchip" id="fc17b">13.68 ya usse</span><span class="farrow">➜</span><span class="fchip" id="fc17c">naya hona chahiye.</span></div>
+    <div class="cardsub">Saath mein ExifTool 13.68 ya usse naya hona chahiye.</div>
+    <div class="minibars"><span class="minibar" id="mb17a"></span><span class="minibar" id="mb17b"></span><span class="minibar" id="mb17c"></span></div>
+    <div class="pill" id="pill17" style="background:#2563EB">DHYAAN DO</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">Saath mein ExifTool <b>13.68</b> ya usse naya hona chahiye.</span></div>
+</section>
+<section class="scene clip" id="sc18" data-start="78.47" data-duration="3.34" data-track-index="0">
+  <div class="scenenum">18</div>
+  <div class="textside">
+    <div class="serif kick" id="k18">asal baat ye hai</div>
+    <div class="big" id="b18a" style="font-size:158px">PEHLE</div>
+    <div class="big" id="b18b" style="font-size:158px;color:#4ADE80">BACKUP</div>
+    <div class="beats"><span class="beat" id="beat18a"></span><span class="beat" id="beat18b"></span><span class="beat" id="beat18c"></span><span class="beatbar" id="beatbar18"></span></div>
+  </div>
+  <div class="card" id="card18" style="transform:rotate(2deg)">
+    <div class="termbar"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="termtitle">PEHLE BACKUP</span></div>
+    <svg class="scene-svg" viewBox="0 0 940 420" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="60" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="180" cy="330" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="830" cy="70" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="760" cy="340" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="40" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="90" cy="200" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="820" cy="210" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><path d="M70 60 L450 40 L830 70 M90 200 L180 330 L760 340 L820 210" stroke="#2563EB" stroke-width="3" fill="none" opacity=".45" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path><rect x="300" y="55" width="300" height="240" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="7"/><circle cx="375" cy="125" r="34" fill="#FDE047"/><path d="M315 280 L425 165 L500 235 L545 195 L590 280 Z" fill="#2563EB"/><path d="M330 90 L570 270" stroke="#EF4444" stroke-width="10" stroke-linecap="round" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></path><rect x="620" y="90" width="170" height="52" rx="14" fill="rgba(220,38,38,.85)"/><text x="705" y="126" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">CHHUPA CODE</text><text x="470" y="408" text-anchor="middle" font-size="34" font-weight="bold" letter-spacing="3" fill="#FDE047">BACKUP</text></svg>
+    <div class="flow"><span class="fchip" id="fc18a">Update se</span><span class="farrow">➜</span><span class="fchip" id="fc18b">pehle server</span><span class="farrow">➜</span><span class="fchip" id="fc18c">ka backup zaroor lo.</span></div>
+    <div class="cardsub">Update se pehle server ka backup zaroor lo.</div>
+    <div class="minibars"><span class="minibar" id="mb18a"></span><span class="minibar" id="mb18b"></span><span class="minibar" id="mb18c"></span></div>
+    <div class="pill" id="pill18" style="background:#16A34A">SAFE STEP</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">Update se pehle server ka <b>backup</b> zaroor lo.</span></div>
+</section>
+<section class="scene clip" id="sc19" data-start="81.81" data-duration="3.42" data-track-index="0">
+  <div class="scenenum">19</div>
+  <div class="textside">
+    <div class="serif kick" id="k19">dhyaan se suno</div>
+    <div class="big" id="b19a" style="font-size:107px">VERSION CHECK</div>
+    <div class="big" id="b19b" style="font-size:158px;color:#38BDF8">KARO</div>
+    <div class="beats"><span class="beat" id="beat19a"></span><span class="beat" id="beat19b"></span><span class="beat" id="beat19c"></span><span class="beatbar" id="beatbar19"></span></div>
+  </div>
+  <div class="card" id="card19" style="transform:rotate(-2deg)">
+    <div class="termbar"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="termtitle">VERSION CHECK KARO</span></div>
+    <svg class="scene-svg" viewBox="0 0 940 420" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="60" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="180" cy="330" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="830" cy="70" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="760" cy="340" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="40" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="90" cy="200" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="820" cy="210" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><path d="M70 60 L450 40 L830 70 M90 200 L180 330 L760 340 L820 210" stroke="#2563EB" stroke-width="3" fill="none" opacity=".45" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path><rect x="300" y="55" width="300" height="240" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="7"/><circle cx="375" cy="125" r="34" fill="#FDE047"/><path d="M315 280 L425 165 L500 235 L545 195 L590 280 Z" fill="#2563EB"/><path d="M330 90 L570 270" stroke="#EF4444" stroke-width="10" stroke-linecap="round" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></path><rect x="620" y="90" width="170" height="52" rx="14" fill="rgba(220,38,38,.85)"/><text x="705" y="126" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">CHHUPA CODE</text><text x="470" y="408" text-anchor="middle" font-size="34" font-weight="bold" letter-spacing="3" fill="#FDE047">GITLAB VERSION</text></svg>
+    <div class="flow"><span class="fchip" id="fc19a">Phir apna</span><span class="farrow">➜</span><span class="fchip" id="fc19b">GitLab version</span><span class="farrow">➜</span><span class="fchip" id="fc19c">check karke dekho.</span></div>
+    <div class="cardsub">Phir apna GitLab version check karke dekho.</div>
+    <div class="minibars"><span class="minibar" id="mb19a"></span><span class="minibar" id="mb19b"></span><span class="minibar" id="mb19c"></span></div>
+    <div class="pill" id="pill19" style="background:#2563EB">DHYAAN DO</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">Phir apna <b>GitLab version</b> check karke dekho.</span></div>
+</section>
+<section class="scene clip" id="sc20" data-start="85.23" data-duration="4.10" data-track-index="0">
+  <div class="scenenum">20</div>
+  <div class="textside">
+    <div class="serif kick" id="k20">sach ye hai</div>
+    <div class="big" id="b20a" style="font-size:107px">PURANA ACCOUNT</div>
+    <div class="big" id="b20b" style="font-size:158px;color:#38BDF8">BAND</div>
+    <div class="beats"><span class="beat" id="beat20a"></span><span class="beat" id="beat20b"></span><span class="beat" id="beat20c"></span><span class="beatbar" id="beatbar20"></span></div>
+  </div>
+  <div class="card" id="card20" style="transform:rotate(3deg)">
+    <div class="termbar"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="termtitle">PURANA ACCOUNT BAND</span></div>
+    <svg class="scene-svg" viewBox="0 0 940 420" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="60" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="180" cy="330" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="830" cy="70" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="760" cy="340" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="40" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="90" cy="200" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="820" cy="210" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><path d="M70 60 L450 40 L830 70 M90 200 L180 330 L760 340 L820 210" stroke="#2563EB" stroke-width="3" fill="none" opacity=".45" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path><rect x="300" y="55" width="300" height="240" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="7"/><circle cx="375" cy="125" r="34" fill="#FDE047"/><path d="M315 280 L425 165 L500 235 L545 195 L590 280 Z" fill="#2563EB"/><path d="M330 90 L570 270" stroke="#EF4444" stroke-width="10" stroke-linecap="round" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></path><rect x="620" y="90" width="170" height="52" rx="14" fill="rgba(220,38,38,.85)"/><text x="705" y="126" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">CHHUPA CODE</text><text x="470" y="408" text-anchor="middle" font-size="34" font-weight="bold" letter-spacing="3" fill="#FDE047">ANJAAN KHAATE</text></svg>
+    <div class="flow"><span class="fchip" id="fc20a">Jo purane ya</span><span class="farrow">➜</span><span class="fchip" id="fc20b">anjaan khaate hain,</span><span class="farrow">➜</span><span class="fchip" id="fc20c">unhein band karo.</span></div>
+    <div class="cardsub">Jo purane ya anjaan khaate hain, unhein band karo.</div>
+    <div class="minibars"><span class="minibar" id="mb20a"></span><span class="minibar" id="mb20b"></span><span class="minibar" id="mb20c"></span></div>
+    <div class="pill" id="pill20" style="background:#2563EB">DHYAAN DO</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">Jo purane ya <b>anjaan khaate</b> hain, unhein band karo.</span></div>
+</section>
+<section class="scene clip" id="sc21" data-start="89.33" data-duration="3.55" data-track-index="0">
+  <div class="scenenum">21</div>
+  <div class="textside">
+    <div class="serif kick" id="k21">ab samjho</div>
+    <div class="big" id="b21a" style="font-size:129px">KHULA SIGNUP</div>
+    <div class="big" id="b21b" style="font-size:158px;color:#38BDF8">BAND</div>
+    <div class="beats"><span class="beat" id="beat21a"></span><span class="beat" id="beat21b"></span><span class="beat" id="beat21c"></span><span class="beatbar" id="beatbar21"></span></div>
+  </div>
+  <div class="card" id="card21" style="transform:rotate(-3deg)">
+    <div class="termbar"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="termtitle">KHULA SIGNUP BAND</span></div>
+    <svg class="scene-svg" viewBox="0 0 940 420" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="60" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="180" cy="330" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="830" cy="70" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="760" cy="340" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="40" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="90" cy="200" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="820" cy="210" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><path d="M70 60 L450 40 L830 70 M90 200 L180 330 L760 340 L820 210" stroke="#2563EB" stroke-width="3" fill="none" opacity=".45" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path><rect x="300" y="55" width="300" height="240" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="7"/><circle cx="375" cy="125" r="34" fill="#FDE047"/><path d="M315 280 L425 165 L500 235 L545 195 L590 280 Z" fill="#2563EB"/><path d="M330 90 L570 270" stroke="#EF4444" stroke-width="10" stroke-linecap="round" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></path><rect x="620" y="90" width="170" height="52" rx="14" fill="rgba(220,38,38,.85)"/><text x="705" y="126" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">CHHUPA CODE</text><text x="470" y="408" text-anchor="middle" font-size="34" font-weight="bold" letter-spacing="3" fill="#FDE047">NAYA KHAATA</text></svg>
+    <div class="flow"><span class="fchip" id="fc21a">Sabke liye khula</span><span class="farrow">➜</span><span class="fchip" id="fc21b">naya khaata banana</span><span class="farrow">➜</span><span class="fchip" id="fc21c">bhi band rakho.</span></div>
+    <div class="cardsub">Sabke liye khula naya khaata banana bhi band rakho.</div>
+    <div class="minibars"><span class="minibar" id="mb21a"></span><span class="minibar" id="mb21b"></span><span class="minibar" id="mb21c"></span></div>
+    <div class="pill" id="pill21" style="background:#2563EB">DHYAAN DO</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">Sabke liye khula <b>naya khaata</b> banana bhi band rakho.</span></div>
+</section>
+<section class="scene clip" id="sc22" data-start="92.88" data-duration="4.73" data-track-index="0">
+  <div class="scenenum">22</div>
+  <div class="textside">
+    <div class="serif kick" id="k22">ye point important hai</div>
+    <div class="big" id="b22a" style="font-size:158px">LOG BHI</div>
+    <div class="big" id="b22b" style="font-size:158px;color:#38BDF8">DEKHO</div>
+    <div class="beats"><span class="beat" id="beat22a"></span><span class="beat" id="beat22b"></span><span class="beat" id="beat22c"></span><span class="beatbar" id="beatbar22"></span></div>
+  </div>
+  <div class="card" id="card22" style="transform:rotate(2deg)">
+    <div class="termbar"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="termtitle">LOG BHI DEKHO</span></div>
+    <svg class="scene-svg" viewBox="0 0 940 420" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="60" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="180" cy="330" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="830" cy="70" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="760" cy="340" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="40" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="90" cy="200" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="820" cy="210" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><path d="M70 60 L450 40 L830 70 M90 200 L180 330 L760 340 L820 210" stroke="#2563EB" stroke-width="3" fill="none" opacity=".45" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path><rect x="300" y="55" width="300" height="240" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="7"/><circle cx="375" cy="125" r="34" fill="#FDE047"/><path d="M315 280 L425 165 L500 235 L545 195 L590 280 Z" fill="#2563EB"/><path d="M330 90 L570 270" stroke="#EF4444" stroke-width="10" stroke-linecap="round" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></path><rect x="620" y="90" width="170" height="52" rx="14" fill="rgba(220,38,38,.85)"/><text x="705" y="126" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">CHHUPA CODE</text><text x="470" y="408" text-anchor="middle" font-size="34" font-weight="bold" letter-spacing="3" fill="#FDE047">LOG</text></svg>
+    <div class="flow"><span class="fchip" id="fc22a">Server ke log mein</span><span class="farrow">➜</span><span class="fchip" id="fc22b">photo safai ki galti</span><span class="farrow">➜</span><span class="fchip" id="fc22c">dikhe toh dhyaan do.</span></div>
+    <div class="cardsub">Server ke log mein photo safai ki galti dikhe toh dhyaan do.</div>
+    <div class="minibars"><span class="minibar" id="mb22a"></span><span class="minibar" id="mb22b"></span><span class="minibar" id="mb22c"></span></div>
+    <div class="pill" id="pill22" style="background:#2563EB">DHYAAN DO</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">Server ke <b>log</b> mein photo safai ki galti dikhe toh dhyaan do.</span></div>
+</section>
+<section class="scene clip" id="sc23" data-start="97.61" data-duration="4.77" data-track-index="0">
+  <div class="scenenum">23</div>
+  <div class="textside">
+    <div class="serif kick" id="k23">aage badho</div>
+    <div class="big" id="b23a" style="font-size:158px">SHAK HO</div>
+    <div class="big" id="b23b" style="font-size:158px;color:#F87171">TOH</div>
+    <div class="beats"><span class="beat" id="beat23a"></span><span class="beat" id="beat23b"></span><span class="beat" id="beat23c"></span><span class="beatbar" id="beatbar23"></span></div>
+  </div>
+  <div class="card" id="card23" style="transform:rotate(-2deg)">
+    <div class="termbar"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="termtitle">SHAK HO TOH</span></div>
+    <svg class="scene-svg" viewBox="0 0 940 420" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="60" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="180" cy="330" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="830" cy="70" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="760" cy="340" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="40" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="90" cy="200" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="820" cy="210" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><path d="M70 60 L450 40 L830 70 M90 200 L180 330 L760 340 L820 210" stroke="#2563EB" stroke-width="3" fill="none" opacity=".45" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path><rect x="300" y="55" width="300" height="240" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="7"/><circle cx="375" cy="125" r="34" fill="#FDE047"/><path d="M315 280 L425 165 L500 235 L545 195 L590 280 Z" fill="#2563EB"/><path d="M330 90 L570 270" stroke="#EF4444" stroke-width="10" stroke-linecap="round" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></path><rect x="620" y="90" width="170" height="52" rx="14" fill="rgba(220,38,38,.85)"/><text x="705" y="126" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">CHHUPA CODE</text><text x="470" y="408" text-anchor="middle" font-size="34" font-weight="bold" letter-spacing="3" fill="#FDE047">SHAK</text></svg>
+    <div class="flow"><span class="fchip" id="fc23a">Shak ho toh server</span><span class="farrow">➜</span><span class="fchip" id="fc23b">ko safe maan kar</span><span class="farrow">➜</span><span class="fchip" id="fc23c">mat baitho, jaanch karwao.</span></div>
+    <div class="cardsub">Shak ho toh server ko safe maan kar mat baitho, jaanch karwao.</div>
+    <div class="minibars"><span class="minibar" id="mb23a"></span><span class="minibar" id="mb23b"></span><span class="minibar" id="mb23c"></span></div>
+    <div class="pill" id="pill23" style="background:#DC2626">WARNING</div>
+  </div>
+  <div class="caption"><span style="font-size:40px"><b>Shak</b> ho toh server ko safe maan kar mat baitho, jaanch karwao.</span></div>
+</section>
+<section class="scene clip" id="sc24" data-start="102.38" data-duration="4.22" data-track-index="0">
+  <div class="scenenum">24</div>
+  <div class="textside">
+    <div class="serif kick" id="k24">seedhi baat</div>
+    <div class="big" id="b24a" style="font-size:129px">SEEKH SAAF</div>
+    <div class="big" id="b24b" style="font-size:158px;color:#F87171">HAI</div>
+    <div class="beats"><span class="beat" id="beat24a"></span><span class="beat" id="beat24b"></span><span class="beat" id="beat24c"></span><span class="beatbar" id="beatbar24"></span></div>
+  </div>
+  <div class="card" id="card24" style="transform:rotate(3deg)">
+    <div class="termbar"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="termtitle">SEEKH SAAF HAI</span></div>
+    <svg class="scene-svg" viewBox="0 0 940 420" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="60" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="180" cy="330" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="830" cy="70" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="760" cy="340" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="40" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="90" cy="200" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="820" cy="210" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><path d="M70 60 L450 40 L830 70 M90 200 L180 330 L760 340 L820 210" stroke="#2563EB" stroke-width="3" fill="none" opacity=".45" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path><rect x="300" y="55" width="300" height="240" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="7"/><circle cx="375" cy="125" r="34" fill="#FDE047"/><path d="M315 280 L425 165 L500 235 L545 195 L590 280 Z" fill="#2563EB"/><path d="M330 90 L570 270" stroke="#EF4444" stroke-width="10" stroke-linecap="round" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></path><rect x="620" y="90" width="170" height="52" rx="14" fill="rgba(220,38,38,.85)"/><text x="705" y="126" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">CHHUPA CODE</text><text x="470" y="408" text-anchor="middle" font-size="34" font-weight="bold" letter-spacing="3" fill="#FDE047">PHOTO JAISI FILE</text></svg>
+    <div class="flow"><span class="fchip" id="fc24a">Seekh saaf hai,</span><span class="farrow">➜</span><span class="fchip" id="fc24b">photo jaisi file</span><span class="farrow">➜</span><span class="fchip" id="fc24c">bhi bharose se mat lo.</span></div>
+    <div class="cardsub">Seekh saaf hai, photo jaisi file bhi bharose se mat lo.</div>
+    <div class="minibars"><span class="minibar" id="mb24a"></span><span class="minibar" id="mb24b"></span><span class="minibar" id="mb24c"></span></div>
+    <div class="pill" id="pill24" style="background:#DC2626">WARNING</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">Seekh saaf hai, <b>photo jaisi file</b> bhi bharose se mat lo.</span></div>
+</section>
+<section class="scene clip" id="sc25" data-start="106.60" data-duration="3.38" data-track-index="0">
+  <div class="scenenum">25</div>
+  <div class="textside">
+    <div class="serif kick" id="k25">socho zara…</div>
+    <div class="big" id="b25a" style="font-size:129px">UPDATE HI</div>
+    <div class="big" id="b25b" style="font-size:158px;color:#4ADE80">BACHAO</div>
+    <div class="beats"><span class="beat" id="beat25a"></span><span class="beat" id="beat25b"></span><span class="beat" id="beat25c"></span><span class="beatbar" id="beatbar25"></span></div>
+  </div>
+  <div class="card" id="card25" style="transform:rotate(-3deg)">
+    <div class="termbar"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="termtitle">UPDATE HI BACHAO</span></div>
+    <svg class="scene-svg" viewBox="0 0 940 420" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="60" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="180" cy="330" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="830" cy="70" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="760" cy="340" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="40" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="90" cy="200" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="820" cy="210" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><path d="M70 60 L450 40 L830 70 M90 200 L180 330 L760 340 L820 210" stroke="#2563EB" stroke-width="3" fill="none" opacity=".45" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path><rect x="300" y="55" width="300" height="240" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="7"/><circle cx="375" cy="125" r="34" fill="#FDE047"/><path d="M315 280 L425 165 L500 235 L545 195 L590 280 Z" fill="#2563EB"/><path d="M330 90 L570 270" stroke="#EF4444" stroke-width="10" stroke-linecap="round" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></path><rect x="620" y="90" width="170" height="52" rx="14" fill="rgba(220,38,38,.85)"/><text x="705" y="126" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">CHHUPA CODE</text><text x="470" y="408" text-anchor="middle" font-size="34" font-weight="bold" letter-spacing="3" fill="#FDE047">UPDATE</text></svg>
+    <div class="flow"><span class="fchip" id="fc25a">Samay par</span><span class="farrow">➜</span><span class="fchip" id="fc25b">update hi</span><span class="farrow">➜</span><span class="fchip" id="fc25c">sabse bada bachaav hai.</span></div>
+    <div class="cardsub">Samay par update hi sabse bada bachaav hai.</div>
+    <div class="minibars"><span class="minibar" id="mb25a"></span><span class="minibar" id="mb25b"></span><span class="minibar" id="mb25c"></span></div>
+    <div class="pill" id="pill25" style="background:#16A34A">SAFE STEP</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">Samay par <b>update</b> hi sabse bada bachaav hai.</span></div>
+</section>
+<section class="scene clip" id="sc26" data-start="109.98" data-duration="4.77" data-track-index="0">
+  <div class="scenenum">26</div>
+  <div class="textside">
+    <div class="serif kick" id="k26">asal baat ye hai</div>
+    <div class="big" id="b26a" style="font-size:158px">COMMENT</div>
+    <div class="big" id="b26b" style="font-size:158px;color:#4ADE80">KARO</div>
+    <div class="beats"><span class="beat" id="beat26a"></span><span class="beat" id="beat26b"></span><span class="beat" id="beat26c"></span><span class="beatbar" id="beatbar26"></span></div>
+  </div>
+  <div class="card" id="card26" style="transform:rotate(2deg)">
+    <div class="termbar"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="termtitle">COMMENT KARO</span></div>
+    <svg class="scene-svg" viewBox="0 0 940 420" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="60" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="180" cy="330" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="830" cy="70" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="760" cy="340" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="40" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="90" cy="200" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="820" cy="210" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><path d="M70 60 L450 40 L830 70 M90 200 L180 330 L760 340 L820 210" stroke="#2563EB" stroke-width="3" fill="none" opacity=".45" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path><rect x="300" y="55" width="300" height="240" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="7"/><circle cx="375" cy="125" r="34" fill="#FDE047"/><path d="M315 280 L425 165 L500 235 L545 195 L590 280 Z" fill="#2563EB"/><path d="M330 90 L570 270" stroke="#EF4444" stroke-width="10" stroke-linecap="round" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></path><rect x="620" y="90" width="170" height="52" rx="14" fill="rgba(220,38,38,.85)"/><text x="705" y="126" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">CHHUPA CODE</text><text x="470" y="408" text-anchor="middle" font-size="34" font-weight="bold" letter-spacing="3" fill="#FDE047">UPDATE</text></svg>
+    <div class="flow"><span class="fchip" id="fc26a">Team GitLab khud</span><span class="farrow">➜</span><span class="fchip" id="fc26b">chalati hai toh</span><span class="farrow">➜</span><span class="fchip" id="fc26c">comment mein likho UPDATE.</span></div>
+    <div class="cardsub">Team GitLab khud chalati hai toh comment mein likho UPDATE.</div>
+    <div class="minibars"><span class="minibar" id="mb26a"></span><span class="minibar" id="mb26b"></span><span class="minibar" id="mb26c"></span></div>
+    <div class="pill" id="pill26" style="background:#2563EB">COMMENT KARO</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">Team GitLab khud chalati hai toh comment mein likho <b>UPDATE</b>.</span></div>
+</section>
+<section class="scene clip" id="sc27" data-start="114.75" data-duration="7.27" data-track-index="0">
+  <div class="scenenum">27</div>
+  <div class="textside">
+    <div class="serif kick" id="k27">dhyaan se suno</div>
+    <div class="big" id="b27a" style="font-size:158px">AIVI</div>
+    <div class="big" id="b27b" style="font-size:158px;color:#4ADE80">DARKNET</div>
+    <div class="beats"><span class="beat" id="beat27a"></span><span class="beat" id="beat27b"></span><span class="beat" id="beat27c"></span><span class="beatbar" id="beatbar27"></span></div>
+  </div>
+  <div class="card" id="card27" style="transform:rotate(-2deg)">
+    <div class="termbar"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="termtitle">AIVI DARKNET</span></div>
+    <svg class="scene-svg" viewBox="0 0 940 420" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="60" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="180" cy="330" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="830" cy="70" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="760" cy="340" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="40" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="90" cy="200" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="820" cy="210" r="7" fill="#38BDF8" opacity=".55"><animate attributeName="opacity" values=".25;.85;.25" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle><path d="M70 60 L450 40 L830 70 M90 200 L180 330 L760 340 L820 210" stroke="#2563EB" stroke-width="3" fill="none" opacity=".45" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-220" dur="6s" repeatCount="indefinite"/></path><rect x="300" y="55" width="300" height="240" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="7"/><circle cx="375" cy="125" r="34" fill="#FDE047"/><path d="M315 280 L425 165 L500 235 L545 195 L590 280 Z" fill="#2563EB"/><path d="M330 90 L570 270" stroke="#EF4444" stroke-width="10" stroke-linecap="round" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></path><rect x="620" y="90" width="170" height="52" rx="14" fill="rgba(220,38,38,.85)"/><text x="705" y="126" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">CHHUPA CODE</text><text x="470" y="408" text-anchor="middle" font-size="34" font-weight="bold" letter-spacing="3" fill="#FDE047">AIVI DARKNET</text></svg>
+    <div class="flow"><span class="fchip" id="fc27a">Aisi aasan bhasha</span><span class="farrow">➜</span><span class="fchip" id="fc27b">mein seekhne ke</span><span class="farrow">➜</span><span class="fchip" id="fc27c">liye AIVI DARKNET subscribe karo.</span></div>
+    <div class="cardsub">Aisi aasan bhasha mein seekhne ke liye AIVI DARKNET subscribe…</div>
+    <div class="minibars"><span class="minibar" id="mb27a"></span><span class="minibar" id="mb27b"></span><span class="minibar" id="mb27c"></span></div>
+    <div class="pill" id="pill27" style="background:#16A34A">AIVI DARKNET</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">Aisi aasan bhasha mein seekhne ke liye <b>AIVI DARKNET</b> subscribe karo.</span></div>
+</section>
+<div id="footer"></div>
+</div>
+<script>
+window.__timelines=window.__timelines||{};
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#progress",{scaleX:0},{scaleX:1,duration:122.02,ease:"none"},0);
+tl.to("#decor1",{rotate:360,duration:60,repeat:12,ease:"none"},0);
+tl.to("#decor2",{rotate:-360,duration:45,repeat:14,ease:"none"},0);
+function slam(s,t){tl.fromTo(s,{y:80,opacity:0,scale:.72},{y:0,opacity:1,scale:1,duration:.55,ease:"back.out(1.9)"},t);}
+function pop(s,t){tl.fromTo(s,{scale:.55,opacity:0},{scale:1,opacity:1,duration:.5,ease:"back.out(2.0)"},t);}
+
+tl.fromTo("#sc1",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},0.00);
+slam("#k1",0.05); slam("#b1a",0.35); slam("#b1b",0.80);
+pop("#card1",1.15); slam("#fc1a",1.45); slam("#fc1b",1.85); slam("#fc1c",2.25);
+tl.fromTo("#pill1",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},1.70);
+tl.to("#card1",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},1.80);
+tl.to("#pill1",{scale:1.09,duration:.55,yoyo:true,repeat:4,ease:"sine.inOut"},2.20);
+tl.fromTo("#beatbar1",{scaleX:0},{scaleX:1,duration:1.91,ease:"none"},2.00);
+tl.fromTo("#beat1a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},2.09);
+tl.fromTo("#beat1b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},2.65);
+tl.fromTo("#beat1c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},3.20);
+tl.fromTo("#mb1a",{scaleX:.15},{scaleX:1,duration:2.11,ease:"sine.inOut",yoyo:true,repeat:1},1.50);
+tl.fromTo("#mb1b",{scaleX:.15},{scaleX:1,duration:2.11,ease:"sine.inOut",yoyo:true,repeat:1},1.85);
+tl.fromTo("#mb1c",{scaleX:.15},{scaleX:1,duration:2.11,ease:"sine.inOut",yoyo:true,repeat:1},2.20);tl.to("#sc1",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},3.99);
+tl.fromTo("#sc2",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},4.06);
+slam("#k2",4.36); slam("#b2a",4.66); slam("#b2b",5.11);
+pop("#card2",5.46); slam("#fc2a",5.76); slam("#fc2b",6.16); slam("#fc2c",6.56);
+tl.fromTo("#pill2",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},6.01);
+tl.to("#card2",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},6.11);
+tl.to("#pill2",{scale:1.09,duration:.55,yoyo:true,repeat:5,ease:"sine.inOut"},6.51);
+tl.fromTo("#beatbar2",{scaleX:0},{scaleX:1,duration:2.11,ease:"none"},6.31);
+tl.fromTo("#beat2a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},6.41);
+tl.fromTo("#beat2b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},7.04);
+tl.fromTo("#beat2c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},7.65);
+tl.fromTo("#mb2a",{scaleX:.15},{scaleX:1,duration:2.31,ease:"sine.inOut",yoyo:true,repeat:1},5.81);
+tl.fromTo("#mb2b",{scaleX:.15},{scaleX:1,duration:2.31,ease:"sine.inOut",yoyo:true,repeat:1},6.16);
+tl.fromTo("#mb2c",{scaleX:.15},{scaleX:1,duration:2.31,ease:"sine.inOut",yoyo:true,repeat:1},6.51);tl.to("#sc2",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},8.50);
+tl.fromTo("#sc3",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},8.57);
+slam("#k3",8.87); slam("#b3a",9.17); slam("#b3b",9.62);
+pop("#card3",9.97); slam("#fc3a",10.27); slam("#fc3b",10.67); slam("#fc3c",11.07);
+tl.fromTo("#pill3",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},10.52);
+tl.to("#card3",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},10.62);
+tl.to("#pill3",{scale:1.09,duration:.55,yoyo:true,repeat:4,ease:"sine.inOut"},11.02);
+tl.fromTo("#beatbar3",{scaleX:0},{scaleX:1,duration:1.87,ease:"none"},10.82);
+tl.fromTo("#beat3a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},10.90);
+tl.fromTo("#beat3b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},11.45);
+tl.fromTo("#beat3c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},11.99);
+tl.fromTo("#mb3a",{scaleX:.15},{scaleX:1,duration:2.07,ease:"sine.inOut",yoyo:true,repeat:1},10.32);
+tl.fromTo("#mb3b",{scaleX:.15},{scaleX:1,duration:2.07,ease:"sine.inOut",yoyo:true,repeat:1},10.67);
+tl.fromTo("#mb3c",{scaleX:.15},{scaleX:1,duration:2.07,ease:"sine.inOut",yoyo:true,repeat:1},11.02);tl.to("#sc3",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},12.77);
+tl.fromTo("#sc4",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},12.84);
+slam("#k4",13.14); slam("#b4a",13.44); slam("#b4b",13.89);
+pop("#card4",14.24); slam("#fc4a",14.54); slam("#fc4b",14.94); slam("#fc4c",15.34);
+tl.fromTo("#pill4",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},14.79);
+tl.to("#card4",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},14.89);
+tl.to("#pill4",{scale:1.09,duration:.55,yoyo:true,repeat:6,ease:"sine.inOut"},15.29);
+tl.fromTo("#beatbar4",{scaleX:0},{scaleX:1,duration:2.79,ease:"none"},15.09);
+tl.fromTo("#beat4a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},15.22);
+tl.fromTo("#beat4b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},16.07);
+tl.fromTo("#beat4c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},16.90);
+tl.fromTo("#mb4a",{scaleX:.15},{scaleX:1,duration:2.99,ease:"sine.inOut",yoyo:true,repeat:1},14.59);
+tl.fromTo("#mb4b",{scaleX:.15},{scaleX:1,duration:2.99,ease:"sine.inOut",yoyo:true,repeat:1},14.94);
+tl.fromTo("#mb4c",{scaleX:.15},{scaleX:1,duration:2.99,ease:"sine.inOut",yoyo:true,repeat:1},15.29);tl.to("#sc4",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},17.96);
+tl.fromTo("#sc5",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},18.03);
+slam("#k5",18.33); slam("#b5a",18.63); slam("#b5b",19.08);
+pop("#card5",19.43); slam("#fc5a",19.73); slam("#fc5b",20.13); slam("#fc5c",20.53);
+tl.fromTo("#pill5",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},19.98);
+tl.to("#card5",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},20.08);
+tl.to("#pill5",{scale:1.09,duration:.55,yoyo:true,repeat:5,ease:"sine.inOut"},20.48);
+tl.fromTo("#beatbar5",{scaleX:0},{scaleX:1,duration:2.20,ease:"none"},20.28);
+tl.fromTo("#beat5a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},20.38);
+tl.fromTo("#beat5b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},21.04);
+tl.fromTo("#beat5c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},21.68);
+tl.fromTo("#mb5a",{scaleX:.15},{scaleX:1,duration:2.40,ease:"sine.inOut",yoyo:true,repeat:1},19.78);
+tl.fromTo("#mb5b",{scaleX:.15},{scaleX:1,duration:2.40,ease:"sine.inOut",yoyo:true,repeat:1},20.13);
+tl.fromTo("#mb5c",{scaleX:.15},{scaleX:1,duration:2.40,ease:"sine.inOut",yoyo:true,repeat:1},20.48);tl.to("#sc5",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},22.56);
+tl.fromTo("#sc6",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},22.63);
+slam("#k6",22.93); slam("#b6a",23.23); slam("#b6b",23.68);
+pop("#card6",24.03); slam("#fc6a",24.33); slam("#fc6b",24.73); slam("#fc6c",25.13);
+tl.fromTo("#pill6",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},24.58);
+tl.to("#card6",{y:-18,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},24.68);
+tl.to("#pill6",{scale:1.09,duration:.55,yoyo:true,repeat:9,ease:"sine.inOut"},25.08);
+tl.fromTo("#beatbar6",{scaleX:0},{scaleX:1,duration:4.52,ease:"none"},24.88);
+tl.fromTo("#beat6a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},25.10);
+tl.fromTo("#beat6b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},26.52);
+tl.fromTo("#beat6c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},27.90);
+tl.fromTo("#mb6a",{scaleX:.15},{scaleX:1,duration:4.72,ease:"sine.inOut",yoyo:true,repeat:1},24.38);
+tl.fromTo("#mb6b",{scaleX:.15},{scaleX:1,duration:4.72,ease:"sine.inOut",yoyo:true,repeat:1},24.73);
+tl.fromTo("#mb6c",{scaleX:.15},{scaleX:1,duration:4.72,ease:"sine.inOut",yoyo:true,repeat:1},25.08);tl.to("#sc6",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},29.48);
+tl.fromTo("#sc7",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},29.55);
+slam("#k7",29.85); slam("#b7a",30.15); slam("#b7b",30.60);
+pop("#card7",30.95); slam("#fc7a",31.25); slam("#fc7b",31.65); slam("#fc7c",32.05);
+tl.fromTo("#pill7",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},31.50);
+tl.to("#card7",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},31.60);
+tl.to("#pill7",{scale:1.09,duration:.55,yoyo:true,repeat:5,ease:"sine.inOut"},32.00);
+tl.fromTo("#beatbar7",{scaleX:0},{scaleX:1,duration:2.41,ease:"none"},31.80);
+tl.fromTo("#beat7a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},31.91);
+tl.fromTo("#beat7b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},32.64);
+tl.fromTo("#beat7c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},33.35);
+tl.fromTo("#mb7a",{scaleX:.15},{scaleX:1,duration:2.61,ease:"sine.inOut",yoyo:true,repeat:1},31.30);
+tl.fromTo("#mb7b",{scaleX:.15},{scaleX:1,duration:2.61,ease:"sine.inOut",yoyo:true,repeat:1},31.65);
+tl.fromTo("#mb7c",{scaleX:.15},{scaleX:1,duration:2.61,ease:"sine.inOut",yoyo:true,repeat:1},32.00);tl.to("#sc7",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},34.29);
+tl.fromTo("#sc8",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},34.36);
+slam("#k8",34.66); slam("#b8a",34.96); slam("#b8b",35.41);
+pop("#card8",35.76); slam("#fc8a",36.06); slam("#fc8b",36.46); slam("#fc8c",36.86);
+tl.fromTo("#pill8",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},36.31);
+tl.to("#card8",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},36.41);
+tl.to("#pill8",{scale:1.09,duration:.55,yoyo:true,repeat:4,ease:"sine.inOut"},36.81);
+tl.fromTo("#beatbar8",{scaleX:0},{scaleX:1,duration:1.61,ease:"none"},36.61);
+tl.fromTo("#beat8a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},36.68);
+tl.fromTo("#beat8b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},37.15);
+tl.fromTo("#beat8c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},37.60);
+tl.fromTo("#mb8a",{scaleX:.15},{scaleX:1,duration:1.81,ease:"sine.inOut",yoyo:true,repeat:1},36.11);
+tl.fromTo("#mb8b",{scaleX:.15},{scaleX:1,duration:1.81,ease:"sine.inOut",yoyo:true,repeat:1},36.46);
+tl.fromTo("#mb8c",{scaleX:.15},{scaleX:1,duration:1.81,ease:"sine.inOut",yoyo:true,repeat:1},36.81);tl.to("#sc8",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},38.30);
+tl.fromTo("#sc9",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},38.37);
+slam("#k9",38.67); slam("#b9a",38.97); slam("#b9b",39.42);
+pop("#card9",39.77); slam("#fc9a",40.07); slam("#fc9b",40.47); slam("#fc9c",40.87);
+tl.fromTo("#pill9",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},40.32);
+tl.to("#card9",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},40.42);
+tl.to("#pill9",{scale:1.09,duration:.55,yoyo:true,repeat:4,ease:"sine.inOut"},40.82);
+tl.fromTo("#beatbar9",{scaleX:0},{scaleX:1,duration:1.78,ease:"none"},40.62);
+tl.fromTo("#beat9a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},40.70);
+tl.fromTo("#beat9b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},41.22);
+tl.fromTo("#beat9c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},41.73);
+tl.fromTo("#mb9a",{scaleX:.15},{scaleX:1,duration:1.98,ease:"sine.inOut",yoyo:true,repeat:1},40.12);
+tl.fromTo("#mb9b",{scaleX:.15},{scaleX:1,duration:1.98,ease:"sine.inOut",yoyo:true,repeat:1},40.47);
+tl.fromTo("#mb9c",{scaleX:.15},{scaleX:1,duration:1.98,ease:"sine.inOut",yoyo:true,repeat:1},40.82);tl.to("#sc9",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},42.48);
+tl.fromTo("#sc10",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},42.55);
+slam("#k10",42.85); slam("#b10a",43.15); slam("#b10b",43.60);
+pop("#card10",43.95); slam("#fc10a",44.25); slam("#fc10b",44.65); slam("#fc10c",45.05);
+tl.fromTo("#pill10",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},44.50);
+tl.to("#card10",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},44.60);
+tl.to("#pill10",{scale:1.09,duration:.55,yoyo:true,repeat:5,ease:"sine.inOut"},45.00);
+tl.fromTo("#beatbar10",{scaleX:0},{scaleX:1,duration:2.24,ease:"none"},44.80);
+tl.fromTo("#beat10a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},44.90);
+tl.fromTo("#beat10b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},45.58);
+tl.fromTo("#beat10c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},46.23);
+tl.fromTo("#mb10a",{scaleX:.15},{scaleX:1,duration:2.44,ease:"sine.inOut",yoyo:true,repeat:1},44.30);
+tl.fromTo("#mb10b",{scaleX:.15},{scaleX:1,duration:2.44,ease:"sine.inOut",yoyo:true,repeat:1},44.65);
+tl.fromTo("#mb10c",{scaleX:.15},{scaleX:1,duration:2.44,ease:"sine.inOut",yoyo:true,repeat:1},45.00);tl.to("#sc10",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},47.12);
+tl.fromTo("#sc11",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},47.19);
+slam("#k11",47.49); slam("#b11a",47.79); slam("#b11b",48.24);
+pop("#card11",48.59); slam("#fc11a",48.89); slam("#fc11b",49.29); slam("#fc11c",49.69);
+tl.fromTo("#pill11",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},49.14);
+tl.to("#card11",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},49.24);
+tl.to("#pill11",{scale:1.09,duration:.55,yoyo:true,repeat:4,ease:"sine.inOut"},49.64);
+tl.fromTo("#beatbar11",{scaleX:0},{scaleX:1,duration:1.74,ease:"none"},49.44);
+tl.fromTo("#beat11a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},49.52);
+tl.fromTo("#beat11b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},50.03);
+tl.fromTo("#beat11c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},50.52);
+tl.fromTo("#mb11a",{scaleX:.15},{scaleX:1,duration:1.94,ease:"sine.inOut",yoyo:true,repeat:1},48.94);
+tl.fromTo("#mb11b",{scaleX:.15},{scaleX:1,duration:1.94,ease:"sine.inOut",yoyo:true,repeat:1},49.29);
+tl.fromTo("#mb11c",{scaleX:.15},{scaleX:1,duration:1.94,ease:"sine.inOut",yoyo:true,repeat:1},49.64);tl.to("#sc11",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},51.26);
+tl.fromTo("#sc12",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},51.33);
+slam("#k12",51.63); slam("#b12a",51.93); slam("#b12b",52.38);
+pop("#card12",52.73); slam("#fc12a",53.03); slam("#fc12b",53.43); slam("#fc12c",53.83);
+tl.fromTo("#pill12",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},53.28);
+tl.to("#card12",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},53.38);
+tl.to("#pill12",{scale:1.09,duration:.55,yoyo:true,repeat:5,ease:"sine.inOut"},53.78);
+tl.fromTo("#beatbar12",{scaleX:0},{scaleX:1,duration:2.37,ease:"none"},53.58);
+tl.fromTo("#beat12a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},53.69);
+tl.fromTo("#beat12b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},54.40);
+tl.fromTo("#beat12c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},55.10);
+tl.fromTo("#mb12a",{scaleX:.15},{scaleX:1,duration:2.57,ease:"sine.inOut",yoyo:true,repeat:1},53.08);
+tl.fromTo("#mb12b",{scaleX:.15},{scaleX:1,duration:2.57,ease:"sine.inOut",yoyo:true,repeat:1},53.43);
+tl.fromTo("#mb12c",{scaleX:.15},{scaleX:1,duration:2.57,ease:"sine.inOut",yoyo:true,repeat:1},53.78);tl.to("#sc12",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},56.03);
+tl.fromTo("#sc13",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},56.10);
+slam("#k13",56.40); slam("#b13a",56.70); slam("#b13b",57.15);
+pop("#card13",57.50); slam("#fc13a",57.80); slam("#fc13b",58.20); slam("#fc13c",58.60);
+tl.fromTo("#pill13",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},58.05);
+tl.to("#card13",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},58.15);
+tl.to("#pill13",{scale:1.09,duration:.55,yoyo:true,repeat:4,ease:"sine.inOut"},58.55);
+tl.fromTo("#beatbar13",{scaleX:0},{scaleX:1,duration:1.78,ease:"none"},58.35);
+tl.fromTo("#beat13a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},58.43);
+tl.fromTo("#beat13b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},58.95);
+tl.fromTo("#beat13c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},59.46);
+tl.fromTo("#mb13a",{scaleX:.15},{scaleX:1,duration:1.98,ease:"sine.inOut",yoyo:true,repeat:1},57.85);
+tl.fromTo("#mb13b",{scaleX:.15},{scaleX:1,duration:1.98,ease:"sine.inOut",yoyo:true,repeat:1},58.20);
+tl.fromTo("#mb13c",{scaleX:.15},{scaleX:1,duration:1.98,ease:"sine.inOut",yoyo:true,repeat:1},58.55);tl.to("#sc13",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},60.21);
+tl.fromTo("#sc14",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},60.28);
+slam("#k14",60.58); slam("#b14a",60.88); slam("#b14b",61.33);
+pop("#card14",61.68); slam("#fc14a",61.98); slam("#fc14b",62.38); slam("#fc14c",62.78);
+tl.fromTo("#pill14",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},62.23);
+tl.to("#card14",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},62.33);
+tl.to("#pill14",{scale:1.09,duration:.55,yoyo:true,repeat:4,ease:"sine.inOut"},62.73);
+tl.fromTo("#beatbar14",{scaleX:0},{scaleX:1,duration:1.95,ease:"none"},62.53);
+tl.fromTo("#beat14a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},62.62);
+tl.fromTo("#beat14b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},63.20);
+tl.fromTo("#beat14c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},63.75);
+tl.fromTo("#mb14a",{scaleX:.15},{scaleX:1,duration:2.15,ease:"sine.inOut",yoyo:true,repeat:1},62.03);
+tl.fromTo("#mb14b",{scaleX:.15},{scaleX:1,duration:2.15,ease:"sine.inOut",yoyo:true,repeat:1},62.38);
+tl.fromTo("#mb14c",{scaleX:.15},{scaleX:1,duration:2.15,ease:"sine.inOut",yoyo:true,repeat:1},62.73);tl.to("#sc14",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},64.56);
+tl.fromTo("#sc15",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},64.63);
+slam("#k15",64.93); slam("#b15a",65.23); slam("#b15b",65.68);
+pop("#card15",66.03); slam("#fc15a",66.33); slam("#fc15b",66.73); slam("#fc15c",67.13);
+tl.fromTo("#pill15",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},66.58);
+tl.to("#card15",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},66.68);
+tl.to("#pill15",{scale:1.09,duration:.55,yoyo:true,repeat:5,ease:"sine.inOut"},67.08);
+tl.fromTo("#beatbar15",{scaleX:0},{scaleX:1,duration:2.24,ease:"none"},66.88);
+tl.fromTo("#beat15a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},66.98);
+tl.fromTo("#beat15b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},67.66);
+tl.fromTo("#beat15c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},68.31);
+tl.fromTo("#mb15a",{scaleX:.15},{scaleX:1,duration:2.44,ease:"sine.inOut",yoyo:true,repeat:1},66.38);
+tl.fromTo("#mb15b",{scaleX:.15},{scaleX:1,duration:2.44,ease:"sine.inOut",yoyo:true,repeat:1},66.73);
+tl.fromTo("#mb15c",{scaleX:.15},{scaleX:1,duration:2.44,ease:"sine.inOut",yoyo:true,repeat:1},67.08);tl.to("#sc15",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},69.20);
+tl.fromTo("#sc16",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},69.27);
+slam("#k16",69.57); slam("#b16a",69.87); slam("#b16b",70.32);
+pop("#card16",70.67); slam("#fc16a",70.97); slam("#fc16b",71.37); slam("#fc16c",71.77);
+tl.fromTo("#pill16",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},71.22);
+tl.to("#card16",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},71.32);
+tl.to("#pill16",{scale:1.09,duration:.55,yoyo:true,repeat:4,ease:"sine.inOut"},71.72);
+tl.fromTo("#beatbar16",{scaleX:0},{scaleX:1,duration:1.83,ease:"none"},71.52);
+tl.fromTo("#beat16a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},71.60);
+tl.fromTo("#beat16b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},72.14);
+tl.fromTo("#beat16c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},72.66);
+tl.fromTo("#mb16a",{scaleX:.15},{scaleX:1,duration:2.03,ease:"sine.inOut",yoyo:true,repeat:1},71.02);
+tl.fromTo("#mb16b",{scaleX:.15},{scaleX:1,duration:2.03,ease:"sine.inOut",yoyo:true,repeat:1},71.37);
+tl.fromTo("#mb16c",{scaleX:.15},{scaleX:1,duration:2.03,ease:"sine.inOut",yoyo:true,repeat:1},71.72);tl.to("#sc16",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},73.43);
+tl.fromTo("#sc17",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},73.50);
+slam("#k17",73.80); slam("#b17a",74.10); slam("#b17b",74.55);
+pop("#card17",74.90); slam("#fc17a",75.20); slam("#fc17b",75.60); slam("#fc17c",76.00);
+tl.fromTo("#pill17",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},75.45);
+tl.to("#card17",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},75.55);
+tl.to("#pill17",{scale:1.09,duration:.55,yoyo:true,repeat:5,ease:"sine.inOut"},75.95);
+tl.fromTo("#beatbar17",{scaleX:0},{scaleX:1,duration:2.32,ease:"none"},75.75);
+tl.fromTo("#beat17a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},75.86);
+tl.fromTo("#beat17b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},76.56);
+tl.fromTo("#beat17c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},77.23);
+tl.fromTo("#mb17a",{scaleX:.15},{scaleX:1,duration:2.52,ease:"sine.inOut",yoyo:true,repeat:1},75.25);
+tl.fromTo("#mb17b",{scaleX:.15},{scaleX:1,duration:2.52,ease:"sine.inOut",yoyo:true,repeat:1},75.60);
+tl.fromTo("#mb17c",{scaleX:.15},{scaleX:1,duration:2.52,ease:"sine.inOut",yoyo:true,repeat:1},75.95);tl.to("#sc17",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},78.15);
+tl.fromTo("#sc18",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},78.22);
+slam("#k18",78.52); slam("#b18a",78.82); slam("#b18b",79.27);
+pop("#card18",79.62); slam("#fc18a",79.92); slam("#fc18b",80.32); slam("#fc18c",80.72);
+tl.fromTo("#pill18",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},80.17);
+tl.to("#card18",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},80.27);
+tl.to("#pill18",{scale:1.09,duration:.55,yoyo:true,repeat:3,ease:"sine.inOut"},80.67);
+tl.fromTo("#beatbar18",{scaleX:0},{scaleX:1,duration:1.00,ease:"none"},80.47);
+tl.fromTo("#beat18a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},80.51);
+tl.fromTo("#beat18b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},80.75);
+tl.fromTo("#beat18c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},80.99);
+tl.fromTo("#mb18a",{scaleX:.15},{scaleX:1,duration:1.20,ease:"sine.inOut",yoyo:true,repeat:1},79.97);
+tl.fromTo("#mb18b",{scaleX:.15},{scaleX:1,duration:1.20,ease:"sine.inOut",yoyo:true,repeat:1},80.32);
+tl.fromTo("#mb18c",{scaleX:.15},{scaleX:1,duration:1.20,ease:"sine.inOut",yoyo:true,repeat:1},80.67);tl.to("#sc18",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},81.49);
+tl.fromTo("#sc19",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},81.56);
+slam("#k19",81.86); slam("#b19a",82.16); slam("#b19b",82.61);
+pop("#card19",82.96); slam("#fc19a",83.26); slam("#fc19b",83.66); slam("#fc19c",84.06);
+tl.fromTo("#pill19",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},83.51);
+tl.to("#card19",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},83.61);
+tl.to("#pill19",{scale:1.09,duration:.55,yoyo:true,repeat:3,ease:"sine.inOut"},84.01);
+tl.fromTo("#beatbar19",{scaleX:0},{scaleX:1,duration:1.02,ease:"none"},83.81);
+tl.fromTo("#beat19a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},83.85);
+tl.fromTo("#beat19b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},84.12);
+tl.fromTo("#beat19c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},84.38);
+tl.fromTo("#mb19a",{scaleX:.15},{scaleX:1,duration:1.22,ease:"sine.inOut",yoyo:true,repeat:1},83.31);
+tl.fromTo("#mb19b",{scaleX:.15},{scaleX:1,duration:1.22,ease:"sine.inOut",yoyo:true,repeat:1},83.66);
+tl.fromTo("#mb19c",{scaleX:.15},{scaleX:1,duration:1.22,ease:"sine.inOut",yoyo:true,repeat:1},84.01);tl.to("#sc19",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},84.91);
+tl.fromTo("#sc20",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},84.98);
+slam("#k20",85.28); slam("#b20a",85.58); slam("#b20b",86.03);
+pop("#card20",86.38); slam("#fc20a",86.68); slam("#fc20b",87.08); slam("#fc20c",87.48);
+tl.fromTo("#pill20",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},86.93);
+tl.to("#card20",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},87.03);
+tl.to("#pill20",{scale:1.09,duration:.55,yoyo:true,repeat:4,ease:"sine.inOut"},87.43);
+tl.fromTo("#beatbar20",{scaleX:0},{scaleX:1,duration:1.70,ease:"none"},87.23);
+tl.fromTo("#beat20a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},87.31);
+tl.fromTo("#beat20b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},87.80);
+tl.fromTo("#beat20c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},88.28);
+tl.fromTo("#mb20a",{scaleX:.15},{scaleX:1,duration:1.90,ease:"sine.inOut",yoyo:true,repeat:1},86.73);
+tl.fromTo("#mb20b",{scaleX:.15},{scaleX:1,duration:1.90,ease:"sine.inOut",yoyo:true,repeat:1},87.08);
+tl.fromTo("#mb20c",{scaleX:.15},{scaleX:1,duration:1.90,ease:"sine.inOut",yoyo:true,repeat:1},87.43);tl.to("#sc20",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},89.01);
+tl.fromTo("#sc21",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},89.08);
+slam("#k21",89.38); slam("#b21a",89.68); slam("#b21b",90.13);
+pop("#card21",90.48); slam("#fc21a",90.78); slam("#fc21b",91.18); slam("#fc21c",91.58);
+tl.fromTo("#pill21",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},91.03);
+tl.to("#card21",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},91.13);
+tl.to("#pill21",{scale:1.09,duration:.55,yoyo:true,repeat:3,ease:"sine.inOut"},91.53);
+tl.fromTo("#beatbar21",{scaleX:0},{scaleX:1,duration:1.15,ease:"none"},91.33);
+tl.fromTo("#beat21a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},91.38);
+tl.fromTo("#beat21b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},91.69);
+tl.fromTo("#beat21c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},91.99);
+tl.fromTo("#mb21a",{scaleX:.15},{scaleX:1,duration:1.35,ease:"sine.inOut",yoyo:true,repeat:1},90.83);
+tl.fromTo("#mb21b",{scaleX:.15},{scaleX:1,duration:1.35,ease:"sine.inOut",yoyo:true,repeat:1},91.18);
+tl.fromTo("#mb21c",{scaleX:.15},{scaleX:1,duration:1.35,ease:"sine.inOut",yoyo:true,repeat:1},91.53);tl.to("#sc21",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},92.56);
+tl.fromTo("#sc22",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},92.63);
+slam("#k22",92.93); slam("#b22a",93.23); slam("#b22b",93.68);
+pop("#card22",94.03); slam("#fc22a",94.33); slam("#fc22b",94.73); slam("#fc22c",95.13);
+tl.fromTo("#pill22",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},94.58);
+tl.to("#card22",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},94.68);
+tl.to("#pill22",{scale:1.09,duration:.55,yoyo:true,repeat:5,ease:"sine.inOut"},95.08);
+tl.fromTo("#beatbar22",{scaleX:0},{scaleX:1,duration:2.33,ease:"none"},94.88);
+tl.fromTo("#beat22a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},94.99);
+tl.fromTo("#beat22b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},95.69);
+tl.fromTo("#beat22c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},96.37);
+tl.fromTo("#mb22a",{scaleX:.15},{scaleX:1,duration:2.53,ease:"sine.inOut",yoyo:true,repeat:1},94.38);
+tl.fromTo("#mb22b",{scaleX:.15},{scaleX:1,duration:2.53,ease:"sine.inOut",yoyo:true,repeat:1},94.73);
+tl.fromTo("#mb22c",{scaleX:.15},{scaleX:1,duration:2.53,ease:"sine.inOut",yoyo:true,repeat:1},95.08);tl.to("#sc22",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},97.29);
+tl.fromTo("#sc23",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},97.36);
+slam("#k23",97.66); slam("#b23a",97.96); slam("#b23b",98.41);
+pop("#card23",98.76); slam("#fc23a",99.06); slam("#fc23b",99.46); slam("#fc23c",99.86);
+tl.fromTo("#pill23",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},99.31);
+tl.to("#card23",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},99.41);
+tl.to("#pill23",{scale:1.09,duration:.55,yoyo:true,repeat:5,ease:"sine.inOut"},99.81);
+tl.fromTo("#beatbar23",{scaleX:0},{scaleX:1,duration:2.37,ease:"none"},99.61);
+tl.fromTo("#beat23a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},99.72);
+tl.fromTo("#beat23b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},100.43);
+tl.fromTo("#beat23c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},101.13);
+tl.fromTo("#mb23a",{scaleX:.15},{scaleX:1,duration:2.57,ease:"sine.inOut",yoyo:true,repeat:1},99.11);
+tl.fromTo("#mb23b",{scaleX:.15},{scaleX:1,duration:2.57,ease:"sine.inOut",yoyo:true,repeat:1},99.46);
+tl.fromTo("#mb23c",{scaleX:.15},{scaleX:1,duration:2.57,ease:"sine.inOut",yoyo:true,repeat:1},99.81);tl.to("#sc23",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},102.06);
+tl.fromTo("#sc24",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},102.13);
+slam("#k24",102.43); slam("#b24a",102.73); slam("#b24b",103.18);
+pop("#card24",103.53); slam("#fc24a",103.83); slam("#fc24b",104.23); slam("#fc24c",104.63);
+tl.fromTo("#pill24",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},104.08);
+tl.to("#card24",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},104.18);
+tl.to("#pill24",{scale:1.09,duration:.55,yoyo:true,repeat:4,ease:"sine.inOut"},104.58);
+tl.fromTo("#beatbar24",{scaleX:0},{scaleX:1,duration:1.82,ease:"none"},104.38);
+tl.fromTo("#beat24a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},104.46);
+tl.fromTo("#beat24b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},105.00);
+tl.fromTo("#beat24c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},105.51);
+tl.fromTo("#mb24a",{scaleX:.15},{scaleX:1,duration:2.02,ease:"sine.inOut",yoyo:true,repeat:1},103.88);
+tl.fromTo("#mb24b",{scaleX:.15},{scaleX:1,duration:2.02,ease:"sine.inOut",yoyo:true,repeat:1},104.23);
+tl.fromTo("#mb24c",{scaleX:.15},{scaleX:1,duration:2.02,ease:"sine.inOut",yoyo:true,repeat:1},104.58);tl.to("#sc24",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},106.28);
+tl.fromTo("#sc25",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},106.35);
+slam("#k25",106.65); slam("#b25a",106.95); slam("#b25b",107.40);
+pop("#card25",107.75); slam("#fc25a",108.05); slam("#fc25b",108.45); slam("#fc25c",108.85);
+tl.fromTo("#pill25",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},108.30);
+tl.to("#card25",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},108.40);
+tl.to("#pill25",{scale:1.09,duration:.55,yoyo:true,repeat:3,ease:"sine.inOut"},108.80);
+tl.fromTo("#beatbar25",{scaleX:0},{scaleX:1,duration:1.00,ease:"none"},108.60);
+tl.fromTo("#beat25a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},108.64);
+tl.fromTo("#beat25b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},108.90);
+tl.fromTo("#beat25c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},109.15);
+tl.fromTo("#mb25a",{scaleX:.15},{scaleX:1,duration:1.20,ease:"sine.inOut",yoyo:true,repeat:1},108.10);
+tl.fromTo("#mb25b",{scaleX:.15},{scaleX:1,duration:1.20,ease:"sine.inOut",yoyo:true,repeat:1},108.45);
+tl.fromTo("#mb25c",{scaleX:.15},{scaleX:1,duration:1.20,ease:"sine.inOut",yoyo:true,repeat:1},108.80);tl.to("#sc25",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},109.66);
+tl.fromTo("#sc26",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},109.73);
+slam("#k26",110.03); slam("#b26a",110.33); slam("#b26b",110.78);
+pop("#card26",111.13); slam("#fc26a",111.43); slam("#fc26b",111.83); slam("#fc26c",112.23);
+tl.fromTo("#pill26",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},111.68);
+tl.to("#card26",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},111.78);
+tl.to("#pill26",{scale:1.09,duration:.55,yoyo:true,repeat:5,ease:"sine.inOut"},112.18);
+tl.fromTo("#beatbar26",{scaleX:0},{scaleX:1,duration:2.37,ease:"none"},111.98);
+tl.fromTo("#beat26a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},112.09);
+tl.fromTo("#beat26b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},112.80);
+tl.fromTo("#beat26c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},113.50);
+tl.fromTo("#mb26a",{scaleX:.15},{scaleX:1,duration:2.57,ease:"sine.inOut",yoyo:true,repeat:1},111.48);
+tl.fromTo("#mb26b",{scaleX:.15},{scaleX:1,duration:2.57,ease:"sine.inOut",yoyo:true,repeat:1},111.83);
+tl.fromTo("#mb26c",{scaleX:.15},{scaleX:1,duration:2.57,ease:"sine.inOut",yoyo:true,repeat:1},112.18);tl.to("#sc26",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},114.43);
+tl.fromTo("#sc27",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},114.50);
+slam("#k27",114.80); slam("#b27a",115.10); slam("#b27b",115.55);
+pop("#card27",115.90); slam("#fc27a",116.20); slam("#fc27b",116.60); slam("#fc27c",117.00);
+tl.fromTo("#pill27",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},116.45);
+tl.to("#card27",{y:-18,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},116.55);
+tl.to("#pill27",{scale:1.09,duration:.55,yoyo:true,repeat:10,ease:"sine.inOut"},116.95);
+tl.fromTo("#beatbar27",{scaleX:0},{scaleX:1,duration:4.87,ease:"none"},116.75);
+tl.fromTo("#beat27a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},116.98);
+tl.fromTo("#beat27b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},118.52);
+tl.fromTo("#beat27c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},120.02);
+tl.fromTo("#mb27a",{scaleX:.15},{scaleX:1,duration:5.07,ease:"sine.inOut",yoyo:true,repeat:1},116.25);
+tl.fromTo("#mb27b",{scaleX:.15},{scaleX:1,duration:5.07,ease:"sine.inOut",yoyo:true,repeat:1},116.60);
+tl.fromTo("#mb27c",{scaleX:.15},{scaleX:1,duration:5.07,ease:"sine.inOut",yoyo:true,repeat:1},116.95);
+window.__timelines["main"]=tl;tl.seek(0);
+</script></body></html>
