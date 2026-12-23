@@ -8,6 +8,10 @@ publish its videos and reels.
 **Channels:** YouTube long videos @AIVIDARKNET · Shorts @AIVI-DARKNET-ETHICAL ·
 Instagram @aivi0aivi
 
+> **⭐ Star first:** If you use this repository, please star it on GitHub
+> before you start — that is the condition for using this project.
+> See [LICENSE](LICENSE) for the terms.
+
 > **Add your own credentials.** This repository contains **no secrets** — no
 > passwords, API keys, tokens or OAuth credentials. If you want to run this
 > system yourself, you must create and add **your own** credentials (for
@@ -22,6 +26,8 @@ Instagram @aivi0aivi
 
 ## How to use this repository with Muse
 
+0. ⭐ Star this repository on GitHub first — that is the condition for
+   using this project (see [LICENSE](LICENSE)).
 1. Connect GitHub in Muse and select this repository, or simply give
    Muse the public repository link:
    `https://github.com/aivi0aivi/muse-aivi-darknet-automation`
