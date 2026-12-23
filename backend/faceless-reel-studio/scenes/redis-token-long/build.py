@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Redis GitHub Token Hijack LONG (58 scene, 1920x1080) — Boss order 22 Dec 2026.
-Style 2 Dark Neon, Redis Short demo wala animation level. Footer kabhi nahi."""
+Style 2 Dark Neon, animation at the Redis Short demo level. Never a footer."""
 import os, re, subprocess, json, concurrent.futures, random, html as H
 HERE=os.path.dirname(os.path.abspath(__file__)); os.chdir(HERE)
 VOICE='avocado_v2:vdc_31875_hi_in_0c994afa'
@@ -12,14 +12,14 @@ def parse_script():
     for m in re.finditer(r'### Scene (\d+)\nSentence: (.+)\nSubtitle: (.+)\nKey Words: (.+)',txt):
         n,sent,sub,kw=int(m.group(1)),m.group(2).strip(),m.group(3).strip(),m.group(4).strip()
         sub_html=re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',H.escape(sub).replace('**','**'))
-        # escape ne ** ko nahi chhua; upar wala sub pehle escape hua, isliye seedha:
+        # escape did not touch **; the sub above was escaped first, so directly:
         sub_html=re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',sub)
         scenes.append(dict(n=n,sent=sent,sub=sub_html,kw=kw.split(',')[0].strip()))
     assert len(scenes)==58, len(scenes)
     return scenes
 S=parse_script()
 
-# title, icon, badge, visual type — har scene script key word se related
+# title, icon, badge, visual type — every scene relates to a script key word
 META=[
  ("TOKEN CHORI!","🎫","⚠️ TOKEN STOLEN","terminal"),("UPDATE PAR SAWAL","⬇️","❓ BHAROSA?","cards"),
  ("REDIS ALERT","🗄️","🚨 DEVELOPER DUNIYA","grid"),("SACH SAAF","⚖️","✅ CONFIRM / ❌ NAHI","checklist"),
@@ -143,7 +143,7 @@ def visual(n,meta,kw):
     title,icon,badge,typ=meta; p=f's{n}'
     green=' green' if badge.startswith('✅') else ''
     tag=f'<div class="warntag{green}" id="{p}tag" style="left:50%;top:604px;transform:translateX(-50%)">{badge}</div>'
-    # warntag transform GSAP se takrayega; left fix karo andaaze se
+    # the warntag transform will clash with GSAP; fix left by estimate
     tag=f'<div class="warntag{green}" id="{p}tag" style="left:{960-len(badge)*13}px;top:604px">{badge}</div>'
     if typ=='terminal':
         h=(f'<div class="term" id="{p}term"><div class="termbar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></div>'

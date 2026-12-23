@@ -1,21 +1,21 @@
-# AIVI Hook Pack — Fake MCP Server Crypto Chori
+# AIVI Hook Pack — Fake MCP Server Crypto Theft
 
 - **Date:** 21 Dec 2026
 - **Channel:** AIVI DARKNET (@AIVIDARKNET) — Long 1920x1080, 6–7 minute
 - **Script:** `AIVI-Long-Script-Fake-MCP-Server-Crypto-Chori-2026-12-21.md` (64 sentences)
-- **Topic:** Fake MCP Servers — AI coding tool se crypto chori
+- **Topic:** Fake MCP Servers — AI coding tool from crypto theft
 - **Source:** https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html
 - **Voice:** Voice 1 FINAL, Devanagari sentences
-- **Animation:** Premium motion graphics FINAL, captions upar safe zone
-- **Facts dhyaan se:**
-  - 23 attacker addresses
-  - ~$49,900, 16 Nov ke price par
-  - 54 mein se 18 searches mein fake repo pehle aaya
-  - 36 repos live the
-  - GitHub ne 17 repos hataye
-- **Status:** Hook/title/thumbnail final. Chain aage: Shorts Scripter → Competitor Spy → batch production → Final Check APPROVED ke bina final nahi. Kuch publish/upload nahi karna.
+- **Animation:** Premium motion graphics FINAL, captions above safe zone
+- **Facts carefully:**
+ - 23 attacker addresses
+ - ~$49,900, 16 Nov of price on
+ - 54 out of 18 searches in fake repo first/before came
+ - 36 repos live the
+ - GitHub 17 repos removed
+- **Status:** Hook/title/thumbnail final. Chain ahead: Shorts Scripter → Competitor Spy → batch production → Without Final Check APPROVED final not. Some publish/upload do not do.
 
-## Final hook — pehle 2 second kinetic slam (96/100)
+## Final hook — the first 2 seconds kinetic slam (96/100)
 
 > **“AI ko tool diya, crypto chori ho gaya!”**
 
@@ -70,4 +70,4 @@ Thumbnail note: Cream background, bada bold text orange accent mein, AI agent ca
 - Oracle24Shell Long
 - GitHub breach Short
 
-Queue topics script file ke aakhir mein hain; unpar kaam chain ke hisaab se hoga.
+Queue topics script file of finally in are; unpar work chain according to will be.

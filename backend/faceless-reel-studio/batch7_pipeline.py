@@ -1104,9 +1104,9 @@ STAGES = dict(setup=stage_setup, data=stage_data, voice=stage_voice, build=stage
 
 if __name__ == '__main__':
     name, stage = sys.argv[1], sys.argv[2]
-    # STOPPED 22 Dec 2026: teeno project Final Check APPROVED hain.
-    # AuroraEx Long Boss faisle se remake nahi hoga; APPROVED files overwrite band.
-    print(f'STOPPED: {name} APPROVED hai — batch7 duplicate chain band, file ko haath mat lagao.')
+    # STOPPED 22 Dec 2026: all three projects are Final Check APPROVED.
+    # By the Boss's decision the AuroraEx Long will not be remade; overwriting APPROVED files is banned.
+    print(f'STOPPED: {name} is APPROVED — batch7 duplicate chain stopped, do not touch the file.')
     sys.exit(0)
     cfg = PROJECTS[name]
     if stage == 'all':

@@ -9,8 +9,8 @@ done
 export CHROME_BIN
 exec 9>logs/render-queue.lock
 flock 9
-echo "v3 lock mil gaya $(date -u +%H:%M:%S) UTC"
-# Mailbird v2 render khatam hone ke baad hi patch (lock usi ke paas tha)
+echo "v3 lock acquired $(date -u +%H:%M:%S) UTC"
+# Patch only after the Mailbird v2 render finishes (it held the lock)
 cp scenes/mailbird-short/index.html scenes/mailbird-short/index-v2.html
 python3 motion_patch3.py mailbird-short
 sed -i 's/const o{v:0}/const o={v:0}/g' scenes/mailbird-short/index.html
@@ -30,4 +30,4 @@ render_one telegram-valleyrat-short AIVI-Short-Telegram-Order-File-ValleyRAT.mp4
 render_one mailbird-short AIVI-Short-Mailbird-Official-Download-Malware.mp4 1080 1920
 render_one ivanti-long AIVI-Long-Ivanti-Storm3429-App-Chabi-Chori.mp4 1920 1080
 render_one drupal-long AIVI-Long-Drupal-JSONAPI-Bina-Password-Data.mp4 1920 1080
-echo "=== V3 RENDER QUEUE KHATAM $(date -u +%H:%M:%S) UTC"
+echo "=== V3 RENDER QUEUE DONE $(date -u +%H:%M:%S) UTC"

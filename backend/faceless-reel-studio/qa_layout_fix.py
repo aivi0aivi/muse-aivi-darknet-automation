@@ -1,10 +1,10 @@
 # -*- coding: utf-8 -*-
-"""AIVI layout fix (22 Dec 2026, Boss order): REJECTED backlog scenes ko naye lock par rebuild.
-Upar badge+topic+bada title, beech EK bada full-frame visual (sentence ke key word se related),
-subtitle 65-72% band mein alag saaf, subtitle ke peeche koi text nahi, text-on-text band,
-panel-template/icon-collage band, footer kabhi nahi. Script/audio/timings wahi (purane index.html
-se title/caption/timing parse). QA gate: qa/aivi-qa.mjs PASS ke bina render nahi.
-Usage: python3 qa_layout_fix.py <scene-dir-name>   (index.html overwrite, purana index-old-layout.html)"""
+"""AIVI layout fix (22 Dec 2026, Boss order): rebuild REJECTED backlog scenes to the new lock.
+Badge+topic+big title at the top, ONE big full-frame visual in the middle (related to the sentence's key word),
+subtitle separate and clean in the 65-72% band, no text behind the subtitle, no text-on-text,
+no panel-template/icon-collage, never a footer. Same script/audio/timings (title/caption/timing parsed
+from the old index.html). QA gate: no render without qa/aivi-qa.mjs PASS.
+Usage: python3 qa_layout_fix.py <scene-dir-name>   (overwrites index.html, old one becomes index-old-layout.html)"""
 import json, os, re, sys, html, shutil
 from collections import Counter
 
@@ -108,7 +108,7 @@ GENERIC = ['shield','eye','target','bell','clock','search','globe','gear','list'
 
 def pick_object(text, i, used):
     cands = [k for k, rx in KEYWORDS if rx.search(text)]
-    # pehle woh candidate jo kam use hua ho (template repeat rokne ke liye asal alag visual)
+    # first the candidate used least so far (a genuinely different visual, to prevent template repeats)
     cands.sort(key=lambda k: used.get(k, 0))
     for k in cands:
         if used.get(k, 0) < 2:
@@ -183,7 +183,7 @@ def build(name):
         if obj in ('check',) and badge == 'ok': badge = 'arrow'
         ring = (i - 1) % 3
         kind = f'{obj}+{badge}+r{ring}'
-        # kind repeat max 2: ring/badge ghumao
+        # kind repeat max 2: rotate ring/badge
         tries = 0
         while kinds.count(kind) >= 2 and tries < 12:
             ring = (ring + 1) % 3
@@ -208,7 +208,7 @@ def build(name):
             svg = (f'<svg class="vsvg" viewBox="0 0 1000 800" preserveAspectRatio="xMidYMid meet">'
                    f'<g class="ring">{ring_svg(ring, accent)}</g><g class="obj"{flip_t}>{OBJECTS[obj](accent)}</g><g class="bdg">{badge_svg(badge, 838, 150)}</g></svg>')
         else:
-            # Landscape: EK bada object beech mein (452px uncha) + poora frame bharta neon environment
+            # Landscape: ONE big object in the middle (452px tall) + a neon environment filling the whole frame
             sx = -0.54 if flip else 0.54
             svg = (f'<svg class="vsvg" viewBox="0 0 1800 452" preserveAspectRatio="xMidYMid meet">'
                    f'{env_svg(i, accent)}'

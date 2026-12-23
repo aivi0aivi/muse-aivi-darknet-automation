@@ -4,30 +4,30 @@
 - **Agent:** Competitor Spy
 - **Topic:** Google Messages RCS zero-click chain
 - **Channel:** @AIVI-DARKNET-ETHICAL, Short 1080x1920, ~2 min, 28 sentences
-- **Counts khud verify kiye:** 28 Sentence (Devanagari voice), 28 Subtitle (Indian Hinglish Roman), 28 Visual Idea, 28 Copy-Paste AI Prompt — koi skip nahi
+- **Counts verified myself:** 28 Sentence (Devanagari voice), 28 Subtitle (Indian Hinglish Roman), 28 Visual Idea, 28 Copy-Paste AI Prompt — no skips
 - **Hook:** "Bina tap kiye, phone ke andar code?" Doosra slam: "Google Messages mein ye chain mili!" Kinetic: BINA TAP KIYE → PHONE KE ANDAR → CODE?
 - **Title:** Bina Tap Kiye Phone Ke Andar Code? Google Messages RCS Chain Samjho!
 - **Cover:** BINA TAP CODE?
-- **Standard:** Dark neon terminal, upar AIVI DARKNET + RCS ZERO-CLICK tag, har scene badalta bada bold title, full-frame related animation, footer bilkul nahi. Indian Hinglish Roman copy/subtitles, Devanagari sirf TTS, key word peela. Voice 1.
-- **Verdict:** ✅ PASS — batch production ke liye ready hai. Final Check APPROVED ke bina final nahi, upload Muse manage karega sirf APPROVED wala. Kuch abhi publish/upload nahi kiya gaya.
+- **Standard:** Dark neon terminal, above AIVI DARKNET + RCS ZERO-CLICK tag, every scene changing big bold title, full-frame related animation, absolutely no footer. Indian Hinglish Roman copy/subtitles, Devanagari only for TTS, the key word in yellow. Voice 1.
+- **Verdict:** ✅ PASS — batch production for is ready. Without Final Check APPROVED final not, upload Muse manage will do only APPROVED. Some right now publish/did not upload went.
 
 ## Duplicate check
-- Google Messages RCS par apni queue mein pehle koi script/video nahi hai — sirf yahi Short pack aur hook pack hai.
-- Queue wale Ivanti/Storm-3429 Long aur WeChat zero-click Short alag topics hain. WeChat wala bhi zero-click hai, lekin woh friend-request chain hai — dono ko milana mat, har ek ki sach ki hadd alag hai.
+- Google Messages RCS on own queue in first/before any script/video is not — only this very Short pack and hook pack is.
+- Queue Ivanti/Storm-3429 Long and WeChat zero-click Short separate topics are. WeChat also zero-click is, but that friend-request chain is — both to to match do not, each of truth of limit separate is.
 
 ## Competitor angle + style
-- Hindi phone-safety content aam taur par "anjan link par click mat karo" sikhata hai. Hamara angle usi salah ko todta hai: **bina tap kiye bhi chain chal sakti thi**, isliye asal bachav update hai. Ye twist audience ko rokega aur seekh bhi saaf hai — Play Store se Google Messages update, auto-update on.
-- Hook sawal ke roop mein hai aur clarity line sach turant saaf kar deti hai.
-- Dark neon standard sahi rakha hai: RCS ZERO-CLICK tag, har scene bada bold title, footer nahi, subtitles Roman Hinglish peele key word ke saath.
+- Hindi phone-safety content usually "anjan link par click mat karo" teaches is. Our angle that same advice to todta is: **without tap did also chain run can was**, therefore real protection update is. This twist audience to rokega and lesson also is clear — Play Store from Google Messages update, auto-update on.
+- Hook question of roop in is and clarity line truth immediately clear do gives is.
+- Dark neon standard correct kept is: RCS ZERO-CLICK tag, every scene big bold title, no footer, subtitles Roman Hinglish yellow key word with.
 
 ## Accuracy check
-- **Ye research demonstration hai, asal hamle report nahi hue** — clarity line, script, subtitle aur description chaaron mein saaf hai. Pakka hamla kahin nahi kaha gaya; title mein bhi "Chain Samjho" hai, hamle ka daava nahi.
-- **Koi CVE assign nahi hua** — script mein saaf bola gaya hai, koi number invent nahi kiya gaya.
-- Fix sahi bataya gaya hai: Play Store se Google Messages app update, auto-update on rakho.
-- Chain chalana nahi sikhaya gaya, sirf samjhaya aur bachav bataya gaya hai.
+- **This research demonstration is, real attacks report not happened** — clarity line, script, subtitle and description all four in is clear. Certain attack nowhere was said; in the title also "Chain Samjho" is, attacks of no claim.
+- **Any CVE assign not happened** — in the script clear said went is, any number invent not was done.
+- Fix correct was explained is: Play Store from Google Messages app update, auto-update on keep.
+- Chain to run was not taught, only explained and protection was explained is.
 
 ## Recommendation
-- ✅ Isi hook/title/cover ke saath batch mein Short banao.
-- Video Final Check APPROVED ke bina final nahi mani jayegi; upload Muse manage karega sirf APPROVED wala.
+- ✅ This same hook/title/cover with batch in Short make.
+- Video Without Final Check APPROVED final not considered will go; upload Muse manage will do only APPROVED.
 
-*Competitor Spy report — isi chat mein save/report kiya gaya. Internal approval AIVI Owner dega.*
+*Competitor Spy report — this same chat in save/report was done. Internal approval AIVI Owner will give.*

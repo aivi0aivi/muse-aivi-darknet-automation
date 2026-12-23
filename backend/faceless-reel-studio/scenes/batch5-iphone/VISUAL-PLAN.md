@@ -1,8 +1,8 @@
 # iPhone Private Relay Short — Visual Plan (22 Dec 2026)
 
-**Style choice: Style 2 Dark Neon Terminal** — wajah: ye iOS 27.3 Private Relay IP-leak regression / WebTransport technical privacy-bug content hai, scam/awareness nahi; 3-style rule mein technical ke liye Dark Neon hai. Ek video ek style, mix nahi.
+**Style choice: Style 2 Dark Neon Terminal** — reason: this iOS 27.3 Private Relay IP-leak regression / WebTransport technical privacy-bug content is, scam/awareness not; 3-style rule in technical for Dark Neon is. One video, one style, no mixing.
 
-| # | Title | Subtitle | Visual kind |
+|  #  |  Title  |  Subtitle  |  Visual kind  |
 |---|---|---|---|
 | 1 | Privacy ON IP Leak! | Privacy ON, phir bhi **real IP leak** | shield+arrow+r0 |
 | 2 | Private Relay IP Chhupata | Private Relay **IP chhupane** ke liye bana | wifi+warn+r1 |

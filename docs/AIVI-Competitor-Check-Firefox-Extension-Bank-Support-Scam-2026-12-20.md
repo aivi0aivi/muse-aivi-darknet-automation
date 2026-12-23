@@ -2,37 +2,37 @@
 
 - **Date:** 20 Dec 2026
 - **Agent:** Competitor Spy
-- **Topic:** Fake bank support + Firefox extension scam — password, cookie, OTP chori ka khatra
+- **Topic:** Fake bank support + Firefox extension scam — password, cookie, OTP theft of danger
 - **Long:** AIVI DARKNET (@AIVIDARKNET), ~5–6 minute
-- **Companion Short:** AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL), ~2 minute, CTA long video ki taraf
+- **Companion Short:** AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL), ~2 minute, CTA long video towards
 - **Hook:** "Ek extension, password-cookie-OTP khatre mein!" + "Aur ye extension install karwaya fake bank support ne."
 - **Title:** Fake Bank Support Ne Extension Lagwaya, Password-OTP Khatre Mein!
 - **Thumbnail/cover:** SUPPORT NAKLI!
-- **Source:** The Hacker News (script/hook pack mein link hai)
-- **Verdict:** ✅ PASS (ek zaroori fix ke saath) — Short pack final hai; long video production mein neeche wala purana daava badalna hoga. Kuch publish/upload nahi kiya gaya.
+- **Source:** The Hacker News (script/hook pack in link is)
+- **Verdict:** ✅ PASS (one necessary fix with) — Short pack is final; long video production in the below old claim to change will be. Nothing was published/uploaded.
 
 ## Duplicate check
-- Firefox/bank support/extension scam par apni queue mein pehle koi script/video nahi hai — sirf yahi long + hook + Short pack hai.
-- Fake AI App / session hijack aur ClickFix wale purane topics alag hain (app/session aur command paste), ye browser extension + fake support call hai — duplicate nahi.
-- Queue topics (iPhone Private Relay IP leak Short, ServiceNow AI sandbox escape Short) alag hain, chain ke hisaab se baad mein honge.
+- Firefox/bank support/extension scam on own queue in first/before any script/video is not — only this very long + hook + Short pack is.
+- Fake AI App / session hijack and ClickFix old topics separate are (app/session and command paste), this browser extension + fake support call is — duplicate not.
+- Queue topics (iPhone Private Relay IP leak Short, ServiceNow AI sandbox escape Short) separate are, chain according to after in will be.
 
 ## Competitor angle
-- India mein fake bank customer-care content aam taur par nakli number, OTP maangna aur screen-sharing app install karwane par hota hai.
-- Hamara angle usse aage hai: **official Firefox add-ons site par diagnostic tool ban kar aaye 19 malicious extensions**, jo fake support ke kehne par install karwaye gaye aur password ke saath session cookie + OTP tak harvest kar sakte the.
-- "Official store se aaya, phir bhi khatarnak" aur "cookie gaya toh password ke bina session khatre mein" — ye do seekh aam scam-awareness se alag aur yaad rakhne layak hain.
-- Bachav checklist practical hai: support ke kehne par install nahi, official number par khud call, banking ke liye alag browser, unknown add-on hatao, shak ho toh sessions band karwao.
+- India in fake bank customer-care content usually fake number, OTP maangna and screen-sharing app install karwane on happens is.
+- Our angle from that ahead is: **official Firefox add-ons site on diagnostic tool ban do came 19 malicious extensions**, which fake support of kehne on install karwaye went and password with session cookie + OTP until harvest do can the.
+- "Official store se aaya, phir bhi khatarnak" and "cookie gaya toh password ke bina session khatre mein" — this do lesson common scam-awareness from separate and memory keeping layak are.
+- Protection checklist practical is: support of kehne on install not, official number on itself call, banking for separate browser, unknown add-on remove, doubt be then sessions band karwao.
 
-## Accuracy / galat daava check
-- Short pack sahi hai: "khatre mein" wording rakhi hai, "teeno chale gaye" jaisa pakka daava nahi hai, kyunki add-ons data harvest **kar sakte the**.
-- **⚠️ Zaroori fix (long video):** Long script file mein abhi bhi purana draft hai — Scene 1 hook mein "password, cookie, OTP teeno chale gaye!", title option mein "Password OTP Sab Chala Gaya!", aur thumbnail text "BANK SUPPORT?" likha hai. Production mein ye teeno final wale se badlein:
+## Accuracy / wrong claim check
+- Short pack is correct: "khatre mein" wording kept is, "teeno chale gaye" like no firm claim is, because add-ons data harvest **do can the**.
+- **⚠️ Necessary fix (long video):** Long script file in right now also old draft is — Scene 1 hook in "password, cookie, OTP teeno chale gaye!", title option in "Password OTP Sab Chala Gaya!", and thumbnail text "BANK SUPPORT?" written is. Production in this all three final from badlein:
   - Hook: "Ek extension, password-cookie-OTP khatre mein!" + clarity line
   - Title: "Fake Bank Support Ne Extension Lagwaya, Password-OTP Khatre Mein!"
   - Thumbnail/cover aur video ke upar wala title: "SUPPORT NAKLI!"
-- Numbers (19 add-ons, 89 versions, 53 domains, average 53 daily users) source ke hisaab se hain; chhoti sankhya ko bada karke na bolein, script mein "nishaana bada tha — corporate banking" kehna sahi santulan hai.
-- Script mein extension banane ya hamla dohrane ka koi step nahi hai; sirf jaal ki pehchan aur bachav hai.
+- Numbers (19 add-ons, 89 versions, 53 domains, average 53 daily users) source according to are; small sankhya to big by doing not bolein, in the script "nishaana bada tha — corporate banking" to say correct santulan is.
+- In the script extension making or attack dohrane of any step is not; only trap of identity and protection is.
 
 ## Recommendation
-- ✅ Upar wale fix ke saath batch mein long + companion Short banao — diagram animation, v3 voice, subtitles upar safe zone (~65–72%).
-- Short ke description/CTA se long video (@AIVIDARKNET) par traffic bhejo, jo pack mein ready hai.
+- ✅ The above fix with batch in long + companion Short make — diagram animation, v3 voice, subtitles above safe zone (~65–72%).
+- Short of description/CTA from long video (@AIVIDARKNET) on traffic send, which pack in is ready.
 
-*Competitor Spy report — isi chat mein save/report kiya gaya. Internal approval AIVI Owner dega, YouTube manual upload user karega.*
+*Competitor Spy report — this same chat in save/report was done. Internal approval AIVI Owner will give, YouTube manual upload user will do.*

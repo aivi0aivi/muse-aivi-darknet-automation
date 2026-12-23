@@ -8,9 +8,9 @@ for p in /hf-cache-aivi/chrome/chrome-headless-shell/*/chrome-headless-shell-lin
 done
 export CHROME_BIN
 exec 9>logs/render-queue.lock
-echo "lock ka intezaar $(date -u +%H:%M:%S) UTC"
+echo "waiting for the lock $(date -u +%H:%M:%S) UTC"
 flock 9
-echo "v4 lock mil gaya $(date -u +%H:%M:%S) UTC"
+echo "v4 lock acquired $(date -u +%H:%M:%S) UTC"
 cd scenes/drupal-long || exit 1
 [ -f silent.mp4 ] && mv -f silent.mp4 silent-v3.mp4
 timeout 7200 npx -y hyperframes@0.10.56 render --fps 24 --workers 2 --output silent.mp4

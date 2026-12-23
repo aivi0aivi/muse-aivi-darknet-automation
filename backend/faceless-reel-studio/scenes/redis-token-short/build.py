@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-"""Redis GitHub Token Short DEMO (pehle 9 scene) — Password Leak reference animation level.
-Boss order 22 Dec: naya Short banne se pehle demo. Footer kabhi nahi."""
+"""Redis GitHub Token Short DEMO (first 9 scenes) — Password Leak reference animation level.
+Boss order 22 Dec: demo before making the new Short. Never a footer."""
 import os, subprocess, json, concurrent.futures, random
 HERE=os.path.dirname(os.path.abspath(__file__)); os.chdir(HERE)
 VOICE='avocado_v2:vdc_31875_hi_in_0c994afa'

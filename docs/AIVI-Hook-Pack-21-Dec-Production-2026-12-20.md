@@ -1,21 +1,21 @@
-# AIVI Hook Pack — 21 Dec Production (5 Naye Scripts)
+# AIVI Hook Pack — 21 Dec Production (5 New Scripts)
 
 - **Date:** 20 Dec 2026
-- **Production:** Kal 21 Dec batch time
-- **Final lock:** Premium motion graphics, Voice 1 FINAL, Devanagari sentences, long 6–7 minute practical+recovery, Short ~2 minute, captions upar safe zone
-- **Gate:** Final Check APPROVED ke bina koi video final nahi
-- **Note:** Keenadu Short pehle se process aur Competitor PASS hai; use dobara process nahi kiya gaya. Neeche baaki 5 naye scripts ke final hook/title/thumbnail/cover hain.
-- **Status:** Kuch publish/upload nahi karna.
+- **Production:** Tomorrow 21 Dec batch time
+- **Final lock:** Premium motion graphics, Voice 1 FINAL, Devanagari sentences, long 6–7 minute practical+recovery, Short ~2 minute, captions above safe zone
+- **Gate:** Without Final Check APPROVED any video final not
+- **Note:** Keenadu Short first/before from process and Competitor PASS is; it again process not was done. Below remaining 5 new scripts of final hook/title/thumbnail/cover are.
+- **Status:** Some publish/upload do not do.
 
 ---
 
-## 1) Keenadu Sasta Tablet — Long @AIVIDARKNET
+## 1) Keenadu Cheap Tablet — Long @AIVIDARKNET
 
 - **Script:** `AIVI-Long-Script-Keenadu-Sasta-Tablet-2026-12-20.md` (61 sentences)
 - **Source:** https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html
-- **Accuracy:** Baat kuch saste/no-name tablets ki hai, har saste tablet ki nahi. 2,20,000+ aankda devices ka hai, sirf tablets ka nahi.
+- **Accuracy:** Thing some saste/no-name tablets of is, every saste tablet of not. 2,20,000+ aankda devices of is, only tablets of not.
 
-### Final hook — pehle 2 second kinetic slam (96/100)
+### Final hook — the first 2 seconds kinetic slam (96/100)
 
 > **“Naya tablet, pehle din se hack?”**
 
@@ -49,9 +49,9 @@ Backup hooks:
 
 - **Script:** `AIVI-Long-Script-Mitel-MiCollab-Office-Phone-2026-12-20.md` (58 sentences)
 - **Source:** http://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html
-- **Accuracy:** 8 kamzoriyan actively exploit ho rahi hain; script educational/defensive hai, attack steps nahi.
+- **Accuracy:** 8 kamzoriyan actively exploit be ongoing are; script educational/defensive is, attack steps not.
 
-### Final hook — pehle 2 second kinetic slam (95/100)
+### Final hook — the first 2 seconds kinetic slam (95/100)
 
 > **“Office phone, hacker ka darwaza!”**
 
@@ -86,7 +86,7 @@ Backup hooks:
 - **Script:** `AIVI-Short-Script-Mitel-MiCollab-Office-Phone-2026-12-20.md` (27 sentences)
 - **Source:** http://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html
 
-### Final hook — pehle 2 second kinetic slam (95/100)
+### Final hook — the first 2 seconds kinetic slam (95/100)
 
 > **“Office phone = hacker ka darwaza!”**
 
@@ -108,7 +108,7 @@ Clarity line:
 
 > **HACKER KA DARWAZA?**
 
-Cover note: Draft “OFFICE PHONE = HACKER KA DARWAZA?” lamba tha; cover par sirf “HACKER KA DARWAZA?” bada rakho, phone card visual se office context saaf hoga.
+Cover note: Draft “OFFICE PHONE = HACKER KA DARWAZA?” long was; cover on only “HACKER KA DARWAZA?” big keep, phone card visual from office context clear will be.
 
 Backup hooks:
 - 92/100 — “Phone meeting ke liye, raasta hacker ke liye!”
@@ -120,9 +120,9 @@ Backup hooks:
 
 - **Script:** `AIVI-Long-Script-Bitcoin-Taproot-Private-Key-2026-12-20.md` (57 sentences)
 - **Source:** http://thehackernews.com/2026/12/flawed-signatures-let-researchers.html
-- **Accuracy:** 678 private keys recover hui; har wallet khatre mein nahi hai. Keys use/publish nahi ki gayin, ye baat script mein saaf rahe.
+- **Accuracy:** 678 private keys recover happened; every wallet in danger is not. Keys it/publish not of gayin, this thing in the script clear ongoing.
 
-### Final hook — pehle 2 second kinetic slam (96/100)
+### Final hook — the first 2 seconds kinetic slam (96/100)
 
 > **“Public signature se 678 private keys?”**
 
@@ -157,7 +157,7 @@ Backup hooks:
 - **Script:** `AIVI-Short-Script-Bitcoin-Taproot-Private-Key-2026-12-20.md` (26 sentences)
 - **Source:** http://thehackernews.com/2026/12/flawed-signatures-let-researchers.html
 
-### Final hook — pehle 2 second kinetic slam (96/100)
+### Final hook — the first 2 seconds kinetic slam (96/100)
 
 > **“Signature dekha, chaabi nikal aayi!”**
 
@@ -179,7 +179,7 @@ Clarity line:
 
 > **678 CHAABIYAN?**
 
-Cover note: Long ke thumbnail “SIGNATURE SE CHAABI?” se alag rakha gaya hai. Cream background, signature card, chaabi card aur bada 678 badge.
+Cover note: Long of thumbnail “SIGNATURE SE CHAABI?” from separate was kept is. Cream background, signature card, key card and big 678 badge.
 
 Backup hooks:
 - 93/100 — “678 private keys sirf signature se?”
@@ -189,53 +189,53 @@ Backup hooks:
 
 ## Chain status
 
-Ye pack Shorts Scripter ko bheja gaya hai taaki woh Short packs final/align kare aur long scripts ke saath chain Competitor Spy tak badhaye. Keenadu Short dobara process nahi hoga. Video kal batch time par banegi, Final Check APPROVED ke bina koi final nahi. Kuch publish/upload nahi karna.
+This pack Shorts Scripter to was sent is so that that Short packs final/align do and long scripts with chain Competitor Spy until badhaye. Keenadu Short again process will not happen. Video tomorrow batch on time will be made, Without Final Check APPROVED any final not. Some publish/upload do not do.
 
 ---
 
-## Corrected facts update — Internet pack se verify (20 Dec 2026 raat)
+## Corrected facts update — Internet pack from verify (20 Dec 2026 night)
 
 Source pack: `AIVI-Internet-Script-Image-Pack-2026-12-20.md`
 
-Images sirf reference hain. Video mein unhe premium motion graphics cards ke roop mein recreate karna hai; copyrighted photo seedha use nahi karni.
+Images only reference are. In the video them premium motion graphics cards of roop in recreate must be done; copyrighted photo direct it not karni.
 
-### Keenadu — corrected counts aur facts
+### Keenadu — corrected counts and facts
 
-- Long ab **65 sentences**, Short ab **19 sentences**.
-- Warning banner **15 second tak band nahi hota**, phir **8 ghante baad dobara** aata hai.
-- Clean firmware ke baad **2 din warning na aaye toh device saaf** mana jata hai.
+- Long now **65 sentences**, Short now **19 sentences**.
+- Warning banner **15 second until band not happens**, then **8 hours after again** comes is.
+- Clean firmware after **2 day warning not came then device clear** mana goes is.
 - Hook/title/thumbnail unchanged:
-  - Long hook: “Naya tablet, pehle din se hack?”
+ - Long hook: “Naya tablet, pehle din se hack?”
   - Long title: **Naya Tablet Pehle Din Se Hack? Keenadu Backdoor Ka Poora Sach**
   - Long thumbnail: **PEHLE DIN SE HACK?**
-  - Short hook/title/cover pehle wale final hi rahenge, lekin updated 19-sentence script ke saath align karna hai.
+ - Short hook/title/cover first/before final will stay, but updated 19-sentence script with align must be done.
 
-### Mitel — corrected facts aur revised titles
+### Mitel — corrected facts and revised titles
 
-- Kul **15 flaws**, unmein se **8 exploited**.
-- Sabse bada flaw **CVE-2026-146868, CVSS 9.9**.
+- Total **15 flaws**, unmein from **8 exploited**.
+- The biggest flaw **CVE-2026-146868, CVSS 9.9**.
 - **CISA KEV deadline: 21 Dec 2026**.
-- Long **58 sentences**, Short ab **29 sentences**.
+- Long **58 sentences**, Short now **29 sentences**.
 - Hook unchanged:
-  - Long: “Office phone, hacker ka darwaza!”
-  - Short: “Office phone = hacker ka darwaza!”
-- Revised long title supersedes purana title:
+ - Long: “Office phone, hacker ka darwaza!”
+ - Short: “Office phone = hacker ka darwaza!”
+- Revised long title supersedes old title:
   > **Office Phone System Se Company Hack? 15 Kamzoriyan, 8 Live Exploit**
-- Revised Short title supersedes purana title:
+- Revised Short title supersedes old title:
   > **Office Phone Se Company Hack? 15 Kamzoriyan, 8 Live Exploit!**
 - Thumbnail/cover unchanged: **OFFICE PHONE HACK?** / **HACKER KA DARWAZA?**
-- Thumbnail chhota text update: “15 FLAWS • 8 LIVE”.
+- Thumbnail small text update: “15 FLAWS • 8 LIVE”.
 
-### Bitcoin Taproot — corrected facts aur revised long title
+### Bitcoin Taproot — corrected facts and revised long title
 
-- Nonce ke 6 bits zero nahi the; pattern hamesha **000001** tha.
-- Galaxy Research ke hisaab se **25 sweeps mein 5.67 BTC chori** is flaw se judi.
-- **678 keys Ledger ki thi, ye pakka claim nahi** karna hai.
-- Long ab **64 sentences**, Short ab **29 sentences**.
+- Nonce of 6 bits zero not the; pattern always **000001** was.
+- Galaxy Research according to **25 sweeps in 5.67 BTC theft** is flaw from connected.
+- **678 keys Ledger of was, this certain claim not** must be done.
+- Long now **64 sentences**, Short now **29 sentences**.
 - Hook unchanged:
-  - Long: “Public signature se 678 private keys?”
-  - Short: “Signature dekha, chaabi nikal aayi!”
-- Revised long title supersedes purana title:
+ - Long: “Public signature se 678 private keys?”
+ - Short: “Signature dekha, chaabi nikal aayi!”
+- Revised long title supersedes old title:
   > **Public Signature Se 678 Private Keys, 5.67 BTC Chori?**
 - Short title unchanged:
   > **Signature Dekha, Private Key Nikal Aayi? 678 Keys Ka Sach**
@@ -243,4 +243,4 @@ Images sirf reference hain. Video mein unhe premium motion graphics cards ke roo
 
 ### Chain status update
 
-Corrected pack Shorts Scripter ko bheja gaya hai taaki saare 6 scripts ke packs updated counts/facts se align hon aur Competitor Spy ko final check ke liye jayein. Kuch publish/upload nahi karna. Video kal batch time par banegi, Final Check APPROVED ke bina koi final nahi.
+Corrected pack Shorts Scripter to was sent is so that saare 6 scripts of packs updated counts/facts from align be and Competitor Spy to final check for jayein. Some publish/upload do not do. Video tomorrow batch on time will be made, Without Final Check APPROVED any final not.

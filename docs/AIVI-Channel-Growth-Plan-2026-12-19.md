@@ -1,61 +1,61 @@
 # AIVI DARKNET — Channel Growth Plan (Channel SEO Agent)
 Date: 19 Dec 2026
 
-## Sachchai pehle
+## Sachchai first/before
 - Main channel: 778 subscribers, last 28 days 260 views / 6.7 watch hours
-- Ek video: CTR 0.8%, average view duration 0:22
-- Target: 1,000 subscribers = 222 aur
-- Problem video ki quantity nahi hai. Problem hai: irregular upload, kamzor title/thumbnail (CTR), pehle 30 second mein log nikalna (retention), comments zero.
+- One video: CTR 0.8%, average view duration 0:22
+- Target: 1,000 subscribers = 222 and
+- Problem video of quantity is not. Problem is: irregular upload, weak title/thumbnail (CTR), first/before 30 second in log to take out (retention), comments zero.
 
-## Growth ka formula
-1. Ek hero channel: @AIVIDARKNET par saari energy. Dusra channel sirf Shorts/clips ke liye.
-2. Upload hafte mein 3 hi rakho, lekin Drive queue se best 3 chuno (titles/SEO score par). Production roz 5 long + 10 Shorts hai, isliye choice hai — ye hamara fayda hai.
-3. Har video: title mein viewer ka sawal/darr/fayda, thumbnail par 3-4 bade shabd, pehle 3 second mein hook.
-4. Topic mix: 1) Family-shareable safety/scam topics (naye log aayenge), 2) Beginner roadmap/career (subscribe karenge), 3) Practical labs (watch time badhega).
-5. Har video mein ek hi CTA: comment mein ek shabd (LEVEL / SAFE / HAAN-NAHI). Pinned comment turant, pehle ghante har reply.
-6. Shorts discovery ke liye, long videos trust aur watch time ke liye. Har Short description mein related long video ka link.
-7. Har Monday sirf 5 numbers: naye subscribers, CTR, average view duration, Shorts se subscribers, comments. Ek hafte mein sirf ek cheez badlo.
+## Growth of formula
+1. One hero channel: @AIVIDARKNET on all energy. Other channel only Shorts/clips for.
+2. Upload per week 3 keep, but Drive queue from best 3 choose (titles/SEO score on). Production daily 5 long + 10 Shorts is, therefore choice is — this our benefit is.
+3. Every video: in the title viewer of question/fear/benefit, thumbnail on 3-4 big word, first/before 3 second in hook.
+4. Topic mix: 1) Family-shareable safety/scam topics (new log will come), 2) Beginner roadmap/career (subscribe will do), 3) Practical labs (watch time badhega).
+5. Every in the video only one CTA: in the comments one word (LEVEL / SAFE / HAAN-NOT). Pinned comment immediately, first/before hours every reply.
+6. Shorts discovery for, long videos trust and watch time for. Every Short in the description related long video of link.
+7. Every Monday only 5 numbers: new subscribers, CTR, average view duration, Shorts from subscribers, comments. One per week only one cheez change.
 
-## Numbers jo sudharne hain
-- CTR: 0.8% -> pehle 3-4%, phir 5%+
-- Average view duration: 0:22 -> long par 2:30-3:30 minute
-- Comments: ~0 -> har long par 10-20
-- Upload: irregular -> hafte mein fix 3, bina gap
+## Numbers which sudharne are
+- CTR: 0.8% -> first/before 3-4%, then 5%+
+- Average view duration: 0:22 -> long on 2:30-3:30 minute
+- Comments: ~0 -> every long on 10-20
+- Upload: irregular -> per week fix 3, without gap
 
-## Pehle 7 din
-1. Dono channels ka About + banner ek style mein (hero/support role clear).
-2. 5 playlists banao, purane videos sahi playlist mein dalo.
-3. Sabse zyada views wale 5 purane videos ke title/thumbnail sudharo.
-4. Queue se best 3 videos chuno: 1 safety/scam, 1 roadmap, 1 practical.
-5. Upload din fix: Tue + Fri 7 PM long, ek Short beech mein. Sunday live tabhi jab comments mein jaan ho.
-6. Har upload par pinned comment + pehle ghante replies.
-7. Monday ko numbers dekho, jo topic jeeta usi ka sequel banao.
+## First/before 7 day
+1. Both channels of About + banner one style in (hero/support role clear).
+2. 5 playlists make, old videos correct playlist in dalo.
+3. The most views 5 old videos of title/thumbnail sudharo.
+4. Queue from best 3 videos choose: 1 safety/scam, 1 roadmap, 1 practical.
+5. Upload day fix: Tue + Fri 7 PM long, one Short in the middle. Sunday live only then when in the comments jaan be.
+6. Every upload on pinned comment + first/before hours replies.
+7. Monday to numbers see, which topic won that same of sequel make.
 
-## Kya nahi karna
-- Roz upload ka pressure nahi (quality/CTR girega).
-- Clickbait jhootha vaada nahi (retention marega).
-- Dono channels par same video nahi.
-- Ads abhi nahi — pehle organic CTR/retention theek karo.
+## What do not do
+- Daily upload of pressure not (quality/CTR girega).
+- Clickbait false promise not (retention marega).
+- Both channels on same video not.
+- Ads right now not — first/before organic CTR/retention okay do.
 
-Ek line: Sahi 3 videos + strong title/thumbnail + pehle 30 second ka hook + comments ka jawab = 778 se 1,000 ka raasta.
+One line: Correct 3 videos + strong title/thumbnail + first/before 30 second of hook + comments of answer = 778 from 1,000 of path.
 
 ## Channel split FINAL (19 Dec 2026, user confirmed)
-- AIVI DARKNET (@AIVIDARKNET): sirf long videos
-- AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL): sirf Shorts
-- Har Short ke description/pinned comment mein related long video ka link, taaki Shorts wala viewer main channel par aaye.
+- AIVI DARKNET (@AIVIDARKNET): only long videos
+- AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL): only Shorts
+- Every Short of description/in the pinned comment related long video of link, so that Shorts viewer main on the channel came.
 
-## Upload timing (Channel SEO salah, 19 Dec 2026 — test karke confirm karna hai)
-- Long (@AIVIDARKNET): Tue + Fri shaam 7:00 PM IST publish. Video 1 ghanta pehle unlisted upload karke processing/thumbnail/description/pinned comment ready rakho, 7 baje public karo, pehla 1 ghanta comments ke reply do.
-- Shorts (@AIVI-DARKNET-ETHICAL): dopahar 12:30-1:30 PM ya shaam 7:30-8:30 PM IST. Long wale din Short usse 30-60 min pehle lagao, description mein long ka link.
-- Sunday: live/community ke liye shaam 5 PM (tabhi jab comments mein jaan ho).
-- Raat 11 baje ke baad aur subah 6-9 baje upload avoid karo (audience India, student/beginner).
-- 2-3 hafte ek hi timing rakho, phir YouTube Studio > Analytics > Audience > "When your viewers are on YouTube" dekh kar timing apne data se fix karo. Timing se zyada title/thumbnail/hook matter karta hai.
+## Upload timing (Channel SEO advice, 19 Dec 2026 — test by doing confirm must be done)
+- Long (@AIVIDARKNET): Tue + Fri evening 7:00 PM IST publish. Video 1 hour first/before unlisted upload by doing processing/thumbnail/description/pinned comment ready keep, 7 baje public do, first 1 hour comments of reply do.
+- Shorts (@AIVI-DARKNET-ETHICAL): afternoon 12:30-1:30 PM or evening 7:30-8:30 PM IST. Long day Short from that 30-60 min first/before apply, in the description long of link.
+- Sunday: live/community for evening 5 PM (only then when in the comments jaan be).
+- Night 11 baje after and morning 6-9 baje upload avoid do (audience India, student/beginner).
+- 2-3 week only one timing keep, then YouTube Studio > Analytics > Audience > "When your viewers are on YouTube" see do timing own data from fix do. Timing more than title/thumbnail/hook matter does is.
 
-## Hafte ke 3 upload din (salah, 19 Dec 2026)
+## Week of 3 upload day (advice, 19 Dec 2026)
 1. Tuesday 7:00 PM IST — Long video, AIVI DARKNET
-2. Thursday 7:30 PM IST — Short, AIVI-DARKNET-ETHICAL (Friday long ka teaser, description mein long channel ka link)
+2. Thursday 7:30 PM IST — Short, AIVI-DARKNET-ETHICAL (Friday long of teaser, in the description long channel of link)
 3. Friday 7:00 PM IST — Long video, AIVI DARKNET
-Har upload se 1 ghanta pehle unlisted ready, public ke baad pehla 1 ghanta comments reply. Sunday dopahar 12:30 ek extra Short optional hai, majboori nahi.
+Every upload from 1 hour first/before unlisted ready, public after first 1 hour comments reply. Sunday afternoon 12:30 one extra Short optional is, majboori not.
 
 ## Thumbnail style FINAL (20 Dec 2026)
-Premium motion graphics style ke saath thumbnail bhi waisa hi: cream background, 3-4 bade bold key words, orange accent, ek saaf card/icon. Title aur thumbnail alag baat kahein, dono milkar curiosity banayein.
+Premium motion graphics style with thumbnail also like that: cream background, 3-4 big bold key words, orange accent, one clear card/icon. Title and thumbnail separate thing kahein, both milkar curiosity banayein.

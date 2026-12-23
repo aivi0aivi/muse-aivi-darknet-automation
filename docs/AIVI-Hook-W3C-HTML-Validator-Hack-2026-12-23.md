@@ -3,18 +3,18 @@
 - **Date:** 23 Dec 2026
 - **Channel:** AIVI DARKNET (@AIVIDARKNET) — Long 1920x1080, 6–7 minute
 - **Script:** `AIVI-Long-Script-W3C-HTML-Validator-Hack-2026-12-23.md` (59 sentences)
-- **Topic:** W3C HTML Validator hack, password hash chori
+- **Topic:** W3C HTML Validator hack, password hash theft
 - **Style choice:** Style 2 Dark Neon Terminal
-- **Style wajah:** Server breach technical topic hai.
+- **Style reason:** Server breach technical topic is.
 - **Source:** https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html
-- **Voice:** Voice 1 FINAL; Devanagari sirf TTS ke liye, screen par nahi
+- **Voice:** Voice 1 FINAL; Devanagari only for TTS for, not on screen
 - **Screen copy:** Indian Hinglish Roman
-- **Layout:** Upar AIVI DARKNET badge + W3C HACK topic tag + bada bold title, beech mein key word se related ek bada full-frame visual, subtitle 65–72% safe zone mein alag saaf band aur key word peela. Text ke upar text, duplicate subtitle text, khaali frame aur footer bilkul nahi. Template max 2 scene. Asal animated motion graphics, static icon band.
-- **QA:** Render se pehle automatic QA pass; pehle 3 scene saaf tabhi poora render.
-- **Accuracy:** Kitne account/hash chori hue bataya nahi gaya. Mail misuse ka saboot nahi mila. Password hash chori ka matlab har asal password mil gaya, ye claim nahi hai.
-- **Status:** Hook/title/thumbnail final. Chain aage: Shorts Scripter → Competitor Spy → batch production → QA + Final Check APPROVED ke bina final nahi. Kuch publish/upload nahi karna.
+- **Layout:** AIVI DARKNET badge at the top + W3C HACK topic tag + big bold title, in the middle related to the key word one big full-frame visual, subtitle 65–72% safe zone in separate clear band and the key word in yellow. Text over text, duplicate subtitle text, empty frame and absolutely no footer. Template max 2 scene. Real animated motion graphics, no static icons.
+- **QA:** Before rendering automatic QA pass; the first 3 scenes clean only then the full render.
+- **Accuracy:** How many account/hash theft happened told not went. Mail misuse of no proof was found. Password hash theft of meaning every real password was found, this claim is not.
+- **Status:** Hook/title/thumbnail final. Chain ahead: Shorts Scripter → Competitor Spy → batch production → QA + Without Final Check APPROVED final not. Some publish/upload do not do.
 
-## Final hook — pehle 2 second kinetic slam (96/100)
+## Final hook — the first 2 seconds kinetic slam (96/100)
 
 > **“Website check wala tool hi hack!”**
 

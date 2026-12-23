@@ -1,22 +1,22 @@
 # AIVI Growth Crew — Adapted Pack Ready
 
-Growth Crew zip ko AIVI DARKNET ke liye adapt kar diya gaya hai.
+Growth Crew zip to AIVI DARKNET for adapt do was given is.
 
-## Kya badla
-- Local service (AC-type) focus hata kar **cyber security teaching + YouTube growth + startup pentesting** focus lagaya
-- AIVI Brief banaya: 778 subscribers, 1,000 target, dono channels, hafte mein 3 videos, v3 voice
-- 6 agents ko existing AIVI team se joda — nayi alag team ka confusion nahi
-- Teen modes: **Content Mode** (har hafte), **Business Mode** (leads), **Launch Mode** (30 din)
-- Approval gates aur ethical boundary har agent mein likhi: zero auto-posting, permission bina testing nahi, fake proof nahi
-- Optional third-party upsells pack se bahar rakhe
+## What changed
+- Local service (AC-type) focus moved away do **cyber security teaching + YouTube growth + startup pentesting** focus lagaya
+- AIVI Brief made: 778 subscribers, 1,000 target, both channels, per week 3 videos, v3 voice
+- 6 agents to existing AIVI team from connected — new separate team of confusion not
+- Three modes: **Content Mode** (every week), **Business Mode** (leads), **Launch Mode** (30 day)
+- Approval gates and ethical boundary every agent in written: zero auto-posting, permission without testing not, fake proof not
+- Optional third-party upsells pack from outside kept
 
-## Pack mein kya hai
-- `AIVI-Growth-Crew/README.md` — poora system
-- `AIVI-Growth-Crew/AIVI-Brief.md` — saare agents ka single source of truth
+## Pack in what is
+- `AIVI-Growth-Crew/README.md` — complete system
+- `AIVI-Growth-Crew/AIVI-Brief.md` — saare agents of single source of truth
 - `AIVI-Growth-Crew/agents/` — 6 adapted agents
-- `AIVI-Growth-Crew/FIRST-RUN.md` — pehla hafta, 778 → 1,000 ki taraf
-- `AIVI-Growth-Crew/templates/` — KPI tracker (baseline bhara hua) + approval checklist
-- `AIVI-Growth-Crew.zip` — poora pack ek file mein
+- `AIVI-Growth-Crew/FIRST-RUN.md` — first week, 778 → 1,000 towards
+- `AIVI-Growth-Crew/templates/` — KPI tracker (baseline filled happened) + approval checklist
+- `AIVI-Growth-Crew.zip` — complete pack one file in
 
-## Chalana kaise hai
-Bas bolo: **"Content Mode chalao"** ya **"Launch Mode chalao"**. Koi alag software ya password nahi chahiye.
+## To run how is
+Just speak: **"Content Mode chalao"** or **"Launch Mode chalao"**. Any separate software or password not is needed.

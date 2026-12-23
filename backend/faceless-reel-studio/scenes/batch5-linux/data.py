@@ -196,7 +196,7 @@ S = [
  "<b>AIVI DARKNET</b> ke saath bane raho"),
 ]
 
-# Devanagari TTS text, S ke har sentence ke saath aligned
+# Devanagari TTS text, aligned with every sentence in S
 T = [
 "फ़ीचर बंद था, फिर भी सर्वर ख़तरे में था।",
 "ये कहानी है लिनक्स कर्नल की एक क्रिटिकल कमज़ोरी की, सी वी ई, दो हज़ार छब्बीस, नौ आठ चार तीन दो।",

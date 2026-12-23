@@ -1,35 +1,35 @@
-# AIVI Competitor Check — Fake MCP Server Crypto Chori (Long + Companion Short)
+# AIVI Competitor Check — Fake MCP Server Crypto Theft (Long + Companion Short)
 
 - **Date:** 21 Dec 2026
 - **Agent:** Competitor Spy
-- **Topic:** Fake MCP Servers — AI coding tool se crypto chori
-- **Long:** @AIVIDARKNET, 1920x1080, 6–7 min, 64 sentences (count verify kiya)
-- **Short:** @AIVI-DARKNET-ETHICAL, 1080x1920, ~2 min, 29 sentences (count verify kiya, har sentence Visual Idea + Copy-Paste AI Prompt)
+- **Topic:** Fake MCP Servers — AI coding tool from crypto theft
+- **Long:** @AIVIDARKNET, 1920x1080, 6–7 min, 64 sentences (count verify did)
+- **Short:** @AIVI-DARKNET-ETHICAL, 1080x1920, ~2 min, 29 sentences (count verify did, every sentence Visual Idea + Copy-Paste AI Prompt)
 - **Hook:** "AI ko tool diya, crypto chori ho gaya!" Kinetic: AI KO TOOL DIYA → CRYPTO → CHORI HO GAYA!
 - **Long title/thumbnail:** AI Ko Tool Diya, Crypto Chori! Fake MCP Server Ka Jaal / AI TOOL = CHOR? (chhota text FAKE MCP SERVER)
 - **Short title/cover:** AI Tool Diya, Crypto Chori? Fake MCP Jaal! / TOOL = CHOR?
-- **Standard:** Voice 1 FINAL, Devanagari sentences, premium motion graphics, captions upar safe zone
-- **Verdict:** ✅ PASS — dono batch production ke liye ready hain. Final Check APPROVED ke bina final nahi. Kuch publish/upload nahi kiya gaya.
+- **Standard:** Voice 1 FINAL, Devanagari sentences, premium motion graphics, captions above safe zone
+- **Verdict:** ✅ PASS — both batch production for are ready. Without Final Check APPROVED final not. Nothing was published/uploaded.
 
 ## Duplicate check
-- Fake MCP server par apni queue mein pehle koi script/video nahi hai — sirf yahi long, hook pack aur companion Short hai.
-- Ye purane Fake AI App (Facebook session) aur AI agent rotsquatting topics se alag hai: yahan AI coding agent ko diya gaya helper tool hi chor hai aur copy kiya wallet address badal jata hai.
-- Queue wale Oracle24Shell Long aur GitHub breach Short alag hain. Long/Short ke title-cover alag hain, Short ka CTA long ki taraf hai.
+- Fake MCP server on own queue in first/before any script/video is not — only this very long, hook pack and companion Short is.
+- This old Fake AI App (Facebook session) and AI agent rotsquatting topics from separate is: here AI coding agent to was given helper tool thief is and copy did wallet address changes.
+- Queue Oracle24Shell Long and GitHub breach Short separate are. Long/Short of title-cover separate are, Short of CTA long towards is.
 
 ## Competitor angle + motion graphics style
-- Hindi AI-tool content aam taur par "AI se kaam tez karo" par rukta hai. Hamara angle uska doosra pehlu hai: **AI ko diya gaya tool khud chor ho sakta hai**, aur search mein pehle aane wala repo bhi nakli ho sakta hai (54 mein se 18 searches mein fake repo pehle). Ye developers/startup audience ke liye naya aur seedha kaam ka hai.
-- Clarity line ("Helper tool asal mein chor tha; copy kiya wallet address bhi badal jata tha") MCP jaisi technical baat ko bina jargon ke samjha deti hai.
-- Motion graphics mein AI agent card se coin card fisalna, address badalte hue dikhana — kahani visual mein saaf hogi.
+- Hindi AI-tool content usually "AI se kaam tez karo" on stops is. Our angle its other pehlu is: **AI to was given tool itself thief it is possible**, and search in first/before coming repo also fake it is possible (54 out of 18 searches in fake repo first/before). This developers/startup audience for new and direct work of is.
+- Clarity line ("Helper tool asal mein chor tha; copy kiya wallet address bhi badal jata tha") MCP like technical thing to without jargon of understood gives is.
+- Motion graphics in AI agent card from coin card fisalna, address changing happened dikhana — story visual in clear will be.
 
 ## Accuracy check
-- Saare aankde script aur description mein ek jaise aur source ke hisaab se hain: **23 attacker addresses; ~$49,900 (16 Nov ke price par); 54 mein se 18 searches mein fake repo pehle; report ke samay 36 repos live the; GitHub ne 17 hataye.**
-- $49,900 ko script mein "un addresses par aaye" kaha gaya hai, kul chori ka pakka aankda nahi bataya gaya — ye sahi hai, production mein ise badha-chadha kar na bolein.
-- "36 repos live the" report ke samay ki baat hai — script mein "report ke samay" saaf bola gaya hai, aaj ki sthiti ka daava nahi hai.
-- Har MCP server ya har AI tool ko chor nahi bataya gaya — baat fake servers ki hai, title/thumbnail mein "Fake MCP" saaf hai.
-- Chori ka tareeka chalana nahi sikhaya gaya; seekh defensive hai — unknown MCP server mat chalao, repo owner/code check karo, paste kiya address hamesha milao.
+- Saare aankde script and in the description one like and source according to are: **23 attacker addresses; ~$49,900 (16 Nov of price on); 54 out of 18 searches in fake repo first/before; report of time 36 repos live the; GitHub 17 removed.**
+- $49,900 to in the script "un addresses par aaye" was said is, total theft of certain aankda not was explained — this is correct, production in ise increased-chadha do not bolein.
+- "36 repos live the" report of time of thing is — in the script "report ke samay" clear said went is, today's sthiti of no claim is.
+- Every MCP server or every AI tool to thief not was explained — thing fake servers of is, title/thumbnail in "Fake MCP" is clear.
+- Theft of way to run was not taught; lesson defensive is — unknown MCP server do not run, repo owner/code check do, paste did address always match.
 
 ## Recommendation
-- ✅ Isi hook/title/cover ke saath batch mein long + Short banao.
-- Dono videos Final Check APPROVED ke bina final nahi mani jayengi. Kuch publish/upload nahi kiya gaya; YouTube manual upload user karega.
+- ✅ This same hook/title/cover with batch in long + Short make.
+- Both videos Without Final Check APPROVED final not considered will go. Nothing was published/uploaded; YouTube manual upload user will do.
 
-*Competitor Spy report — isi chat mein save/report kiya gaya. Internal approval AIVI Owner dega.*
+*Competitor Spy report — this same chat in save/report was done. Internal approval AIVI Owner will give.*

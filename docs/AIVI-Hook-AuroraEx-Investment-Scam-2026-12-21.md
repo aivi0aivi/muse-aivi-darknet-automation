@@ -3,16 +3,16 @@
 - **Date:** 21 Dec 2026
 - **Channel:** AIVI DARKNET (@AIVIDARKNET) — Long 1920x1080, 6–7 minute
 - **Script:** `AIVI-Long-Script-AuroraEx-Investment-Scam-2026-12-21.md` (64 sentences)
-- **Topic:** AuroraEx investment scam — Android GhostBroker root aur iPhone DarkSwordBroker, 150+ crypto wallet target
+- **Topic:** AuroraEx investment scam — Android GhostBroker root and iPhone DarkSwordBroker, 150+ crypto wallet target
 - **Source:** https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html
-- **Voice:** Voice 1 FINAL; Devanagari sirf voice/TTS ke liye, screen par nahi dikhegi
-- **Screen copy:** Title, description, pinned comment, thumbnail aur subtitles sab Indian Hinglish Roman
-- **Style:** Dark neon terminal — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + INVESTMENT SCAM topic tag, har scene par badalta bada bold title, script ke key words se related full-frame animation, Indian Hinglish subtitle mein key word peela
-- **Footer:** Neeche “CYBER SECURITY • HINDI MEIN” footer/box bilkul nahi aayega
-- **Accuracy:** Kitna phaila aur successful compromise hua ya nahi, ye clear nahi hai. Isliye title/hook mein pakka kabza claim nahi kiya gaya. Fake APK paused topic isse alag hai, use ismein nahi milaya gaya.
-- **Status:** Hook/title/thumbnail final. Chain aage: Shorts Scripter → Competitor Spy → batch production → Final Check APPROVED ke bina final nahi. Kuch publish/upload nahi karna.
+- **Voice:** Voice 1 FINAL; Devanagari only voice/TTS for, not on screen will be visible
+- **Screen copy:** Title, description, pinned comment, thumbnail and subtitles all Indian Hinglish Roman
+- **Style:** Dark neon terminal — black/dark navy background, red-blue neon glow, above AIVI DARKNET + INVESTMENT SCAM topic tag, every scene on changing big bold title, script of key words from related full-frame animation, Indian Hinglish subtitle in the key word in yellow
+- **Footer:** Below “CYBER SECURITY • HINDI MEIN” footer/box not at all will come
+- **Accuracy:** How much phaila and successful compromise happened or not, this clear is not. Therefore title/hook in certain kabza claim not was done. Fake APK paused topic from this separate is, it in this not matched went.
+- **Status:** Hook/title/thumbnail final. Chain ahead: Shorts Scripter → Competitor Spy → batch production → Without Final Check APPROVED final not. Some publish/upload do not do.
 
-## Final hook — pehle 2 second kinetic slam (96/100)
+## Final hook — the first 2 seconds kinetic slam (96/100)
 
 > **“Investment app lagaya?”**
 
@@ -67,4 +67,4 @@ Thumbnail note: Black/dark navy background, red-blue neon glow, phone par invest
 - Fake AI Agent Skills Short
 - Gemini CLI PR Short
 
-Queue topics script file ke aakhir mein hain; unpar kaam chain ke hisaab se hoga.
+Queue topics script file of finally in are; unpar work chain according to will be.

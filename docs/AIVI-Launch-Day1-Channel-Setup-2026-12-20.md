@@ -1,8 +1,8 @@
 # AIVI Launch Day 1 — Channel Setup Pack (20 Dec 2026)
 
-**Kaam:** Launch plan ka 20 Dec wala kaam — channel roles final + 21 Dec ke liye dono channels ke About text copy-paste ready.
-**Final split (user decision 19 Dec 2026):** Long videos sirf **AIVI DARKNET (@AIVIDARKNET)**, Shorts sirf **AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL)**.
-**Publish:** Kuch auto nahi hoga. About text YouTube par user khud manual paste karega (suggested: 21 Dec 2026).
+**Work:** Launch plan of 20 Dec work — channel roles final + 21 Dec for both channels of About text copy-paste ready.
+**Final split (user decision 19 Dec 2026):** Long videos only **AIVI DARKNET (@AIVIDARKNET)**, Shorts only **AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL)**.
+**Publish:** Some auto will not happen. About text On YouTube user itself manual paste will do (suggested: 21 Dec 2026).
 
 ---
 
@@ -28,7 +28,7 @@ Comment mein apna level batao — Beginner, Intermediate ya Advanced — aur see
 #EthicalHacking #CyberSecurity #AIVIDARKNET
 ```
 
-**Purane draft se kya badla:** Sunday live ka pakka vaada hataya (live abhi shart ke saath hai, Launch plan Section 5), "Tuesday/Friday 7 PM" schedule line hatayi kyunki hafte ka upload split user ka faisla pending hai — jhootha schedule vaada nahi karna. Split final hote hi ek line jod denge.
+**Old draft from what changed:** Sunday live of certain promise removed (live right now shart with is, Launch plan Section 5), "Tuesday/Friday 7 PM" schedule line removed because week of upload split the user's decision is pending — false schedule promise do not do. Split final happen one line add will give.
 
 ## 2) @AIVI-DARKNET-ETHICAL (Shorts channel) — About copy-paste
 
@@ -50,24 +50,24 @@ Rule wahi hai: Permission ke bina testing nahi. Ye channel sirf educational aur 
 
 ## 3) Upload pack labelling check — 20 Dec 2026 (Morning Shift)
 
-Local upload packs check kiye gaye. 6 packs mein channel label missing/galat tha — fix kar diya:
+Local upload packs check were done. 6 packs in channel label missing/wrong was — fix did:
 
-| Pack | Pehle | Ab |
+| Pack | First/before | Now |
 |---|---|---|
 | Cloud Server Module 1 (long) | @aivi-darknet-ethical ❌ | @AIVIDARKNET — long, main channel ✅ |
-| LiteLLM (long) | label nahi tha | @AIVIDARKNET ✅ |
-| Safe Home Lab (long) | label nahi tha | @AIVIDARKNET + v5 remake faisla pending note ✅ |
-| 90 Din DAY1 (Short) | label nahi tha | @AIVI-DARKNET-ETHICAL ✅ |
-| Node.js JSON (Short) | label nahi tha | @AIVI-DARKNET-ETHICAL ✅ |
-| Password Reuse (Short) | label nahi tha | @AIVI-DARKNET-ETHICAL ✅ |
+| LiteLLM (long) | label was not | @AIVIDARKNET ✅ |
+| Safe Home Lab (long) | label was not | @AIVIDARKNET + v5 remake decision pending note ✅ |
+| 90 Day DAY1 (Short) | label was not | @AIVI-DARKNET-ETHICAL ✅ |
+| Node.js JSON (Short) | label was not | @AIVI-DARKNET-ETHICAL ✅ |
+| Password Reuse (Short) | label was not | @AIVI-DARKNET-ETHICAL ✅ |
 
-Baaki 9 packs pehle se sahi labelled the. Ab saare 15 local upload packs par sahi channel label hai.
-**Drive sync:** Inhi 6 packs ke Drive `upload-pack.txt` bhi Morning Shift mein update kar diye gaye hain (20 Dec 2026) — Drive pack kholne par sahi channel label milega: long = @AIVIDARKNET, Short = @AIVI-DARKNET-ETHICAL.
+Remaining 9 packs first/before from correct labelled the. Now saare 15 local upload packs on correct channel label is.
+**Drive sync:** These same 6 packs of Drive `upload-pack.txt` also Morning Shift in update did went are (20 Dec 2026) — Drive pack opening on correct channel label will be received: long = @AIVIDARKNET, Short = @AIVI-DARKNET-ETHICAL.
 
-## 4) Aaj (20 Dec) ka bacha hua kaam — queue mein
+## 4) Today (20 Dec) of remaining work — queue in
 
-- 🟡 Batch 1 (~08:06 IST): Microsoft long (Part 2 script ready) + WhatsApp SIM Short (script ready) + 1 aur Short — production batch time par hi shuru hoga.
-- ⏸ Fake APK Short: user-paused, nahi banegi. 21 Dec ko sirf ek reminder.
-- User ka aaj ka kaam: kuch nahi — jab chaaho Drive se koi ready pack manual upload kar sakte ho; About text kal (21 Dec) paste karna hai.
+- 🟡 Batch 1 (~08:06 IST): Microsoft long (Part 2 script ready) + WhatsApp SIM Short (script ready) + 1 and Short — production batch on time will start.
+- ⏸ Fake APK Short: user-paused, not will be made. 21 Dec to only one reminder.
+- The user's today's work: nothing — when chaaho Drive from any ready pack manual upload do can be; About text tomorrow (21 Dec) paste must be done.
 
-*Taiyaar: Morning Shift, 20 Dec 2026. Kuch publish/send/deploy/spend nahi hua.*
+*Ready: Morning Shift, 20 Dec 2026. Some publish/send/deploy/spend not happened.*

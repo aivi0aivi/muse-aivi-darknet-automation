@@ -1,10 +1,10 @@
-# Approval Checklist — Publish/Bhejne Se Pehle
+# Approval Checklist — Before Publishing/Sending
 
-- [ ] Video/script tumne dekha aur approve kiya
-- [ ] Voice v3 profile se match karti hai
-- [ ] Title/hook jhootha vaada nahi karta
-- [ ] Koi fake stat/review/certification claim nahi
-- [ ] Copyrighted music/video/logo nahi hai
-- [ ] Ethical boundary clear hai (permission bina testing nahi)
-- [ ] CTA ek hi hai aur saaf hai
-- [ ] Client message/ad hai toh pricing aur contact approved hai
+- [ ] You have watched/read and approved the video/script
+- [ ] The voice matches the v3 profile
+- [ ] The title/hook does not make a false promise
+- [ ] No fake stat/review/certification claim
+- [ ] No copyrighted music/video/logo
+- [ ] The ethical boundary is clear (no testing without permission)
+- [ ] There is only one CTA and it is clear
+- [ ] If it is a client message/ad, the pricing and contact are approved

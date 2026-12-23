@@ -1,10 +1,10 @@
 # AuroraEx Short — Visual Plan (22 Dec 2026, Cream staging)
 
-**Style choice: Style 1 Cream Premium Motion Graphics** — wajah: AuroraEx investment-scam awareness content hai (aam aadmi ko farzi investment app se bachana), Boss 3-style rule mein scam/awareness = Cream, Dark Neon hacker/technical/CVE ke liye. Ek video ek style, mix nahi.
+**Style choice: Style 1 Cream Premium Motion Graphics** — reason: AuroraEx investment-scam awareness content is (common man fake investment app from to protect), Boss 3-style rule in scam/awareness = Cream, Dark Neon hacker/technical/CVE for. One video, one style, no mixing.
 
-27 scene, 99.96s, 1080x1920. Title/caption/start/duration asal Dark Neon composition (scenes/batch7-aurora-short/index.html) se 27/27 exact same. Subtitle top 1280px = 66.7% (65-72 band), dark pill par safed text, key word peela. Footer kisi variant mein nahi, screen par Devanagari 0.
+27 scene, 99.96s, 1080x1920. Title/caption/start/duration actual Dark Neon composition (scenes/batch7-aurora-short/index.html) from 27/27 exactly the same. Subtitle top 1280px = 66.7% (65-72 band), dark pill on white text, key word yellow. No footer in any variant, screen on Devanagari 0.
 
-| # | Start | Title | Caption | Visual kind | Label |
+|  #  |  Start  |  Title  |  Caption  |  Visual kind  |  Label  |
 |---|---|---|---|---|---|
 | 1 | 0.00s | INVESTMENT APP / LAGAYA? | Investment app lagaya? | coin+arrow+r0 | PAISA |
 | 2 | 2.24s | PHONE HACKER / KA? | Phone hi hacker ka ho sakta hai! | phone+warn+r1 | PHONE |
@@ -34,4 +34,4 @@
 | 26 | 90.36s | AMEER KA WADA / = JAAL | Raat-raat ameer ka wada jaal hai. | trap+warn+r1 | JAAL |
 | 27 | 94.41s | LONG VIDEO / DEKHO | Poori jaankari ke liye long video dekho. | search+arrow+r2 | JAANCH |
 
-**Dhyaan:** Ye staging hai (scenes/batch7-aurora-short-cream/). Asal scenes/batch7-aurora-short/index.html abhi Dark Neon hai — manager order par hi Cream staging asal jagah lagega. Render + Final Check APPROVED baki, uske bina final/upload nahi.
+**Attention:** This staging is (scenes/batch7-aurora-short-cream/). Actual scenes/batch7-aurora-short/index.html now Dark Neon is — manager order on Cream staging actual place will be applied. Render + Final Check APPROVED remaining, its without final/no upload.

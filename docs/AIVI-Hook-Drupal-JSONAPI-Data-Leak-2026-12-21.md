@@ -3,15 +3,15 @@
 - **Date:** 21 Dec 2026
 - **Channel:** AIVI DARKNET (@AIVIDARKNET) — Long 1920x1080, 6–7 minute
 - **Script:** `AIVI-Long-Script-Drupal-JSONAPI-Data-Leak-2026-12-21.md` (59 sentences)
-- **Topic:** Bina login website ka chhupa data bahar — Drupal JSON:API flaw CVE-2026-154269, asal mein exploit ho raha hai
+- **Topic:** Without login website of hidden data outside — Drupal JSON:API flaw CVE-2026-154269, actually exploit is happening
 - **Source:** https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html
 - **Voice:** Voice 1 FINAL, Devanagari sentences
-- **Animation:** Premium motion graphics FINAL, captions upar safe zone
-- **Accuracy:** Sirf wahi sites affected hain jahan JSON:API module laga hai. Kitni sites ya kya data gaya, ye nahi bataya gaya hai — hook/title mein andaza nahi lagaya gaya.
-- **Fix versions:** 12.0.1 / 11.5.1 / 11.4.15; Drupal 10 ke liye 10.6.24
-- **Status:** Hook/title/thumbnail final. Chain aage: Shorts Scripter → Competitor Spy → batch production → Final Check APPROVED ke bina final nahi. Kuch publish/upload nahi karna.
+- **Animation:** Premium motion graphics FINAL, captions above safe zone
+- **Accuracy:** Only that same sites affected are where JSON:API module applied is. How much sites or what data went, this not was explained is — hook/in the title andaza not lagaya went.
+- **Fix versions:** 12.0.1 / 11.5.1 / 11.4.15; Drupal 10 for 10.6.24
+- **Status:** Hook/title/thumbnail final. Chain ahead: Shorts Scripter → Competitor Spy → batch production → Without Final Check APPROVED final not. Some publish/upload do not do.
 
-## Final hook — pehle 2 second kinetic slam (96/100)
+## Final hook — the first 2 seconds kinetic slam (96/100)
 
 > **“Bina password, website ka chhupa data bahar?”**
 
@@ -66,4 +66,4 @@ Thumbnail note: Cream background, bada bold text orange accent mein, website car
 - GitLab ExifTool Short
 - Linux Dirty Wrap Short
 
-Queue topics script file ke aakhir mein hain; unpar kaam chain ke hisaab se hoga.
+Queue topics script file of finally in are; unpar work chain according to will be.

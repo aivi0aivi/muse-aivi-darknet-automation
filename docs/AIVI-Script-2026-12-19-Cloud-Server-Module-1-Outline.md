@@ -4,7 +4,7 @@
 **Target length:** ~15–17 minutes
 **Thumbnail:** Dark navy/black, left 3 server tiers (VPS | Cloud VM | Dedicated), right bold white/cyan text: CLOUD SERVER BASICS, badge: MODULE 01
 **Added by user:** 19 Dec 2026, AIVI Daily Scripts chat
-**Status:** Outline received — full spoken script, video, thumbnail, companion Short aur Drive upload pack banana hai. Publish user manual karega.
+**Status:** Outline received — full spoken script, video, thumbnail, companion Short and Drive upload pack must be made. Publish user manual will do.
 
 ## Hook (0:00–0:45)
 Screen: confusing cloud billing/server options vs clean 3-layer roadmap diagram.

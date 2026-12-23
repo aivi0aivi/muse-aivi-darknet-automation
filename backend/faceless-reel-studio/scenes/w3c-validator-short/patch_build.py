@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 import json
 p='build.py'; s=open(p).read()
-s=s.replace('W3C HTML Validator Hack Short DEMO (pehle 9 scene)','W3C HTML Validator Hack Short POORA 27 scene (Boss haan 23 Dec)')
-s=s.replace('Boss haan ke baad hi poora Short.','Reference sirf isi script mein, dusre mein mix nahi.')
+s=s.replace('W3C HTML Validator Hack Short DEMO (first 9 scenes).','W3C HTML Validator Hack Short FULL 27 scenes (Boss said yes, 23 Dec).')
+s=s.replace('Full Short only after the Boss says yes.','The reference is only for this script; do not mix it into another.')
 extra_s=''' ("हमलावर करीब बत्तीस घंटे अंदर रहा।","Attacker <b>32 ghante</b> andar raha."),
  ("उसने हैश किए हुए पासवर्ड की कॉपी ली।","Usne <b>hash password</b> copy kiye."),
  ("हैश असली पासवर्ड नहीं होता, खतरा फिर भी रहता है।","Hash asli password nahi, <b>khatra phir bhi</b> hai."),

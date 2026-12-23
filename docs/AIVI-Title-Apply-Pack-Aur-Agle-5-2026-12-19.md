@@ -1,8 +1,8 @@
-# AIVI DARKNET — Title Apply Pack (#1 + #5) Aur Agle 5 Videos Ke Title
+# AIVI DARKNET — Title Apply Pack (#1 + #5) And Next 5 Videos Of Title
 Agent: Channel SEO | Date: 19 Dec 2026
 Channel split: AIVI DARKNET = long videos, AIVI-DARKNET-ETHICAL = Shorts
 
-## Pehle ye 2 badlo — copy-paste ready
+## First/before this 2 change — copy-paste ready
 
 ### Video #1 (5.5K views) — https://www.youtube.com/watch?v=GpYW-L8oxi8
 **Naya title:** FUD APK Kya Hota Hai? Antivirus Se Kaise Chhupta Hai — Samjho Aur Bacho
@@ -32,44 +32,44 @@ Modified APK dikhne mein asli app jaisa lagta hai, lekin andar kya chhupa hai ye
 
 ---
 
-## Agle 5 videos ke naye title (views ke hisaab se)
+## Next 5 videos of new title (views according to)
 
 ### 6) 338 views — Burp Suite price tampering
-Purana: How to do price tempting using Burpsuite by Darknet India
+Old: How to do price tempting using Burpsuite by Darknet India
 Link: https://www.youtube.com/watch?v=TQvpjf8s7bM
-**Naya title: Website Ka Price Hack Kaise Hota Hai? Burp Suite Se Samjho Aur Bacho**
+**New title: Website Of Price Hack How Happens Is? Burp Suite From Understand And Stay safe**
 Thumbnail text: PRICE HACK?
-Kyun: "Price tempting" galat spelling search bhi rokta hai aur matlab bhi saaf nahi. Naya title har online shopping karne wale ko rokega, aur startup founders ke liye bhi relevant hai (hamari pentesting audience).
+Why: "Price tempting" wrong spelling search also rokta is and meaning also clear not. New title every online shopping doing to rokega, and startup founders for also relevant is (our pentesting audience).
 
 ### 7) 267 views — Phishing LIVE
-Purana: Phishing Attack LIVE 😨 | Real Hacker Class That'll Blow Your Mind!
+Old: Phishing Attack LIVE 😨 | Real Hacker Class That'll Blow Your Mind!
 Link: https://www.youtube.com/watch?v=EjOheT2KONM
-**Naya title: Phishing Link Par Click Karne Se Kya Hota Hai? Live Demo Mein Dekho**
+**New title: Phishing Link On Click Doing From What Happens Is? Live Demo In See**
 Thumbnail text: LINK MAT KHOLO
-Kyun: "Blow your mind" wala clickbait family audience ko nahi rokta. Naya title seedha woh sawal hai jo har koi sochta hai — share karne layak hai.
+Why: "Blow your mind" clickbait family audience to not rokta. New title direct that question is which every any thinks is — share doing layak is.
 
 ### 8) 231 views — "6 May 2025"
 Link: https://www.youtube.com/watch?v=kOMc9P6kn7I
-**⚠️ Title se topic pata nahi chalta.** Pehle video khol kar confirm karo andar kya hai, phir title rakho. Andaz se title mat lagao — galat title CTR aur gira dega. Topic bata do, title main turant bana dunga.
+**⚠️ Title from topic pata not runs.** First/before video open do confirm do inside what is, then title keep. Andaz from title do not add — wrong title CTR and fell will give. Topic bata do, title main immediately made dunga.
 
 ### 9) 226 views — SMS Bomber
-Purana: SMS Bomber Tools Exposed ⚡ | Ethical Hacker Explains the Truth #AIVIDARKNET
+Old: SMS Bomber Tools Exposed ⚡ | Ethical Hacker Explains the Truth #AIVIDARKNET
 Link: https://www.youtube.com/watch?v=EbDkDy_Du3Q
-**Naya title: SMS Bomber Ka Sach: OTP Flood Aaye Toh Turant Ye Karo**
+**New title: SMS Bomber Of Truth: OTP Flood Came Then Immediately This Do**
 Thumbnail text: OTP FLOOD?
-Kyun: Tool dhoondhne wale ki jagah ab woh viewer aayega jiske phone par OTP flood aaya hai — wahi subscribe bhi karega.
+Why: Tool searching for instead of now that viewer will come whose on the phone OTP flood came is — that same subscribe also will do.
 
 ### 10) 185 views — Fake calls / call spoofing
-Purana: The Secret Trick Scammers Use for FAKE Calls (EXPOSED)✅😄Call Spoofing ✅
+Old: The Secret Trick Scammers It for FAKE Calls (EXPOSED)✅😄Call Spoofing ✅
 Link: https://www.youtube.com/watch?v=CcH2IZYXBlY
-**Naya title: Fake Call Mein Asli Number Kaise Dikh Jata Hai? Call Spoofing Ka Sach**
+**New title: Fake Call In Real Number How Dikh Goes Is? Call Spoofing Of Truth**
 Thumbnail text: FAKE CALL?
-Kyun: Emoji aur caps hata kar seedha sawal rakha hai. Ye topic family group mein share hone wala hai — naye subscribers yahin se aate hain.
+Why: Emoji and caps moved away do direct question kept is. This topic family group in share being is — new subscribers yahin from come are.
 
 ---
 
-## Shorts channel (AIVI-DARKNET-ETHICAL) ke liye funnel line
-Har Short ke description ki pehli line aur pinned comment mein ye rakho, taaki Shorts wale log long channel par aayein:
+## Shorts channel (AIVI-DARKNET-ETHICAL) for funnel line
+Every Short of description of first line and in the pinned comment this keep, so that Shorts log long on the channel aayein:
 ```
 Poori video yahan dekho 👉 [related long video ka link — AIVI DARKNET]
 Roz cyber safety seekhne ke liye @AIVIDARKNET ko subscribe karo 🛡️

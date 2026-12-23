@@ -5,16 +5,16 @@
 - **Script:** `AIVI-Long-Script-Redis-GitHub-Token-Hijack-2026-12-22.md` (58 sentences)
 - **Topic:** Redis GitHub token hijack, signing key target
 - **Style choice:** Style 2 Dark Neon Terminal
-- **Style wajah:** Technical supply-chain attack hai.
+- **Style reason:** Technical supply-chain attack is.
 - **Source:** https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html
-- **Voice:** Voice 1 FINAL; Devanagari sirf TTS ke liye, screen par nahi
+- **Voice:** Voice 1 FINAL; Devanagari only for TTS for, not on screen
 - **Screen copy:** Indian Hinglish Roman
-- **Layout:** Upar AIVI DARKNET badge + SUPPLY CHAIN topic tag + bada bold title, beech mein key word se related ek bada full-frame visual, subtitle 65–72% safe zone mein alag saaf band aur key word peela. Text ke upar text, duplicate subtitle text, khaali frame aur footer bilkul nahi. Template max 2 scene. Asal motion graphics, static icon band.
-- **QA:** Render se pehle automatic QA pass; pehle 3 scene saaf tabhi poora render.
-- **Accuracy:** Package tampering ka confirmed saboot nahi mila; pakka claim nahi karna. Signing key target/khatre mein thi, ye nahi kehna ki official package badal diya gaya.
-- **Status:** Hook/title/thumbnail final. Chain aage: Shorts Scripter → Competitor Spy → batch production → QA + Final Check APPROVED ke bina final nahi. Kuch publish/upload nahi karna.
+- **Layout:** AIVI DARKNET badge at the top + SUPPLY CHAIN topic tag + big bold title, in the middle related to the key word one big full-frame visual, subtitle 65–72% safe zone in separate clear band and the key word in yellow. Text over text, duplicate subtitle text, empty frame and absolutely no footer. Template max 2 scene. Real motion graphics, no static icons.
+- **QA:** Before rendering automatic QA pass; the first 3 scenes clean only then the full render.
+- **Accuracy:** Package tampering — no confirmed proof was found; certain claim do not do. Signing key target/in danger was, do not say that official package was changed.
+- **Status:** Hook/title/thumbnail final. Chain ahead: Shorts Scripter → Competitor Spy → batch production → QA + Without Final Check APPROVED final not. Some publish/upload do not do.
 
-## Final hook — pehle 2 second kinetic slam (96/100)
+## Final hook — the first 2 seconds kinetic slam (96/100)
 
 > **“Ek stolen GitHub token!”**
 

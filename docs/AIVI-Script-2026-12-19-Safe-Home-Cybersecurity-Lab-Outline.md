@@ -1,10 +1,10 @@
-# @aivi-darknet-ethical — Pehli Long-Form Video Script Outline
+# @aivi-darknet-ethical — First Long-Form Video Script Outline
 
 **Title:** Build a Safe Home Cybersecurity Lab on Windows + VMware (Step-by-Step 2027 Guide)
 **Target length:** ~14–16 minutes
 **Thumbnail:** Dark navy/black background, Windows + VMware + Kali icons in isolated box, green shield/lock, bold text: SAFE LAB SETUP, badge: 100% ISOLATED
 **Added by user:** 19 Dec 2026, AIVI Daily Scripts chat
-**Status:** Outline received — full spoken script, video, thumbnail aur Drive upload pack banana hai. Publish user manual karega.
+**Status:** Outline received — full spoken script, video, thumbnail and Drive upload pack must be made. Publish user manual will do.
 
 ## Opening Hook (0:00–0:45)
 Screen: VMware mein Kali Linux aur target VM, terminal mein local IP 192.168.x.x highlight.
@@ -27,5 +27,5 @@ Mistake 3: Snapshot na lena — galat command se poora setup dobara install.
 CTA: Poora step-by-step safe lab setup related video mein dekho.
 
 ## Checklist
-- Description top par disclaimer: "All demonstrations in this video are performed strictly inside an isolated, local virtual lab environment for educational and defensive learning purposes only."
-- Chapters timestamps description mein.
+- Description top on disclaimer: "All demonstrations in this video are performed strictly inside an isolated, local virtual lab environment for educational and defensive learning purposes only."
+- Chapters timestamps in the description.

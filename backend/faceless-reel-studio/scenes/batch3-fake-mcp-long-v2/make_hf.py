@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""index.html ko HyperFrames composition mein badlo (GSAP timeline, per-scene clip)."""
+"""Convert index.html into a HyperFrames composition (GSAP timeline, per-scene clip)."""
 import json, re, shutil
 import build as B
 

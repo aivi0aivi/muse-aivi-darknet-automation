@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
-"""V4: har scene ka alag animated graphic (Redis demo level koshish).
-Static icon hata kar plan_kind/visual/key-word se chuna gaya archetype:
+"""V4: a different animated graphic for every scene (aiming for Redis demo level).
+Archetype chosen from plan_kind/visual/key-word after removing the static icon:
 terminal / flow / checklist / browser / chat / bars / shield / code / orbit / grid.
-Panel-template repeat nahi: archetype scene ke matlab se, lagatar max 2 ek jaisa,
-labels scene ke apne key words se, title duplicate nahi, bina-matlab counter nahi.
+No panel-template repeats: the archetype follows the scene's meaning, max 2 alike in a row,
+labels from the scene's own key words, no duplicate title, no meaningless counters.
 Usage: python3 motion_patch4.py ai-agent-part1 [ai-agent-part2 ...]"""
 import os, re, sys, json, html, shutil
 STUDIO = os.path.expanduser('~/workspace/faceless-reel-studio')
@@ -209,7 +209,7 @@ for name in sys.argv[1:]:
         doc2, n = pat.subn(lambda m: m.group(1) + overlay + m.group(2), doc, count=1)
         assert n == 1, (name, sid)
         doc = doc2
-    # vlabel fix: purana icon label hata kar scene ka apna label
+    # vlabel fix: replace the old icon label with the scene's own label
     for sid2, _, _ in secs:
         s2 = scenes[int(sid2) - 1]
         pat2 = re.compile(r'(<div class="vlabel" id="lb' + sid2 + r'"[^>]*>)[^<]*(</div>)')

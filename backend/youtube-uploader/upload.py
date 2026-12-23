@@ -1,26 +1,26 @@
 #!/usr/bin/env python3
 """
-AIVI apna YouTube uploader — YouTube Data API v3 (official), koi third party nahi.
+AIVI's own YouTube uploader — YouTube Data API v3 (official), no third party.
 
 Use:
-  # Pehli baar login (browser khulega, apne Google account se permission do):
+  # First-time login (the browser will open; grant permission with your Google account):
   python upload.py --auth
 
-  # Dry-run (asal upload NAHI hoga, sirf plan dikhega):
+  # Dry-run (NO real upload, only the plan is shown):
   python upload.py --dry-run --video video.mp4 --title "Title" --description "Desc"
 
-  # Asal upload, abhi public:
+  # Real upload, public right away:
   python upload.py --video video.mp4 --title "Title" --description-file desc.txt \
-      --tags "cyber security,hindi,shorts" --thumbnail thumb.jpg
+      --tags "cyber security,english,shorts" --thumbnail thumb.jpg
 
-  # Schedule: 7:30 PM IST par public (video pehle private rahega, time par public):
+  # Schedule: public at 7:30 PM IST (the video stays private first, then goes public on time):
   python upload.py --video video.mp4 --title "Title" --description-file desc.txt \
       --publish-at "2026-12-22T19:30:00+05:30"
 
 Files:
-  client_secret.json  -> Google Cloud se download ki gayi desktop credentials (tum laoge)
-  token.json          -> pehle login ke baad khud banta hai (permission ka token)
-  Dono files secret hain — kisi ko mat bhejna, chat mein mat dalna.
+  client_secret.json  -> desktop credentials downloaded from Google Cloud (you bring these)
+  token.json          -> created automatically after the first login (the permission token)
+  Both files are secret — do not send them to anyone or paste them in chat.
 """
 import argparse
 import json
@@ -35,7 +35,7 @@ SCOPES = ["https://www.googleapis.com/auth/youtube.upload",
 
 
 def get_credentials(token_file=None):
-    """Saved token use karo, expire ho toh refresh, na ho toh browser login."""
+    """Use the saved token, refresh it if expired, otherwise browser login."""
     from google.auth.transport.requests import Request
     from google.oauth2.credentials import Credentials
     from google_auth_oauthlib.flow import InstalledAppFlow
@@ -61,7 +61,7 @@ def get_credentials(token_file=None):
 
 
 def authorized_http(creds):
-    """Proxy-aware HTTP transport (is environment mein seedha httplib2 SSL fail karta hai)."""
+    """Proxy-aware HTTP transport (direct httplib2 SSL fails in this environment)."""
     import httplib2
     import google_auth_httplib2
     from urllib.parse import urlparse
@@ -101,8 +101,8 @@ def build_body(args):
 
 def main():
     p = argparse.ArgumentParser(description="AIVI YouTube uploader (official API)")
-    p.add_argument("--auth", action="store_true", help="sirf login/permission karo")
-    p.add_argument("--dry-run", action="store_true", help="asal upload nahi, sirf plan")
+    p.add_argument("--auth", action="store_true", help="only log in / grant permission")
+    p.add_argument("--dry-run", action="store_true", help="no real upload, plan only")
     p.add_argument("--video")
     p.add_argument("--title", default="")
     p.add_argument("--description", default="")
@@ -110,7 +110,7 @@ def main():
     p.add_argument("--tags", default="cyber security,ethical hacking,hindi,shorts,aivi darknet")
     p.add_argument("--thumbnail")
     p.add_argument("--privacy", choices=["public", "unlisted", "private"], default="public")
-    p.add_argument("--publish-at", help="ISO time, jaise 2026-12-22T19:30:00+05:30")
+    p.add_argument("--publish-at", help="ISO time, e.g. 2026-12-22T19:30:00+05:30")
     p.add_argument("--token", default=TOKEN_FILE,
                    help="token file path (Shorts: token.json, main long: token_main.json)")
     args = p.parse_args()
@@ -121,18 +121,18 @@ def main():
 
     if args.auth:
         get_credentials(args.token)
-        print("Login ho gaya, token save ho gaya. Ab upload chal sakta hai.")
+        print("Logged in, token saved. Uploads can run now.")
         return
 
     if not args.video or not args.title:
-        p.error("--video aur --title zaroori hain")
+        p.error("--video and --title are required")
     if not os.path.exists(args.video):
         sys.exit("Video file nahi mili: " + args.video)
 
     body = build_body(args)
 
     if args.dry_run:
-        print("DRY-RUN — asal upload NAHI hua. Plan ye hai:")
+        print("DRY-RUN — no real upload happened. Here is the plan:")
         print("Video:", args.video, f"({os.path.getsize(args.video)/1e6:.1f} MB)")
         print(json.dumps(body, ensure_ascii=False, indent=2))
         if args.thumbnail:
@@ -152,13 +152,13 @@ def main():
         if status:
             print(f"Upload {int(status.progress() * 100)}% ...")
     video_id = response["id"]
-    print("Upload ho gaya! Video ID:", video_id)
+    print("Upload done! Video ID:", video_id)
     print("Link: https://www.youtube.com/watch?v=" + video_id)
 
     if args.thumbnail and os.path.exists(args.thumbnail):
         youtube.thumbnails().set(videoId=video_id,
                                  media_body=MediaFileUpload(args.thumbnail)).execute()
-        print("Thumbnail lag gaya.")
+        print("Thumbnail set.")
 
     with open(os.path.join(BASE, "uploaded-log.txt"), "a", encoding="utf-8") as f:
         f.write(f"{video_id}\t{args.title}\t{args.publish_at or args.privacy}\n")

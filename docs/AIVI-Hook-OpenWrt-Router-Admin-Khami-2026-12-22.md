@@ -1,20 +1,20 @@
-# AIVI Hook Pack — OpenWrt Router Admin Khami
+# AIVI Hook Pack — OpenWrt Router Admin Flaw
 
 - **Date:** 22 Dec 2026
 - **Channel:** AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL) — Short 1080x1920, ~2 minute
 - **Script:** `AIVI-Short-Script-OpenWrt-Router-Admin-Khami-2026-12-22.md` (28 sentences)
-- **Topic:** OpenWrt router web-interface khami, 13 saal purani, CVSS 9.8
+- **Topic:** OpenWrt router web-interface flaw, 13 year old, CVSS 9.8
 - **Style choice:** Style 3 Diagram
-- **Style wajah:** Local network → web interface → root wala raasta aur update checklist diagram se saaf samjhega.
+- **Style reason:** Local network → web interface → root path and update checklist diagram from clear samjhega.
 - **Source:** https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html
-- **Voice:** Voice 1 FINAL; Devanagari sirf TTS ke liye, screen par nahi
+- **Voice:** Voice 1 FINAL; Devanagari only for TTS for, not on screen
 - **Screen copy:** Indian Hinglish Roman
-- **Layout:** Upar AIVI DARKNET badge + ROUTER ALERT topic tag + bada bold title, beech mein key word se related ek bada full-frame diagram visual, subtitle 65–72% safe zone mein alag saaf band aur key word peela. Text ke upar text, duplicate subtitle text, khaali frame aur footer bilkul nahi. Template max 2 scene. Diagram boxes/lines step-by-step bante hue asal motion mein.
-- **QA:** Render se pehle automatic QA pass; pehle 3 scene saaf tabhi poora render.
-- **Accuracy:** Default firewall internet se web interface band rakhta hai, isliye attacker ko local/allowed network par hona padega. Asal attacks report nahi hue. Admin password badalne se khami nahi rukti; fix OpenWrt 25.12.7 ya naya official firmware hai.
-- **Status:** Hook/title/cover final. Chain aage: Shorts Scripter → Competitor Spy → batch production → QA + Final Check APPROVED ke bina final nahi. Kuch publish/upload nahi karna.
+- **Layout:** AIVI DARKNET badge at the top + ROUTER ALERT topic tag + big bold title, in the middle related to the key word one big full-frame diagram visual, subtitle 65–72% safe zone in separate clear band and the key word in yellow. Text over text, duplicate subtitle text, empty frame and absolutely no footer. Template max 2 scene. Diagram boxes/lines step-by-step are made happened real motion in.
+- **QA:** Before rendering automatic QA pass; the first 3 scenes clean only then the full render.
+- **Accuracy:** Default firewall internet from web interface band keeps is, therefore attacker to local/allowed network on to be will fall. Real attacks report not happened. Admin password changing from flaw not stops; fix OpenWrt 25.12.7 or new official firmware is.
+- **Status:** Hook/title/cover final. Chain ahead: Shorts Scripter → Competitor Spy → batch production → QA + Without Final Check APPROVED final not. Some publish/upload do not do.
 
-## Final hook — pehle 2 second kinetic slam (96/100)
+## Final hook — the first 2 seconds kinetic slam (96/100)
 
 > **“Router password strong hai?”**
 
@@ -55,14 +55,14 @@ Clarity line:
 
 > **BINA LOGIN ROOT?**
 
-Cover note: Diagram style, bada router node, band taala aur root node tak jaati laal line. Cover text frame mein poora dikhega, katega nahi. Neeche koi footer nahi.
+Cover note: Diagram style, big router node, band lock and root node until goes red line. Cover text frame in will be fully visible, will not be cut off. Below any no footer.
 
 ### Cover options
 
 1. **BINA LOGIN ROOT?** — final
-2. 13 SAAL PURANI KHAMI!
-3. ROUTER UPDATE KARO!
-4. PASSWORD KAAFI NAHI?
+2. 13 YEAR OLD FLAW!
+3. ROUTER UPDATE DO!
+4. PASSWORD QUITE NOT?
 
 ## Queue note
 

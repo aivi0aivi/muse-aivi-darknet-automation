@@ -1,10 +1,10 @@
 # Bitcoin 678 Keys Short — Visual Plan (22 Dec 2026 footer + style + Roman Hinglish fix)
 
-**Style choice: Style 2 Dark Neon Terminal** — wajah: Bitcoin Taproot private-key signature technical crypto content hai (chhupa random number, pattern, 678 wallet), scam/awareness ya process/practical guide nahi. Ek video ek style, mix nahi.
+**Style choice: Style 2 Dark Neon Terminal** — reason: Bitcoin Taproot private-key signature technical crypto content is (hidden random number, pattern, 678 wallet), scam/awareness or process/practical guide not. One video, one style, no mixing.
 
-29 scene, 139.73s, 1080x1920. Screen title/subtitle Indian Hinglish Roman mein hain (Devanagari screen par 0); matlab, numbers (678, 102.83 BTC, 31 crore, 52 signature, 5.67 BTC, 55+, 2.5.1), audio, timings, visual kinds aur labels purane wale hi hain. Subtitle 66.7% (1280/1920) saaf band, key word peela. Footer kisi variant mein nahi.
+29 scene, 139.73s, 1080x1920. Screen title/subtitle Indian Hinglish Roman are in (Devanagari screen on 0); meaning, numbers (678, 102.83 BTC, 31 crore, 52 signature, 5.67 BTC, 55+, 2.5.1), audio, timings, visual kinds and labels are the same as before. Subtitle 66.7% (1280/1920) clean band, key word yellow. No footer in any variant.
 
-| # | Start | Title | Caption | Visual kind | Label |
+|  #  |  Start  |  Title  |  Caption  |  Visual kind  |  Label  |
 |---|---|---|---|---|---|
 | 1 | 0.00s | Signature Se | Signature dekha, chaabi nikal aayi! | key+arrow+r0 | CHAABI |
 | 2 | 3.25s | Phir Bhi | Seed phrase kisi ko nahi diya, phir bhi chaabi bahar! | wallet+info+r1 | WALLET |

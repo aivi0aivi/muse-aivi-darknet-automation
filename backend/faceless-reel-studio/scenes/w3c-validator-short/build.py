@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
-"""W3C HTML Validator Hack Short POORA 27 scene (Boss haan 23 Dec).
-Visual Reference pack ke reference par apna graphic: W3C logo-badge + validator window.
-Redis/Password Leak demo level animation. Footer kabhi nahi. Reference sirf isi script mein, dusre mein mix nahi."""
+"""W3C HTML Validator Hack Short FULL 27 scenes (Boss said yes, 23 Dec).
+Our own graphic based on the Visual Reference pack reference: W3C logo-badge + validator window.
+Redis/Password Leak demo-level animation. Never a footer. The reference is only for this script; do not mix it into another."""
 import os, subprocess, json, concurrent.futures, random
 HERE=os.path.dirname(os.path.abspath(__file__)); os.chdir(HERE)
 VOICE='avocado_v2:vdc_31875_hi_in_0c994afa'
@@ -38,7 +38,7 @@ GROUPS=[[0,1],[2,3,4],[5,6,7,8],[9,10,11,12],[13,14,15],[16,17,18],[19,20,21],[2
 PAR_GAP={1:0.45,4:0.35,8:0.5,12:0.35,15:0.45,18:0.35,21:0.4,24:0.45}
 def make_voice():
     # NATURAL VOICE LOCK (Boss 23 Dec 09:19): paragraph-wise continuous narration,
-    # sentence-chunk + fixed pause band. Script shabd wahi, flow natural.
+    # sentence-chunk + fixed pause band. Same script words, natural flow.
     os.makedirs('audio',exist_ok=True)
     def one(g):
         out=f'audio/p{g+1:02d}.mp3'
@@ -48,7 +48,7 @@ def make_voice():
         return g,'ok' if r.returncode==0 else 'FAIL '+r.stderr.decode()[-300:]
     with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:
         for g,st in ex.map(one,range(len(GROUPS))): print('paragraph voice',g+1,st,flush=True)
-    # Whisper word timing se har scene ki asli duration
+    # each scene's real duration from Whisper word timing
     import sys
     sys.path.insert(0,os.path.expanduser('~/workspace/faceless-reel-studio/.venv/lib/python3.12/site-packages'))
     from faster_whisper import WhisperModel

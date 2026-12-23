@@ -91,7 +91,7 @@ S = [
  "Comment mein <b>PATCH</b> likho"),
 ]
 
-# Devanagari TTS text, S ke har sentence ke saath aligned (Voice 1)
+# Devanagari TTS text, aligned with every sentence in S (Voice 1)
 T = [
 "बिना लॉगिन, ए आई प्लेटफ़ॉर्म के अंदर किसी का कोड चल गया।",
 "दरवाज़ा बंद था, फिर भी अंदर वाला कमरा खुल गया।",
@@ -124,7 +124,7 @@ T = [
 "कमेंट में पैच लिखो, और ये वीडियो अपनी टीम को भेज दो।",
 ]
 
-# Har sentence ka khaas visual idea (script MD ke liye)
+# A specific visual idea for every sentence (for the script MD)
 V = [
 "Band darwaza card par bada taala, andar terminal card mein code lines chalti hui. \"BINA LOGIN\" bold condensed laal slam, \"CODE CHAL GAYA!\" uske baad pop. Captions upar safe zone mein.",
 "Band darwaze wala card halka tilt hokar khulta hai, peeche se roshni aur \"ANDAR KA KAMRA\" kinetic text. Italic serif kicker \"darwaza band tha\" pehle slide-in, whoosh SFX.",

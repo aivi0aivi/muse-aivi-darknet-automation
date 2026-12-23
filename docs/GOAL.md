@@ -1,7 +1,7 @@
-# Startups ke liye cyber security business
+# Startups for cyber security business
 
 Goal ID: goal_420ec270b968
-Goal slug: startups-ke-liye-cyber-security-business
+Goal slug: startups-of-took-cyber-security-business
 
 ## Description
 Ek cyber security business banana hai jo startups ko web aur app pentesting service de. User technical lead rahega aur Muse research, proposals, reports, documentation aur business planning mein saath dega, taaki dheere-dheere ek proper team ban sake.

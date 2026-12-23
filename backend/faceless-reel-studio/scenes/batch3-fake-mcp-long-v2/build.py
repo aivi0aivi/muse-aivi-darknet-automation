@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-"""Fake MCP Long v2: dark neon terminal, har sentence ka word-related full-frame visual.
-Purani 86 sentences + 5 nayi (approval padhna / recovery detail) = 91."""
+"""Fake MCP Long v2: dark neon terminal, a word-related full-frame visual for every sentence.
+The old 86 sentences + 5 new ones (reading approvals / recovery detail) = 91."""
 import os, subprocess, json, shutil, concurrent.futures
 HERE = os.path.dirname(os.path.abspath(__file__)); os.chdir(HERE)
 OLD = '../batch3-fake-mcp-long'
@@ -33,13 +33,13 @@ def load_scenes():
         else:
             o = old[oi]; oi += 1
             d = dict(sentence=o['sentence'], cap=o['cap'], b1=o['b1'], b2=o['b2'],
-                     color=o['color'], label=o['label'], src=oi)  # src = purana clip number
+                     color=o['color'], label=o['label'], src=oi)  # src = old clip number
         scenes.append(d)
     return scenes
 
-# ---------- visual helpers (sab full-frame wide UI/flow) ----------
-A1 = "0x7F3A91B4C8D2E6F105A93B7C4D8E2F6091A3B9C41"   # demo: tumhara address
-A2 = "0x7F3A00DEAD55E19B77C204F8A61D3E9055B29C41"   # demo: chor ka (shuru-aakhir same, beech alag)
+# ---------- visual helpers (all full-frame wide UI/flow) ----------
+A1 = "0x7F3A91B4C8D2E6F105A93B7C4D8E2F6091A3B9C41"   # demo: your address
+A2 = "0x7F3A00DEAD55E19B77C204F8A61D3E9055B29C41"   # demo: thief (start-end same, middle different)
 def R(html, d=0, cls=""):
     return f'<div class="r {cls}" data-d="{d}">{html}</div>'
 def panel(title, body, cls="", d=0):
@@ -104,38 +104,38 @@ V = []
 V.append(flow([("🤖","AI AGENT<br><small>tool diya gaya</small>",""),("🪙","CRYPTO<br><small>coin fisal gaya</small>","warn"),
                ("🦹","CHOR KA WALLET<br><small>payment yahan gaya</small>","bad")])
          + stamp("CRYPTO CHORI!", 0.55))
-# 2 agent + naya helper
+# 2 agent + new helper
 V.append(two(panel("🤖 AI CODING AGENT", R('<div class="agentface">🤖</div><div class="cent">tumhara coding dost</div>',0.05)),
              panel("🧩 NAYA HELPER TOOL", R('<div class="agentface">🧩</div><div class="cent">+ jod diya gaya</div>',0.25),"warn"))
          + R('<div class="plugline">🔌 agent ⟷ helper tool connect ho gaya</div>',0.5))
-# 3 github par mila, exchange jaisa naam
+# 3 github on found, exchange like name
 V.append(searchbar("lighter mcp helper", [("🐙 <b>lighter-helper-mcp</b> — naam asli exchange jaisa","hot"),
   ("🐙 koi aur chhota repo",""),("🐙 purana official page neeche","")]))
-# 4 helper nahi chor
+# 4 helper not thief
 V.append(vs(R('<div class="flipcard good"><div class="agentface">🧩</div>HELPER?<br><small>dekhne mein madadgaar</small></div>',0.05),
             R('<div class="flipcard bad"><div class="agentface">🦹</div>CHOR!<br><small>asal mein jaal tha</small></div>',0.4)))
-# 5 nakli MCP server
+# 5 fake MCP server
 V.append(R('<div class="serverrack">' + "".join(
     f'<div class="srv {"bad" if i==1 else ""}"><i></i><i></i><span>MCP SERVER {i+1}</span></div>' for i in range(3)) + '</div>',0.05)
     + stamp("FAKE MCP SERVER",0.5))
-# 6 MCP kya hai
+# 6 MCP what is
 V.append(panel("❓ MCP SERVER = ?", R('<div class="cent big46">AI agent ko <b class="yel">bahari tool</b> se jodne wala system</div>',0.1)
     + flow([("🤖","AGENT",""),("🌉","MCP SERVER","warn"),("🧰","TOOL","")],0.25)))
-# 7 dimaag aur haath
+# 7 brain and hands
 V.append(two(R('<div class="flipcard"><div class="agentface">🧠</div>AGENT = DIMAAG<br><small>sochta hai, plan banata hai</small></div>',0.05),
              R('<div class="flipcard warn"><div class="agentface">🖐️</div>TOOL = HAATH<br><small>asal kaam karta hai</small></div>',0.3)))
-# 8 pul
+# 8 bridge
 V.append(R('<div class="bridge"><div class="bnode">🤖<br>AGENT</div><div class="barch"><span>MCP = PUL</span></div>'
            '<div class="bnode">🧰<br>BAHARI TOOL</div></div>',0.05)
          + R('<div class="cent big40">pul ke us paar jo hai, agent wahi istemaal karega</div>',0.5))
 # 9 file data service
 V.append(flow([("📁","FILE<br><small>padhna</small>",""),("🗄️","DATA<br><small>laana</small>",""),
                ("🌐","SERVICE<br><small>baat karna</small>","")]))
-# 10 computer par asal kaam
+# 10 computer on actual work
 V.append(term([("$ agent: helper tool chalaao","c"),("> file khul gayi ✔",""),
                ("> program chal gaya ✔",""),("> computer par asal badlaav ho gaya ⚠","y")],
               "💻 tumhara computer"))
-# 11 taakat = khatra
+# 11 power = danger
 V.append(R('<div class="meterwrap"><div class="meterlab">TOOL KI TAAKAT</div>'
            '<div class="meter"><div class="meterfill" data-w="92"></div></div>'
            '<div class="meterlab red">TAKAT ZYADA = KHATRA ZYADA ⚠</div></div>',0.05))
@@ -146,59 +146,59 @@ V.append(two(repo("lighter-helper-mcp","lighter-tools","1.2k","Lighter exchange 
 V.append(repo("lighter-helper-mcp","lighter-tools","⭐⭐⭐⭐⭐","README saaf, naam bharosemand, dekhne mein poora madadgaar project",
               "BHAROSA LAGA","good",0.05,"sab normal dikha")
          + R('<div class="cent big40">upar se sab <b class="grn">theek-thaak</b> lagta tha…</div>',0.45))
-# 14 clone karke point kiya
+# 14 clone after doing point done
 V.append(term([("$ git clone lighter-helper-mcp","c"),("Cloning into 'lighter-helper-mcp'...",""),
                ("$ agent config: mcp server = ./lighter-helper-mcp","y"),("> agent ab is tool ki taraf point kar raha hai","r")]))
 # 15 Claude Cursor Cline
 V.append(flow([("🤖","CLAUDE<br><small>agent</small>",""),("🖱️","CURSOR<br><small>agent</small>",""),
                ("⌨️","CLINE<br><small>agent</small>",""),("🧩","FAKE MCP<br><small>jud gaya</small>","bad")]))
-# 16 daravni baat
+# 16 scary point
 V.append(R('<div class="darkwarn"><div class="warnicon">⚠️</div><div class="cent big52">AB SABSE<br><span class="red">DARAVNI BAAT</span></div></div>',0.05))
-# 17 stealer pehle tool call se pehle
+# 17 stealer before tool call before
 V.append(panel("⏱️ timeline — kya pehle hua?",
     flow([("🦠","CHHUPA STEALER<br><small>pehle chal pada</small>","bad"),("📞","PEHLA TOOL CALL<br><small>baad mein aaya</small>","warn")],0.1)
     + R('<div class="cent big40 red">tool chalne se <b>pehle</b> hi chor andar tha!</div>',0.55)))
 # 18 clipboard hijacker Windows
 V.append(two(panel("🪟 WINDOWS PC", R('<div class="agentface">🪟</div><div class="cent">tumhara system</div>',0.05)),
              panel("📋 CLIPBOARD HIJACKER", R('<div class="agentface">📋</div><div class="cent red">chupke se chaalu ⚠</div>',0.3),"bad")))
-# 19 approval maangta hai?
+# 19 approval asks for?
 V.append(dialog("🤖 AGENT PUCHHTA HAI", R('<div class="cent big44">Kya main ye tool chalaaun?</div>',0.1),
                 [("✔ Allow","allow"),("✖ Deny","deny")]))
-# 20 NEW approval padho
+# 20 NEW approval read
 V.append(dialog("🤖 APPROVAL PROMPT — PEHLE PADHO",
     R('<div class="cmdline">command: <mark>node helper.js --install</mark></div>',0.15)
     + R('<div class="cent big40">agent asal mein <b class="yel">kya chalaane</b> ja raha hai — pehle ye dekho 🔍</div>',0.4),
     [("✔ Allow","allow"),("✖ Deny","deny")], "warn"))
-# 21 NEW sirf allow nahi
+# 21 NEW only allow not
 V.append(two(R('<div class="flipcard bad"><div class="agentface">👆</div>BINA PADHE ALLOW<br><small>ye suraksha nahi</small></div>',0.05),
              R('<div class="flipcard good"><div class="agentface">🧠</div>SAMAJHKAR HAAN<br><small>yehi asal suraksha</small></div>',0.35)))
-# 22 approval bhi fail
+# 22 approval also fail
 V.append(panel("🛑 APPROVAL PROMPT", R('<div class="cent big46">prompt aaya… lekin chor peeche se nikal gaya 🦹💨</div>',0.1)
     + flow([("✅","APPROVAL<br><small>saamne khada</small>",""),("🦠","STEALER<br><small>pehle hi andar</small>","bad")],0.3), "bad"))
-# 23 khatra pehle shuru
+# 23 danger before start
 V.append(panel("⏱️ TIMELINE", R('<div class="tline"><span class="tpoint bad">⚠ KHATRA SHURU</span><span class="tbar"></span>'
     '<span class="tpoint">tool call</span><span class="tbar"></span><span class="tpoint">approval</span></div>',0.1)
     + R('<div class="cent big44 red">khatra sabse <b>pehle</b> shuru ho chuka tha</div>',0.45)))
-# 24 clipboard khel
+# 24 clipboard game
 V.append(R('<div class="clipbig">📋<div class="cent big52">CLIPBOARD WALA <span class="red">KHEL</span></div>'
            '<div class="cent big36">copy kiya hua address yahin rehta hai</div></div>',0.05))
 # 25 address copy
 V.append(two(wallet("TUMHARA WALLET", A1, "crypto bhejna hai", "", 0.05),
              panel("📋 COPY KIYA", addr("copy hua address", A1, "good", 0.3)
                    + R('<div class="cent big36">📋 clipboard mein chala gaya</div>',0.5))))
-# 26 paste hi karte hain
+# 26 paste do
 V.append(panel("⌨️ itna lamba address haath se type kaun kare?",
     addr("paste kiya gaya", A1, "", 0.15) + R('<div class="cent big44">sab <b class="yel">paste</b> hi karte hain — yahi kamzori hai</div>',0.45)))
-# 27 hijacker ne badal diya
+# 27 hijacker changing given
 V.append(addr("tumne copy kiya", A1, "good", 0.05, True)
          + R('<div class="swaparrow">📋 hijacker ne beech mein badal diya ⬇</div>',0.35)
          + addr("paste hua chor ka", A2, "bad", 0.55, True))
-# 28 23 address mein ek
+# 28 23 address in one
 V.append(grid(23, {7}, "hamlaawar ke <b>23 address</b> — tumhara address hatkar inmein se ek aa gaya"))
-# 29 sab normal, manzil badli
+# 29 all normal, destination changed
 V.append(two(panel("🖥️ SCREEN PAR", R('<div class="cent big46 grn">sab normal ✔</div><div class="cent">koi warning nahi</div>',0.1)),
              panel("📍 ASAL MANZIL", R('<div class="agentface">📍</div><div class="cent red big40">manzil badal chuki thi!</div>',0.35),"bad")))
-# 30 payment chor ke wallet mein
+# 30 payment thief wallet in
 V.append(flow([("👛","TUMHARA WALLET<br><small>payment nikla</small>",""),("🪙","PAYMENT<br><small>raaste mein</small>","warn"),
                ("🦹","CHOR KA WALLET<br><small>yahan pahuncha</small>","bad")])
          + stamp("GALAT WALLET!",0.6))
@@ -207,16 +207,16 @@ V.append(bigstat("$0", "report ke hisaab se chor ke 23 address par aayi rakam", 
 # 32 16 Nov bhaav
 V.append(two(calendar("NOVEMBER","16","is din ke bhaav par keemat gini gayi"),
              bigstat("$49,900","16 November ke bhaav par","yel",0.3)))
-# 33 Feb se payment
+# 33 Feb from payment
 V.append(R('<div class="months">' + "".join(
     f'<div class="month {"hot" if i in (0,2,5,8) else ""}">{m}<span>🪙</span></div>'
     for i,m in enumerate(["FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV"])) + '</div>',0.05)
     + R('<div class="cent big44">pehle payment <b class="yel">February</b> se hi aane lage the</div>',0.45))
-# 34 ek din ka khel nahi
+# 34 one day game not
 V.append(panel("📅 LAMBA KHEL", R('<div class="tline"><span class="tpoint bad">FEB</span><span class="tbar"></span>'
     '<span class="tpoint">mahine guzre</span><span class="tbar"></span><span class="tpoint bad">NOV</span></div>',0.1)
     + R('<div class="cent big48">ye <b class="red">ek din</b> ka khel nahi tha</div>',0.45)))
-# 35 MIOU naam
+# 35 MIOU name
 V.append(R('<div class="miou"><div class="cent big36">Apiiro ne is operation ko naam diya</div>'
            '<div class="miouword">MIOU</div></div>',0.05))
 # 36 search moda
@@ -225,37 +225,37 @@ V.append(searchbar("mcp helper tool", [("🦹 <b>nakli repo</b> — search mein 
 # 37 18/54
 V.append(two(bigstat("18 / 54","search mein nakli repo sabse pehle aaya","red",0.05),
              searchbar("exchange mcp", [("🦹 <b>nakli repo #1</b>","hot"),("🐙 asal repo #2","")])))
-# 38 pehla result jaal
+# 38 first result trap
 V.append(searchbar("lighter mcp helper", [("🪤 <b>pehla result = JAAL</b>","hot"),("🐙 doosra result",""),("🐙 teesra result","")])
          + stamp("PEHLA RESULT HI JAAL!",0.6))
 # 39 36 repo live
 V.append(grid(36, set(range(0,36,3)), "report ke samay <b>36 nakli repo</b> live the"))
-# 40 17 hataye
+# 40 17 removed
 V.append(two(bigstat("36","repo live the","yel",0.05),
              R('<div class="flipcard bad"><div class="agentface">🗑️</div>GITHUB NE 17 HATAYE<br><small>baaki phir bhi bache</small></div>',0.3)))
-# 41 kal phir aayenge?
+# 41 tomorrow then will come?
 V.append(R('<div class="future">' + "".join(f'<div class="frepo">🐙 repo-{i+1}<br><small>kal naya?</small></div>' for i in range(4))
            + '</div>',0.05) + R('<div class="cent big48">baaki nakli tool kal phir nahi aayenge <b class="yel">kya?</b></div>',0.45))
-# 42 bachaav pehle shuru
+# 42 protection before start
 V.append(flow([("🚧","BACHAO<br><small>tool jodne se pehle</small>","good"),("🧩","TOOL<br><small>baad mein jodo</small>","warn"),
                ("🤖","AGENT<br><small>phir chalao</small>","")]))
-# 43 pehla niyam anjaan server
+# 43 first rule unknown server
 V.append(panel("📜 NIYAM 1", R('<div class="cent big52">ANJAAN MCP SERVER<br><span class="red">KABHI MAT CHALAO</span></div>',0.1)
     + R('<div class="cent big64">✋🖥️</div>',0.4), "bad"))
-# 44 naam-star bharosa nahi
+# 44 name-star trust not
 V.append(two(repo("super-helper-mcp","unknown-user","⭐ 5,000","naam bada, star bahut — phir bhi bharosa nahi","?","warn",0.05,""),
              R('<div class="flipcard bad"><div class="agentface">⭐</div>STAR = BHAROSA?<br><small>bilkul nahi</small></div>',0.35)))
-# 45 malik check
+# 45 owner check
 V.append(panel("🔍 REPO KA MALIK KAUN?", R('<div class="ownerrow"><span class="avatar">👤</span>'
     '<div><b>owner:</b> lighter-tools<br><small>ye asal company hai ya koi aur?</small></div>'
     '<span class="mag">🔍</span></div>',0.1)))
 # 46 official account?
 V.append(vs(R('<div class="flipcard good"><div class="agentface">✅</div>OFFICIAL ACCOUNT<br><small>company ke page se link</small></div>',0.05),
             R('<div class="flipcard bad"><div class="agentface">❓</div>MILTA-JULTA NAAM<br><small>official nahi</small></div>',0.35)))
-# 47 code dekho
+# 47 code see
 V.append(codepanel([("function helper() { return data; }",""),("install par: chhupa program chalao ⚠","r"),
                     ("clipboard par nazar rakho ⚠","r"),("// upar se sab normal dikhta hai","c")]))
-# 48 zyada taakat maange
+# 48 more power asks for
 V.append(panel("🧩 TOOL KI MAANG", toggle("poori file access", True, 0.1, True)
     + toggle("clipboard access", True, 0.25, True) + toggle("internet par bhejna", True, 0.4, True)
     + R('<div class="cent big40 red">zaroorat se zyada taakat = door raho 🚩</div>',0.55), "bad"))
@@ -263,11 +263,11 @@ V.append(panel("🧩 TOOL KI MAANG", toggle("poori file access", True, 0.1, True
 V.append(panel("🎛️ SIRF ZAROORI ACCESS", toggle("kaam wali file padhna", True, 0.1)
     + toggle("clipboard access", False, 0.25) + toggle("poora computer", False, 0.4)
     + R('<div class="cent big40 grn">jitna kaam, utni hi ijaazat ✔</div>',0.55), "good"))
-# 50 address milao
+# 50 address match
 V.append(addr("copy kiya tha", A1, "good", 0.05) + R('<div class="swaparrow">⬇ paste ke baad milao ⬇</div>',0.3)
          + addr("paste hua", A1, "good", 0.5)
          + R('<div class="cent big44 grn">dono ek jaise? tabhi aage badho ✔</div>',0.7))
-# 51 beech ka hissa
+# 51 middle part
 V.append(panel("🔍 ADDRESS KE TEEN HISSE",
     R(f'<div class="addrparts"><span class="part good">shuru<br>{A1[:6]}</span><span class="part warn">beech<br>{A1[6:22]}…</span>'
       f'<span class="part good">aakhir<br>{A1[-4:]}</span></div>',0.1)
@@ -275,122 +275,122 @@ V.append(panel("🔍 ADDRESS KE TEEN HISSE",
 # 52 test payment
 V.append(flow([("🪙","CHHOTA TEST<br><small>pehle ye bhejo</small>","good"),("👛","WALLET<br><small>pahuncha kya?</small>",""),
                ("💰","BADI RAKAM<br><small>abhi ruki hui</small>","warn")]))
-# 53 test pahunche tabhi
+# 53 test reaches only then
 V.append(two(R('<div class="flipcard good"><div class="agentface">✅</div>TEST PAHUNCHA<br><small>sahi wallet mein</small></div>',0.05),
              R('<div class="flipcard warn"><div class="agentface">💰</div>AB BADI RAKAM<br><small>tabhi bhejo</small></div>',0.35)))
-# 54 shak ho toh
+# 54 doubt becomes then
 V.append(R('<div class="darkwarn"><div class="warnicon">🤔</div><div class="cent big52">SHAK HO KI TOOL<br>'
            '<span class="yel">CHAL CHUKA HAI?</span></div></div>',0.05))
 # 55 compromised maano
 V.append(panel("💻 TUMHARI MACHINE", R('<div class="agentface">💻</div>',0.05), "bad")
          + stamp("COMPROMISED MAANO",0.45))
-# 56 usi machine se password nahi
+# 56 the same machine from password not
 V.append(dialog("🔑 PASSWORD BADLO?", R('<div class="field">naya password: ••••••••</div>',0.15)
     + R('<div class="cent big42 red">usi machine se? <b>BILKUL NAHI</b> ✋</div>',0.4),
     [("✖ RUKO","deny")], "bad"))
-# 57 saaf device se fund
+# 57 clean device from fund
 V.append(flow([("📱","SAAF DEVICE<br><small>doosra phone/computer</small>","good"),("🪙","FUND<br><small>yahan se bhejo</small>","warn"),
                ("👛","SURAKSHIT WALLET<br><small>naya, saaf</small>","good")]))
-# 58 password-key badlo
+# 58 password-key change
 V.append(checklist([("🔑","saaf device se <b>password</b> badlo"),("🗝️","wallet ki <b>key</b> bhi badlo"),
                     ("📱","doosre account bhi check karo")], "good"))
 # 59 payment verify
 V.append(panel("🧾 HAAL KE PAYMENT", "".join(
     R(f'<div class="payrow"><span>payment {i+1}</span><span class="mono">{a}</span><span class="{"red" if i==1 else "grn"}">{"⚠ check karo" if i==1 else "✔"}</span></div>',0.1+i*0.16)
     for i,a in enumerate([A1[:14]+"…", A2[:14]+"…", A1[:14]+"…"]))))
-# 60 address badla toh nahi
+# 60 address changed then not
 V.append(addr("tumhara asal address", A1, "good", 0.05, True)
          + addr("payment gaya is par", A2, "bad", 0.35, True)
          + R('<div class="cent big44 red">beech ka hissa alag = address badla tha ⚠</div>',0.6))
-# 61 NEW tool hatao machine saaf
+# 61 NEW tool remove machine clean
 V.append(flow([("🗑️","TOOL HATAO<br><small>agent se remove karo</small>","bad"),("🧹","MACHINE SAAF<br><small>saaf karke hi istemaal</small>","warn"),
                ("✅","PHIR CHALAO<br><small>samajhkar</small>","good")]))
 # 62 practical demo
 V.append(R('<div class="lab"><div class="agentface">🧪</div><div class="cent big52">PRACTICAL DEMO</div>'
            '<div class="cent big38 grn">bina asli paisa lagaye — sirf samajhne ke liye</div></div>',0.05))
-# 63 naya tool mila
+# 63 new tool found
 V.append(repo("amazing-helper-mcp","amazing-tools","⭐ 2,400","naam bahut bharosemand laga… demo mein yahi tool mila hai",
               "DEMO","warn",0.05,"maan lo ye tumhein mila"))
-# 64 step1 malik dekho
+# 64 step1 owner see
 V.append(panel("👣 STEP 1 — MALIK DEKHO", R('<div class="ownerrow"><span class="avatar">👤</span>'
     '<div><b>owner:</b> amazing-tools<br><small>asal company se milta hai?</small></div><span class="mag">🔍</span></div>',0.1)
     + R('<div class="cent big40">tool chalane se <b class="yel">pehle</b> ye check</div>',0.45)))
-# 65 naam milao
+# 65 name match
 V.append(vs(R('<div class="flipcard good"><div class="cent big44 mono">lighter</div>ASAL NAAM<br><small>company ka official</small></div>',0.05),
             R('<div class="flipcard bad"><div class="cent big44 mono">lighter-tools</div>MILTA-JULTA<br><small>ek shabd ka farak!</small></div>',0.35)))
 # 66 repo umar
 V.append(two(calendar("REPO BANA","KAL","sirf ek din purana?"),
              calendar("AAKHRI BADLAAV","AAJ","aur star hazaaron?","bad")))
-# 67 star jaal
+# 67 star trap
 V.append(R('<div class="stargraph"><div class="sgbar" data-w="8"><span>repo ki umar: 1 din</span></div>'
            '<div class="sgbar bad" data-w="96"><span>star: hazaaron ⭐</span></div></div>',0.05)
          + R('<div class="cent big44 red">ye mel <b>khatarnak</b> ho sakta hai</div>',0.5))
-# 68 install code padho
+# 68 install code read
 V.append(codepanel([("// install hote hi kya chalta hai?","c"),("setup: helper shuru karo",""),
                     ("setup: chhupa program bhi chalao ⚠","r")], "👣 STEP 3 — INSTALL CODE PADHO"))
-# 69 laal jhanda
+# 69 red flag
 V.append(codepanel([("helper ka kaam: data laana ✔",""),("chhupkar: clipboard dekhna 🚩","r"),
                     ("chhupkar: bahar bhejna 🚩","r")], "🚩 LAAL JHANDA")
          + stamp("SABSE BADA LAAL JHANDA",0.6))
 # 70 sandbox test mahaul
 V.append(two(R('<div class="flipcard good"><div class="agentface">📦</div>TEST MAHAUL<br><small>alag dabba, alag duniya</small></div>',0.05),
              R('<div class="flipcard bad"><div class="agentface">💻</div>ASLI MACHINE<br><small>yahan mat chalao</small></div>',0.35)))
-# 71 asli chaabi nahi
+# 71 real key not
 V.append(panel("📦 TEST MAHAUL KE ANDAR", R('<div class="cent big64">👛 🔑</div>',0.1)
     + R('<div class="cent big46 red">asli wallet aur asli password <b>KABHI NAHI</b></div>',0.4), "bad"))
-# 72 sirf zaroori ijaazat
+# 72 only necessary permission
 V.append(panel("👣 STEP 5 — IJAAZAT", toggle("kaam wali file", True, 0.1)
     + toggle("clipboard", False, 0.25) + toggle("poora computer", False, 0.4), "good"))
-# 73 clipboard kyun
+# 73 clipboard why
 V.append(two(R('<div class="flipcard"><div class="agentface">📁</div>FILE PADHNE WALA TOOL</div>',0.05),
              R('<div class="flipcard bad"><div class="agentface">📋</div>CLIPBOARD KYUN CHAHIYE?<br><small>koi wajah nahi!</small></div>',0.35)))
-# 74 sawaal poochho
+# 74 question ask
 V.append(panel("❓ HAR TOOL SE SAWAAL", R('<div class="cent big48">tumhein ye ijaazat <b class="yel">kyun</b> chahiye?</div>',0.1)
     + R('<div class="cent big42 red">jawaab saaf nahi = tool mat jodo ✋</div>',0.45)))
-# 75 NEW approval teenon padho
+# 75 NEW approval all three read
 V.append(checklist([("⌨️","<b>command</b> padho — kya chalega?"),("📁","<b>file</b> dekho — kahan haath lagega?"),
                     ("🎛️","<b>ijaazat</b> samjho — kitni taakat milegi?")], "warn"))
 # 76 wallet demo copy-paste
 V.append(flow([("👛","WALLET<br><small>address copy</small>",""),("📋","CLIPBOARD<br><small>beech ka raasta</small>","warn"),
                ("📥","PASTE<br><small>bhejne wali jagah</small>","")]))
-# 77 akshar milao
+# 77 characters match
 V.append(addr("copy kiya", A1, "good", 0.05) + addr("paste hua", A1, "good", 0.3)
          + R('<div class="cent big46 grn">akshar-akshar milana hi <b>asli bachaav</b> ✔</div>',0.55))
-# 78 chaar akshar kaafi nahi
+# 78 four characters enough not
 V.append(panel("🔍 SIRF SHURU-AKHIR DEKHA?",
     R(f'<div class="addrparts"><span class="part good">{A2[:6]} ✔</span><span class="part bad">beech badla hua ⚠</span>'
       f'<span class="part good">{A2[-4:]} ✔</span></div>',0.1)
     + R('<div class="cent big44 red">chaar-chaar akshar <b>kaafi nahi</b> hote</div>',0.45), "bad"))
-# 79 beech ka dhokha
+# 79 middle deception
 V.append(addr("tumhara address", A1, "good", 0.05, True) + addr("chor ka address", A2, "bad", 0.35, True)
          + R('<div class="cent big44">shuru-aakhir same, <b class="red">beech ka hissa</b> dhokha dega</div>',0.6))
-# 80 test payment pehle
+# 80 test payment before
 V.append(flow([("🪙","CHHOTA TEST<br><small>hamesha pehle</small>","good"),("✅","PAHUNCHA?<br><small>check karo</small>",""),
                ("💰","BADI RAKAM<br><small>uske baad</small>","warn")]))
-# 81 phir badi rakam
+# 81 then large amount
 V.append(two(wallet("SAHI WALLET", A1, "✅ test pahunch gaya", "good", 0.05),
              R('<div class="flipcard warn"><div class="agentface">💰</div>AB BADI RAKAM<br><small>sochkar bhejo</small></div>',0.35)))
-# 82 shak = ruko
+# 82 doubt = stop
 V.append(R('<div class="darkwarn"><div class="warnicon">✋</div><div class="cent big52">SHAK HO TOH<br>'
            '<span class="red">USI MACHINE PAR RUKO</span></div></div>',0.05))
-# 83 saaf device uthao
+# 83 clean device lift
 V.append(flow([("📱","SAAF DEVICE<br><small>uthaao</small>","good"),("🪙","FUND BADLO<br><small>saaf wallet mein</small>","warn"),
                ("🔑","PASSWORD BADLO<br><small>wahin se</small>","good")]))
-# 84 NEW naya address milao
+# 84 NEW new address match
 V.append(addr("naye wallet ka asal address", A1, "good", 0.05)
          + addr("paste kiya gaya address", A1, "good", 0.35)
          + R('<div class="cent big44 grn">fund se pehle ye bhi <b>akshar-akshar</b> milao ✔</div>',0.6))
-# 85 chhoti aadatein
+# 85 small habits
 V.append(checklist([("🔍","repo ka malik check"),("📋","paste address poora milao"),
                     ("🪙","pehle chhota test payment"),("📱","shak ho toh saaf device")], "good"))
-# 86 seekh
+# 86 lesson
 V.append(R('<div class="meterwrap"><div class="meterlab">AGENT KI TAAKAT</div>'
            '<div class="meter"><div class="meterfill" data-w="90"></div></div>'
            '<div class="meterlab grn">TOOL KA BHAROSA BHI UTNA HI HONA CHAHIYE ✔</div></div>',0.05))
-# 87 ajnabi ko chaabi
+# 87 stranger key
 V.append(flow([("🧩","TOOL JODNA<br><small>=</small>","warn"),("🔑","CHAABI DENA<br><small>computer ki</small>","bad"),
                ("🦹","AJNABI<br><small>jise tum jaante nahi</small>","bad")]))
-# 88 pehle pehchaano
+# 88 before recognize
 V.append(panel("🪪 CHAABI SE PEHLE PEHCHAAN", R('<div class="ownerrow"><span class="avatar">🪪</span>'
     '<div><b>kaun hai ye?</b><br><small>malik, code, ijaazat — sab pehchaano</small></div>'
     '<span class="mag">🔑</span></div>',0.1)

@@ -1,164 +1,164 @@
-# AIVI DARKNET — Poora Automation Plan
+# AIVI DARKNET — Complete Automation Plan
 
-**Goal:** 2027 mein community aur subscribers badhana, phir usi audience se pentesting clients lana  
-**Team:** Tum lead, Muse coordinator, 4 agents — Content Research, Script Writer, Channel Growth/SEO, Business  
-**Golden rule:** Taiyaari agents karenge, final approval tumhari hogi. Password/OTP kabhi share nahi karna.
+**Goal:** 2027 in community and subscribers to increase, then that same audience from pentesting clients to bring 
+**Team:** You lead, Muse coordinator, 4 agents — Content Research, Script Writer, Channel Growth/SEO, Business 
+**Golden rule:** Preparation agents will do, final approval your will be. Password/OTP sometime share do not do.
 
 ---
 
-## Inputs jo mil gaye hain (19 Dec 2026)
+## Inputs which were found are (19 Dec 2026)
 
-- **Recording capacity:** Hafte mein 3 videos
-- **Team:** Wahi 4 AI agents jo Muse ne banaye hain — Content Research, Script Writer, Channel Growth/SEO, Business. Muse coordinator hai.
-- **Experience / speciality / positioning:** Cyber security padhana aur sikhana (teaching-first community)
-- **Script Writer Agent ka kaam:** Long videos ki ready-to-record Hinglish scripts, Shorts scripts, live Q&A taiyaari, community posts aur pinned comments
-- **Video production:** Agent AI se poori video banayega (script + AI voiceover + visuals + captions). User final video approve karke upload karega.
-- **Official voice (FINAL):** v3 style — relaxed Hindi (India) male voice, conversational Hinglish, varied pauses. Har video mein yahi voice use hogi. Details: AIVI-Voice-Profile-v3.md
+- **Recording capacity:** Per week 3 videos
+- **Team:** That same 4 AI agents which Muse made are — Content Research, Script Writer, Channel Growth/SEO, Business. Muse coordinator is.
+- **Experience / speciality / positioning:** Cyber security padhana and to teach (teaching-first community)
+- **Script Writer Agent of work:** Long videos of ready-to-record Hinglish scripts, Shorts scripts, live Q&A preparation, community posts and pinned comments
+- **Video production:** Agent AI from the complete video will make (script + AI voiceover + visuals + captions). User final video approve by doing upload will do.
+- **Official voice (FINAL):** v3 style — relaxed Hindi (India) male voice, conversational Hinglish, varied pauses. Every in the video this very voice it will be. Details: AIVI-Voice-Profile-v3.md
 
-## 1) Tumhe kya dena hai (Inputs Checklist)
+## 1) You what must be given (Inputs Checklist)
 
-### Ek baar dene wali jaankari
-- [ ] YouTube Studio ke last 90 days ke analytics ka screenshot (views, CTR, watch time, top videos, subscribers)
-- [ ] Hafte mein kitne din recording kar sakte ho, aur kis time
-- [ ] Face camera ya sirf voiceover
-- [ ] Editing kaun karega — tum, team member, ya koi tool
-- [ ] Team members ke naam aur roles
-- [ ] Tumhara experience, certifications aur speciality
-- [ ] Pentesting ki final pricing jo tum approve karte ho
-- [ ] Business email / WhatsApp jo clients ko dikhana hai
-- [ ] Pasandeeda topics aur woh topics jo bilkul nahi karne
+### Once giving information
+- [ ] YouTube Studio of last 90 days of analytics of screenshot (views, CTR, watch time, top videos, subscribers)
+- [ ] Per week how many day recording do can be, and kis time
+- [ ] Face camera or only voiceover
+- [ ] Editing who will do — you, team member, or any tool
+- [ ] Team members of name and roles
+- [ ] Your experience, certifications and speciality
+- [ ] Pentesting of final pricing which you approve do be
+- [ ] Business email / WhatsApp which clients to dikhana is
+- [ ] Pasandeeda topics and that topics which not at all doing
 
-### Optional access (sirf tumhari approval se)
-- [ ] Gmail — client follow-ups aur important mails ke liye
-- [ ] Google Calendar — recording, live session aur client meetings ke reminders ke liye
-- [ ] Google Drive/Docs — scripts aur documents ek jagah rakhne ke liye
+### Optional access (only your approval from)
+- [ ] Gmail — client follow-ups and important mails for
+- [ ] Google Calendar — recording, live session and client meetings of reminders for
+- [ ] Google Drive/Docs — scripts and documents one place to keep
 
 > YouTube ka password dene ki zaroorat nahi hai. Analytics ka screenshot hi kaafi hai.
 
 ---
 
-## 2) Har Agent Kya Automate Karega
+## 2) Every Agent What Automate Will do
 
 ### Content Research Agent
-- Har mahine ke liye video aur Shorts ideas research karna
-- Trending scam/security topics par nazar rakhna
-- Har idea ke saath hook aur audience benefit dena
-- Competitor channels ke achhe topics ka analysis (copy nahi, inspiration)
+- Every month for video and Shorts ideas research to do
+- Trending scam/security topics on nazar to keep
+- Every idea with hook and audience benefit to give
+- Competitor channels of achhe topics of analysis (copy not, inspiration)
 
 ### Script Writer Agent
-- Long videos ki ready-to-record Hinglish scripts
-- Shorts ke 30–45 second scripts
-- Live session ke liye sawal-jawab ki taiyaari
-- Community posts aur pinned comments
+- Long videos of ready-to-record Hinglish scripts
+- Shorts of 30–45 second scripts
+- Live session for question-answer of preparation
+- Community posts and pinned comments
 
 ### Channel Growth / SEO Agent
-- Titles, thumbnail text aur descriptions optimise karna
-- Playlists aur channel About update rakhna
-- Har Monday analytics dekh kar batana: kya chala, kya nahi, agla topic kya ho
-- CTR ya retention girne par sudhaar ke suggestions
+- Titles, thumbnail text and descriptions optimise to do
+- Playlists and channel About update to keep
+- Every Monday analytics see do to tell: what ran, what not, next topic what be
+- CTR or retention girne on improvement of suggestions
 
 ### Business Agent
-- Startup clients ki research list banana
-- Proposal aur report ke drafts taiyaar karna
-- Outreach messages ke drafts (bhejna tumhari approval se)
-- Pricing aur packages ko market ke hisaab se update rakhna
+- Startup clients of research list to make
+- Proposal and report of drafts ready to do
+- Outreach messages of drafts (to send your approval from)
+- Pricing and packages to market according to update to keep
 
 ### Muse (Coordinator)
-- Sab agents ko kaam dena aur results tum tak pahunchana
-- Roz ka kaam yaad dilana (agar tum haan bolo)
-- Goal aur progress track karna
-- Files aur documents sambhal kar rakhna
+- All agents to work to give and results you until pahunchana
+- Daily work memory dilana (if you haan speak)
+- Goal and progress track to do
+- Files and documents care do to keep
 
 ---
 
 ## 3) Weekly Automation Calendar
 
-| Din | Automation | Tumhara kaam |
+| Day | Automation | Your work |
 |---|---|---|
-| Monday | SEO Agent: pichhle hafte ka analytics report + agle topics | Report padhna, topics approve karna |
-| Tuesday | Long video publish day (7 PM) — script, title, description pehle se ready | Video upload/schedule confirm karna |
-| Wednesday | Research Agent: agle hafte ke ideas + community post draft | Ideas pasand/na-pasand batana |
-| Thursday | Script Writer: agle long video ki script ready | Script padhna, apni style mein chhote badlav |
-| Friday | Long video publish day (7 PM) | Video upload/schedule confirm karna |
-| Saturday | Shorts batch ready + community post | Shorts approve karna |
-| Sunday | Live session ki taiyaari (5 PM live) — topics aur sawal ready | Live aana aur community se baat karna |
+| Monday | SEO Agent: last week of analytics report + next topics | Report to read, topics approve to do |
+| Tuesday | Long video publish day (7 PM) — script, title, description first/before from ready | Video upload/schedule confirm to do |
+| Wednesday | Research Agent: next week of ideas + community post draft | Ideas pasand/not-pasand to tell |
+| Thursday | Script Writer: next long video of script ready | Script to read, own style in small change |
+| Friday | Long video publish day (7 PM) | Video upload/schedule confirm to do |
+| Saturday | Shorts batch ready + community post | Shorts approve to do |
+| Sunday | Live session of preparation (5 PM live) — topics and question ready | Live to come and community from thing to do |
 
-Roz Shorts ka script pehle se ready milega. Tumhe sirf record aur upload karna hai.
+Daily Shorts of script first/before from ready will be received. You only record and upload must be done.
 
 ---
 
 ## 4) Monthly Automation
 
-- **Mahine ki shuruaat:** Agle mahine ka poora content calendar ready
-- **Har mahine:** Subscriber progress report — target se aage hain ya peeche
-- **Har mahine:** 20 naye startup leads ki research list (Business Agent)
-- **Har 3 mahine:** Channel audit dobara — titles, CTR, retention, playlists
-- **Har 3 mahine:** Pentesting packages aur pricing ki review
+- **Months of beginning:** Next month of complete content calendar ready
+- **Every month:** Subscriber progress report — target from ahead are or behind
+- **Every month:** 20 new startup leads of research list (Business Agent)
+- **Every 3 months:** Channel audit again — titles, CTR, retention, playlists
+- **Every 3 months:** Pentesting packages and pricing of review
 
-2027 targets: Mar 1,000 · Jun 5,000 · Sep 10,000 · Dec 25,000 subscribers (stretch target, guarantee nahi)
+2027 targets: Mar 1,000 · Jun 5,000 · Sep 10,000 · Dec 25,000 subscribers (stretch target, guarantee not)
 
 ---
 
-## 5) Approval Gates — Kya Bina Poochhe Nahi Hoga
+## 5) Approval Gates — What Without Poochhe Will not happen
 
-Ye kaam hamesha tumhari haan ke baad hi honge:
-- Video publish ya schedule karna
-- Client ko message, email ya proposal bhejna
-- Paise kharch karna (ads, tools, subscriptions)
-- Channel ka naam, logo ya About badalna
-- Koi bhi account connect karna
+This work always your haan after will be:
+- Video publish or schedule to do
+- Client to message, email or proposal to send
+- Money spend to do (ads, tools, subscriptions)
+- Channel of name, logo or About to change
+- Any account connect to do
 
-Ye kaam agents bina poochhe taiyaar rakh sakte hain:
-- Research, ideas, scripts ke drafts
-- Analytics reports aur summaries
+This work agents without poochhe ready rakh can:
+- Research, ideas, scripts of drafts
+- Analytics reports and summaries
 - Client research lists
-- Reminders aur progress updates
+- Reminders and progress updates
 
 ---
 
-## 6) Setup Ke 4 Hafte
+## 6) Setup Of 4 Week
 
-### Hafta 1 — Inputs aur Foundation
-- Tum inputs checklist wali jaankari do
+### Week 1 — Inputs and Foundation
+- You inputs checklist information do
 - Channel roles final: @AIVIDARKNET hero, @AIVI-DARKNET-ETHICAL Shorts/clips
-- Channel About, playlists aur description templates update
-- 13-Day Launch Sprint se 1 Jan ki pehli video ki taiyaari
+- Channel About, playlists and description templates update
+- 13-Day Launch Sprint from 1 Jan of first video of preparation
 
-### Hafta 2 — Content Pipeline
-- January calendar ke hisaab se recording shuru
-- Scripts ka 2 hafte ka buffer banana
-- Shorts batch recording ki aadat
+### Week 2 — Content Pipeline
+- January calendar according to recording start
+- Scripts of 2 week of buffer to make
+- Shorts batch recording of aadat
 
-### Hafta 3 — Analytics Loop
-- Pehla Monday analytics report
-- Jo topic chala, use double karna; jo nahi chala, use badalna
-- Title/thumbnail ke 2 versions test karna
+### Week 3 — Analytics Loop
+- First Monday analytics report
+- Which topic ran, it double to do; which not ran, it to change
+- Title/thumbnail of 2 versions test to do
 
-### Hafta 4 — Business Shuruaat
-- Pentesting package final approve karna
-- Pehle 20 startup leads ki list
-- Outreach message approve karke bhejna shuru karna
+### Week 4 — Business Beginning
+- Pentesting package final approve to do
+- First/before 20 startup leads of list
+- Outreach message approve by doing to send to start
 
 ---
 
-## 7) Success Kaise Napenge
+## 7) Success How Napenge
 
-Har Monday sirf 5 numbers dekhenge:
-1. Subscribers badhe kitne
-2. Long videos ka CTR
+Every Monday only 5 numbers dekhenge:
+1. Subscribers increased how many
+2. Long videos of CTR
 3. Average view duration / retention
-4. Shorts se aaye subscribers
-5. Live session mein kitne log aaye
+4. Shorts from came subscribers
+5. Live session in how many log came
 
-Agar koi number 2 hafte lagataar gire, toh teesre hafte strategy badlegi — topic, title ya thumbnail mein se ek cheez ek baar mein badal kar test karenge.
+If any number 2 week lagataar fell, then teesre week strategy will change — topic, title or thumbnail out of one cheez once in by changing test will do.
 
 ---
 
-## 8) Tumhara Roz Ka Sirf Itna Kaam
+## 8) Your Daily Only This much Work
 
-1. Subah ka reminder padhna — aaj ka ek kaam
-2. Record karna jo script ready hai
-3. Approve karna jo publish/bhejna hai
-4. Comments mein community se baat karna
+1. Morning of reminder to read — today's one work
+2. Record to do the script that is ready
+3. Approve to do which publish/must be sent
+4. In the comments community from thing to do
 
-Baaki research, likhai, planning aur reports — agents ki zimmedari.
+Remaining research, likhai, planning and reports — agents of responsibility.

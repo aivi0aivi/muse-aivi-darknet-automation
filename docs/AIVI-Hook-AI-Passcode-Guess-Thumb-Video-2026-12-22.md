@@ -3,18 +3,18 @@
 - **Date:** 22 Dec 2026
 - **Channel:** AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL) — Short 1080x1920, ~2 minute
 - **Script:** `AIVI-Short-Script-AI-Passcode-Guess-Thumb-Video-2026-12-22.md` (28 sentences)
-- **Topic:** Thumb video se AI passcode guessing test
+- **Topic:** Thumb video from AI passcode guessing test
 - **Style choice:** Style 1 Cream Premium Motion Graphics
-- **Style wajah:** Aam aadmi phone-safety awareness hai.
+- **Style reason:** Common person phone-safety awareness is.
 - **Source:** http://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html
-- **Voice:** Voice 1 FINAL; Devanagari sirf TTS ke liye, screen par nahi
+- **Voice:** Voice 1 FINAL; Devanagari only for TTS for, not on screen
 - **Screen copy:** Indian Hinglish Roman
-- **Layout:** Upar AIVI DARKNET badge + PHONE SAFETY topic tag + bada bold title, beech mein key word se related ek bada full-frame visual, subtitle 65–72% safe zone mein alag saaf band aur key word peela. Text ke upar text, duplicate subtitle text, khaali frame aur footer bilkul nahi. Template max 2 scene. Asal animated motion graphics, static icon band.
-- **QA:** Render se pehle automatic QA pass; pehle 3 scene saaf tabhi poora render.
-- **Accuracy:** Chhota test tha. Ye AI model ke guesses the, asal iPhone par attempts nahi lagaye gaye. Har phone ka PIN aise nikal jayega, ye claim nahi hai.
-- **Status:** Hook/title/cover final. Chain aage: Shorts Scripter → Competitor Spy → batch production → QA + Final Check APPROVED ke bina final nahi. Kuch publish/upload nahi karna.
+- **Layout:** AIVI DARKNET badge at the top + PHONE SAFETY topic tag + big bold title, in the middle related to the key word one big full-frame visual, subtitle 65–72% safe zone in separate clear band and the key word in yellow. Text over text, duplicate subtitle text, empty frame and absolutely no footer. Template max 2 scene. Real animated motion graphics, no static icons.
+- **QA:** Before rendering automatic QA pass; the first 3 scenes clean only then the full render.
+- **Accuracy:** Small test was. This AI model of guesses the, real iPhone on attempts not lagaye went. Every phone of PIN like this nikal will go, this claim is not.
+- **Status:** Hook/title/cover final. Chain ahead: Shorts Scripter → Competitor Spy → batch production → QA + Without Final Check APPROVED final not. Some publish/upload do not do.
 
-## Final hook — pehle 2 second kinetic slam (96/100)
+## Final hook — the first 2 seconds kinetic slam (96/100)
 
 > **“Screen dikhi hi nahi!”**
 
@@ -55,14 +55,14 @@ Clarity line:
 
 > **SCREEN NAHI, PIN MILA?**
 
-Cover note: Cream background, bada phone, screen par parda aur PIN dots pop hote hue. Cover text frame mein poora dikhega, katega nahi. Neeche koi footer nahi.
+Cover note: Cream background, big phone, on screen parda and PIN dots pop happen happened. Cover text frame in will be fully visible, will not be cut off. Below any no footer.
 
 ### Cover options
 
-1. **SCREEN NAHI, PIN MILA?** — final
-2. THUMB SE PIN?
-3. AI NE GUESS KIYA!
-4. PASSCODE BADLO!
+1. **SCREEN NOT, PIN GOT?** — final
+2. THUMB FROM PIN?
+3. AI GUESS DID!
+4. PASSCODE CHANGE!
 
 ## Queue note
 

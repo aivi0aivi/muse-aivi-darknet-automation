@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """Apple iPhone Zero-Day Fix Short (Style 1 Cream, 1080x1920, 28 scene).
 Script: goals files/AIVI-Short-Script-Apple-iPhone-Zero-Day-Fix-2026-12-22.md
-Cream engine pattern v4_build.py se (helpers import), graphics is file ke apne.
-Voice 1 FINAL, footer kabhi nahi, subtitle 65-72% band key word peela."""
+Cream engine pattern from v4_build.py (helpers imported), graphics are this file's own.
+Voice 1 FINAL, never a footer, subtitle in the 65-72% band with the key word yellow."""
 import concurrent.futures, html as H, json, os, subprocess, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -126,7 +126,7 @@ def stage_prep():
     json.dump(scenes, open(os.path.join(DIR, 'scenes.json'), 'w'), ensure_ascii=False, indent=1)
     json.dump(KINDS, open(os.path.join(DIR, 'kinds.json'), 'w'), indent=1)
     json.dump({'style': 'cream',
-               'wajah': 'aam iPhone user update-awareness — 3-style rule se Style 1 Cream Premium Motion Graphics'},
+               'wajah': 'update-awareness for everyday iPhone users — Style 1 Cream Premium Motion Graphics per the 3-style rule'},
               open(os.path.join(DIR, 'style.json'), 'w'), ensure_ascii=False)
     print('prep ok', len(scenes), 'scenes')
 
@@ -176,7 +176,7 @@ def stage_audio():
         inputs += ['-i', os.path.join(DIR, 'audio', f's{i+1:02d}.mp3')]
         filters.append(f'[{i}:a]aresample=44100,apad=pad_dur={GAP}[a{i}]')
         labels.append(f'[a{i}]')
-    # music halka + pop SFX khaas scenes par
+    # soft music + pop SFX on key scenes
     music_i = n
     inputs += ['-stream_loop', '-1', '-i', os.path.join(STUDIO, 'assets/music/soft-pad-calm.mp3')]
     filters.append(f'[{music_i}:a]aresample=44100,volume=0.055,afade=t=in:d=1.5,'
@@ -201,14 +201,14 @@ def stage_audio():
 # ---------------- 28 scene graphics ----------------
 def apple_scenes():
     S = []
-    # 1 bada iPhone + UPDATE button dabta + badge
+    # 1 big iPhone + UPDATE button pressing + badge
     S.append([phone(300, 10, 400, 640, [('slideL', 0.08, {})], 3, 'iOS Update'),
         emoji(445, 155, 120, 110, '⬆️', [('pop', 0.5, {}), ('bounce', 1.2, {'d': 0.6, 'y': 20})], 8),
         pill(355, 330, 290, 'UPDATE', GN, 52, [('pop', 0.8, {}), ('pulse', 1.5, {})]),
         pill(640, 185, 335, 'ZERO-DAY FIX', RD, 38, [('stamp', 1.1, {'r': 6}), ('pulse', 1.8, {})]),
         emoji(725, 470, 130, 125, '✅', [('stamp', 1.7, {}), ('bounce', 2.4, {'d': 0.7, 'y': 24})], 8),
         pill(60, 430, 220, 'aaj hi!', OR, 42, [('stamp', 2.0, {}), ('pulse', 2.7, {})])])
-    # 2 teen phone, beech bada spotlight
+    # 2 three phones, big spotlight in the middle
     S.append([phone(40, 150, 240, 460, [('slideL', 0.15, {}), ('dim', 1.2, {})], 3),
         phone(720, 150, 240, 460, [('slideR', 0.3, {}), ('dim', 1.2, {})], 3),
         phone(330, 30, 340, 620, [('pop', 0.45, {})], 5, 'iPhone'),
@@ -240,7 +240,7 @@ def apple_scenes():
         card(475, 120, 450, 400, '📁', 'MobileBackup', 'backup wala hissa', AM, 190, 46,
              [('slideR', 0.45, {}), ('floaty', 1.2, {'d': 1.4, 'y': 13})]),
         pill(530, 585, 340, 'yahi hissa tha', RD, 40, [('stamp', 1.8, {}), ('pulse', 2.5, {})])])
-    # 8 database file travel + code lakeerein
+    # 8 database file travel + code lines
     S.append([phone(650, 60, 320, 600, [('slideR', 0.15, {})], 3),
         card(50, 150, 360, 400, '🗄️', 'database file', 'khaas banayi gayi', PU, 170, 42,
              [('pop', 0.3, {}), ('travelXY', 1.0, {'x': 215, 'y': 30, 'd': 2.2})], 7),
@@ -248,7 +248,7 @@ def apple_scenes():
         E(440, 320, 190, 9, '', 'line dashr', '', [('draw', 1.55, {})], 4),
         E(440, 400, 190, 9, '', 'line dashr', '', [('draw', 1.8, {})], 4),
         pill(230, 685, 540, 'galat code chal sakta tha', RD, 38, [('stamp', 2.2, {}), ('pulse', 2.9, {})])])
-    # 9 file darwaza + raasta
+    # 9 file door + path
     S.append([E(330, 50, 340, 540, '<div class="ic" style="font-size:170px;margin-top:80px">📄</div>'
                  '<div class="lb" style="font-size:44px">file</div><div class="knob"></div>',
                  'door', '', [('rise', 0.12, {}), ('doorOpen', 1.0, {'r': -52})], 5),
@@ -256,13 +256,13 @@ def apple_scenes():
         E(120, 645, 760, 9, '', 'line dash', '', [('draw', 1.2, {})], 4),
         E(125, 633, 36, 36, '', 'dot', f'background:{RD}', [('travelX', 1.5, {'dist': 700, 'd': 2.0})], 9),
         pill(320, 695, 360, 'andar ka raasta', RD, 40, [('stamp', 2.2, {}), ('pulse', 2.9, {})])])
-    # 10 har iPhone hack nahi — tick
+    # 10 not every iPhone hacked — tick
     S.append([phone(30, 180, 220, 420, [('slideL', 0.15, {}), ('dim', 1.0, {})], 3),
         phone(750, 180, 220, 420, [('slideR', 0.3, {}), ('dim', 1.0, {})], 3),
         phone(320, 30, 360, 620, [('pop', 0.45, {})], 5, 'iPhone'),
         emoji(415, 250, 175, 165, '✅', [('stamp', 1.1, {}), ('bounce', 1.9, {'d': 0.7, 'y': 26})], 8),
         pill(220, 690, 560, 'har iPhone hack NAHI', GN, 38, [('stamp', 1.9, {}), ('pulse', 2.6, {})])])
-    # 11 khaas log spotlight bheed
+    # 11 specific people spotlight crowd
     crowd = []
     for j in range(5):
         x = 15 + j * 198
@@ -273,32 +273,32 @@ def apple_scenes():
     S.append(crowd + [
         E(380, 180, 245, 245, '', 'ringc', f'border:11px solid {RD}', [('shrink', 1.0, {'to': 0.85, 'd': 2.0})], 8),
         pill(220, 665, 560, 'khaas chune hue log', RD, 38, [('stamp', 1.9, {}), ('pulse', 2.6, {})])])
-    # 12 pechida guthhi
+    # 12 complex knot
     S.append([E(180, 90, 440, 440, '', 'ringc', f'border:12px dashed {RD}', [('pop', 0.15, {}), ('spin', 0.8, {'d': 5.0})], 4),
         E(390, 190, 440, 440, '', 'ringc', f'border:12px dashed {PU}', [('pop', 0.4, {}), ('spinRev', 1.0, {'d': 5.5})], 4),
         E(290, 30, 320, 320, '', 'ringc', f'border:12px dashed {AM}', [('pop', 0.65, {}), ('spin', 1.2, {'d': 4.5})], 5),
         emoji(435, 300, 150, 140, '🪢', [('pop', 0.9, {}), ('sway', 1.7, {'d': 0.9, 'r': 12})], 7),
         pill(50, 665, 360, 'purana version', AM, 40, [('pop', 1.5, {}), ('dim', 2.1, {})]),
         pill(590, 665, 360, 'pechida hamla', RD, 40, [('stamp', 1.9, {}), ('pulse', 2.6, {})])])
-    # 13 band lifafa
+    # 13 sealed envelope
     S.append([card(240, 110, 520, 440, '✉️', 'band lifafa', 'jaankari nahi di', BL, 220, 48,
                    [('pop', 0.15, {}), ('floaty', 0.9, {'d': 1.4, 'y': 13})]),
         emoji(780, 55, 155, 145, '❓', [('stamp', 0.9, {}), ('bounce', 1.7, {'d': 0.7, 'y': 28})], 8),
         pill(220, 625, 560, 'andaza nahi lagayenge', BL, 38, [('stamp', 1.9, {}), ('pulse', 2.6, {})])])
-    # 14 sirf update teer
+    # 14 update arrow only
     S.append([E(190, 50, 620, 620, '', 'blob', 'background:rgba(220,38,38,.20)',
                 [('pop', 0.1, {}), ('shrink', 0.9, {'to': 0.55, 'd': 2.6}), ('dim', 1.4, {})], 2),
         emoji(395, 70, 220, 205, '⬆️', [('rise', 0.7, {}), ('bounce', 1.5, {'d': 0.65, 'y': 30})], 7),
         pill(300, 360, 400, 'SIRF UPDATE', GN, 50, [('stamp', 1.3, {}), ('pulse', 2.0, {})]),
         emoji(440, 530, 135, 125, '✅', [('stamp', 2.0, {}), ('bounce', 2.7, {'d': 0.7, 'y': 24})], 8)])
-    # 15 do aur fix
+    # 15 two more fixes
     S.append([card(50, 170, 380, 380, '🛡️', 'Private Relay', '', BL, 175, 44,
                    [('slideL', 0.15, {}), ('floaty', 0.9, {'d': 1.3, 'y': 12})]),
         card(570, 170, 380, 380, '📜', 'Certificate', '', PU, 175, 44,
              [('slideR', 0.4, {}), ('floaty', 1.1, {'d': 1.45, 'y': 12})]),
         emoji(432, 285, 140, 130, '✅', [('stamp', 1.2, {}), ('bounce', 2.0, {'d': 0.7, 'y': 24})], 9),
         pill(320, 630, 360, 'do aur fix bhi', GN, 42, [('stamp', 2.0, {}), ('pulse', 2.7, {})])])
-    # 16 purana iPhone badge
+    # 16 old iPhone badge
     S.append([card(240, 80, 520, 480, '📱', 'purana iPhone', '', AM, 235, 50,
                    [('pop', 0.15, {}), ('floaty', 0.9, {'d': 1.4, 'y': 13})]),
         pill(655, 60, 335, 'UPDATE AA GAYA', GN, 40, [('stamp', 1.1, {'r': 7}), ('pulse', 1.9, {})]),
@@ -352,13 +352,13 @@ def apple_scenes():
           [('pop', 1.0, {}), ('travelX', 1.4, {'dist': 365, 'd': 1.6, 'once': 1})], 8),
         card(360, 500, 280, 240, '📅', 'fix khud aayega', '', GN, 105, 34,
              [('pop', 2.2, {}), ('floaty', 2.9, {'d': 1.2, 'y': 10})])])
-    # 25 maa-papa phone
+    # 25 parents' phone
     S.append([phone(90, 60, 360, 600, [('slideL', 0.15, {})], 3, 'Maa ka iPhone'),
         phone(550, 60, 360, 600, [('slideR', 0.4, {})], 3, 'Papa ka iPhone'),
         emoji(200, 290, 145, 135, '✅', [('stamp', 1.1, {}), ('bounce', 1.9, {'d': 0.7, 'y': 24})], 8),
         emoji(660, 290, 145, 135, '✅', [('stamp', 1.5, {}), ('bounce', 2.3, {'d': 0.7, 'y': 24})], 8),
         pill(240, 690, 520, 'unka bhi check karo', GN, 38, [('stamp', 2.2, {}), ('pulse', 2.9, {})])])
-    # 26 calendar taalna
+    # 26 postponing on the calendar
     S.append([emoji(770, 110, 185, 175, '⬆️', [('rise', 1.2, {}), ('bounce', 2.0, {'d': 0.65, 'y': 28})], 6),
         E(200, 60, 540, 500, '<div class="calhead" style="background:#DC2626;font-size:56px;padding:16px 0">TAALA HUA</div>'
           + ''.join(f'<div class="gridcell" style="position:absolute;left:{50+(j % 5) * 94}px;top:{140+(j // 5) * 108}px;width:74px;height:84px;{"background:#FECACA" if j == 7 else ""}"></div>' for j in range(15)),
@@ -373,7 +373,7 @@ def apple_scenes():
         E(230, 520, 540, 200, '<div class="ic" style="font-size:88px;width:110px;margin:14px auto 0">🎬</div>'
           '<div class="lb" style="font-size:32px">lambe video main channel par</div>',
           'card', 'border-color:#0284C7', [('rise', 1.8, {}), ('floaty', 2.5, {'d': 1.3, 'y': 10})], 6)])
-    # 28 surakshit phone
+    # 28 safe phone
     S.append([emoji(55, 170, 225, 205, '🛡️', [('pop', 0.4, {}), ('pulse', 1.2, {}), ('floaty', 1.2, {'d': 1.4, 'y': 15})], 6),
         phone(320, 30, 360, 620, [('pop', 0.12, {})], 4, 'iPhone'),
         emoji(415, 240, 175, 165, '✅', [('stamp', 1.0, {}), ('bounce', 1.8, {'d': 0.7, 'y': 26})], 8),
@@ -469,7 +469,7 @@ def stage_cover():
     # tick badge
     d.ellipse([px + pw - 90, py + 600, px + pw + 70, py + 760], fill=(22, 163, 74), outline=(255, 255, 255), width=8)
     d.line([(px + pw - 55, py + 682), (px + pw - 18, py + 718), (px + pw + 38, py + 645)], fill=(255, 255, 255), width=20)
-    # neeche pill
+    # pill at the bottom
     t = 'iPhone hai? Check kar lo!'
     f = sansb(52)
     tw = d.textlength(t, font=f)
@@ -484,12 +484,12 @@ def stage_pack():
     txt = f"""AIVI DARKNET — Apple iPhone Zero-Day Fix (Short)
 Channel: @AIVI-DARKNET-ETHICAL (Short, 1080x1920)
 Date: 23 Dec 2026 (Batch 1)
-Style: Style 1 Cream Premium Motion Graphics (wajah: aam iPhone user update-awareness, exploit steps nahi)
+Style: Style 1 Cream Premium Motion Graphics (reason: update-awareness for everyday iPhone users, no exploit steps)
 Voice: Voice 1 FINAL (avocado_v2:vdc_31875_hi_in_0c994afa, hi, speed 95)
 Duration: {timings['total']:.2f}s, Scenes: 28
-Status: FINAL CHECK PENDING — APPROVED ke bina final/upload nahi
+Status: FINAL CHECK PENDING — no final/upload without APPROVED
 Source: https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html
-Sach ki hadd: har iPhone hack nahi hua, Apple ne hamle ki details nahi di — copy mein overclaim nahi.
+Truth limit: not every iPhone was hacked and Apple gave no attack details — no overclaiming in the copy.
 
 TITLE:
 iPhone Hai? Update Aaj Hi Kar Lo, Zero-Day Fix Aa Gaya!
@@ -510,7 +510,7 @@ VIDEO: AIVI-Short-Apple-iPhone-Zero-Day-Fix.mp4
 Upload settings: made-for-kids No, AI/altered-content disclosure Yes, Hindi, Education, comments on.
 """
     open(os.path.join(DIR, 'upload-pack.txt'), 'w').write(txt)
-    print('pack likha')
+    print('pack written')
 
 if __name__ == '__main__':
     stage = sys.argv[1] if len(sys.argv) > 1 else 'all'

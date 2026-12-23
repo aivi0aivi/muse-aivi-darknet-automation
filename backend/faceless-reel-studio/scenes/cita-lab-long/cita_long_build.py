@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """CITA Lab Fake Interview LONG (1920x1080, 62 scene) — Style 2 Dark Neon Terminal.
-Wajah: FBI / North-Korea-linked hacker group, malware code-test = technical/hacker content.
-Voice 1 FINAL, footer kabhi nahi, subtitle 65-72% band key word peela, har scene
-script key words se related EK bada full-frame animated visual (Redis demo level)."""
+Reason: FBI / North-Korea-linked hacker group, malware code-test = technical/hacker content.
+Voice 1 FINAL, never a footer, subtitle in the 65-72% band with the key word in yellow, every scene
+one large full-frame animated visual related to the script key words (Redis demo level)."""
 import os, re, json, html as H, subprocess, concurrent.futures
 
 HERE = os.path.dirname(os.path.abspath(__file__)); os.chdir(HERE)
@@ -18,7 +18,7 @@ def parse():
     for m in re.finditer(r'### Scene (\d+)\nSentence: (.+)\nSubtitle: (.+)', txt):
         sub = m.group(3).strip()
         cap = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', H.escape(sub).replace('**','**'))
-        # escape ne ** ko nahi chhua; upar wala sub pehle escape karo phir bold
+        # escape did not touch **; escape the sub above first, then apply bold
         cap = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', H.escape(sub))
         scenes.append(dict(n=int(m.group(1)), sentence=m.group(2).strip(),
                            subtitle=sub.replace('**',''), cap=cap))
@@ -198,7 +198,7 @@ def dots(i):
 # ---------------- 62 scene specs (visual 1800x438) ----------------
 def scene_specs():
     S=[]
-    # 1 fake office + interview table + vault khulta
+    # 1 fake office + interview table + vault opens
     S.append([building(60,10,430,330,[('slideL',0.08,{})],3,9),
         E(560,60,330,330,'','vaultd','',[('pop',0.35,{}),('spin',1.2,{'d':7.0})],4),
         emoji(655,140,150,130,'💰',[('pop',0.9,{}),('bounce',1.6,{'d':0.7,'y':24})],7),
@@ -221,7 +221,7 @@ def scene_specs():
         emoji(1360,60,340,260,'🏢',[('slideR',0.35,{}),('dim',1.8,{})],6),
         E(660,180,90,9,'','line dashr','',[('draw',1.2,{})],4),
         pill(560,350,680,'TraderTraitor group ka jaal',RD,40,[('stamp',2.0,{}),('pulse',2.7,{})])])
-    # 4 CITA LAB sign peel, khaali kamra
+    # 4 CITA LAB sign peel, empty room
     S.append([E(430,30,940,240,'CITA LAB','big','font-size:210px;letter-spacing:14px;text-shadow:0 0 50px rgba(61,242,255,.95)',[('pop',0.15,{}),('floaty',1.0,{'d':1.5,'y':12})],6),
         E(430,30,940,240,'','flash','opacity:0',[('flash',1.5,{})],5),
         card(620,272,560,150,'🕳️','andar khaali kamra','',AM,80,38,[('rise',1.1,{}),('pulse',2.0,{})]),
@@ -402,7 +402,7 @@ def scene_specs():
         card(1000,40,680,300,'❔','DOOSRI BAAT','alag se',PU,150,46,[('slideR',0.4,{}),('floaty',1.3,{'d':1.35,'y':12})]),
         E(894,20,12,340,'','line','background:#FFE93C;box-shadow:0 0 24px #FFE93C;transform-origin:top',[('drawY',0.9,{})],8),
         pill(560,350,680,'do hisse, saaf alag',YL,42,[('stamp',1.9,{}),('pulse',2.6,{})])])
-    # 31 contagious interview alag table
+    # 31 contagious interview different table
     S.append([E(300,250,1200,60,'','counter','',[('rise',0.15,{})],4),
         emoji(400,50,260,200,'🧑‍💼',[('slideL',0.3,{}),('floaty',1.2,{'d':1.3,'y':12})],7),
         emoji(1140,50,260,200,'🧑‍💻',[('slideR',0.5,{}),('floaty',1.4,{'d':1.35,'y':12})],7),
@@ -425,7 +425,7 @@ def scene_specs():
         pill(1080,40,520,'⚠️ ANJAAN FILE',YL,44,[('stamp',1.1,{'r':8}),('pulse',1.9,{})]),
         emoji(220,80,280,220,'❓',[('slideL',0.5,{}),('bounce',1.4,{'d':0.7,'y':24})],8),
         pill(500,350,800,'code = anjaan file maano',AM,42,[('stamp',2.0,{}),('pulse',2.7,{})])])
-    # 35 checklist board bachav
+    # 35 checklist board protection
     S.append([E(420,0,960,340,'','card','border-color:#2EE66B',[('rise',0.1,{})],3)]+
         checklist(520,36,760,['company jaancho','code alag rakho','shak ho toh ruko'],0.55)+
         [emoji(140,80,260,210,'🛡️',[('slideL',0.5,{}),('pulse',1.4,{})],8),
@@ -443,7 +443,7 @@ def scene_specs():
         E(1180,30,440,320,'<div class="lb" style="font-size:52px;margin-top:44px">OFFICIAL<br/>WEBSITE</div><div class="knob"></div>',
           'door','',[('rise',0.4,{}),('doorOpen',1.5,{})],5),
         pill(500,350,800,'official channel se verify karo',GN,40,[('stamp',2.0,{}),('pulse',2.7,{})])])
-    # 38 diya number aside, official search
+    # 38 given number aside, official search
     S.append([card(120,50,500,290,'📱','DIYA NUMBER','saamne wale ka',RD,150,42,[('slideL',0.15,{}),('dim',1.5,{})]),
         emoji(740,60,240,180,'🔍',[('pop',0.7,{}),('travelXY',1.4,{'x':90,'y':40,'d':1.9})],8),
         card(1120,50,500,290,'🏢','OFFICIAL NUMBER','khud dhoondho',GN,150,40,[('slideR',0.45,{}),('pulse',1.5,{})]),
@@ -454,7 +454,7 @@ def scene_specs():
         phone(900,10,340,350,[('slideR',0.45,{}),('sway',1.4,{'d':0.9,'r':6})],5,'OFFICIAL'),
         emoji(1330,90,300,240,'📞',[('pop',0.9,{}),('ring',1.7,{})],8),
         pill(500,350,800,'shak ho toh test roko, confirm karo',AM,38,[('stamp',2.0,{}),('pulse',2.7,{})])])
-    # 40 work laptop safe ring, code bahar
+    # 40 work laptop safe ring, code outside
     S.append(laptop(620,50,560,260,[('rise',0.12,{})])+
         [E(560,10,680,340,'','ringc',f'border:11px dashed {GN}',[('spin',0.7,{'d':7.0})],6),
          card(90,70,400,270,'📁','TEST CODE','bahar ruko',RD,140,42,[('slideL',0.45,{}),('shake',1.6,{})]),
@@ -563,21 +563,21 @@ def scene_specs():
            'door','',[('rise',0.5,{}),('dim',1.6,{})],5),
          emoji(140,90,260,210,'⛔',[('slideL',0.6,{}),('pulse',1.5,{})],8),
          pill(420,350,760,'jaanch ke bina wapas nahi',RD,42,[('stamp',2.0,{}),('pulse',2.7,{})])])
-    # 57 scenes line judte
+    # 57 scenes line join
     icons=['🏢','💻','🦠','🔑','🛡️']
     S.append([E(160,210,1480,10,'','line dashc','',[('draw',0.7,{})],4)]+
         [card(90+j*350,40,300,260,ic,'','', [CY,BL,RD,AM,GN][j],150,40,
               [('pop',0.4+j*0.32,{}),('floaty',1.3+j*0.32,{'d':1.2,'y':13})]) for j,ic in enumerate(icons)]+
         [E(170,196,38,38,'','dot',f'background:{CY}',[('travelX',1.2,{'dist':1440,'d':2.4})],9),
          pill(560,330,680,'poori kahani, ek line',CY,42,[('stamp',2.2,{}),('pulse',2.9,{})])])
-    # 58 job board hand key rokta
+    # 58 job board hand key stops
     S.append([building(120,30,520,310,[('slideL',0.1,{})],3,10),
         bubble(180,50,400,'💼 Badi naukri!',44,[('pop',0.6,{}),('pulse',1.4,{})]),
         emoji(780,30,300,220,'✋',[('pop',0.9,{}),('sway',1.7,{'d':0.8,'r':10})],9),
         emoji(1200,50,260,200,'🔑',[('slideR',0.6,{}),('dim',1.7,{})],7),
         E(1100,60,34,300,'','crossbar','transform:rotate(0deg);width:34px;height:300px',[('drawY',1.3,{})],8),
         pill(500,350,800,'system ki chaabi mat do',RD,44,[('stamp',2.0,{}),('pulse',2.7,{})])])
-    # 59 teen kadam
+    # 59 three step
     steps=[('🔍','JAANCHO',CY),('💻','ALAG MACHINE',PU),('🛑','RUKO',RD)]
     S.append([card(90+j*590,50,520,280,ic,lb,'',col,150,46,
                    [('pop',0.35+j*0.55,{}),('floaty',1.3+j*0.55,{'d':1.25,'y':13})]) for j,(ic,lb,col) in enumerate(steps)]+
@@ -596,7 +596,7 @@ def scene_specs():
         [emoji(280+j*330,215,220,120,g,[('pop',0.6+j*0.3,{}),('bounce',1.4+j*0.3,{'d':0.75,'y':20})],7)
          for j,g in enumerate(['🧑‍💻','👩‍💻','🧑','👨‍💻'])]+
         [pill(560,350,680,'seekhne ke liye judiye',RD,42,[('stamp',2.0,{}),('pulse',2.7,{})])])
-    # 62 ring board satark
+    # 62 ring board alert
     S.append([E(640,0,520,350,'','ringc',f'border:12px dashed {GN}',[('spin',0.6,{'d':7.0})],5),
         emoji(800,40,220,160,'🛡️',[('pop',0.5,{}),('pulse',1.4,{})],8),
         E(660,250,480,90,'AIVI DARKNET','lb','font-size:56px;text-shadow:0 0 30px rgba(61,242,255,.9)',

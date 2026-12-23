@@ -184,7 +184,7 @@ def build_html(durs):
         + '<div class="line-path" id="path2b" style="left:540px;top:820px;width:60px"></div>'
         + '<div class="line-path" id="path2c" style="left:800px;top:820px;width:30px"></div>'
         + '<div class="packet" id="pkt2" style="left:250px;top:862px"></div>')
-    # Scene 3: red leak line direct to website
+    # Scene 3: red leak line direct then website
     scene_html[3] = (
         '<div class="big" id="big3" style="position:absolute;top:250px;left:0;right:0;font-size:104px">'
         '<span class="red">Seedha Leak!</span></div>'

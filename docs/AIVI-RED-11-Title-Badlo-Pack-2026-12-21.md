@@ -1,10 +1,10 @@
-# RED 11 — Sirf Title Badal Kar Rakhne Ka Pack (21 Dec 2026)
-User faisla: abhi private nahi, sirf title badal kar rakhenge.
-Sachhi chetaavni: title badalne se risk kam hoga, khatam nahi. YouTube thumbnail, description, tags aur video ke andar ka content bhi dekhta hai. Isliye har video par 4 cheezein badlo:
-1. Naya title (neeche copy-paste)
-2. Thumbnail text — purana "CRAXSRAT SETUP / VIRUS BIND FULL TUTORIAL" jaisa text hatao
-3. Description ki pehli 2 line awareness angle par
-4. Tags se giveaway / spin wheel / bypass / undetectable wale shabd hatao
+# RED 11 — Only Title By changing Keeping Of Pack (21 Dec 2026)
+User decision: right now private not, only title by changing will keep.
+Honest warning: title changing from risk less will be, finished not. YouTube thumbnail, description, tags and video inside of content also sees is. Therefore every video on 4 cheezein change:
+1. New title (below copy-paste)
+2. Thumbnail text — old "CRAXSRAT SETUP / VIRUS BIND FULL TUTORIAL" like text remove
+3. Description of first 2 line awareness angle on
+4. Tags from giveaway / spin wheel / bypass / undetectable word remove
 
 ## Videos
 1. Making a FUD APK | Fully Undetectable APK (5.5K)
@@ -55,4 +55,4 @@ Is video mein hum samjhenge ki ye khatra kaam kaise karta hai, pehchanein kaise,
 Ye video sirf educational aur awareness ke liye hai. Kisi ke phone ya account ke saath bina permission kuch karna galat aur illegal hai.
 
 ## Order
-Pehle 1, 2, 5, 7 (sabse saaf vaada wale title/thumbnail), phir baaki. Ek din mein saare badal do toh behtar — strike 1 Feb 2027 tak active hai.
+First/before 1, 2, 5, 7 (most clear promise title/thumbnail), then remaining. One per day saare change then better — strike 1 Feb 2027 until active is.

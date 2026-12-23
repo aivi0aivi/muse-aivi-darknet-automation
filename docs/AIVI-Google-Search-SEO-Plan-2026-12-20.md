@@ -1,51 +1,51 @@
-# AIVI DARKNET — Google Search Par Laane Ka Plan (20 Dec 2026)
+# AIVI DARKNET — Google Search On Laane Of Plan (20 Dec 2026)
 
-**Goal:** Koi Google par "AIVI DARKNET" search kare toh pehle page par hamari community — YouTube main channel, Shorts channel, Instagram aur (aage) website — saaf dikhe.
-**Rule:** Numbers invent nahi. Kuch auto-publish/deploy nahi; website live karna aur YouTube upload user ka faisla hai.
+**Goal:** Any Google on "AIVI DARKNET" search do then first/before on the page our community — YouTube main channel, Shorts channel, Instagram and (ahead) website — clear appears.
+**Rule:** Numbers invent not. Some auto-publish/deploy not; website live to do and YouTube upload the user's decision is.
 
-## Aaj ka audit (20 Dec 2026, web search check)
+## Today's audit (20 Dec 2026, web search check)
 
-- "AIVI DARKNET" search par **pehla result hamari hi YouTube video hai** (cloud server exposure wali) — matlab brand naam Google par pehchana ja raha hai. ✅
-- Lekin **channel page khud** top results mein nahi dikha, aur baaki results dusri "AIVI" companies ke hain (fashion app, AIVI Intelligence) — naam ka confusion hai.
-- **Apni website nahi hai**, isliye Google ke paas community ka ek official page nahi hai jise woh pehle number par dikhaye.
-- Instagram @aivi0aivi naya hai (0 posts/followers, 20 Dec check), isliye search mein abhi nahi aata.
+- "AIVI DARKNET" search on **first result our YouTube video is** (cloud server exposure) — meaning brand name Google on recognised is going. ✅
+- But **channel page itself** top results in not showed, and remaining results other "AIVI" companies of are (fashion app, AIVI Intelligence) — name of confusion is.
+- **Own website is not**, therefore Google near community of one official page is not which that first/before number on shows.
+- Instagram @aivi0aivi new is (0 posts/followers, 20 Dec check), therefore search in right now not comes.
 
-## Sachhi baat pehle
+## Honest thing first/before
 
-Google par aana ek din ka kaam nahi hai. Exact naam "AIVI DARKNET" par hum pehle se dikh rahe hain; kaam hai (1) channel page ko pehla result banana, (2) "cyber security Hindi / ethical hacking Hindi" jaise topic searches mein videos laana, (3) ek official website page banana jo sab links ko jode. Ismein hafte lagte hain, lekin har kadam hamare haath mein hai.
+Google on to come one day of work is not. Exact name "AIVI DARKNET" on we first/before from are visible; work is (1) channel page to first result to make, (2) "cyber security Hindi / ethical hacking Hindi" like topic searches in videos laana, (3) one official website page to make which all links to connected. In this week it seems, but every step our hand in is.
 
-## Kadam 1 — YouTube channel SEO (Channel SEO Agent + user manual paste)
+## Step 1 — YouTube channel SEO (Channel SEO Agent + user manual paste)
 
-- [ ] 21 Dec: dono channels ka About text paste (ready hai: AIVI-Launch-Day1-Channel-Setup-2026-12-20.md) — pehli line mein "ethical hacking + cybersecurity community" search shabd hain.
+- [ ] 21 Dec: both channels of About text paste (is ready: AIVI-Launch-Day1-Channel-Setup-2026-12-20.md) — first line in "ethical hacking + cybersecurity community" search word are.
 - [ ] Channel keywords (YouTube Studio > Settings > Channel > Basic info): `AIVI DARKNET, ethical hacking Hindi, cyber security Hindi, cybersecurity community India, bug bounty Hindi, dark web Hindi`
-- [ ] Har video ke title mein topic ka search shabd pehle, brand aakhir mein. Example: "WhatsApp SIM Binding Kya Hai? | AIVI DARKNET"
-- [ ] Har description ki pehli 2 line mein topic + "AIVI DARKNET" + dusre channel ka link. Har upload pack mein ye template lagega.
-- [ ] Playlists ke naam search shabdon par: "Ethical Hacking Hindi — Beginner Roadmap", "Cyber Security Tips Hindi" aadi. Playlist pages bhi Google par aate hain.
-- [ ] Purani video (jo abhi Google par #1 hai) ke description mein main channel + Instagram link jodna — user manual edit karega, draft Channel SEO Agent dega.
+- [ ] Every video of in the title topic of search word first/before, brand finally in. Example: "WhatsApp SIM Binding Kya Hai? | AIVI DARKNET"
+- [ ] Every description of first 2 line in topic + "AIVI DARKNET" + other channel of link. Every upload pack in this template will be applied.
+- [ ] Playlists of name search words on: "Ethical Hacking Hindi — Beginner Roadmap", "Cyber Security Tips Hindi" aadi. Playlist pages also Google on come are.
+- [ ] Old video (which right now Google on #1 is) of in the description main channel + Instagram link to connect — user manual edit will do, draft Channel SEO Agent will give.
 
-## Kadam 2 — Instagram ko search se jodna (user approval par)
+## Step 2 — Instagram to search from to connect (user approval on)
 
-- Profile name mein "AIVI DARKNET" shabd aur bio mein YouTube link — 20 Dec ko user ne "abhi rehne do" kaha tha, isliye approval milne par hi hoga.
-- Har reel caption mein "AIVI DARKNET" naam + YouTube channel mention (reel packs mein pehle se hai). Posts badhne par Instagram profile Google par aane lagta hai.
+- Profile name in "AIVI DARKNET" word and bio in YouTube link — 20 Dec to the user "abhi rehne do" said was, therefore approval getting on will be.
+- Every reel caption in "AIVI DARKNET" name + YouTube channel mention (reel packs in first/before from is). Posts increasing on Instagram profile Google on coming it seems.
 
-## Kadam 3 — Ek official website page (sabse bada kadam)
+## Step 3 — One official website page (the biggest step)
 
-Ek simple one-page website: "AIVI DARKNET — Cyber Security Hindi Mein", jismein dono YouTube channels, Instagram, community ke baare mein, aur latest videos ke links hon. Isse:
-- Google ko ek official page milta hai jise woh "AIVI DARKNET" par pehle dikha sakta hai.
-- Har jagah (YouTube About, Instagram bio) ek hi link chalega.
-- Aage pentesting business ke liye bhi yahi page kaam aayega.
+One simple one-page website: "AIVI DARKNET — Cyber Security Hindi Mein", in which both YouTube channels, Instagram, community about, and latest videos of links be. From this:
+- Google to one official page resembles which that "AIVI DARKNET" on first/before showed can.
+- Everywhere (YouTube About, Instagram bio) only one link will work.
+- Ahead pentesting business for also this very page work will come.
 
-**Faisla user ka hai:** (a) free wala page pehle (bina kharche), ya (b) apna domain lekar proper website. Deploy/live user ki approval par hi hoga. Landing Page Agent draft taiyaar rakhega.
+**Decision the user's is:** (a) free page first/before (without kharche), or (b) own domain by taking proper website. Deploy/live the user's approval on will be. Landing Page Agent draft ready will keep.
 
-## Kadam 4 — Google Search Console (website banne ke baad)
+## Step 4 — Google Search Console (website becoming after)
 
-- Website ko Search Console mein jodna, sitemap submit karna — isse Google page ko jaldi index karta hai aur humein dikhta hai log kin shabdon se aa rahe hain.
-- Ye user ke Google account se hoga; Growth Report Agent har hafte wahan ke numbers report karega (real numbers hi).
+- Website to Search Console in to connect, sitemap submit to do — from this Google page to quickly index does is and humein looks log kin words from aa ongoing are.
+- This the user's Google account from will be; Growth Report Agent every week there of numbers report will do (real numbers).
 
-## Napna kaise hai (Growth Report Agent)
+## Napna how is (Growth Report Agent)
 
-- Har Monday growth report mein: "AIVI DARKNET" search par hamare kitne results pehle page par hain, channel page kis number par hai.
-- 27 Dec raat wali nap mein ye bhi judega.
-- Baseline 20 Dec: pehla result hamari video, channel page top results mein nahi, website nahi hai.
+- Every Monday growth report in: "AIVI DARKNET" search on our how many results first/before on the page are, channel page kis number on is.
+- 27 Dec night nap in this also judega.
+- Baseline 20 Dec: first result our video, channel page top results in not, website is not.
 
-*Taiyaar: Growth Report Agent, 20 Dec 2026. Kuch publish/deploy/send nahi hua.*
+*Ready: Growth Report Agent, 20 Dec 2026. Some publish/deploy/send not happened.*

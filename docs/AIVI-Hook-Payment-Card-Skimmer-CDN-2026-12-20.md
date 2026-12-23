@@ -1,14 +1,14 @@
-# AIVI Hook Pack — Payment Page Se Card Chori (CDN Skimmer)
+# AIVI Hook Pack — Payment Page From Card Theft (CDN Skimmer)
 
 - **Date:** 20 Dec 2026
 - **Channel:** AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL) — Short ~2 minute
 - **Script:** `AIVI-Short-Script-Payment-Card-Skimmer-CDN-2026-12-20.md`
 - **Source:** https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html
 - **Voice:** v3 final
-- **Animation:** Diagram style final; subtitles upar safe zone (~65–72% height)
-- **Status:** Hook/title/cover final. Chain aage: Shorts Scripter → Competitor Spy. Kuch publish/upload nahi karna; video batch time par banegi.
+- **Animation:** Diagram style final; subtitles above safe zone (~65–72% height)
+- **Status:** Hook/title/cover final. Chain ahead: Shorts Scripter → Competitor Spy. Some publish/upload do not do; video batch on time will be made.
 
-## Final hook — pehle 3 second (95/100)
+## Final hook — first/before 3 second (95/100)
 
 > **“Asli payment page, phir bhi card chori?”**
 
@@ -16,7 +16,7 @@ Uske turant baad clarity line:
 
 > **“Na nakli website thi, na galat link — peeche chhupi thi ek nakli script.”**
 
-### Hook sudhaar note
+### Hook improvement note
 
 Draft hook “bina click kiye” ko final nahi kiya gaya, kyunki skimmer payment page par daali gayi card details churata hai. “Asli payment page, phir bhi card chori?” curiosity bhi deta hai aur daava bhi sahi rakhta hai.
 
@@ -43,18 +43,18 @@ Draft hook “bina click kiye” ko final nahi kiya gaya, kyunki skimmer payment
 
 > **CARD CHORI?**
 
-Cover note: Payment page/card ka bada diagram, peeche laal chhupa hua script box. Upar bada title “CARD CHORI?” aur subtitles safe zone mein. “BINA CLICK?” cover use nahi hoga, taaki galat daava na bane.
+Cover note: Payment page/card of big diagram, behind red hidden happened script box. Above big title “CARD CHORI?” and subtitles safe zone in. “BINA CLICK?” cover it will not happen, so that wrong claim not made.
 
 ### Cover options
 
 1. **CARD CHORI?** — final
-2. ASLI PAGE?
-3. NAKLI SCRIPT!
-4. PAGE KE PEECHE?
+2. REAL PAGE?
+3. FAKE SCRIPT!
+4. PAGE BEHIND?
 
 ## Queue note
 
 - Topic 2: Linux kernel CVE-2026-98432 — Long @AIVIDARKNET
 - Topic 3: Barracuda ESG CVE-2026-151754 — Long @AIVIDARKNET
 
-Queue topics script file ke aakhir mein hain; unpar kaam chain ke hisaab se hoga.
+Queue topics script file of finally in are; unpar work chain according to will be.

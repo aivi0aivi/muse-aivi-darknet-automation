@@ -1,12 +1,12 @@
-# Community Poll — 22 Dec 2026 (copy-paste ready, Boss post karega)
+# Community Poll — 22 Dec 2026 (copy-paste ready, Boss post will do)
 
-Aaj shaam 7 baje CCTV Hack Practical long video aa raha hai @AIVIDARKNET par.
-Poll usi se joda hai taaki log video dekhne aayein.
+This evening 7 baje CCTV Hack Practical long video is coming @AIVIDARKNET on.
+Poll that same from connected is so that log video seeing aayein.
 
 ## Poll sawal (copy-paste)
 Ghar ya dukaan mein CCTV camera hai? Default password badla hai ya abhi bhi wahi purana wala hai? 📷
 
-## Options (copy-paste, ek-ek line)
+## Options (copy-paste, one by one line)
 Camera hai, password badal diya hai ✅
 Camera hai, password abhi nahi badla 😬
 Camera lagane ka soch raha hoon

@@ -5,14 +5,14 @@
 - **Script:** `AIVI-Short-Script-Google-Messages-RCS-Zero-Click-2026-12-22.md` (28 sentences)
 - **Topic:** Google Messages RCS zero-click chain
 - **Source:** https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html
-- **Voice:** Voice 1 FINAL; Devanagari sirf voice/TTS ke liye, screen par nahi dikhegi
-- **Screen copy:** Title, description, pinned comment, cover aur subtitles sab Indian Hinglish Roman
-- **Style:** Dark neon terminal — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + RCS ZERO-CLICK topic tag, har scene par badalta bada bold title, script ke key words se related full-frame animation, Indian Hinglish subtitle mein key word peela
-- **Footer:** Neeche “CYBER SECURITY • HINDI MEIN” footer/box bilkul nahi aayega
-- **Accuracy:** Ye research demonstration hai, asal hamle report nahi hue. Koi CVE assign nahi hua. Title/hook mein pakka hamla claim nahi kiya gaya.
-- **Status:** Hook/title/cover final. Chain aage: Shorts Scripter → Competitor Spy → batch production → Final Check APPROVED ke bina final nahi. Upload Muse manage karega, sirf APPROVED wala schedule hoga. Kuch abhi publish/upload nahi karna.
+- **Voice:** Voice 1 FINAL; Devanagari only voice/TTS for, not on screen will be visible
+- **Screen copy:** Title, description, pinned comment, cover and subtitles all Indian Hinglish Roman
+- **Style:** Dark neon terminal — black/dark navy background, red-blue neon glow, above AIVI DARKNET + RCS ZERO-CLICK topic tag, every scene on changing big bold title, script of key words from related full-frame animation, Indian Hinglish subtitle in the key word in yellow
+- **Footer:** Below “CYBER SECURITY • HINDI MEIN” footer/box not at all will come
+- **Accuracy:** This research demonstration is, real attacks report not happened. Any CVE assign not happened. Title/hook in certain attack claim not was done.
+- **Status:** Hook/title/cover final. Chain ahead: Shorts Scripter → Competitor Spy → batch production → Without Final Check APPROVED final not. Upload Muse manage will do, only APPROVED schedule will be. Some right now publish/upload do not do.
 
-## Final hook — pehle 2 second kinetic slam (96/100)
+## Final hook — the first 2 seconds kinetic slam (96/100)
 
 > **“Bina tap kiye, phone ke andar code?”**
 
@@ -53,18 +53,18 @@ Clarity line:
 
 > **BINA TAP CODE?**
 
-Cover note: Black/dark navy background, red-blue neon glow, bina ungli ke khulta message bubble aur phone ke andar laal code lines. Bada bold safed/peela text. Neeche koi footer nahi.
+Cover note: Black/dark navy background, red-blue neon glow, without ungli of opens message bubble and phone inside red code lines. Big bold white/yellow text. Below any no footer.
 
 ### Cover options
 
 1. **BINA TAP CODE?** — final
-2. CHAT KHULI NAHI!
-3. ZERO TAP KHATRA?
-4. MESSAGE ANDAR GAYA?
+2. CHAT OPEN NOT!
+3. ZERO TAP DANGER?
+4. MESSAGE INSIDE WENT?
 
 ## Queue note
 
 - Ivanti/Storm-3429 Long
 - WeChat zero-click Short
 
-Queue topics script file ke aakhir mein hain; unpar kaam chain ke hisaab se hoga.
+Queue topics script file of finally in are; unpar work chain according to will be.

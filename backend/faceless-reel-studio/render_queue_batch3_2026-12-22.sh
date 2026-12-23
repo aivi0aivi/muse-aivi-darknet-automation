@@ -1,8 +1,8 @@
 #!/bin/bash
 # AIVI Batch 3 (22 Dec 2026) render queue: Google RCS Short -> WeChat Short.
-# Cisco Long render_queue_fix.sh mein pehle se hai — duplicate nahi; agar woh
-# queue khatam hone par bhi Cisco Long naya render na hua ho (output purana),
-# toh yahi queue use render karegi. Ek samay EK render: flock + wait loop.
+# The Cisco Long is already in render_queue_fix.sh — no duplicate; if that
+# queue finishes and the Cisco Long still has no new render (old output),
+# then this queue will render it. ONE render at a time: flock + wait loop.
 cd ~/workspace/faceless-reel-studio || exit 1
 FILES=~/workspace/goals/startups-ke-liye-cyber-security-business/files
 mkdir -p .tmp logs
@@ -14,13 +14,13 @@ if [ -z "$CHROME_BIN" ] || [ ! -x "$CHROME_BIN" ]; then
 fi
 export CHROME_BIN
 echo "CHROME_BIN=$CHROME_BIN $(date -u +%H:%M:%S) UTC"
-# Cisco Long ki purani output mtime note karo (queue se naya hua toh skip)
+# Note the Cisco Long old output mtime (skip if the queue made it newer)
 CISCO_BEFORE=$(stat -c %Y "$FILES/AIVI-Long-Cisco-Firewall-VPN-Khatra.mp4" 2>/dev/null || echo 0)
 echo "cisco long output mtime before=$CISCO_BEFORE"
 exec 9>logs/render-queue.lock
-echo "render lock ka intezaar (dusri queue chal rahi ho toh rukega)..."
+echo "waiting for the render lock (will wait if another queue is running)..."
 flock 9
-echo "queue lock mil gaya (pid $$) $(date -u +%H:%M:%S) UTC"
+echo "queue lock acquired (pid $$) $(date -u +%H:%M:%S) UTC"
 
 other_render_running() {
   local pid
@@ -32,11 +32,11 @@ other_render_running() {
 wait_no_render() {
   local waited=0
   while other_render_running; do
-    if [ "$waited" = "0" ]; then echo "WAIT: dusra render chal raha hai..."; fi
+    if [ "$waited" = "0" ]; then echo "WAIT: another render is running..."; fi
     sleep 20; waited=$((waited + 20))
-    if [ $((waited % 300)) = "0" ]; then echo "WAIT: abhi bhi render chal raha hai (${waited}s) $(date -u +%H:%M:%S)"; fi
+    if [ $((waited % 300)) = "0" ]; then echo "WAIT: a render is still running (${waited}s) $(date -u +%H:%M:%S)"; fi
   done
-  if [ "$waited" != "0" ]; then echo "WAIT khatam (${waited}s)"; fi
+  if [ "$waited" != "0" ]; then echo "WAIT done (${waited}s)"; fi
 }
 
 render_one() {
@@ -44,7 +44,7 @@ render_one() {
   echo "=== $(date -u +%H:%M:%S) START $dir -> $out"
   if [ "$w" = "1920" ]; then QAARGS="--width 1920 --height 1080"; else QAARGS=""; fi
   if ! node qa/aivi-qa.mjs "scenes/$dir" $QAARGS > "logs/qa-$dir-batch3render.log" 2>&1; then
-    echo "QA FAIL $dir — render band"; tail -3 "logs/qa-$dir-batch3render.log"; return 1
+    echo "QA FAIL $dir — render stopped"; tail -3 "logs/qa-$dir-batch3render.log"; return 1
   fi
   echo "QA PASS $dir"
   wait_no_render
@@ -57,14 +57,14 @@ render_one() {
   ffmpeg -i "$FILES/$out" -af loudnorm=print_format=json -f null - 2>&1 | grep -E 'input_i|input_tp' | head -2
 }
 
-# Cisco Long: dusri queue ne naya render kiya ho toh skip, warna yahin render
+# Cisco Long: skip if another queue rendered it new, otherwise render it here
 CISCO_AFTER=$(stat -c %Y "$FILES/AIVI-Long-Cisco-Firewall-VPN-Khatra.mp4" 2>/dev/null || echo 0)
 if [ "$CISCO_AFTER" -gt "$CISCO_BEFORE" ] || [ "$CISCO_AFTER" -gt 1797930000 ]; then
-  echo "=== SKIP fix-cisco-long (dusri queue se naya render ho gaya, mtime $CISCO_BEFORE -> $CISCO_AFTER)"
+  echo "=== SKIP fix-cisco-long (new render done by another queue, mtime $CISCO_BEFORE -> $CISCO_AFTER)"
 else
-  echo "=== Cisco Long naya render nahi hua — Batch 3 queue render karegi"
+  echo "=== Cisco Long has no new render — the Batch 3 queue will render it"
   render_one fix-cisco-long scenes/batch4-cisco-long/audio/final.m4a AIVI-Long-Cisco-Firewall-VPN-Khatra.mp4 1920
 fi
 render_one google-rcs-short scenes/google-rcs-short/final.m4a AIVI-Short-Google-Messages-RCS-Zero-Click.mp4 1080
 render_one wechat-short scenes/wechat-short/final.m4a AIVI-Short-WeChat-Friend-Request-Zero-Click.mp4 1080
-echo "=== BATCH3 QUEUE KHATAM $(date -u +%H:%M:%S) UTC"
+echo "=== BATCH3 QUEUE DONE $(date -u +%H:%M:%S) UTC"

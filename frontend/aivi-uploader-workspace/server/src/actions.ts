@@ -51,13 +51,13 @@ function toItem(row: ItemRow): z.infer<typeof itemShape> {
   };
 }
 
-// Final Check gate: bina APPROVED koi video schedule/upload/public nahi hogi.
+// Final Check gate: without APPROVED, no video will be scheduled/uploaded/made public.
 function assertGate(finalCheck: string, uploadStatus: string) {
   if (
     finalCheck !== "approved" &&
     (uploadStatus === "scheduled" || uploadStatus === "uploaded" || uploadStatus === "public")
   ) {
-    throw new Error("Final Check APPROVED ke bina ye video schedule/upload nahi hogi.");
+    throw new Error("Without Final Check APPROVED, this video will not be scheduled/uploaded.");
   }
 }
 
@@ -82,7 +82,7 @@ const SEED_ITEMS: Array<typeof schema.queueItems.$inferInsert> = [
     finalCheck: "approved",
     uploadStatus: "scheduled",
     scheduledAt: "2026-12-22T19:30:00+05:30",
-    note: "21 Dec upload nahi hua tha — ab 22 Dec shaam 7:30 IST agent khud upload karega. Pehle ghante comments ke reply, Boss.",
+    note: "It was not uploaded on 21 Dec — now the agent will upload it itself on 22 Dec at 7:30 PM IST. Reply to comments in the first hour, Boss.",
     sortOrder: 1,
   },
   {
@@ -94,7 +94,7 @@ const SEED_ITEMS: Array<typeof schema.queueItems.$inferInsert> = [
     videoFile: "AIVI-Short-Bitcoin-Taproot-Private-Key.mp4",
     finalCheck: "approved",
     uploadStatus: "ready",
-    note: "Final Check APPROVED. Agle khaali 7:30 slot ke liye ready.",
+    note: "Final Check APPROVED. Ready for the next free 7:30 slot.",
     sortOrder: 2,
   },
   {
@@ -106,7 +106,7 @@ const SEED_ITEMS: Array<typeof schema.queueItems.$inferInsert> = [
     videoFile: "AIVI-Short-Drupal-API-Data-Bahar.mp4",
     finalCheck: "approved",
     uploadStatus: "ready",
-    note: "Final Check APPROVED. Agle khaali 7:30 slot ke liye ready.",
+    note: "Final Check APPROVED. Ready for the next free 7:30 slot.",
     sortOrder: 3,
   },
   {
@@ -118,7 +118,7 @@ const SEED_ITEMS: Array<typeof schema.queueItems.$inferInsert> = [
     videoFile: "AIVI-Short-Fake-MCP-Crypto-Chori.mp4",
     finalCheck: "approved",
     uploadStatus: "ready",
-    note: "Final Check APPROVED. Agle khaali 7:30 slot ke liye ready.",
+    note: "Final Check APPROVED. Ready for the next free 7:30 slot.",
     sortOrder: 4,
   },
   {
@@ -128,7 +128,7 @@ const SEED_ITEMS: Array<typeof schema.queueItems.$inferInsert> = [
     videoFile: "AIVI-Short-iPhone-Private-Relay-IP-Leak.mp4",
     finalCheck: "approved",
     uploadStatus: "ready",
-    note: "Final Check APPROVED. Agle khaali 7:30 slot ke liye ready.",
+    note: "Final Check APPROVED. Ready for the next free 7:30 slot.",
     sortOrder: 5,
   },
   {
@@ -138,7 +138,7 @@ const SEED_ITEMS: Array<typeof schema.queueItems.$inferInsert> = [
     videoFile: "AIVI-Short-ServiceNow-AI-Platform-CVE-2026-138442.mp4",
     finalCheck: "approved",
     uploadStatus: "ready",
-    note: "Final Check APPROVED. Backup Short, agle khaali 7:30 slot ke liye ready.",
+    note: "Final Check APPROVED. Backup Short, ready for the next free 7:30 slot.",
     sortOrder: 6,
   },
 ];
@@ -176,30 +176,30 @@ const SEED_SOCIALS: Array<typeof schema.socialAccounts.$inferInsert> = [
     platform: "YouTube Shorts",
     handle: "@AIVI-DARKNET-ETHICAL",
     url: "https://www.youtube.com/@AIVI-DARKNET-ETHICAL",
-    purpose: "Roz 1 Short — sirf Final Check APPROVED",
-    scheduleText: "Roz shaam 7:30 IST public · 6:30 unlisted",
+    purpose: "1 Short daily — Final Check APPROVED only",
+    scheduleText: "Public daily at 7:30 PM IST · unlisted at 6:30",
     status: "connected",
-    note: "Uploader CONNECTED ✓ Test upload pass, private lock nahi laga. Roz 7:30 agent khud upload karega.",
+    note: "Uploader CONNECTED ✓ Test upload passed, no private lock. The agent will upload itself daily at 7:30.",
     sortOrder: 1,
   },
   {
     platform: "YouTube Long",
     handle: "@AIVIDARKNET",
     url: "https://www.youtube.com/@AIVIDARKNET",
-    purpose: "Long videos — poora topic, practical hissa ke saath",
-    scheduleText: "Mangalvaar + Shukravaar shaam 7:00 IST · 1 ghanta pehle unlisted",
+    purpose: "Long videos — the full topic, including the practical part",
+    scheduleText: "Tuesday + Friday 7:00 PM IST · unlisted 1 hour before",
     status: "connected",
-    note: "Uploader CONNECTED ✓ 780 subscribers. Agla long: 22 Dec CCTV Long shaam 7:00 IST, agent schedule-upload karega.",
+    note: "Uploader CONNECTED ✓ 780 subscribers. Next long: 22 Dec CCTV Long at 7:00 PM IST; the agent will schedule-upload it.",
     sortOrder: 2,
   },
   {
     platform: "Instagram",
     handle: "@aivi0aivi",
     url: "https://www.instagram.com/aivi0aivi/",
-    purpose: "Reels — viewers ko YouTube par bhejna",
-    scheduleText: "Roz 2 reel · dopahar ~1:17 aur shaam ~8:00 IST",
+    purpose: "Reels — send viewers to YouTube",
+    scheduleText: "2 reels daily · afternoon ~1:17 and evening ~8:00 IST",
     status: "connected",
-    note: "CONNECTED ✓ Agent reel upload karta hai, Final Check APPROVED wali hi.",
+    note: "CONNECTED ✓ The agent uploads reels, only Final Check APPROVED ones.",
     sortOrder: 3,
   },
 ];
@@ -207,7 +207,7 @@ const SEED_SOCIALS: Array<typeof schema.socialAccounts.$inferInsert> = [
 export const Actions = {
   getWorkspace: defineAction({
     description:
-      "Uploader workspace ka poora data deta hai: upload queue, sab social media accounts aur setup steps ki haalat.",
+      "Returns all uploader workspace data: the upload queue, all social media accounts and the status of the setup steps.",
     request: z.object({}),
     response: z.object({
       items: z.array(itemShape),
@@ -235,7 +235,7 @@ export const Actions = {
 
   seedSocials: defineAction({
     description:
-      "Pehli baar asal social media accounts (dono YouTube channel + Instagram) bharta hai; pehle se hon toh kuch nahi badalta.",
+      "Fills in the real social media accounts (both YouTube channels + Instagram) the first time; if they already exist, nothing changes.",
     request: z.object({}),
     response: z.object({ seeded: z.boolean(), count: z.number() }),
     async handler(ctx) {
@@ -253,7 +253,7 @@ export const Actions = {
 
   markConnected: defineAction({
     description:
-      "Jo account asal mein connect ho chuke hain (dono YouTube channel + Instagram) unhe CONNECTED mark karta hai aur uploader setup ke steps poore dikhata hai.",
+      "Marks the accounts that are actually connected (both YouTube channels + Instagram) as CONNECTED and shows the uploader setup steps as complete.",
     request: z.object({}),
     response: z.object({ ok: z.boolean(), updated: z.number() }),
     async handler(ctx) {
@@ -266,7 +266,7 @@ export const Actions = {
           .where(eq(schema.socialAccounts.handle, seed.handle ?? ""));
         updated += res.rowsAffected ?? 0;
       }
-      // Setup asal mein poora ho chuka hai: dono channel login + test upload pass, lock nahi laga.
+      // Setup is actually complete: both channel logins + test uploads passed, no lock was applied.
       for (const stepKey of ["project", "api", "consent", "credentials", "login", "test-upload", "audit"]) {
         await db
           .insert(schema.setupState)
@@ -282,9 +282,9 @@ export const Actions = {
   }),
 
   addSocial: defineAction({
-    description: "Workspace mein naya social media account jodta hai (platform, handle, link, schedule).",
+    description: "Adds a new social media account to the workspace (platform, handle, link, schedule).",
     request: z.object({
-      platform: z.string().trim().min(1, "Platform ka naam zaroori hai").max(60),
+      platform: z.string().trim().min(1, "Platform name is required").max(60),
       handle: z.string().max(80).default(""),
       url: z.string().max(500).default(""),
       purpose: z.string().max(200).default(""),
@@ -303,14 +303,14 @@ export const Actions = {
         .insert(schema.socialAccounts)
         .values({ ...args, sortOrder: nextOrder })
         .returning({ id: schema.socialAccounts.id });
-      if (!inserted) throw new Error("Account nahi juda, dobara try karo.");
+      if (!inserted) throw new Error("The account was not added; please try again.");
       ctx.invalidateQueries();
       return { id: inserted.id };
     },
   }),
 
   updateSocial: defineAction({
-    description: "Ek social media account ki haalat, schedule, link ya note badalta hai.",
+    description: "Changes a social media account's status, schedule, link or note.",
     request: z.object({
       id: z.number().int().positive(),
       status: socialStatusEnum.optional(),
@@ -334,7 +334,7 @@ export const Actions = {
   }),
 
   deleteSocial: defineAction({
-    description: "Workspace se ek social media account hatata hai.",
+    description: "Removes a social media account from the workspace.",
     request: z.object({ id: z.number().int().positive() }),
     response: z.object({ ok: z.boolean() }),
     async handler(ctx, args) {
@@ -347,7 +347,7 @@ export const Actions = {
 
   syncScheduleBoard: defineAction({
     description:
-      "Teeno jagah ka schedule board sahi karta hai: Keenadu Short 22 Dec 7:30 IST, Instagram ki agli aur live reels, aur 22 Dec CCTV Long — jo pehle se hai woh dobara nahi banta.",
+      "Fixes the schedule board for all three places: Keenadu Short 22 Dec 7:30 IST, Instagram's next and live reels, and the 22 Dec CCTV Long — anything that already exists is not created again.",
     request: z.object({}),
     response: z.object({ ok: z.boolean(), added: z.number(), keenaduFixed: z.boolean() }),
     async handler(ctx) {
@@ -355,9 +355,9 @@ export const Actions = {
       const rows = await db.select().from(schema.queueItems);
       let keenaduFixed = false;
 
-      // Keenadu Short 21 Dec upload nahi hua tha — asal slot 22 Dec shaam 7:30 IST hai.
+      // The Keenadu Short was not uploaded on 21 Dec — the real slot is 22 Dec at 7:30 PM IST.
       const keenadu = rows.find(
-        (r) => r.channel === "ethical" && r.title.startsWith("Sasta Tablet Factory Se Hi Hack"),
+        (r) => r.channel === "ethical" && r.title.startsWith("Cheap Tablet Factory from Hack"),
       );
       if (keenadu && keenadu.uploadStatus !== "public" && keenadu.uploadStatus !== "uploaded") {
         await db
@@ -365,7 +365,7 @@ export const Actions = {
           .set({
             uploadStatus: "scheduled",
             scheduledAt: "2026-12-22T19:30:00+05:30",
-            note: "21 Dec upload nahi hua tha — ab 22 Dec shaam 7:30 IST agent khud upload karega. Pehle ghante comments ke reply, Boss.",
+            note: "It was not uploaded on 21 Dec — now the agent will upload it itself on 22 Dec at 7:30 PM IST. Reply to comments in the first hour, Boss.",
             updatedAt: new Date(),
           })
           .where(eq(schema.queueItems.id, keenadu.id));
@@ -381,7 +381,7 @@ export const Actions = {
           finalCheck: "approved",
           uploadStatus: "scheduled",
           scheduledAt: "2026-12-22T13:17:00+05:30",
-          note: "22 Dec dopahar ki reel, ~1:17 IST. Final Check APPROVED, agent upload karega.",
+          note: "22 Dec afternoon reel, ~1:17 IST. Final Check APPROVED; the agent will upload it.",
         },
         {
           title: "Password Leak Demo Reel",
@@ -390,7 +390,7 @@ export const Actions = {
           finalCheck: "pending",
           uploadStatus: "scheduled",
           scheduledAt: "2026-12-22T20:00:00+05:30",
-          note: "22 Dec shaam ~8:00 IST ka slot. Final Check APPROVED hone par hi upload hogi, Boss.",
+          note: "22 Dec ~8:00 PM IST slot. It will be uploaded only once Final Check APPROVED, Boss.",
         },
         {
           title: "CCTV Hack Reel — Koi Dekh Raha?",
@@ -401,7 +401,7 @@ export const Actions = {
           finalCheck: "approved",
           uploadStatus: "public",
           youtubeUrl: "https://www.instagram.com/reel/DhMexStOzGA/",
-          note: "Aaj live hui reel. 21 Dec shaam check: 117 views, 1 comment.",
+          note: "Reel that went live today. Checked on the evening of 21 Dec: 117 views, 1 comment.",
         },
         {
           title: "Privacy ON Thi, Phir Bhi Real IP Leak! iPhone Private Relay",
@@ -410,7 +410,7 @@ export const Actions = {
           finalCheck: "approved",
           uploadStatus: "public",
           youtubeUrl: "https://www.instagram.com/reel/DhNDXQUpOoZ/",
-          note: "Aaj live hui reel. 21 Dec shaam check: 135 views.",
+          note: "Reel that went live today. Checked on the evening of 21 Dec: 135 views.",
         },
         {
           title: "CCTV Hack Practical",
@@ -420,7 +420,7 @@ export const Actions = {
           finalCheck: "approved",
           uploadStatus: "scheduled",
           scheduledAt: "2026-12-22T19:00:00+05:30",
-          note: "Boss ka faisla: purani CCTV long hi Mangalvaar 22 Dec shaam 7:00 IST jayegi, agent schedule-upload karega.",
+          note: "The Boss's decision: the existing CCTV long will go out on Tuesday 22 Dec at 7:00 PM IST; the agent will schedule-upload it.",
         },
       ];
 
@@ -434,12 +434,12 @@ export const Actions = {
         added += 1;
       }
 
-      // Long channel ka schedule text asal rhythm par rakho.
+      // Keep the long channel's schedule text on the real rhythm.
       await db
         .update(schema.socialAccounts)
         .set({
-          scheduleText: "Mangalvaar + Shukravaar shaam 7:00 IST · 1 ghanta pehle unlisted",
-          note: "Uploader CONNECTED ✓ 780 subscribers. Agla long: 22 Dec CCTV Long shaam 7:00 IST, agent schedule-upload karega.",
+          scheduleText: "Tuesday + Friday 7:00 PM IST · unlisted 1 hour before",
+          note: "Uploader CONNECTED ✓ 780 subscribers. Next long: 22 Dec CCTV Long at 7:00 PM IST; the agent will schedule-upload it.",
           updatedAt: new Date(),
         })
         .where(eq(schema.socialAccounts.handle, "@AIVIDARKNET"));
@@ -451,7 +451,7 @@ export const Actions = {
 
   seedInitialData: defineAction({
     description:
-      "Pehli baar asal APPROVED Shorts ki queue bharta hai; queue khaali na ho toh kuch nahi badalta.",
+      "Fills the queue with the real APPROVED Shorts the first time; if the queue is not empty, nothing changes.",
     request: z.object({}),
     response: z.object({ seeded: z.boolean(), count: z.number() }),
     async handler(ctx) {
@@ -465,9 +465,9 @@ export const Actions = {
   }),
 
   addItem: defineAction({
-    description: "Queue mein naya video pack jodta hai (title, channel, Final Check haalat ke saath).",
+    description: "Adds a new video pack to the queue (title, channel, with Final Check status).",
     request: z.object({
-      title: z.string().trim().min(1, "Title zaroori hai").max(150),
+      title: z.string().trim().min(1, "Title is required").max(150),
       channel: channelEnum.default("ethical"),
       kind: kindEnum.default("short"),
       durationText: z.string().max(20).default(""),
@@ -489,7 +489,7 @@ export const Actions = {
         .insert(schema.queueItems)
         .values({ ...args, uploadStatus: "ready", sortOrder: nextOrder })
         .returning({ id: schema.queueItems.id });
-      if (!inserted) throw new Error("Pack queue mein nahi juda, dobara try karo.");
+      if (!inserted) throw new Error("The pack was not added to the queue; please try again.");
       ctx.invalidateQueries();
       return { id: inserted.id };
     },
@@ -497,7 +497,7 @@ export const Actions = {
 
   updateItem: defineAction({
     description:
-      "Ek queue pack ki haalat badalta hai: Final Check, upload status, schedule time, YouTube link ya note. Bina APPROVED schedule/upload roka jata hai.",
+      "Changes a queue pack's status: Final Check, upload status, schedule time, YouTube link or note. Scheduling/uploading without APPROVED is blocked.",
     request: z.object({
       id: z.number().int().positive(),
       title: z.string().trim().min(1).max(150).optional(),
@@ -519,7 +519,7 @@ export const Actions = {
         .from(schema.queueItems)
         .where(eq(schema.queueItems.id, args.id))
         .limit(1);
-      if (!row) throw new Error("Ye pack queue mein nahi mila.");
+      if (!row) throw new Error("This pack was not found in the queue.");
       const finalCheck = args.finalCheck ?? row.finalCheck;
       const uploadStatus = args.uploadStatus ?? row.uploadStatus;
       assertGate(finalCheck, uploadStatus);
@@ -534,7 +534,7 @@ export const Actions = {
   }),
 
   deleteItem: defineAction({
-    description: "Queue se ek pack hatata hai.",
+    description: "Removes a pack from the queue.",
     request: z.object({ id: z.number().int().positive() }),
     response: z.object({ ok: z.boolean() }),
     async handler(ctx, args) {
@@ -546,7 +546,7 @@ export const Actions = {
   }),
 
   setSetupStep: defineAction({
-    description: "Google Cloud uploader setup ke ek step ko done ya baki mark karta hai.",
+    description: "Marks one Google Cloud uploader setup step as done or pending.",
     request: z.object({
       stepKey: z.string().trim().min(1).max(60),
       done: z.boolean(),

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-"""V2: static icon ki jagah word-related animated graphic panel har scene mein —
-3 keyword cards pop + connection line + counter badhta + terminal lines scroll."""
+"""V2: a word-related animated graphic panel in every scene instead of a static icon —
+3 keyword cards pop + connection line + growing counter + terminal lines scroll."""
 import os, re, sys, json, html
 STUDIO=os.path.expanduser('~/workspace/faceless-reel-studio')
 for name in sys.argv[1:]:
@@ -34,7 +34,7 @@ for name in sys.argv[1:]:
 .mp-term div b{{color:#FDE047}}
 '''
     doc=doc.replace('</style>',css+'</style>',1)
-    # icon ko peeche halka karo taaki animated graphic hi main visual ho
+    # fade the icon into the background so the animated graphic is the main visual
     doc=doc.replace('.vsvg{width:100%;height:100%}','.vsvg{width:100%;height:100%;opacity:.16}')
     secs=re.findall(r'<section class="scene clip" id="sc(\d+)" data-start="([\d.]+)" data-duration="([\d.]+)"',doc)
     tweens=[]

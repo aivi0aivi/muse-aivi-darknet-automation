@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-"""TeamViewer Short v2: dark neon, har sentence ka word-related full-frame visual.
-Voice clips purane project se reuse (same 28 sentences, Voice 1)."""
+"""TeamViewer Short v2: dark neon, a word-related full-frame visual for every sentence.
+Voice clips reused from the old project (same 28 sentences, Voice 1)."""
 import os, subprocess, json
 HERE = os.path.dirname(os.path.abspath(__file__)); os.chdir(HERE)
 

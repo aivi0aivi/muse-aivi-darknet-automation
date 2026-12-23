@@ -2,26 +2,26 @@
 
 - **Date:** 23 Dec 2026
 - **Agent:** Competitor Spy
-- **Topic:** W3C HTML Validator hack, password hash chori (GHSA-h42g-x9f9-rgvr, CVSS 9.8)
+- **Topic:** W3C HTML Validator hack, password hash theft (GHSA-h42g-x9f9-rgvr, CVSS 9.8)
 - **Long:** @AIVIDARKNET, 1920x1080, 6–7 min, 59 sentences
 - **Short:** @AIVI-DARKNET-ETHICAL, 1080x1920, ~2 min, 27 sentences
-- **Style:** Style 2 Dark Neon Terminal — server breach technical topic. Ek video ek style.
-- **Counts khud verify kiye:** Long 59/59/59/59 aur Short 27/27/27/27 (Sentence, Subtitle Indian Hinglish Roman, Visual Idea, Copy-Paste AI Prompt) — koi skip nahi
+- **Style:** Style 2 Dark Neon Terminal — server breach technical topic. One video, one style.
+- **Counts verified myself:** Long 59/59/59/59 and Short 27/27/27/27 (Sentence, Subtitle Indian Hinglish Roman, Visual Idea, Copy-Paste AI Prompt) — no skips
 - **Hook:** "Website check wala tool hi hack!" Doosra slam: "Password hash chori!"
 - **Long title/thumbnail:** Website Check Karne Wala Tool Hi Hack! W3C Password Hash Chori / TOOL HI HACK? + HASH CHORI!
 - **Short title/cover:** Website Check Wala Tool Hi Hack! Password Hash Chori / TOOL HI HACK?
-- **Final lock:** Title poora dikhe, full-frame key-word animated motion visual (Redis demo type), subtitle 65–72% saaf band key word peela, text-over-text/duplicate/khaali frame/footer nahi, template max 2 scene, static icon band. Voice 1, Devanagari sirf TTS.
-- **Verdict:** ✅ PASS — dono batch production ke liye ready hain. QA pass + pehle 3 scene saaf bina render nahi, QA + Final Check APPROVED ke bina final nahi. Kuch publish/upload nahi kiya gaya.
+- **Final lock:** The title fully visible, full-frame key-word animated motion visual (Redis demo type), subtitle in a clear 65–72% band the key word in yellow, text-over-text/duplicate/empty frame/no footer, template max 2 scene, no static icons. Voice 1, Devanagari only for TTS.
+- **Verdict:** ✅ PASS — both batch production for are ready. QA pass + the first 3 scenes clean no rendering without it, QA + Without Final Check APPROVED final not. Nothing was published/uploaded.
 
 ## Duplicate / angle
-- W3C validator par pehle koi script/video nahi hai. Mailbird wali "official download" kahani se alag hai — yahan website check karne wala bharosemand tool hi darwaza bana.
-- Angle developer/startup audience ke liye seedha hai: jo tool suraksha jaanchta tha, wahi hack ho gaya. Seekh saaf hai — password reuse ka khatra, phishing se bachav, Nu HTML Checker 26.12.22 update.
-- Style 2 Dark Neon sahi hai, server breach technical topic hai.
+- W3C validator on first/before any script/video is not. Mailbird "official download" story from separate is — here website check doing bharosemand tool door made.
+- Angle developer/startup audience for direct is: which tool security jaanchta was, that same hack is done. Lesson is clear — password reuse of danger, phishing from protection, Nu HTML Checker 26.12.22 update.
+- Style 2 Dark Neon is correct, server breach technical topic is.
 
 ## Accuracy check
-- **Kitne account/hash the, W3C ne nahi bataya** — clarity line, script aur description mein saaf hai, number invent nahi kiya gaya.
-- **Mail misuse ka saboot nahi mila** — daava nahi kiya gaya.
-- **Hash asli password nahi hai** — script mein saaf bola gaya hai, har asal password mil gaya aisa claim nahi hai; khatra reuse/phishing ka bataya gaya hai.
-- Attacker 32 ghante andar raha aur hashed passwords copy kiye — ye baat description/script mein hadd ke saath hai. Hack karna nahi sikhaya gaya.
+- **How many account/hash the, W3C not told** — clarity line, script and in the description is clear, number invent not was done.
+- **Mail misuse of no proof was found** — no claim was done.
+- **Hash real password is not** — in the script clear said went is, every real password was found like this claim is not; danger reuse/phishing of was explained is.
+- Attacker 32 hours inside ongoing and hashed passwords copy did — this thing description/in the script limit with is. Hack to do was not taught.
 
-*Competitor Spy report — isi chat mein save/report kiya gaya. Internal approval AIVI Owner dega.*
+*Competitor Spy report — this same chat in save/report was done. Internal approval AIVI Owner will give.*

@@ -1,10 +1,10 @@
 # -*- coding: utf-8 -*-
 """AI Agents Part1-5 voice fix — Boss order 23 Dec 2026.
-Nayi natural voice: paragraph-wise continuous TTS (4 sentence/paragraph),
+New natural voice: paragraph-wise continuous TTS (4 sentences/paragraph),
 conversational connectors, varied speed 93-97, varied paragraph gaps,
-loudnorm. Scene timings silence-detect se paragraph ke andar sync.
-Tool panels plan ke hisaab se (Burp Part3, MCP hub, baaki word panels).
-Render is script mein NAHI — render lock queue alag.
+loudnorm. Scene timings synced inside the paragraph via silence-detect.
+Tool panels per the plan (Burp Part3, MCP hub, remaining word panels).
+Rendering is NOT in this script — the render lock queue is separate.
 Usage: python3 ai_agent_voice_fix_2026-12-23.py <part1..part5|all>"""
 import json, os, re, shutil, subprocess, sys, concurrent.futures
 
@@ -118,7 +118,7 @@ def fix(part):
     scenes = json.load(open(os.path.join(d, 'scenes.json'), encoding='utf-8'))
     sents = [s['sentence'].strip() for s in scenes]
     n = len(sents)
-    # backup purana (ek baar)
+    # back up the old one (once)
     for f in ['index.html', 'timings.json']:
         bak = os.path.join(d, f + '.bak-pre-voicefix-2026-12-23')
         if not os.path.exists(bak):
@@ -162,7 +162,7 @@ def fix(part):
             print(name, 'para', pi + 1, '/', len(paras), st, flush=True)
             if st.startswith('FAIL'):
                 raise SystemExit(f'{name} TTS FAIL para {pi+1}: {st}')
-    # timings: paragraph andar silence-sync scene boundaries
+    # timings: silence-synced scene boundaries inside the paragraph
     starts = [0.0] * n
     t = 0.0
     para_durs = []
@@ -203,7 +203,7 @@ def fix(part):
     subprocess.run(['ffmpeg', '-y', '-v', 'error'] + inputs + ['-filter_complex', ';'.join(filters),
                     '-map', '[voice]', '-t', str(total), '-c:a', 'libmp3lame', '-b:a', '160k',
                     os.path.join(d, 'audio', 'voice.mp3')], check=True)
-    # final.m4a: voice + music + soft whoosh scene starts par
+    # final.m4a: voice + music + soft whoosh at scene starts
     inputs = ['-i', os.path.join(d, 'audio', 'voice.mp3'), '-stream_loop', '-1',
               '-i', os.path.join(STUDIO, 'assets/music/soft-pad-calm.mp3')]
     filters = ['[0:a]volume=1.0[voice]',
@@ -218,7 +218,7 @@ def fix(part):
     subprocess.run(['ffmpeg', '-y', '-v', 'error'] + inputs + ['-filter_complex', ';'.join(filters),
                     '-map', '[aout]', '-t', str(total), '-c:a', 'aac', '-b:a', '160k',
                     os.path.join(d, 'final.m4a')], check=True)
-    # transcript (paragraph text = boli gayi narration)
+    # transcript (paragraph text = the spoken narration)
     tr = '\n'.join(open(os.path.join(adir, f'p{pi+1:02d}.txt'), encoding='utf-8').read()
                    for pi in range(len(paras)))
     open(os.path.join(d, 'transcript-natural.txt'), 'w', encoding='utf-8').write(tr)
@@ -233,7 +233,7 @@ def fix(part):
         return f'{m.group(1)}{starts[i]:.2f}" data-duration="{ends[i]-starts[i]:.2f}"'
     doc = re.sub(r'(<section class="scene clip" id="sc(\d+)" data-start=")[\d.]+" data-duration="[\d.]+"',
                  lambda m: f'{m.group(1)}{starts[int(m.group(2))-1]:.2f}" data-duration="{ends[int(m.group(2))-1]-starts[int(m.group(2))-1]:.2f}"', doc)
-    # GSAP absolute times shift scene delta se
+    # shift GSAP absolute times by the scene delta
     def tl_repl(m):
         sel, num, when = m.group(1), int(m.group(2)), float(m.group(3))
         delta = starts[num - 1] - old_starts[num - 1]
@@ -251,7 +251,7 @@ def fix(part):
         doc2, cnt = pat.subn(lambda m: m.group(1) + inner + m.group(2), doc, count=1)
         assert cnt == 1, (name, sc, 'panel replace fail')
         doc = doc2
-        # purani mv animations hatao, nayi lagao
+        # remove the old mv animations, add the new ones
         doc = re.sub(r'tl\.\w+\("#mv%d [^"]*".*?,\s*[\d.]+\);\n' % sc, '', doc)
         s = starts[sc - 1]
         anims += [
@@ -266,8 +266,8 @@ def fix(part):
         ]
     if anims:
         doc = doc.replace('window.__timelines["main"]=tl;', '\n'.join(anims) + '\nwindow.__timelines["main"]=tl;', 1)
-    assert 'HINDI MEIN' not in doc, 'footer mila'
-    assert not re.search(r'[\u0900-\u097F]', doc), 'Devanagari screen par'
+    assert 'HINDI MEIN' not in doc, 'footer found'
+    assert not re.search(r'[\u0900-\u097F]', doc), 'Devanagari on screen'
     open(idx_path, 'w', encoding='utf-8').write(doc)
     print(name, 'DONE total', total, 's =', round(total / 60, 2), 'min, scenes', n,
           'paras', len(paras), 'panels', sum(1 for p, _ in PANELS if p == part), flush=True)

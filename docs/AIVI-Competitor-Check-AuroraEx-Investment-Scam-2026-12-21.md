@@ -5,32 +5,32 @@
 - **Topic:** AuroraEx investment scam — Android GhostBroker root + iPhone DarkSwordBroker, 150+ crypto wallet target
 - **Long:** @AIVIDARKNET, 1920x1080, 6–7 min, 64 sentences
 - **Short:** @AIVI-DARKNET-ETHICAL, 1080x1920, ~2 min, 27 sentences
-- **Counts khud verify kiye:** Long 64/64/64/64 aur Short 27/27/27/27 (Sentence Devanagari voice, Subtitle Indian Hinglish Roman, Visual Idea, Copy-Paste AI Prompt) — koi skip nahi
+- **Counts verified myself:** Long 64/64/64/64 and Short 27/27/27/27 (Sentence Devanagari voice, Subtitle Indian Hinglish Roman, Visual Idea, Copy-Paste AI Prompt) — no skips
 - **Hook:** "Investment app lagaya?" Doosra slam: "Phone hi hacker ka ho sakta hai!" Kinetic: INVESTMENT APP → LAGAYA? → PHONE HACKER KA?
 - **Long title/thumbnail:** Investment App Lagaya, Phone Hacker Ka Ho Sakta Hai? AuroraEx Scam / PHONE HI HACKER KA?
 - **Short title/cover:** Investment App Lagaya? Phone Hacker Ka Ho Sakta Hai! / PHONE HI HACKER KA?
-- **Standard:** Dark neon terminal, upar AIVI DARKNET + INVESTMENT SCAM tag, har scene badalta bada bold title, full-frame related animation, footer bilkul nahi. Indian Hinglish Roman copy/subtitles, Devanagari sirf TTS, key word peela. Voice 1.
-- **Verdict:** ✅ PASS — dono batch production ke liye ready hain, ek chhoti description saaf-safai ke saath. Final Check APPROVED ke bina final nahi. Kuch publish/upload nahi kiya gaya.
+- **Standard:** Dark neon terminal, above AIVI DARKNET + INVESTMENT SCAM tag, every scene changing big bold title, full-frame related animation, absolutely no footer. Indian Hinglish Roman copy/subtitles, Devanagari only for TTS, the key word in yellow. Voice 1.
+- **Verdict:** ✅ PASS — both batch production for are ready, one small description clear-safai with. Without Final Check APPROVED final not. Nothing was published/uploaded.
 
 ## Duplicate check
-- AuroraEx par apni queue mein pehle koi script/video nahi hai — sirf yahi long, hook pack aur companion Short hai.
-- **Fake APK paused topic isse alag hai aur use chhua nahi gaya** — ye ek farzi investment platform ki kahani hai (Android par GhostBroker, iPhone par DarkSwordBroker), paused sarkari-app wale topic se mat milao.
-- Queue wale Fake AI Agent Skills Short aur Gemini CLI PR Short alag topics hain. Short ka CTA long ki taraf hai.
+- AuroraEx on own queue in first/before any script/video is not — only this very long, hook pack and companion Short is.
+- **Fake APK paused topic from this separate is and it chhua not went** — this one fake investment platform of story is (Android on GhostBroker, iPhone on DarkSwordBroker), paused government-app topic from do not match.
+- Queue Fake AI Agent Skills Short and Gemini CLI PR Short separate topics are. Short of CTA long towards is.
 
 ## Competitor angle + style
-- Hindi investment-scam content aam taur par "paisa doob gaya" par rukta hai. Hamara angle aage hai: **app lagane se phone hi hacker ka ho sakta hai** — paisa jaane se pehle device kabze mein. Android aur iPhone dono ka khatra ek saath batana audience ko bada karta hai, kyunki "iPhone safe hai" wali galatfehmi bhi toot ti hai.
-- Hook sawal + "ho sakta hai" wala doosra slam dar bhi deta hai aur daava bhi santulit rakhta hai.
-- Dark neon standard sahi rakha hai: INVESTMENT SCAM tag, har scene bada bold title, footer nahi.
+- Hindi investment-scam content usually "paisa doob gaya" on stops is. Our angle ahead is: **app applying from phone hacker of it is possible** — money going before device kabze in. Android and iPhone both of danger together to tell audience to big does is, because "iPhone safe hai" galatfehmi also toot ti is.
+- Hook question + "ho sakta hai" second slam fear also gives is and claim also santulit keeps is.
+- Dark neon standard correct kept is: INVESTMENT SCAM tag, every scene big bold title, no footer.
 
 ## Accuracy check
-- **Kitna phaila aur kisi ka phone sach mein kabze mein gaya ya nahi, ye clear nahi hai** — ye baat script, subtitle aur description mein saaf boli gayi hai. Pakka compromise kahin claim nahi kiya gaya.
-- 150+ crypto wallet **target/nishane par** hain — script mein "nishane par" hi bola gaya hai, chori ho gayi aisa daava nahi hai.
-- Android GhostBroker aur iPhone DarkSwordBroker alag-alag saaf bataye gaye hain; har investment app ko chor nahi kaha gaya, baat AuroraEx farzi platform ki hai.
-- Root/exploit ka tareeka nahi sikhaya gaya, sirf bachav hai — anjaan investment app mat lagao, official store, update, permission par rukna.
-- **Chhoti saaf-safai:** Long description ki pehli line "phone hi hacker ka ho gaya?" hai, jabki title/hook mein sahi "ho sakta hai" hai. Production mein description ki pehli line bhi "ho sakta hai" kar dein, taaki daava har jagah ek jaisa santulit rahe.
+- **How much phaila and any of phone really kabze in went or not, this clear is not** — this thing script, subtitle and in the description clear language went is. Certain compromise somewhere claim not was done.
+- 150+ crypto wallet **target/nishane on** are — in the script "nishane par" said went is, theft is done like this no claim is.
+- Android GhostBroker and iPhone DarkSwordBroker separate clear told went are; every investment app to thief not was said, thing AuroraEx fake platform of is.
+- Root/exploit of way was not taught, only protection is — unknown investment app do not add, official store, update, permission on to stop.
+- **Small clear-safai:** Long description of first line "phone hi hacker ka ho gaya?" is, jabki title/hook in correct "ho sakta hai" is. Production in description of first line also "ho sakta hai" do dein, so that claim everywhere one like santulit ongoing.
 
 ## Recommendation
-- ✅ Upar wali ek line ki saaf-safai ke saath batch mein long + Short banao.
-- Dono videos Final Check APPROVED ke bina final nahi mani jayengi. Kuch publish/upload nahi kiya gaya; YouTube manual upload user karega.
+- ✅ The above one line of clear-safai with batch in long + Short make.
+- Both videos Without Final Check APPROVED final not considered will go. Nothing was published/uploaded; YouTube manual upload user will do.
 
-*Competitor Spy report — isi chat mein save/report kiya gaya. Internal approval AIVI Owner dega.*
+*Competitor Spy report — this same chat in save/report was done. Internal approval AIVI Owner will give.*

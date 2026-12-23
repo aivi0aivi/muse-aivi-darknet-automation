@@ -1,39 +1,39 @@
 # Agent: Animation report — AuroraEx Short Cream staging (22 Dec 2026)
 
 ## Style choice
-- **Style 1 — Cream Premium Motion Graphics.** Wajah: AuroraEx investment-scam awareness content hai (aam aadmi ko farzi investment app se bachana); Boss ki 3-style rule (22 Dec) mein scam/awareness ke liye Cream hai, Dark Neon hacker/technical/CVE ke liye. Poori video ek hi style, mix nahi.
+- **Style 1 — Cream Premium Motion Graphics.** Reason: AuroraEx investment-scam awareness content is (common man fake investment app from to protect); Boss 3-style rule (22 Dec) in scam/awareness for Cream is, Dark Neon hacker/technical/CVE for. The whole video a single style, no mixing.
 
-## Kya mila / kya kiya
-- Asal composition `scenes/batch7-aurora-short/index.html` Dark Neon thi (27 scene, 99.96s, 1080x1920, footer grep 0, screen text Indian Hinglish Roman, Devanagari 0). ps se verify kiya: is scene ka render nahi chal raha tha (AuroraEx Long + GitLab Short render chal rahe the).
-- Render queue chal rahi hai, isliye **asal folder/index.html bilkul nahi chhua** (md5 pehle aur baad mein ek hi: 6b47e173aa3f15c841c535296c8b8599). Sirf staging copy `scenes/batch7-aurora-short-cream/` banayi (index/scenes/timings/kinds/hyperframes/package/transcript + fonts).
-- AuroraEx Long Cream wala hi tareeka: asal `qa_layout_fix_cream.py` staging par chalaya (`python3 qa_layout_fix_cream.py batch7-aurora-short-cream`), portrait branch. Shared script mein koi badlaav nahi kiya. Staging mein purani Dark Neon copy `index-old-layout.html` backup hai.
-- Cream layout: cream/ivory background, upar AIVI DARKNET badge + INVESTMENT SCAM topic tag, bada bold dark title har scene, beech EK bada full-frame word-related visual (24 alag objects, ek kind max 1 baar — kinds.json), label alag band, subtitle top 1280px = 66.7% (65-72 band) dark pill par safed text key word peela, subtitle ke peeche panel text nahi, text-over-text nahi, duplicate subtitle nahi.
-- Script/audio/timings/title/caption bilkul wahi: 27 scene, 99.96s, title/caption/start/duration asal Dark Neon se **27/27 exact same** (parse karke milaya). Footer "CYBER SECURITY" / "HINDI MEIN" grep **0 baar**, screen par Devanagari **0**.
+## What was found / what was done
+- Actual composition `scenes/batch7-aurora-short/index.html` Dark Neon was (27 scene, 99.96s, 1080x1920, footer grep 0, screen text Indian Hinglish Roman, Devanagari 0). ps from verified: this scene render was not running (AuroraEx Long + GitLab Short render running were).
+- Render queue is running, so **actual folder/index.html completely did not touch** (md5 before and after in one: 6b47e173coming3f15c841c535296c8b8599). Only staging copy `scenes/batch7-aurora-short-cream/` banayi (index/scenes/timings/kinds/hyperframes/package/transcript + fonts).
+- AuroraEx Long Cream one way: actual `qa_layout_fix_cream.py` staging on ran (`python3 qa_layout_fix_cream.py batch7-aurora-short-cream`), portrait branch. Shared script in any change did not do. Staging in old Dark Neon copy `index-old-layout.html` backup is.
+- Cream layout: cream/ivory background, above AIVI DARKNET badge + INVESTMENT SCAM topic tag, big bold dark title every scene, middle ONE big full-frame word-related visual (24 different objects, one kind max 1 times — kinds.json), label different band, subtitle top 1280px = 66.7% (65-72 band) dark pill on white text key word yellow, subtitle behind panel no text, text-over-text not, duplicate subtitle not.
+- Script/audio/timings/title/caption exactly the same: 27 scene, 99.96s, title/caption/start/duration actual Dark Neon from **27/27 exactly the same** (parse after doing matched). Footer "CYBER SECURITY" / "HINDI MEIN" grep **0 times**, screen on Devanagari **0**.
 
-## Check (khud dekha)
+## Check (verified first-hand)
 - QA first-3: **PASS** (scene 1-3, t=1.6/4.0/8.5s). Full QA: **27/27 PASS**, template repeat PASS (qa-cream-2026-12-22.txt).
-- Pehle 3 frame aankh se dekhe (frames-cream-check/at-1.6s.png, at-4s.png, at-8.5s.png):
-  1. INVESTMENT APP LAGAYA? — bada peela paisa/coin visual + arrow badge, subtitle mein "lagaya" peela.
-  2. PHONE HACKER KA? — bada phone (graph screen) + warning badge, "hacker ka" peela.
-  3. AURORAEX SCAM — bada hacker/hood visual + warning badge, "AuroraEx" peela.
-  Teeno: Cream style saaf, title poora kata/overlap nahi, visual full-frame word-related, subtitle 66.7% saaf band mein padhne layak, duplicate text nahi, footer nahi.
+- Before 3 frame checked visually (frames-cream-check/at-1.6s.png, at-4s.png, at-8.5s.png):
+ 1. INVESTMENT APP LAGAYA? — big yellow money/coin visual + arrow badge, subtitle in "lagaya" yellow.
+ 2. PHONE HACKER? — big phone (graph screen) + warning badge, "hacker ka" yellow.
+ 3. AURORAEX SCAM — big hacker/hood visual + warning badge, "AuroraEx" yellow.
+ All three: Cream style clean, title complete no cut/overlap, visual full-frame word-related, subtitle 66.7% clean in the band reading worthy, duplicate no text, no footer.
 
 ## Files ready (staging)
 - scenes/batch7-aurora-short-cream/index.html (Cream composition, 69,348 bytes)
 - scenes/batch7-aurora-short-cream/VISUAL-PLAN.md (style choice + 27 scene)
 - scenes/batch7-aurora-short-cream/qa-cream-2026-12-22.txt, kinds.json, frames-cream-check/
 
-## Dhyaan — baki kaam
-- **Asal `scenes/batch7-aurora-short/index.html` abhi Dark Neon hai.** Manager order par hi ye Cream staging asal jagah lagega (atomic mv, jaise AuroraEx Long mein hua tha); uske baad asal folder par QA dobara chalana hoga.
-- Cream lagne ke baad Render current index.html hi render kare — html stage / qa_layout_fix.py dobara mat chalana warna Dark Neon layout wapas aa jayega.
-- Render + poora Final Check recheck + Drive pack update baki hai. Final Check APPROVED bina ye final/upload nahi hogi. Kuch render/upload/publish nahi kiya, asal scene folder nahi chhua.
+## Notes — remaining work
+- **Actual `scenes/batch7-aurora-short/index.html` now Dark Neon is.** Manager order on this Cream staging actual place will be applied (atomic mv, such as AuroraEx Long in happened was); its after the actual folder on QA again running will be.
+- Cream lagne after Render current index.html render does — html stage / qa_layout_fix.py do not run again otherwise Dark Neon layout will come back.
+- Render + complete Final Check recheck + Drive pack update is still pending. Final Check APPROVED without this will not be finalised/uploaded. Some render/upload/publish did not do, actual scene folder did not touch.
 
 ## QA FAIL fix — 22 Dec 2026 ~15:24 IST (Team A Animation)
-Video QA ne asal folder `batch7-aurora-short/index.html` par FAIL 27/27 diya tha (declared cream ke against dark background, static visual, scenenum/kicker overlap, subtitle ke peeche label). Fix Cream staging par kiya:
-- `data-style="cream"` (html + root) aur `style.json` joda.
-- Visual entrance delay 0.22s → 0 (visual scene shuru se dikhta hai, opacity 1).
-- Poora-icon float hataya; har scene ke visual ke ANDAR asal motion lagayi: main icon scale beat, badge pop, dashed ring/line draw-scroll, circle pulse, line/path beat.
-- Naya QA gate staging par: first-3 PASS, full **27/27 PASS** (`qa-cream-motion-2026-12-22.txt`), template + style PASS, footer 0.
-- Pehle 3 frame aankh se dekhe (`frames-motion-check/` beech + aakhir sample): Cream, bada visual, title poora, subtitle band key word peela, overlap/footer nahi, beech→aakhir motion farak saaf.
-- Asal folder restore: purani dark FAIL file backup `batch7-aurora-short/index-dark-fail-2026-12-22.html`, Cream version asal `index.html` mein lagaya (md5 staging se exact), kinds.json/style.json saath. Asal folder par QA dobara full **27/27 PASS** (`batch7-aurora-short/qa-cream-motion-2026-12-22.txt`).
-- Render nahi chalaya (Render agent/queue ka kaam). Render ke liye ready hai; Final Check APPROVED bina final/upload nahi.
+Video QA the actual folder `batch7-aurora-short/index.html` on FAIL 27/27 given was (declared cream against dark background, static visual, scenenum/kicker overlap, subtitle behind label). Fix Cream staging on done:
+- `data-style="cream"` (html + root) and `style.json` added.
+- Visual entrance delay 0.22s → 0 (visual from the start of the scene is visible, opacity 1).
+- Complete-icon float removed; every scene visual ANDAR actual motion lagayi: I icon scale beat, badge pop, dashed ring/line draw-scroll, circle pulse, line/path beat.
+- New QA gate staging on: first-3 PASS, full **27/27 PASS** (`qa-cream-motion-2026-12-22.txt`), template + style PASS, footer 0.
+- Before 3 frame checked visually (`frames-motion-check/` middle + end sample): Cream, big visual, title complete, subtitle band key word yellow, overlap/no footer, middle→end motion farak clean.
+- The actual folder restore: old dark FAIL file backup `batch7-aurora-short/index-dark-fail-2026-12-22.html`, Cream version actual `index.html` in applied (md5 staging from exact), kinds.json/style.json sixty. The actual folder on QA again full **27/27 PASS** (`batch7-aurora-short/qa-cream-motion-2026-12-22.txt`).
+- Render not ran (Render agent/queue work). Render for is ready; Final Check APPROVED without final/no upload.

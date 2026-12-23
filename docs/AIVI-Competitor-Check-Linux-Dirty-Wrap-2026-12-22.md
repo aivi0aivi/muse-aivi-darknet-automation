@@ -4,29 +4,29 @@
 - **Agent:** Competitor Spy
 - **Topic:** Linux Dirty Wrap CVE-2026-145930
 - **Channel:** @AIVI-DARKNET-ETHICAL, Short 1080x1920, ~2 min, 28 sentences
-- **Style choice:** Style 2 Dark Neon Terminal — wajah: hacker/technical/CVE topic hai. Ek video = ek style, mix band.
-- **Counts khud verify kiye:** 28 Sentence, 28 Subtitle (Indian Hinglish Roman), 28 Visual Idea, 28 Copy-Paste AI Prompt — koi skip nahi
+- **Style choice:** Style 2 Dark Neon Terminal — reason: hacker/technical/CVE topic is. One video = one style, mix band.
+- **Counts verified myself:** 28 Sentence, 28 Subtitle (Indian Hinglish Roman), 28 Visual Idea, 28 Copy-Paste AI Prompt — no skips
 - **Hook:** "Normal user... ek second mein root?" Doosra slam: "Linux Dirty Wrap samjho!" Kinetic: NORMAL USER → EK SECOND → ROOT BAN GAYA!
 - **Title:** Normal User Ek Second Mein Root? Linux Dirty Wrap CVE-2026-145930
 - **Cover:** EK SECOND MEIN ROOT?
-- **Final lock:** Upar AIVI DARKNET badge + LINUX DIRTY WRAP tag + bada bold title poora dikhe, beech key-word related ek bada full-frame visual, asal motion graphics (static icon band), subtitle 65–72% safe zone alag saaf band key word peela, text-over-text/duplicate/khaali frame/footer bilkul nahi, template max 2 scene. Voice 1, Devanagari sirf TTS.
-- **Verdict:** ✅ PASS — batch production ke liye ready hai. Render se pehle automatic QA pass + pehle 3 scene saaf, QA + Final Check APPROVED ke bina final nahi. Kuch publish/upload nahi kiya gaya.
+- **Final lock:** AIVI DARKNET badge at the top + LINUX DIRTY WRAP tag + big bold the title fully visible, middle key-word related one big full-frame visual, real motion graphics (no static icons), subtitle 65–72% safe zone separate clear band the key word in yellow, text-over-text/duplicate/empty frame/absolutely no footer, template max 2 scene. Voice 1, Devanagari only for TTS.
+- **Verdict:** ✅ PASS — batch production for is ready. Before rendering automatic QA pass + the first 3 scenes clean, QA + Without Final Check APPROVED final not. Nothing was published/uploaded.
 
 ## Duplicate check
-- Dirty Wrap (CVE-2026-145930) par pehle koi script/video nahi hai — ye queue topic tha, ab pehli baar script bana hai.
-- Pehle wala Linux Kernel CVE-2026-98432 long alag khami thi (feature band hone par bhi server khatra, lab test). Ye local user se root banne wali khami hai — angle aur title dono alag hain, duplicate nahi lagega.
+- Dirty Wrap (CVE-2026-145930) on first/before any script/video is not — this queue topic was, now first time script made is.
+- First/before Linux Kernel CVE-2026-98432 long separate flaw was (feature band being on also server danger, lab test). This local user from root becoming flaw is — angle and title both separate are, duplicate not will be applied.
 
 ## Competitor angle + style
-- Linux CVE wali khabrein aam taur par sirf technical logo tak rukti hain. Hamara hook aam bhasha mein hai: **normal user, ek second, root** — shared server chalane wale aur Linux seekhne wale dono ko turant samajh aayega ki khatra kya hai aur kaam kya karna hai (kernel update + reboot).
-- Style 2 Dark Neon sahi chuna hai: ye technical/CVE topic hai, cream awareness style ispar match nahi karega.
+- Linux CVE khabrein usually only technical logo until stops are. Our hook common bhasha in is: **normal user, one second, root** — shared server running and Linux learners both to immediately understanding will come of danger what is and work what must be done (kernel update + reboot).
+- Style 2 Dark Neon correct lime is: this technical/CVE topic is, cream awareness style ispar match not will do.
 
 ## Accuracy check
-- **Local privilege-escalation hai, pehle machine par normal user/local access chahiye** — clarity line, script aur description teeno mein saaf hai. Bina login internet hamla kahin nahi kaha gaya.
-- Sach ki hadd sahi rakhi hai: kamzori kTLS mein, kernel 4.20 (2018) se; page cache badalti hai disk wali file nahi; 6 distro families par default config mein root mila; CVSS 7.8; fixed stable kernels 14 Dec 2026 ko aaye, distro rollout uneven hai isliye apne distro ka update lagana hai; 17 Dec tak hamle mein istemal ki report nahi thi.
-- Exploit chalane ka tareeka nahi sikhaya gaya, sirf samjhaya aur bachav bataya hai.
+- **Local privilege-escalation is, first/before machine on normal user/local access is needed** — clarity line, script and description all three in is clear. Without login internet attack nowhere was said.
+- Truth of limit correct kept is: weakness kTLS in, kernel 4.20 (2018) from; page cache changing is disk file not; 6 distro families on default config in root got; CVSS 7.8; fixed stable kernels 14 Dec 2026 to came, distro rollout uneven is therefore own distro of update to apply is; 17 Dec until attacks in istemal of report was not.
+- Exploit running of way was not taught, only explained and protection told is.
 
 ## Recommendation
-- ✅ Isi hook/title/cover aur Style 2 Dark Neon ke saath batch mein Short banao.
-- Render se pehle automatic QA pass aur pehle 3 scene saaf, tabhi poora render; QA + Final Check APPROVED ke bina final nahi.
+- ✅ This same hook/title/cover and Style 2 Dark Neon with batch in Short make.
+- Before rendering automatic QA pass and the first 3 scenes clean, only then the full render; QA + Without Final Check APPROVED final not.
 
-*Competitor Spy report — isi chat mein save/report kiya gaya. Internal approval AIVI Owner dega.*
+*Competitor Spy report — this same chat in save/report was done. Internal approval AIVI Owner will give.*

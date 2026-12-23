@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
-"""AIVI fix pipeline (22 Dec 2026): REJECTED videos ke full-frame UI mockup visuals.
-Purani Voice 1 track + timings reuse. No duplicate subtitle, caption 65-72% zone,
-title auto-fit poora, crossfade (khaali frame nahi), footer nahi.
+"""AIVI fix pipeline (22 Dec 2026): full-frame UI mockup visuals for REJECTED videos.
+Reuse the old Voice 1 track + timings. No duplicate subtitle, caption in the 65-72% zone,
+title auto-fit in full, crossfade (no empty frames), no footer.
 Usage: python3 fix_pipeline.py <project> <html|render|mix|frames|all>"""
 import json, os, re, html, subprocess, sys, shutil
 

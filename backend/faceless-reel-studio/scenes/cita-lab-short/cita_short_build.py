@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
 """CITA Lab Fake Interview Short — Style 2 Dark Neon Terminal (parent lock 23 Dec 2026:
 FBI/North-Korea-linked hacker group, malware code-test = technical/hacker content).
-Redis demo animation level: har scene asal motion, static icon band. Footer kabhi nahi."""
+Redis demo animation level: real motion in every scene, no static icons. Never a footer."""
 import os, subprocess, json, concurrent.futures, random, shutil
 HERE=os.path.dirname(os.path.abspath(__file__)); os.chdir(HERE)
 VOICE='avocado_v2:vdc_31875_hi_in_0c994afa'
-# (Devanagari TTS, Hinglish subtitle <b>=peela, title, kind, warntag)
+# (Devanagari TTS, Hinglish subtitle <b>=yellow, title, kind, warntag)
 S=[
  ("फेक कंपनी, फेक इंटरव्यू!","Fake <b>company</b>, fake interview!","FAKE COMPANY, FAKE INTERVIEW!","fakeoffice+fallingsign","⚠️ NAKLI OFFICE"),
  ("कोड टेस्ट में मैलवेयर का जाल!","Code test mein <b>malware</b> ka jaal!","CODE TEST MEIN MALWARE JAAL!","laptop+rednet","🕸️ MALWARE JAAL"),
@@ -152,7 +152,7 @@ def build_html(durs):
         js.append(f'tl.fromTo("#warn{sc}",{{scale:2.1,opacity:0,rotate:-6}},{{scale:1,opacity:1,rotate:-2,duration:.35,ease:"power4.in"}},{st+1.15:.2f});')
         js.append(f'tl.to("#warn{sc}",{{scale:1.06,duration:.45,yoyo:true,repeat:8,ease:"sine.inOut"}},{st+1.65:.2f});')
     def T(i): return starts[i],starts[i]+durs[i]
-    # generic card/icon entrances + continuous bob (har scene motion)
+    # generic card/icon entrances + continuous bob (every scene motion)
     for sc in [1,5,9,11,12,13,16,17,18,23,24,25,27]:
         st,en=T(sc-1)
         js+=[f'tl.fromTo("#e{sc}a",{{x:-110,opacity:.45,rotate:-6}},{{x:0,opacity:1,rotate:0,duration:.55,ease:"back.out(1.5)"}},{st+0.05:.2f});',

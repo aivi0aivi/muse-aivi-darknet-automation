@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""index.html (renderAt) ko HyperFrames composition mein badlo."""
+"""Convert index.html (renderAt) into a HyperFrames composition."""
 import json, re, shutil
 import build as B
 

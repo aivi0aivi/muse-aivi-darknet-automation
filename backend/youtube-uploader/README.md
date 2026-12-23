@@ -28,7 +28,7 @@ python upload.py --dry-run --video video.mp4 --title "Title" --description "Desc
 
 # Upload now
 python upload.py --video video.mp4 --title "Title" \
-    --description-file desc.txt --tags "cyber security,hindi,shorts" \
+    --description-file desc.txt --tags "cyber security,english,shorts" \
     --thumbnail thumb.jpg
 
 # Schedule (video stays private until the publish time)

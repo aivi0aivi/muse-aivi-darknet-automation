@@ -1,6 +1,6 @@
 #!/bin/bash
-# AI Agents in Hacking series 5 longs render queue — Boss order 22 Dec 2026 raat.
-# Ek samay ek render (flock logs/render-queue.lock), QA PASS bina render nahi, publish nahi.
+# AI Agents in Hacking series 5 longs render queue — Boss order, night of 22 Dec 2026.
+# One render at a time (flock logs/render-queue.lock); no render without QA PASS, no publishing.
 cd ~/workspace/faceless-reel-studio || exit 1
 FILES=~/workspace/goals/startups-ke-liye-cyber-security-business/files
 mkdir -p .tmp logs
@@ -11,20 +11,20 @@ if [ -z "$CHROME_BIN" ] || [ ! -x "$CHROME_BIN" ]; then
   done
 fi
 export CHROME_BIN
-echo "queue start $(date -u +%H:%M:%S) UTC, lock ka intezaar..."
+echo "queue start $(date -u +%H:%M:%S) UTC, waiting for the lock..."
 exec 9>logs/render-queue.lock
 flock 9
-echo "lock mil gaya $(date -u +%H:%M:%S) UTC"
+echo "lock acquired $(date -u +%H:%M:%S) UTC"
 render_one() {
   local dir="$1" out="$2"
   echo "=== $(date -u +%H:%M:%S) START $dir -> $out"
   if [ -s "$FILES/$out" ] && [ "$FILES/$out" -nt "scenes/$dir/index.html" ]; then
-    echo "SKIP $dir (output naya hai)"; return 0
+    echo "SKIP $dir (output is new)"; return 0
   fi
   if [ ! -s "scenes/$dir/index.html" ] || [ ! -s "scenes/$dir/final.m4a" ]; then
-    echo "TAIYAAR NAHI $dir (index/final.m4a missing) — skip"; return 1
+    echo "NOT READY $dir (index/final.m4a missing) — skip"; return 1
   fi
-  # QA: night full log index se naya + PASS ho toh wahi maano, warna dobara QA
+  # QA: if the night full log is newer than index and PASS, accept it; otherwise re-run QA
   local qalog="logs/qa-$dir-night-full.log"
   if [ -s "$qalog" ] && [ "$qalog" -nt "scenes/$dir/index.html" ] && grep -q "QA RESULT: PASS" "$qalog"; then
     echo "QA PASS $dir (night full log)"
@@ -44,4 +44,4 @@ render_one ai-agent-part2 AIVI-Long-AI-Agent-Bug-Bounty-Part2-Asli-Sach.mp4
 render_one ai-agent-part3 AIVI-Long-Skill-File-MCP-Part3-Agent-Ko-Tool-Sikhao.mp4
 render_one ai-agent-part4 AIVI-Long-AI-Model-Choice-Part4-Galat-Choice-Paisa-Waste.mp4
 render_one ai-agent-part5 AIVI-Long-AI-Agent-Roadmap-Part5-Pehle-Safety.mp4
-echo "=== AI AGENTS RENDER QUEUE KHATAM $(date -u +%H:%M:%S) UTC"
+echo "=== AI AGENTS RENDER QUEUE DONE $(date -u +%H:%M:%S) UTC"

@@ -1,6 +1,7 @@
 # Secrets — never commit. Add your own credentials locally (see SETUP.md).
 .env
 .env.*
+!.env.example
 *.env
 client_secret.json
 client_secret*.json
@@ -28,6 +29,7 @@ cookies*.txt
 *.jpg
 *.jpeg
 *.png
+!docs/images/*.png
 *.webp
 *.gif
 *.zip

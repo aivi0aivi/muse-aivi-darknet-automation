@@ -1,9 +1,9 @@
 AIVI DARKNET — Instagram Reel Pack
-Date/slot: 2026-12-23 dopahar ~13:17 IST (@aivi0aivi) — LOCK (Boss-lock animation wali, Final Check ✅ APPROVED 22 Dec 2026)
-Video: files/AIVI-Short-Redis-GitHub-Token-Hijack.mp4 (1080x1920, 99.6s / 1:40, 27 scene, md5 687b90fa263b8345fb86928d8505c52b, Style 2 Dark Neon, Voice 1, footer nahi)
+Date/slot: 2026-12-23 afternoon ~13:17 IST (@aivi0aivi) — LOCK (Boss-lock animation, Final Check ✅ APPROVED 22 Dec 2026)
+Video: files/AIVI-Short-Redis-GitHub-Token-Hijack.mp4 (1080x1920, 99.6s / 1:40, 27 scene, md5 687b90fa263b8345fb86928d8505c52b, Style 2 Dark Neon, Voice 1, no footer)
 Cover: files/AIVI-Short-Redis-GitHub-Token-Hijack-Thumbnail.jpg (cover text: TOKEN CHORI!)
-Duplicate check (22 Dec 2026): hidden_files/instagram-posted.md mein Redis reel nahi hai — account par WhatsApp SIM Binding, CCTV Hack, iPhone Private Relay, ServiceNow AI aur Password Leak Demo v2 live hain, Redis abhi Instagram par nahi gayi. Upload ke time account par phir duplicate check lazmi.
-Status note: Upload se pehle exact file naam + duration + Final Check APPROVED status verify karo. Approval prompt Boss ke account se tap hoga.
+Duplicate check (22 Dec 2026): hidden_files/instagram-posted.md in Redis reel is not — account on WhatsApp SIM Binding, CCTV Hack, iPhone Private Relay, ServiceNow AI and Password Leak Demo v2 live are, Redis right now On Instagram not went. Upload at the time of account on then duplicate check lazmi.
+Status note: Upload before exact file name + duration + Final Check APPROVED status verify do. Approval prompt Boss's account from tap will be.
 
 Caption (exact):
 Ek stolen GitHub token, Redis ki chaabi khatre mein! 🔑
@@ -21,5 +21,5 @@ Tumhari team mein token ka scope check hota hai ya sabko full access mila hai? C
 
 #AIVIDARKNET #Redis #GitHub #TokenSecurity #CyberSecurity #CyberSecurityHindi #SupplyChain #StartupSecurity #EthicalHacking #OnlineSafety
 
-Source: The Hacker News. Ye jaankari sirf apni team ko safe karne ke liye hai, ethical teaching only.
+Source: The Hacker News. This information only own team to safe to do is, ethical teaching only.
 Pinned comment: Tumhari team mein token ka scope check hota hai ya sabko full access mila hai? Comment mein batao!

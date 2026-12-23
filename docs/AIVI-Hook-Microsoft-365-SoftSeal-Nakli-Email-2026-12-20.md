@@ -1,15 +1,15 @@
-# AIVI Hook Pack — Microsoft 365 SoftSeal Nakli Email
+# AIVI Hook Pack — Microsoft 365 SoftSeal Fake Email
 
 - **Date:** 20 Dec 2026
 - **Channel:** AIVI DARKNET (@AIVIDARKNET) — long video ~5–6 minute
 - **Script:** `AIVI-Long-Script-Microsoft-365-SoftSeal-Nakli-Email-2026-12-20.md`
 - **Source:** http://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html
 - **Voice:** v3 final
-- **Animation:** Diagram style final; subtitles upar safe zone (~65–72% height)
-- **Accuracy note:** “Tens of millions” Guardio ka estimate hai, pakka count nahi. Hook/title mein ye number nahi use kiya gaya hai.
-- **Status:** Hook/title/thumbnail final. Chain aage: Shorts Scripter → Competitor Spy. Kuch publish/upload nahi karna; video batch time par banegi.
+- **Animation:** Diagram style final; subtitles above safe zone (~65–72% height)
+- **Accuracy note:** “Tens of millions” Guardio of estimate is, certain count not. Hook/in the title this number not it was done is.
+- **Status:** Hook/title/thumbnail final. Chain ahead: Shorts Scripter → Competitor Spy. Some publish/upload do not do; video batch on time will be made.
 
-## Final hook — pehle 3 second (96/100)
+## Final hook — first/before 3 second (96/100)
 
 > **“Saare check PASS, email phir bhi nakli!”**
 
@@ -54,4 +54,4 @@ Thumbnail note: Email box par teen bade hare tick — SPF, DMARC, ARC — aur pe
 - Topic 2: SonicWall SMA 1000 auth bypass — Short @AIVI-DARKNET-ETHICAL
 - Topic 3: Akira ransomware takedown — Short @AIVI-DARKNET-ETHICAL
 
-Queue topics script file ke aakhir mein hain; unpar kaam chain ke hisaab se hoga.
+Queue topics script file of finally in are; unpar work chain according to will be.

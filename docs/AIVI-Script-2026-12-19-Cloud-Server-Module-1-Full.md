@@ -1,11 +1,11 @@
 # Cloud Computing Fundamentals, VPS vs VM vs Dedicated Server & Linux/Windows Basics (Module 1)
 
-**Channel:** @aivi-darknet-ethical  
-**Series:** Cloud Server Learning Roadmap — Module 1  
+**Channel:** @aivi-darknet-ethical 
+**Series:** Cloud Server Learning Roadmap — Module 1 
 **Voice:** v3 FINAL (relaxed Hindi India male, conversational Hinglish, pauses 0.28–0.55s, speed 93–97)
 
 ## Thumbnail
-Dark navy/black, left 3 server tiers (VPS | Cloud VM | Dedicated), bada text: **CLOUD SERVER BASICS**, badge: **MODULE 01**. Busy design nahi — mobile par saaf padhe.
+Dark navy/black, left 3 server tiers (VPS | Cloud VM | Dedicated), big text: **CLOUD SERVER BASICS**, badge: **MODULE 01**. Busy design not — mobile on clear read.
 
 ## Full Spoken Script
 
@@ -19,12 +19,12 @@ Jab bhi aap koi project host karne, cybersecurity lab deploy karne, ya cloud eng
 
 Sabse pehle samjho ki cloud koi hawa mein chalta system nahi hai—yeh massive data centers mein rakhe physical servers hain jinko virtualization aur automation ke zariye on-demand rent par diya jata hai. Virtualization matlab ek badi physical machine ke andar kai isolated virtual machines, har ek ko apna CPU, RAM, storage aur network. Server kharidna nahi hai, bas utni capacity leni hai jitni abhi chahiye.
 
-### Chapter 1 — Cloud ki 5 Characteristics
+### Chapter 1 — Cloud of 5 Characteristics
 **Screen:** 1. On-demand self-service; 2. Broad network access; 3. Resource pooling; 4. Rapid elasticity; 5. Measured service
 
 Cloud ki 5 characteristics: On-demand self-service, Broad network access, Resource pooling, Rapid elasticity, aur Measured service (pay-as-you-go). Ye exams aur interviews dono mein pooche jaate hain.
 
-### Chapter 1 — IaaS | PaaS | SaaS
+### Chapter 1 — IaaS | Near | SaaS
 **Screen:** IaaS = Infrastructure control; PaaS = Sirf code deploy; SaaS = Ready software
 
 IaaS mein provider virtual hardware, storage, network deta hai; OS, firewall aur apps aap manage karte ho (AWS EC2, Azure VM). PaaS mein OS/runtime provider sambhalta hai, aap sirf code deploy karte ho. SaaS ready software hai, server access nahi milta. Jitna zyada control, utni zyada zimmedari aapki.
@@ -76,7 +76,7 @@ Windows Server ke 4 pillars: AD DS (central identity), Group Policy (security po
 
 Recap: IaaS infrastructure control, VPS fixed slice, Cloud VM elastic cluster, Dedicated single-tenant. Least-privilege + port control pehla rule. Agla module AWS/Azure/GCP mapping, VPC/DNS/Firewall. Comment mein likho: pehle Linux practice ya Windows? Level bhi likho.
 
-### Chapter 5 — Kaun Sa Server Kab Lein?
+### Chapter 5 — Which Server When Take?
 **Screen:** Personal lab/small app = VPS; Production/scaling = Cloud VM; Heavy DB/compliance = Dedicated
 
 Decision guide: personal lab/small app + fixed budget = VPS. Production, scaling, snapshots/API/high availability = Cloud VM. Heavy database, custom hypervisor, strict compliance = Dedicated. Shuruaat simple option se, upgrade asli zaroorat par.
@@ -86,18 +86,18 @@ Decision guide: personal lab/small app + fixed budget = VPS. Production, scaling
 
 3 mistakes: bina zaroorat mehenga server, security baad ke liye chhodna (SSH/firewall/RDP open), aur backup/snapshot bhoolna. Server milte hi pehla kaam hardening, har bade change se pehle snapshot.
 
-### Chapter 5 — Apna Pehla Lab Kaise Shuru Karein?
+### Chapter 5 — Own First Lab How Start Do?
 **Screen:** Chhota VPS/local VM; Linux + SSH key; Firewall on; Snapshot, phir practice
 
 Pehla lab: chhota VPS/local VM, Linux + SSH key login, firewall on sirf zaroori ports, clean snapshot phir practice. Har experiment ke notes banao. Lab hamesha apna ya permission wala.
 
-### Chapter 5 — Cost Samjho, Bill Control Karo
+### Chapter 5 — Cost Understand, Bill Control Do
 **Screen:** Fixed vs pay-as-you-go; Storage + egress alag; Band resources bhi bill; Har hafte bill check
 
 Cost: VPS fixed, Cloud VM pay-as-you-go lekin storage/snapshot/egress alag. Band server ki disk bhi bill deti hai. Har hafte billing check + billing alert zaroor lagao.
 
 ## Animation Notes (scene-by-scene)
-Har section: title kinetic slide-in, bullet/diagram cards ek-ek karke script ke saath reveal, top-right animated server-tier icons (VPS/Cloud VM/Dedicated bobbing), bottom progress bar, sections ke beech smooth fade transitions. Comparison table rows ek-ek karke aati hain. Visual storytelling pehle, text kam aur bada.
+Every section: title kinetic slide-in, bullet/diagram cards one by one script with reveal, top-right animated server-tier icons (VPS/Cloud VM/Dedicated bobbing), bottom progress bar, sections between smooth fade transitions. Comparison table rows one by one comes are. Visual storytelling first/before, text less and big.
 
 ## Companion Short (45 sec)
 **Title:** VPS vs Cloud VM vs Dedicated Server in 45 Seconds
@@ -122,7 +122,7 @@ AIVI DARKNET — cyber security seekho, ethical aur safe tareeke se.
 #CloudComputing #VPS #CloudServer #LinuxServer #WindowsServer #CyberSecurity #AIVIDARKNET
 
 ## Tags
-cloud computing fundamentals, vps vs cloud vm, dedicated server kya hai, iaas paas saas hindi, linux server basics, windows server basics, cloud server module 1, vps vs dedicated server hindi, cloud engineering hindi, aivi darknet
+cloud computing fundamentals, vps vs cloud vm, dedicated server what is, iaas near saas hindi, linux server basics, windows server basics, cloud server module 1, vps vs dedicated server hindi, cloud engineering hindi, aivi darknet
 
 ## Pinned Comment
 📌 Module 1 ka one-line recap: VPS = ek server ka fixed hissa | Cloud VM = elastic cluster | Dedicated = poori machine sirf aapki. Comment mein likho — pehle Linux practice karoge ya Windows? Aur apna level: Beginner / Intermediate / Advanced. Module 2 mein AWS vs Azure vs GCP + VPC Networking aayega.

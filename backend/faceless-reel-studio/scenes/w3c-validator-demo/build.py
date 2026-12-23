@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
-"""W3C HTML Validator Hack Short DEMO (pehle 9 scene).
-Visual Reference pack ke reference par apna graphic: W3C logo-badge + validator window.
-Redis/Password Leak demo level animation. Footer kabhi nahi. Boss haan ke baad hi poora Short."""
+"""W3C HTML Validator Hack Short DEMO (first 9 scenes).
+Our own graphic based on the Visual Reference pack reference: W3C logo-badge + validator window.
+Redis/Password Leak demo-level animation. Never a footer. Full Short only after the Boss says yes."""
 import os, subprocess, json, concurrent.futures, random
 HERE=os.path.dirname(os.path.abspath(__file__)); os.chdir(HERE)
 VOICE='avocado_v2:vdc_31875_hi_in_0c994afa'

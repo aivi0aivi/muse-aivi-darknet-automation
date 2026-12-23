@@ -8,9 +8,9 @@ for p in /hf-cache-aivi/chrome/chrome-headless-shell/*/chrome-headless-shell-lin
 done
 export CHROME_BIN
 exec 9>logs/render-queue.lock
-echo "lock ka intezaar $(date +%H:%M:%S) IST"
+echo "waiting for the lock $(date +%H:%M:%S) IST"
 flock 9
-echo "v5patch lock mil gaya $(date +%H:%M:%S) IST"
+echo "v5patch lock acquired $(date +%H:%M:%S) IST"
 render_one() {
   local dir="$1" out="$2"
   echo "=== $(date +%H:%M:%S) START $dir -> $out"
@@ -22,8 +22,8 @@ render_one() {
   ffmpeg -i "$FILES/$out" -af loudnorm=print_format=json -f null - 2>&1 | grep -E 'input_i|input_tp'
   echo "freeze check $dir:"
   ffmpeg -i "$FILES/$out" -vf "freezedetect=n=-60dB:d=2" -map 0:v -f null - 2>&1 | grep -E "freeze_(start|duration)" | head -10
-  echo "freeze check khatam $dir"
+  echo "freeze check done $dir"
 }
 render_one telegram-valleyrat-short AIVI-Short-Telegram-Order-File-ValleyRAT.mp4
 render_one mailbird-short AIVI-Short-Mailbird-Official-Download-Malware.mp4
-echo "=== V4 RENDER QUEUE KHATAM $(date +%H:%M:%S) IST"
+echo "=== V4 RENDER QUEUE DONE $(date +%H:%M:%S) IST"

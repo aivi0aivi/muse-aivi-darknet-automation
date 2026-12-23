@@ -1,12 +1,12 @@
 # Build a Safe Home Cybersecurity Lab on Windows + VMware (Step-by-Step 2027 Guide)
 
-**Channel:** @aivi-darknet-ethical — pehli long-form video
+**Channel:** @aivi-darknet-ethical — first long-form video
 **Target length:** 14–16 minute (approx 15:15)
-**Voice:** AIVI Voice Profile v3 — relaxed mid-range Hindi (India) male voice, conversational Hinglish, dost ke samjhane jaisa lehja, speed 93–97, sections ke beech 0.28–0.55 second ke varied natural pauses, loudness-normalised. Announcer style bilkul nahi.
+**Voice:** AIVI Voice Profile v3 — relaxed mid-range Hindi (India) male voice, conversational Hinglish, friend of samjhane like lehja, speed 93–97, sections between 0.28–0.55 second of varied natural pauses, loudness-normalised. Announcer style not at all.
 **Thumbnail:** Dark navy/black background, Windows + VMware + Kali icons in isolated box, green shield/lock, bold text: SAFE LAB SETUP, badge: 100% ISOLATED
-**Status:** Full ready-to-record script. Publish user manual karega.
+**Status:** Full ready-to-record script. Publish user manual will do.
 
-> **Recording note:** Har chapter alag section mein record karo. Commands screen par bade font mein dikhao, aur bolte time command ko dheere aur saaf bolo taaki beginner note kar sake.
+> **Recording note:** Every chapter separate section in record do. Commands on screen big font in show, and speak time command to slowly and clear speak so that beginner note do sake.
 
 ---
 
@@ -14,13 +14,13 @@
 
 ### Opening Hook (0:00–0:45)
 
-> **Screen:** VMware mein Kali Linux aur target VM side by side, terminal mein local IP 192.168.x.x highlight. Corner mein "100% ISOLATED LAB" badge.
+> **Screen:** VMware in Kali Linux and target VM side by side, terminal in local IP 192.168.x.x highlight. Corner in "100% ISOLATED LAB" badge.
 
 Agar aap cybersecurity seekh rahe ho aur bina proper isolation ke tools test kar rahe ho, toh aap apni main Windows machine aur home Wi-Fi network dono ko risk mein daal rahe ho. Aaj ki is video mein hum step-by-step ek completely isolated home cybersecurity lab banayenge Windows aur VMware Workstation par—jahan aap Kali Linux aur vulnerable practice machines ko safely run kar sakte ho, bina kisi real-world network ko touch kiye. Yeh setup beginners aur B.Tech/cybersecurity exams ki practical preparation ke liye best hai. Chaliye seedha architecture se shuru karte hain.
 
 ### Chapter 1: Lab Architecture & Network Isolation Basics (0:45–3:00)
 
-> **Screen:** Simple diagram — ek bada box "Tumhara Windows PC", uske andar chhota private box "Isolated Lab" jisme Kali VM + Target VM. Bahar router, phone, TV alag dikhao, lab se koi line connect nahi.
+> **Screen:** Simple diagram — one big box "Tumhara Windows PC", its inside small private box "Isolated Lab" in which Kali VM + Target VM. Outside router, phone, TV separate show, lab from any line connect not.
 
 Pehle samajh lo ki home lab hota kya hai. Socho, tumhare ek hi Windows computer ke andar hum ek chhota sa private network bana rahe hain. Usmein do virtual machines hongi — ek taraf Kali Linux, jisse hum practice karenge, aur dusri taraf ek practice target machine. Aur sabse important baat — yeh dono sirf aapas mein baat karengi. Na ghar ke Wi-Fi se, na family ke phone se, na internet se. Bilkul band dabba. Samajh aa raha hai na?
 
@@ -34,7 +34,7 @@ Ek baat main abhi se crystal clear kar deta hoon, aur yeh poori video mein yaad 
 
 ### Chapter 2: System Requirements & Downloads Checklist (3:00–4:45)
 
-> **Screen:** Checklist graphic ek-ek karke tick hota hua — RAM, CPU, SSD, Virtualization ON. Phir official download pages ke naam bade text mein.
+> **Screen:** Checklist graphic one by one tick happens happened — RAM, CPU, SSD, Virtualization ON. Then official download pages of name big text in.
 
 Ab setup shuru karne se pehle, system requirements check kar lete hain, taaki beech mein atakna na pade. RAM kam se kam 8 GB honi chahiye, aur agar 16 GB hai toh experience bahut smooth rahega. Processor 4-core ya usse upar ka ho toh best hai. Storage mein SSD par 60 se 80 GB free space rakho, kyunki Kali aur target machine dono jagah lete hain, aur snapshots ke liye bhi space chahiye hota hai.
 
@@ -46,7 +46,7 @@ Random websites se ISO ya ready-made machine kabhi mat uthana — wahi unknown f
 
 ### Chapter 3: VMware Virtual Network Editor Configuration (4:45–7:30)
 
-> **Screen:** VMware Workstation khula hua. Edit menu → Virtual Network Editor. Har click par zoom-in highlight. Subnet 192.168.56.0/24 bade text mein overlay.
+> **Screen:** VMware Workstation open happened. Edit menu → Virtual Network Editor. Every click on zoom-in highlight. Subnet 192.168.56.0/24 big text in overlay.
 
 Ab hum apne lab ke liye ek dedicated private network banayenge. VMware Workstation kholo, upar Edit menu mein jao, aur wahan se Virtual Network Editor kholo. Agar settings grey dikhein, toh neeche "Change Settings" par click karke administrator permission de do. Ghabrana mat, yeh normal hai.
 
@@ -60,7 +60,7 @@ Phir Apply karo, OK karo, aur bas — humara isolated network tayyar hai. Ab sam
 
 ### Chapter 4: Kali Linux & Target VM Setup (7:30–11:30)
 
-> **Screen:** Kali VM import, Settings mein RAM/cores/network adapter dikhao. Terminal mein `sudo apt update` chalta hua. Phir adapter NAT se Host-Only (VMnet2) switch. Snapshot menu "Clean Base State".
+> **Screen:** Kali VM import, Settings in RAM/cores/network adapter show. Terminal in `sudo apt update` runs happened. Then adapter NAT from Host-Only (VMnet2) switch. Snapshot menu "Clean Base State".
 
 Pehle Kali Linux ko import karte hain. VMware mein "Open a Virtual Machine" par click karo aur download ki hui Kali ki VMware image select karo. Import ho jaane ke baad, machine start karne se pehle uski Settings kholo. Memory mein RAM set karo — agar tumhare system mein 8 GB RAM hai, toh Kali ko 2 GB do, aur agar 16 GB hai, toh aaram se 4 GB de sakte ho. Processors mein 2 cores de do. Isse zyada dene ki zaroorat nahi hai, warna tumhari main Windows machine slow ho jayegi.
 
@@ -76,7 +76,7 @@ Bas ek baat yaad rakho — snapshot backup nahi hota. Yeh sirf lab ke andar wapa
 
 ### Chapter 5: Connectivity Verification & Safety Test (11:30–14:30)
 
-> **Screen:** Dono terminals side by side. `ip a` output mein 192.168.56.x highlight. `ping -c 4` ke replies green. `ping 8.8.8.8` par "Destination Host Unreachable" / 100% packet loss red highlight.
+> **Screen:** Both terminals side by side. `ip a` output in 192.168.56.x highlight. `ping -c 4` of replies green. `ping 8.8.8.8` on "Destination Host Unreachable" / 100% packet loss red highlight.
 
 Ab hum do test karenge. Pehla test — kya lab ki dono machines aapas mein baat kar rahi hain? Aur dusra test — kya lab sach mein internet se kata hua hai? Dono test pass, matlab lab bilkul safe hai.
 
@@ -90,7 +90,7 @@ Lekin agar ping 8.8.8.8 ka reply aa jaye, toh turant ruk jao. Practice bilkul ma
 
 ### Chapter 6: Summary & Next Video Bridge (14:30–15:15)
 
-> **Screen:** Recap checklist tick hoti hui — Host-Only network, Kali + Target, Clean Base State snapshot, isolation test pass. Phir next video ka teaser card: OSI/TCP-IP + Wireshark.
+> **Screen:** Recap checklist tick happens happened — Host-Only network, Kali + Target, Clean Base State snapshot, isolation test pass. Then next video of teaser card: OSI/TCP-IP + Wireshark.
 
 Toh doston, aaj humne banaya ek completely isolated home lab — Windows aur VMware par, Host-Only network 192.168.56.0/24, Kali aur target machine, Clean Base State snapshot, aur safety test se confirm ki lab internet se bilkul kata hua hai. Bas rule yaad rakhna — testing sirf apne isolated local lab mein, public internet ya live website par kabhi nahi.
 
@@ -102,7 +102,7 @@ Agli video mein hum isi lab mein OSI aur TCP/IP model practical tareeke se samjh
 
 **Title:** 3 VMware Network Mistakes That Expose Your Cybersecurity Lab
 
-> **Screen:** Vertical 1080x1920, bade readable captions. Har mistake par red cross, sahi tareeke par green tick.
+> **Screen:** Vertical 1080x1920, big readable captions. Every mistake on red cross, correct ways on green tick.
 
 Agar aap VMware par cybersecurity lab bana rahe ho, toh yeh 3 network galtiyan kabhi mat karna. Pehli galti — machine ko Bridged Mode par chhod dena. Isse tumhari practice machine ghar ke Wi-Fi aur family ke devices ke saath ek hi network par aa jaati hai. Dusri galti — updates ke baad NAT se Host-Only par switch na karna. Update khatam, toh internet band, simple. Aur teesri galti — snapshot na lena. Ek galat command, aur poora setup dobara install. Isliye hamesha Clean Base State snapshot lo. Poora step-by-step safe lab setup related video mein dekho, aur comment mein apna level likho — Beginner, Intermediate ya Advanced?
 

@@ -1,14 +1,14 @@
 # -*- coding: utf-8 -*-
 """AI Agents in Hacking series 5 longs — Boss order 22 Dec 2026.
-Original scripts (reference copy nahi), Style 2 Dark Neon, Voice 1.
+Original scripts (not a reference copy), Style 2 Dark Neon, Voice 1.
 Usage: python3 ai_agent_series_pipeline.py <part1..part5|all> <stage|prep>
-Render alag queue script se (flock lock)."""
+Rendering via a separate queue script (flock lock)."""
 import sys, os, json
 import importlib.util
 _spec = importlib.util.spec_from_file_location('base', os.path.expanduser('~/workspace/faceless-reel-studio/team_b_longs_2026-12-22_pipeline.py'))
 base = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(base)
 
-WAJAH = 'AI agent / hacking automation ka technical topic hai, scam-awareness ya process guide nahi'
+WAJAH = 'this is a technical AI agent / hacking automation topic, not scam-awareness or a process guide'
 PROJECTS = {
  'ai-agent-part1': dict(script='AIVI-Long-Script-AI-Agent-Hacking-Part1-2026-12-22.md', n=62,
    topic='AI AGENT HACKING', out='AIVI-Long-AI-Agent-Hacking-Part1-Dimaag-Haath-Loop',
@@ -56,7 +56,7 @@ def pack(name, cfg):
     t = json.load(open(os.path.join(base.STUDIO, 'scenes', name, 'timings.json')))
     total = t['total']
     thumb_text = ' '.join(x for x, _ in cfg['thumb_lines'])
-    txt = f"""STATUS: Final Check pending — AI Agents in Hacking series, Boss order 22 Dec 2026. Original script, reference copy nahi. Style 2 Dark Neon Terminal — wajah: {cfg['style_wajah']}. Voice 1 FINAL (TTS id {base.VOICE}, hi, speed 95), screen copy Indian Hinglish, footer nahi. Duration ~{int(total//60)}:{int(total%60):02d} ({cfg['n']} scene). Final Check APPROVED ke bina final/upload nahi.
+    txt = f"""STATUS: Final Check pending — AI Agents in Hacking series, Boss order 22 Dec 2026. Original script, not a reference copy. Style 2 Dark Neon Terminal — reason: {cfg['style_wajah']}. Voice 1 FINAL (TTS id {base.VOICE}, hi, speed 95), screen copy in Indian Hinglish, no footer. Duration ~{int(total//60)}:{int(total%60):02d} ({cfg['n']} scenes). No final/upload without Final Check APPROVED.
 --------------------------------------------------
 
 AIVI DARKNET - Upload Pack (Long Video)
@@ -65,7 +65,7 @@ AIVI DARKNET - Upload Pack (Long Video)
 Channel: AIVI DARKNET (@AIVIDARKNET)
 Video file: {cfg['out']}.mp4
 Thumbnail file: {cfg['out']}-Thumbnail.jpg
-Thumbnail text: {thumb_text} (chhota text: {cfg['thumb_sub']})
+Thumbnail text: {thumb_text} (small text: {cfg['thumb_sub']})
 Upload settings: made-for-kids No, AI/altered-content disclosure Yes, Hindi, Education, comments on.
 
 TITLE:

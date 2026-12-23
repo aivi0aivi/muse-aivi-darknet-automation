@@ -14,6 +14,28 @@ Instagram @aivi0aivi
 > example your own Google Cloud `client_secret.json` for the YouTube
 > uploader). See [SETUP.md](SETUP.md) and [SECURITY.md](SECURITY.md).
 
+> **Language note.** Documentation, setup instructions and code-facing text
+> in this repository are in English. The example video scripts, subtitles,
+> narration/TTS text and channel copy are intentionally kept in Hinglish
+> (Roman Hindi mixed with English, with some Devanagari TTS text), because
+> that is the content language of the AIVI DARKNET channels.
+
+## Screenshots
+
+### AIVI Uploader Workspace — connected accounts
+
+![AIVI Uploader Workspace connected social accounts screen](docs/images/uploader-connected-accounts.png)
+
+*YouTube Shorts, YouTube Long and Instagram accounts connected in one place.
+Only public channel handles and status are shown — no credentials.*
+
+### AIVI Uploader Workspace — upload dashboard
+
+![AIVI Uploader Workspace upload dashboard and board](docs/images/uploader-dashboard.png)
+
+*The upload board: ready, scheduled and uploaded items across YouTube
+Shorts, YouTube Long and Instagram, with Final Check approval status.*
+
 ## Folder structure
 
 ```

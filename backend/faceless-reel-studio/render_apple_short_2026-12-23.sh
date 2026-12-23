@@ -8,9 +8,9 @@ for p in /hf-cache-aivi/chrome/chrome-headless-shell/*/chrome-headless-shell-lin
 done
 export CHROME_BIN
 exec 9>logs/render-queue.lock
-echo "apple lock ka intezaar $(date +%H:%M:%S) IST"
+echo "waiting for the apple lock $(date +%H:%M:%S) IST"
 flock 9
-echo "apple lock mil gaya $(date +%H:%M:%S) IST"
+echo "apple lock acquired $(date +%H:%M:%S) IST"
 dir=apple-iphone-zeroday-short
 out=AIVI-Short-Apple-iPhone-Zero-Day-Fix.mp4
 echo "=== $(date +%H:%M:%S) START $dir -> $out"
@@ -22,4 +22,4 @@ ffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_r
 ffmpeg -i "$FILES/$out" -af loudnorm=print_format=json -f null - 2>&1 | grep -E 'input_i|input_tp'
 echo "freeze check $dir:"
 ffmpeg -i "$FILES/$out" -vf "freezedetect=n=-60dB:d=2" -map 0:v -f null - 2>&1 | grep -E "freeze_(start|duration)" | head -10
-echo "=== APPLE RENDER KHATAM $(date +%H:%M:%S) IST"
+echo "=== APPLE RENDER DONE $(date +%H:%M:%S) IST"

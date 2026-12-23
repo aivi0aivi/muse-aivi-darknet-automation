@@ -1,26 +1,26 @@
-# AIVI Growth Crew — Pehla Run (778 → 1,000 Subscribers)
+# AIVI Growth Crew — First Run (778 → 1,000 Subscribers)
 
-## Is run ka goal
-Consistency todna nahi, banana hai. Pehle 30 din ka kaam: regular Shorts + hafte mein 3 videos ki rhythm + comments badhana.
+## Goal of this run
+Do not break consistency — build it. The work of the first 30 days: regular Shorts + a rhythm of 3 videos per week + increasing comments.
 
-## Pehle hafte ka plan
-| Din | Agent ka kaam | Tumhara kaam |
+## First week's plan
+| Day | Agent's work | Your work |
 |---|---|---|
-| Day 1 | Spy: 5 competitor channels + audience sawal | Angles approve karo |
-| Day 2 | Hook Writer: 15 hooks, top 5 chune | Pasand/na-pasand batao |
-| Day 3 | Shorts Scripter: 5 scripts ready | Scripts padho |
-| Day 4 | Video Production: pehli 2 Shorts v3 voice mein | Video approve karo |
-| Day 5 | Titles/descriptions/pinned comments ready | Upload confirm karo |
-| Day 6 | Community post + comment replies ke drafts | Comments mein jawab do |
-| Day 7 | Growth Report: pehle numbers + agla hafta | Report padho, ek change approve karo |
+| Day 1 | Spy: 5 competitor channels + audience questions | Approve the angles |
+| Day 2 | Hook Writer: 15 hooks, top 5 chosen | Say what you like / do not like |
+| Day 3 | Shorts Scripter: 5 scripts ready | Read the scripts |
+| Day 4 | Video Production: first 2 Shorts in the v3 voice | Approve the videos |
+| Day 5 | Titles/descriptions/pinned comments ready | Confirm the uploads |
+| Day 6 | Community post + comment reply drafts | Reply in the comments |
+| Day 7 | Growth Report: first numbers + next week | Read the report, approve one change |
 
-## Success ka matlab (30 din)
-- Upload rhythm bina toote chale
-- Har Short par comment CTA ho, comments zero se upar jayein
-- 1,000 subscribers ki taraf saaf progress dikhe
-- Jo hook/topic chale, use dohrao; jo na chale, use badlo — andaza nahi, data
+## What success means (30 days)
+- The upload rhythm runs without breaking
+- Every Short has a comment CTA, and comments rise above zero
+- Clear progress towards 1,000 subscribers is visible
+- Repeat the hook/topic that works; change the one that does not — data, not guesswork
 
-## Tumse abhi sirf ye chahiye (jab ready ho)
-1. Public WhatsApp/business email (landing page/outreach ke liye) — optional, baad mein bhi chalega
-2. Experience/certifications jo publicly bol sakte hain
-3. Pentesting final pricing approval (Business Mode se pehle)
+## Only this is needed from you right now (when ready)
+1. Public WhatsApp/business email (for the landing page/outreach) — optional, later is also fine
+2. Experience/certifications that can be stated publicly
+3. Final pentesting pricing approval (before Business Mode)

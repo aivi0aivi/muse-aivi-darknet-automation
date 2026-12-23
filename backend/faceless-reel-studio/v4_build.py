@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """v4 animation rebuild: Telegram ValleyRAT + Mailbird Shorts (Style 1 Cream).
-Har scene script ke key words se related ALAG animated graphic (Boss animation lock,
-Redis demo level). Voice/audio timings waisi hi, footer kabhi nahi."""
+A DIFFERENT animated graphic per scene, related to the script's key words (Boss animation lock,
+Redis demo level). Voice/audio timings unchanged, never a footer."""
 import json, os, html as H
 
 BASE = os.path.expanduser('~/workspace/faceless-reel-studio/scenes')
@@ -141,7 +141,7 @@ def telegram_scenes():
         E(540,470,420,9,'','line dashr','',[('draw',1.7,{})],4),
         E(545,455,38,38,'','dot',f'background:{RD}',[('travelX',1.9,{'dist':360,'d':1.5})],9),
         pill(545,580,430,'⚠️ CONTROL GAYA',RD,40,[('stamp',1.9,{}),('pulse',2.8,{})])])
-    # 2 dukaan counter, slips girti, invoice flip (v5 patch: slips beech mein, DUKAAN/INVOICE label khule; pill chaudi, text ek line)
+    # 2 shop counter, slips falling, invoice flip (v5 patch: slips in the middle, shop/invoice labels open; wide pill, text on one line)
     S.append([E(60,20,880,100,'','awning','',[('slideL',0.08,{})],3),
         card(60,150,300,290,'🏪','DUKAAN','',OR,115,42,[('pop',0.3,{}),('floaty',1.0,{'d':1.3,'y':12})]),
         card(640,150,300,290,'🧾','INVOICE','₹ wala kagaz',AM,110,42,[('pop',0.55,{}),('flipY',1.4,{'d':2.2})]),
@@ -169,25 +169,25 @@ def telegram_scenes():
         emoji(430,500,140,120,'🪝',[('drop',1.0,{}),('sway',1.7,{'d':0.9,'r':18})],8),
         emoji(120,660,200,120,'🐟',[('slideL',0.9,{}),('travelX',1.6,{'dist':380,'d':2.4})],7),
         pill(50,690,340,'kaanta latka hai!',RD,38,[('stamp',2.0,{}),('pulse',2.7,{})])])
-    # 6 ZIP file zipper khulti
+    # 6 ZIP file zipper opening
     S.append([card(240,40,520,480,'📁','ORDER.zip','purchase order ke naam par',AM,240,54,[('pop',0.15,{}),('floaty',0.9,{'d':1.5,'y':14})]),
         E(270,300,220,44,'','pill','background:#F59E0B;padding:0',[('travelX',1.2,{'dist':-150,'d':1.8,'once':1})],8),
         E(510,300,220,44,'','pill','background:#EA580C;padding:0',[('travelX',1.2,{'dist':150,'d':1.8,'once':1})],8),
         pill(668,55,318,'PURCHASE ORDER',OR,34,[('stamp',0.9,{'r':-8}),('pulse',1.7,{})]),
         pill(280,600,440,'zip khul rahi hai…',RD,40,[('pop',1.8,{}),('pulse',2.5,{})])])
-    # 7 shortcut bahar uchhalta
+    # 7 shortcut jumping out
     S.append([card(50,150,360,400,'📁','ZIP khula','',AM,170,42,[('slideL',0.15,{}),('shrink',1.4,{'to':0.82,'d':2.0})]),
         card(520,80,420,480,'📄','shortcut','andar chhupa tha',RD,230,50,[('drop',0.8,{}),('bounce',1.6,{'d':0.66,'y':34})]),
         E(882,50,108,108,'↗','pill',f'background:{RD};font-size:64px;padding:22px 0',[('stamp',1.5,{}),('pulse',2.2,{})],9),
         pill(230,640,540,'order nahi, shortcut tha!',RD,40,[('stamp',2.0,{}),('pulse',2.7,{})])])
-    # 8 teen darwaze stage
+    # 8 three-doors stage
     doors=[]
     for j in range(3):
         doors.append(E(70+j*320,120,280,480,f'<div class="lb" style="font-size:110px;margin-top:60px;color:#9A3412">{j+1}</div><div class="knob"></div>',
                        'door','',[('rise',0.15+j*0.25,{}),('doorOpen',0.9+j*0.55,{})],5))
     S.append(doors+[emoji(415,10,180,140,'🖱️',[('pop',0.4,{}),('bounce',1.0,{'d':0.6,'y':22})],8),
         pill(150,660,700,'⚠️ VALLEYRAT AA GAYA',RD,40,[('stamp',1.9,{}),('pulse',3.0,{})])])
-    # 9 remote laptop cursor ghumta
+    # 9 remote laptop cursor moving around
     S.append(laptop(240,90,620,460,[('rise',0.12,{})])+
         [E(300,170,500,26,'','pill','background:#BAE6FD;padding:0',[('draw',0.7,{})],5),
          E(300,240,380,26,'','pill','background:#FDE68A;padding:0',[('draw',0.95,{})],5),
@@ -203,7 +203,7 @@ def telegram_scenes():
         E(120,330,170,210,'<i></i><i></i><i></i>','paper','',[('travelXY',1.7,{'x':420,'y':60,'d':1.9})],7),
         E(70,570,560,190,'<div>&gt; command chal raha…</div><div>data copy <b>ho raha</b></div>','term','font-size:34px',[('rise',0.9,{})],6),
         pill(660,600,300,'data ikattha!',RD,38,[('stamp',1.9,{}),('pulse',2.9,{})])])
-    # 11 screenshot flash + copy udti + eye
+    # 11 screenshot flash + copy flying + eye
     S.append([E(90,80,620,460,'<div style="position:absolute;left:60px;bottom:60px;width:80px;height:180px;background:#38BDF8;border-radius:12px 12px 0 0"></div>'
           '<div style="position:absolute;left:190px;bottom:60px;width:80px;height:280px;background:#F59E0B;border-radius:12px 12px 0 0"></div>'
           '<div style="position:absolute;left:320px;bottom:60px;width:80px;height:220px;background:#16A34A;border-radius:12px 12px 0 0"></div>'
@@ -213,46 +213,46 @@ def telegram_scenes():
         card(640,300,300,300,'🖼️','copy','',PU,140,42,[('pop',1.3,{}),('travelXY',2.0,{'x':40,'y':-90,'d':1.8})],7),
         emoji(795,20,170,140,'👁️',[('pop',0.7,{}),('blink',1.5,{})],8),
         pill(240,640,520,'📸 screen copy gayi',PU,40,[('stamp',2.0,{}),('pulse',2.7,{})])])
-    # 12 apps dustbin mein
+    # 12 apps in the dustbin
     S.append([card(50,60,280,300,'✈️','Telegram','',SK,130,40,[('pop',0.2,{}),('fall',1.2,{'dist':330,'d':1.8})]),
         card(360,40,280,300,'💬','QQ','',PU,130,40,[('pop',0.45,{}),('fall',1.55,{'dist':350,'d':1.8})]),
         card(670,60,280,300,'🌐','Browser','',BL,130,40,[('pop',0.7,{}),('fall',1.9,{'dist':330,'d':1.8})]),
         emoji(405,475,200,175,'🗑️',[('rise',0.5,{}),('sway',1.4,{'d':0.9,'r':8})],6),
         pill(330,722,340,'❌ DELETE',RD,42,[('stamp',1.9,{}),('pulse',3.2,{})])])
-    # 13 restart power ghumta, warning wapas
+    # 13 restart power spinning, warning back
     S.append([E(270,60,460,460,'<div class="ic" style="font-size:300px;color:#DC2626;margin-top:52px">⏻</div>','clockface','',[('pop',0.15,{}),('spin',1.0,{'d':2.6})]),
         E(240,30,520,520,'','ringc',f'border:12px dashed {AM}',[('spinRev',0.8,{'d':5.0})],3),
         pill(250,610,500,'⚠️ warning wapas aa gayi',RD,40,[('stamp',1.9,{}),('pulse',2.6,{})])])
-    # 14 December calendar + ISO disc ghumti
+    # 14 December calendar + ISO disc spinning
     S.append([E(50,90,360,440,'<div class="calhead" style="background:#0284C7;font-size:64px;padding:18px 0">DEC</div>'
           +''.join(f'<div class="gridcell" style="position:absolute;left:{30+(j%4)*80}px;top:{150+(j//4)*84}px;width:60px;height:60px;border-color:#38BDF8;{"background:#BAE6FD" if j==6 else ""}"></div>' for j in range(12)),
           'card','overflow:hidden;padding:0;border-color:#0284C7',[('pop',0.2,{}),('flipX',1.2,{'d':2.4})]),
         E(540,80,400,400,'<div class="dischole"></div>','disc','',[('pop',0.5,{}),('spin',1.2,{'d':2.2})]),
         bubble(455,540,510,'web message se aayi file',32,[('pop',1.4,{}),('floaty',2.1,{'d':1.2,'y':10})]),
         pill(90,600,320,'ISO file',BL,42,[('stamp',1.9,{}),('pulse',2.6,{})])])
-    # 15 Unit42 magnifier + meter zyada
+    # 15 Unit42 magnifier + meter higher
     S.append([card(90,70,440,440,'📄','file jaanch','',PU,220,44,[('pop',0.15,{}),('floaty',0.9,{'d':1.5,'y':12})]),
         E(430,75,300,300,'','magring','',[('travelXY',0.8,{'x':-190,'y':125,'d':2.2})],9),
         E(660,335,150,34,'','maghandle','',[('travelXY',0.8,{'x':-190,'y':125,'d':2.2})],9),
         pill(620,90,330,'Unit 42',PU,46,[('stamp',0.9,{}),('pulse',1.7,{})])] +
         meter(110,570,780,0.85,RD,'confidence — is baar zyada'))
-    # 16 file jaal band hota
+    # 16 file trap closing
     S.append([card(300,110,400,440,'📦','order file','',OR,210,46,[('pop',0.15,{}),('pulse',1.0,{})]),
         E(190,60,620,620,'','ringc',f'border:10px dashed {RD}',[('shrink',0.8,{'to':0.78,'d':2.6})],7),
         E(150,380,700,10,'','line','background:#DC2626;transform:rotate(24deg)',[('draw',1.0,{})],8),
         E(150,380,700,10,'','line','background:#DC2626;transform:rotate(-24deg)',[('draw',1.25,{})],8),
         E(495,60,10,640,'','line','background:#DC2626;transform-origin:top',[('drawY',1.5,{})],8),
         pill(240,700,520,'jaal band ho raha hai',RD,40,[('stamp',1.9,{}),('pulse',2.8,{})])])
-    # 17 bachav shield + checklist
+    # 17 protection shield + checklist
     S.append([emoji(60,90,420,330,'🛡️',[('pop',0.15,{}),('pulse',1.0,{}),('floaty',1.0,{'d':1.4,'y':16})]),
         pill(90,540,360,'bachav shuru!',GN,42,[('stamp',0.9,{}),('pulse',1.7,{})])] +
         checklist(505,110,465,['.lnk mat kholo','extension dekho','call confirm karo'],0.7))
-    # 18 .lnk stop haath
+    # 18 .lnk stop hand
     S.append([card(60,90,400,440,'📄','shortcut','',RD,220,48,[('slideL',0.15,{}),('shake',1.6,{})]),
         E(40,70,440,480,'','ringc',f'border:12px solid {RD}',[('pulse',0.9,{})],4),
         emoji(560,70,380,300,'✋',[('pop',0.8,{}),('sway',1.6,{'d':0.55,'r':10})],8),
         pill(300,620,400,'.lnk',RD,64,[('stamp',1.4,{}),('grow',2.1,{'to':1.22,'d':1.6})])])
-    # 19 extension bada highlight
+    # 19 extension big highlight
     S.append([E(40,170,920,220,'order.pdf<span style="color:#DC2626;background:#FDE047;border-radius:18px;padding:0 18px">.lnk</span>',
                  'big','font-size:118px',[('pop',0.15,{}),('grow',0.9,{'to':1.1,'d':2.4})],6),
         E(600,110,280,280,'','magring','',[('travelXY',0.9,{'x':60,'y':70,'d':1.9})],9),
@@ -265,19 +265,19 @@ def telegram_scenes():
         E(270,220,460,460,'','ringc',f'border:10px solid {GN}',[('expandRing',1.1,{})],4),
         emoji(740,120,210,170,'✅',[('stamp',1.7,{}),('bounce',2.4,{'d':0.7,'y':26})],8),
         pill(250,700,500,'confirm ho gaya ✓',GN,42,[('stamp',1.9,{}),('pulse',2.8,{})])])
-    # 21 official rasta envelope -> portal
+    # 21 official path envelope -> portal
     S.append([card(50,130,360,380,'✉️','official email','',GN,190,42,[('slideL',0.15,{}),('floaty',0.9,{'d':1.3,'y':14})]),
         E(640,90,300,470,'<div class="ic" style="font-size:190px;margin-top:70px">🚪</div><div class="lb" style="font-size:42px">portal</div>',
           'door','border-color:#16A34A;background:linear-gradient(180deg,#DCFCE7,#BBF7D0)',[('slideR',0.45,{}),('doorOpen',1.5,{'r':-34})],5),
         E(400,330,260,10,'','line dash','',[('draw',1.0,{})],4),
         E(405,318,36,36,'','dot',f'background:{GN}',[('travelX',1.3,{'dist':220,'d':1.5})],9),
         pill(230,650,540,'sahi raasta yahi hai ✓',GN,40,[('stamp',2.0,{}),('pulse',2.7,{})])])
-    # 22 net band wifi cross
+    # 22 net off wifi cross
     S.append([emoji(260,40,480,360,'🛜',[('pop',0.15,{}),('pulse',0.9,{})]),
         E(240,230,520,36,'','crossbar','transform:rotate(28deg)',[('drawC',1.1,{})],9),
         E(240,230,520,36,'','crossbar','transform:rotate(-28deg)',[('drawC',1.45,{})],9),
         pill(280,580,440,'net band karo!',RD,46,[('stamp',1.9,{}),('pulse',2.6,{})])])
-    # 23 password badlo saaf phone, purani chaabi tooti nayi bani
+    # 23 change password on a clean phone, old key broken, new one made
     S.append([phone(60,60,360,620,[('slideL',0.12,{})],3,'saaf device'),
         emoji(130,300,220,170,'📱',[('pop',0.6,{}),('floaty',1.3,{'d':1.2,'y':12})],7),
         emoji(465,90,210,175,'🔑',[('pop',0.7,{}),('shake',1.5,{})],7),
@@ -291,7 +291,7 @@ def telegram_scenes():
          emoji(180,250,280,200,'💻',[('pop',0.5,{}),('floaty',1.2,{'d':1.3,'y':12})],6)] +
         checklist(650,130,330,['scan','jaanch','report'],1.0) +
         [pill(200,660,520,'expert se jaanch karwao',TE,38,[('stamp',1.9,{}),('pulse',2.9,{})])])
-    # 25 laalach box chamakta jaal parchaai
+    # 25 greed box shining, trap shadow
     S.append([E(230,90,540,540,'','ringc',f'border:12px dashed {RD}',[('grow',0.7,{'to':1.18,'d':2.6})],3),
         card(290,140,420,420,'📦','order box','chamak raha hai ✨',AM,220,46,[('pop',0.15,{}),('pulse',0.9,{}),('floaty',0.9,{'d':1.3,'y':14})]),
         emoji(110,90,150,120,'✨',[('pop',0.8,{}),('pulse',1.5,{})],8),
@@ -312,7 +312,7 @@ def telegram_scenes():
         E(600,440,170,170,'','ringc',f'border:10px solid {RD}',[('expandRing',2.2,{})],8),
         emoji(790,90,170,140,'🔔',[('pop',1.0,{}),('ring',1.8,{})],8),
         pill(250,680,500,'roz aasaan bachav seekho',OR,38,[('stamp',1.9,{}),('pulse',3.1,{})])])
-    # 28 savdhaan shield phone wave
+    # 28 caution shield phone wave
     S.append([emoji(70,110,400,320,'🛡️',[('pop',0.12,{}),('pulse',0.9,{}),('floaty',0.9,{'d':1.4,'y':16})]),
         phone(560,60,370,600,[('slideR',0.4,{})],3,''),
         emoji(615,220,195,165,'🙂',[('pop',0.9,{}),('bounce',1.6,{'d':0.75,'y':24})],7),
@@ -325,14 +325,14 @@ TG_KINDS=['tg-phone-chat-hand','tg-dukaan-slips','tg-map-calendar','tg-fox-meter
 # ---------------- MAILBIRD 28 scene ----------------
 def mailbird_scenes():
     S=[]
-    # 1 download 100% + chhupa malware
+    # 1 download 100% + hidden malware
     S.append(laptop(110,60,640,440,[('rise',0.12,{})])+
         [emoji(330,120,220,170,'⬇️',[('pop',0.5,{}),('bounce',1.2,{'d':0.65,'y':30})],7),
          E(190,360,480,56,'<div class="mfill" data-fill="1" style="width:100%;background:linear-gradient(90deg,#22C55E,#16A34A)"></div>','track','',[('pop',0.7,{})],7),
          E(725,465,230,110,'0%','big',f'font-size:84px;color:{GN}',[('pop',0.8,{}),('counter',0.9,{'from':0,'to':100,'suffix':'%'})],7),
          card(660,80,300,300,'👾','chhupa malware','',RD,150,38,[('slideR',1.6,{}),('shake',2.3,{})],8),
          pill(230,640,560,'download hua, malware bhi!',RD,40,[('stamp',1.9,{}),('pulse',3.1,{})])])
-    # 2 official shield badges ghumte, sawaal
+    # 2 official shield badges spinning, question
     S.append([emoji(300,60,400,320,'🛡️',[('pop',0.12,{}),('pulse',0.9,{}),('floaty',0.9,{'d':1.4,'y':14})]),
         emoji(725,85,155,130,'✅',[('stamp',0.8,{}),('pulse',1.6,{})],8),
         pill(15,150,265,'OFFICIAL',GN,38,[('pop',0.6,{}),('travelXY',1.3,{'x':0,'y':150,'d':2.2})]),
@@ -346,18 +346,18 @@ def mailbird_scenes():
         bubble(335,460,330,'✉️ roz ka mail',32,[('slideR',1.5,{}),('floaty',2.2,{'d':1.5,'y':9})]),
         pill(45,300,240,'roz use',BL,36,[('stamp',1.2,{}),('pulse',1.9,{})]),
         pill(715,300,260,'email app',OR,36,[('stamp',1.5,{}),('pulse',2.2,{})])])
-    # 4 version plate slam + copy dabbe
+    # 4 version plate slam + copy boxes
     S.append([E(140,70,720,250,'4.38.2','big',f'font-size:210px;color:{RD};background:#FFF;border:6px solid {RD};border-radius:36px;box-shadow:0 20px 44px rgba(220,38,38,.25)',[('stamp',0.2,{}),('pulse',1.1,{})],6),
         card(60,400,260,260,'📦','copy 1','saaf',GN,120,38,[('pop',0.8,{}),('floaty',1.5,{'d':1.2,'y':11})]),
         card(370,400,260,260,'📦','copy 2','gadbad!',RD,120,38,[('pop',1.05,{}),('shake',1.8,{})]),
         card(680,400,260,260,'📦','copy 3','saaf',GN,120,38,[('pop',1.3,{}),('floaty',2.0,{'d':1.35,'y':11})]),
         pill(260,700,480,'kuch copy mein gadbad',RD,38,[('stamp',1.9,{}),('pulse',2.9,{})])])
-    # 5 windows laptop installer keeda rengta
+    # 5 windows laptop installer bug crawling
     S.append(laptop(150,70,700,470,[('rise',0.12,{})])+
         [card(330,140,340,300,'📦','installer','',BL,150,42,[('pop',0.6,{}),('floaty',1.3,{'d':1.3,'y':12})],7),
          emoji(210,450,170,140,'🐛',[('pop',1.2,{}),('travelXY',1.7,{'x':520,'y':-60,'d':2.4})],9),
          pill(250,660,500,'andar chhupa keeda',RD,42,[('stamp',1.9,{}),('pulse',3.0,{})])])
-    # 6 installer + update do raaste milte
+    # 6 installer + update, two paths meeting
     S.append([card(50,70,330,330,'⬇️','installer','',BL,160,42,[('slideL',0.15,{}),('bounce',1.0,{'d':0.7,'y':24})]),
         card(620,70,330,330,'🔄','update','',PU,160,42,[('slideR',0.4,{}),('flipY',1.3,{'d':2.2})]),
         E(210,430,300,10,'','line dashr','transform:rotate(24deg)',[('draw',1.2,{})],4),
@@ -365,13 +365,13 @@ def mailbird_scenes():
         E(215,420,36,36,'','dot',f'background:{RD}',[('travelXY',1.6,{'x':250,'y':120,'d':1.7})],9),
         E(760,420,36,36,'','dot',f'background:{RD}',[('travelXY',1.85,{'x':-250,'y':120,'d':1.7})],9),
         card(370,520,260,240,'👾','','',RD,150,40,[('stamp',1.9,{}),('shake',3.0,{})],8)])
-    # 7 gift dabba khula saaya utha
+    # 7 gift box open, shadow rising
     S.append([emoji(645,50,320,270,'👤',[('rise',1.5,{}),('sway',2.3,{'d':1.0,'r':8})],4),
         card(215,300,480,380,'🎁','software dabba','',PK,220,44,[('pop',0.15,{}),('pulse',0.95,{})],6),
         E(195,250,520,80,'','pill',f'background:{PK};padding:0',[('lid',1.1,{})],8),
         emoji(90,110,170,140,'✅',[('stamp',0.8,{}),('bounce',1.5,{'d':0.7,'y':26})],8),
         pill(240,710,520,'sahi jagah, phir dhokha?',RD,40,[('stamp',1.9,{}),('pulse',3.1,{})])])
-    # 8 user cards kuch laal baaki hare
+    # 8 user cards, some red, the rest green
     cards=[]
     for j in range(6):
         x=60+(j%3)*320; y=60+(j//3)*300
@@ -381,8 +381,8 @@ def mailbird_scenes():
         cards.append(E(x+230,y+16,50,64,'✕' if bad else '✓','pill',
                        f'background:{RD if bad else GN};font-size:36px;padding:8px 0',[('stamp',1.1+j*0.25,{}),('pulse',1.9+j*0.25,{})],9))
     S.append(cards+[pill(260,700,480,'sab infected nahi!',GN,42,[('stamp',1.9,{}),('pulse',3.3,{})])])
-    # 9 tarazu version vs pakka nahi (v5 patch: beech bhara — shield + ? badge upar, bade card dono taraf,
-    # sab shuru se dikhta hai (entrance fade nahi), ? badge pop, tarazu hilta hai)
+    # 9 scales, version vs not-sure (v5 patch: middle filled — shield + ? badge on top, big cards on both sides,
+    # everything visible from the start (no entrance fade), ? badge pop, scales swaying)
     S.append([emoji(405,0,220,185,'🛡️',[('floaty',0,{'d':1.4,'y':14}),('pulse',0.6,{})],7),
         E(385,-5,250,250,'','ringc',f'border:10px dashed {TE}',[('expandRing',0.4,{})],4),
         E(645,5,105,105,'?','pill',f'background:{RD};font-size:64px;padding:16px 0;border-radius:50%',
@@ -399,14 +399,14 @@ def mailbird_scenes():
         E(875,125,90,90,'?','pill',f'background:{GN};font-size:54px;padding:14px 0;border-radius:50%',
           [('stamp',0.95,{}),('pulse',1.85,{})],9),
         pill(220,665,560,'tarazu barabar hai',TE,40,[('stamp',0.9,{}),('pulse',2.0,{})])])
-    # 10 Mac + mobile safe ghaira
+    # 10 Mac + mobile safe ring
     S.append([card(50,130,420,420,'💻','Mac','',BL,220,48,[('slideL',0.15,{}),('floaty',0.9,{'d':1.4,'y':13})]),
         card(560,130,380,420,'📱','Mobile','',TE,220,48,[('slideR',0.4,{}),('floaty',1.1,{'d':1.55,'y':13})]),
         E(30,110,460,460,'','ringc',f'border:11px solid {GN}',[('pulse',1.0,{})],4),
         E(540,110,420,460,'','ringc',f'border:11px solid {GN}',[('pulse',1.25,{})],4),
         emoji(440,20,150,120,'👾',[('drop',1.4,{}),('shake',2.1,{})],8),
         pill(250,650,500,'ye dono safe bataye gaye ✓',GN,38,[('stamp',1.9,{}),('pulse',2.9,{})])])
-    # 11 windows copy chhota hissa laal
+    # 11 windows copy, small part red
     cells=[]
     for j in range(12):
         x=90+(j%4)*215; y=70+(j//4)*180; hot=(j==6)
@@ -415,42 +415,42 @@ def mailbird_scenes():
                        [('pop',0.15+j*0.09,{}),('pulse' if hot else 'floaty',1.3,{'d':1.2,'y':8})],6))
     S.append(cells+[E(470,220,260,210,'','ringc',f'border:12px solid {RD}',[('shrink',1.0,{'to':0.86,'d':2.2})],8),
         pill(230,660,540,'khatra sirf kuch copy tak',RD,40,[('stamp',1.9,{}),('pulse',2.8,{})])])
-    # 12 ghadi 2 minute + magnifier version
+    # 12 clock 2 minutes + magnifier version
     S.append([E(60,80,400,400,'<div class="hand2" style="height:140px;transform:rotate(24deg)"></div>','clockface','',[('pop',0.12,{})],4),
         E(60,80,400,400,'<div class="hand" data-hand="1" style="height:165px"></div>','abs','',[('handSpin',0.4,{})],6),
         card(540,110,400,300,'4.38.2','version dekho','',AM,92,42,[('pop',0.6,{}),('floaty',1.3,{'d':1.3,'y':12})]),
         E(700,60,260,260,'','magring','',[('travelXY',1.0,{'x':-120,'y':120,'d':2.0})],9),
         E(900,280,130,30,'','maghandle','',[('travelXY',1.0,{'x':-120,'y':120,'d':2.0})],9),
         pill(240,600,520,'2 minute mein check karo',BL,40,[('stamp',2.0,{}),('pulse',2.7,{})])])
-    # 13 settings gear tap version slide
+    # 13 settings gear tap, version slide
     S.append([phone(300,20,400,700,[('pop',0.12,{})],3,'Settings'),
         emoji(410,150,190,170,'⚙️',[('pop',0.6,{}),('spin',1.3,{'d':2.8})],8),
         E(430,330,140,140,'','ringc',f'border:10px solid {OR}',[('expandRing',1.5,{})],8),
         bubble(350,500,300,'version 4.38.2',40,[('rise',1.8,{}),('pulse',2.6,{})]),
         pill(40,320,240,'Settings',PU,40,[('stamp',0.9,{}),('pulse',1.7,{})]),
         pill(730,320,240,'About',TE,40,[('stamp',1.2,{}),('pulse',2.0,{})])])
-    # 14 version bada stop haath freeze
+    # 14 version big stop hand freeze
     S.append([E(110,90,780,270,'4.38.2','big',f'font-size:220px;color:{RD};background:#FFF;border:6px solid {RD};border-radius:36px;box-shadow:0 20px 44px rgba(220,38,38,.25)',[('grow',0.2,{'to':1.08,'d':2.2})],5),
         emoji(605,395,350,290,'✋',[('stamp',1.2,{}),('sway',2.0,{'d':0.55,'r':9})],8),
         pill(120,520,420,'wahin ruk jao!',RD,46,[('stamp',1.8,{}),('pulse',2.5,{})])])
-    # 15 patch plate nayi slide shine
+    # 15 patch plate new slide shine
     S.append([E(140,110,720,240,'4.38.2','big',f'font-size:200px;color:#78716C;background:#E7E5E4;border:6px solid #A8A29E;border-radius:36px',[('pop',0.15,{}),('shrink',1.2,{'to':0.9,'d':2.0})],4),
         E(140,375,720,240,'4.39.1','big',f'font-size:200px;color:#FFF;background:{GN};border:6px solid #14532D;border-radius:36px;box-shadow:0 22px 48px rgba(22,163,74,.4)',[('slideR',0.9,{}),('pulse',1.9,{})],7),
         E(180,375,90,240,'','flash','opacity:.55;transform:skewX(-18deg)',[('travelX',1.9,{'dist':600,'d':1.6})],9),
         pill(260,650,480,'naya patch aa gaya ✓',GN,42,[('stamp',1.9,{}),('pulse',3.1,{})])])
-    # 16 scanner keeda pakda
+    # 16 scanner bug caught
     S.append([E(110,70,780,500,'','card','border-color:#0284C7',[('pop',0.12,{})],3),
         emoji(400,210,220,190,'🐛',[('pop',0.7,{}),('shake',1.8,{})],6),
         E(90,150,820,26,'','scanbar','',[('scanY',0.7,{'dist':360,'d':1.8})],8),
         E(360,170,290,290,'','ringc',f'border:12px solid {RD}',[('shrink',1.6,{'to':0.84,'d':2.0})],9),
         pill(270,650,460,'keeda pakda gaya!',RD,42,[('stamp',1.9,{}),('pulse',3.0,{})])])
-    # 17 ghanti alert card
+    # 17 bell alert card
     S.append([emoji(90,90,380,320,'🔔',[('pop',0.12,{}),('ring',0.9,{})],7),
         E(60,60,440,440,'','ringc',f'border:10px solid {AM}',[('expandRing',1.1,{})],4),
         bubble(520,150,420,'Patch ne bata diya! 📢',42,[('pop',1.0,{}),('floaty',1.8,{'d':1.2,'y':11})]),
         bubble(520,330,420,'gadbad mili hai',42,[('pop',1.5,{}),('floaty',2.3,{'d':1.35,'y':11})],7,RD),
         pill(250,640,500,'patch khud batata hai',AM,42,[('stamp',1.9,{}),('pulse',3.1,{})])])
-    # 18 gadbad dustbin khinchi, saaf screen
+    # 18 mess pulled into the dustbin, clean screen
     S.append([E(70,90,560,440,'<div class="ic" style="font-size:200px;width:250px;margin:70px auto 0">✉️</div><div class="lb" style="font-size:44px;color:#16A34A">saaf screen ✓</div>',
                  'card','border-color:#16A34A',[('pop',0.15,{}),('pulse',1.2,{})],4),
         emoji(600,175,175,150,'🐛',[('pop',0.8,{}),('pull',1.6,{'x':130,'y':270,'to':0.35,'d':1.7})],9),
@@ -462,32 +462,32 @@ def mailbird_scenes():
         emoji(410,190,200,170,'⬇️',[('drop',1.5,{}),('bounce',2.3,{'d':0.65,'y':28})],8),
         emoji(660,200,180,150,'✅',[('stamp',2.0,{}),('pulse',2.8,{})],8),
         pill(230,640,540,'official jagah se update',GN,42,[('stamp',1.9,{}),('pulse',3.2,{})])])
-    # 20 anjaan darwaza cross slam band
+    # 20 unknown door cross slam shut
     S.append([E(300,50,400,560,'<div class="ic" style="font-size:170px;margin-top:90px">🚪</div><div class="lb" style="font-size:42px">anjaan site</div>',
                  'door','border-color:#44403C;background:linear-gradient(180deg,#E7E5E4,#D6D3D1)',[('rise',0.12,{}),('doorOpen',2.2,{'r':38})],5),
         E(220,300,560,38,'','crossbar','transform:rotate(26deg)',[('drawC',1.2,{})],9),
         E(220,300,560,38,'','crossbar','transform:rotate(-26deg)',[('drawC',1.55,{})],9),
         pill(250,680,500,'yeh raasta band hai!',RD,42,[('stamp',1.9,{}),('pulse',2.9,{})])])
-    # 21 security scan ghaira folder hare
+    # 21 security scan ring, folders green
     S.append(laptop(190,110,620,430,[('rise',0.12,{})])+
         [E(150,70,700,520,'','ringc',f'border:11px dashed {TE}',[('spin',0.8,{'d':6.0})],4),
          card(280,190,200,210,'📁','✓','',GN,100,44,[('pop',0.9,{}),('pulse',1.7,{})],7),
          card(520,190,200,210,'📁','✓','',GN,100,44,[('pop',1.3,{}),('pulse',2.1,{})],7),
          card(400,400,200,180,'🛡️','','',TE,110,40,[('pop',1.7,{}),('pulse',2.5,{})],7),
          pill(240,680,520,'poora security scan chalao',TE,40,[('stamp',1.9,{}),('pulse',3.1,{})])])
-    # 22 ajeeb mail utha chamka
+    # 22 strange mail lifted and shining
     S.append([bubble(110,70,780,'✉️ aam mail',40,[('slideL',0.2,{}),('dim',1.4,{})]),
         bubble(90,250,710,'✉️ ajeeb mail aaya?',42,[('pop',0.7,{}),('liftGlow',1.5,{})],8,RD),
         bubble(110,450,780,'✉️ aam mail',40,[('slideL',0.45,{}),('dim',1.65,{})]),
         emoji(830,225,145,130,'⚠️',[('stamp',1.9,{}),('pulse',2.6,{})],9),
         pill(240,650,520,'ajeeb harkat halke mein nahi',RD,38,[('stamp',1.9,{}),('pulse',3.1,{})])])
-    # 23 saaf device password (do phone)
+    # 23 clean device password (two phones)
     S.append([phone(50,90,340,560,[('slideL',0.12,{}),('dim',1.0,{})],3,'purana'),
         phone(610,60,340,600,[('slideR',0.45,{})],3,'saaf device'),
         emoji(690,240,190,160,'🔑',[('pop',1.0,{}),('spin',1.8,{'d':2.6})],8),
         emoji(410,300,210,180,'🔒',[('stamp',1.7,{}),('pulse',2.5,{})],8),
         pill(250,688,500,'naya password lagao',GN,42,[('stamp',1.9,{}),('pulse',3.1,{})])])
-    # 24 email beech khate jude
+    # 24 email accounts joined in the middle
     S.append([card(340,250,320,300,'✉️','email khata','',OR,150,42,[('pop',0.15,{}),('pulse',0.95,{})],7),
         card(40,40,260,240,'🏦','bank','',BL,110,40,[('pop',0.7,{}),('floaty',1.4,{'d':1.2,'y':11})]),
         card(700,40,260,240,'📷','photo','',PK,110,40,[('pop',0.95,{}),('floaty',1.65,{'d':1.35,'y':11})]),
@@ -501,20 +501,20 @@ def mailbird_scenes():
     S.append([E(110,50,780,560,'','card','border-color:#16A34A',[('pop',0.12,{})],3)]+
         checklist(190,110,620,['version dekho','patch karo','scan chalao'],0.7)+
         [pill(240,680,520,'ye aadat bana lo ✓',GN,42,[('stamp',1.9,{}),('pulse',3.2,{})])])
-    # 26 calendar palta aaj ghaira update teer
+    # 26 calendar flipped, today circled, update arrow
     S.append([E(220,50,560,520,'<div class="calhead" style="background:#EA580C;font-size:58px;padding:16px 0">AAJ</div>'
           +''.join(f'<div class="gridcell" style="position:absolute;left:{52+(j%5)*96}px;top:{140+(j//5)*110}px;width:76px;height:86px;{"background:#FDE047" if j==7 else ""}"></div>' for j in range(15)),
           'card','overflow:hidden;padding:0',[('pop',0.15,{}),('flipX',0.9,{'d':2.2})]),
         E(430,240,150,150,'','ringc',f'border:11px solid {RD}',[('shrink',1.6,{'to':0.85,'d':1.8})],8),
         emoji(790,90,180,160,'⬇️',[('drop',1.4,{}),('bounce',2.2,{'d':0.65,'y':28})],8),
         pill(240,660,520,'update usi din kar lo',OR,42,[('stamp',1.9,{}),('pulse',3.1,{})])])
-    # 27 play button video card ghumte
+    # 27 play button video cards spinning
     S.append([E(350,120,300,300,'▶','pill',f'background:{RD};font-size:190px;padding:78px 0;border-radius:50%',[('pop',0.15,{}),('pulse',0.95,{})],7),
         card(20,80,240,200,'🎬','long video','',BL,90,36,[('pop',0.7,{}),('travelXY',1.4,{'x':40,'y':80,'d':2.2})]),
         card(740,80,240,200,'🎬','long video','',PU,90,36,[('pop',0.95,{}),('travelXY',1.65,{'x':-40,'y':80,'d':2.2})]),
         card(60,500,240,195,'🎬','long video','',TE,90,36,[('pop',1.2,{}),('travelY',1.9,{'dist':-45,'d':2.0})]),
         pill(400,650,440,'@AIVIDARKNET',RD,44,[('stamp',1.9,{}),('pulse',3.0,{})])])
-    # 28 shield sitare uthte
+    # 28 shield stars rising
     S.append([emoji(300,80,400,330,'🛡️',[('pop',0.12,{}),('pulse',0.9,{}),('floaty',0.9,{'d':1.6,'y':15})]),
         emoji(120,420,130,110,'⭐',[('pop',0.8,{}),('travelY',1.5,{'dist':-260,'d':2.4})],7),
         emoji(760,420,130,110,'⭐',[('pop',1.05,{}),('travelY',1.75,{'dist':-260,'d':2.4})],7),
@@ -572,7 +572,7 @@ def anim_js(eid, anims, st, dur):
         elif typ=='counter':
             out.append(f'const {eid}c={{v:{p["from"]}}};tl.to({eid}c,{{v:{p["to"]},duration:{max(dur-delay-0.3,0.8):.2f},ease:"power2.out",onUpdate:()=>{{document.getElementById("{eid}").textContent=Math.round({eid}c.v)+"{p.get("suffix","")}";}}}},{t:.2f});')
         else: raise ValueError(typ)
-    # meter/track fill andar ho toh
+    # if the meter/track fill is inside
     return out
 
 def build(dirname, topic, scene_specs, kinds):

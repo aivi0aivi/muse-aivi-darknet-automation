@@ -1,8 +1,8 @@
 # AIVI DARKNET — One-Page Website Draft (20 Dec 2026)
 
-**Status:** DRAFT READY — deploy/live NAHI hua. Live karna user ka faisla hai: (a) free page, ya (b) apna domain.
+**Status:** DRAFT READY — deploy/live NOT happened. Live to do the user's decision is: (a) free page, or (b) own domain.
 **Source plan:** AIVI-Google-Search-SEO-Plan-2026-12-20.md (Growth Report Agent)
-**HTML draft:** AIVI-OnePage-Website-Draft.html (isi folder mein, deploy-ready)
+**HTML draft:** AIVI-OnePage-Website-Draft.html (this same folder in, deploy-ready)
 
 ## SEO
 
@@ -11,16 +11,16 @@
 - **Keywords:** AIVI DARKNET, ethical hacking Hindi, cyber security Hindi, cybersecurity community India, bug bounty Hindi, dark web Hindi, online scam se bachav
 - **H1:** AIVI DARKNET — Cyber Security Hindi Mein
 
-## Page par kya hoga
+## On the page what will be
 
 ### Hero
 - Logo/DP: community DP (red neon AIVI DARKNET)
 - H1: AIVI DARKNET — Cyber Security Hindi Mein
 - Tagline: Hack se bachna seekho, hack karna nahi.
-- 2 bade button: [YouTube par seekho] [Shorts dekho]
+- 2 big button: [On YouTube learn] [Shorts see]
 
-### Community ke baare mein (3-4 line)
-AIVI DARKNET ek Hindi cyber security community hai jahan ethical hacking aur online safety asaan Hinglish mein samjhaya jata hai. Yahan scam alerts, practical lab setups aur beginner roadmap — sab kuch bina daraye, step-by-step milta hai. Maksad ek hi hai: har Indian user online surakshit rahe aur cyber security seekh kar aage badhe.
+### Community about (3-4 line)
+AIVI DARKNET one Hindi cyber security community is where ethical hacking and online safety easy In Hinglish explained goes is. Here scam alerts, practical lab setups and beginner roadmap — all some without scaring, step-by-step resembles. Purpose only one is: every Indian user online safe ongoing and cyber security lesson do ahead increased.
 
 ### Links section
 - ▶️ YouTube (Long Videos): AIVI DARKNET — https://www.youtube.com/@AIVIDARKNET
@@ -28,26 +28,26 @@ AIVI DARKNET ek Hindi cyber security community hai jahan ethical hacking aur onl
 - 📸 Instagram: @aivi0aivi — https://www.instagram.com/aivi0aivi/
 
 ### Latest Videos section (structure)
-Har video ke liye ek card: thumbnail + title + 1 line + [Dekho] button (YouTube link).
+Every video for one card: thumbnail + title + 1 line + [See] button (YouTube link).
 - Card 1 (Long): [Title] — [1 line] — Channel: AIVI DARKNET
 - Card 2 (Long): [Title] — [1 line] — Channel: AIVI DARKNET
 - Card 3 (Short): [Title] — [1 line] — Channel: AIVI-DARKNET-ETHICAL
-Note: live karte time asal latest 3 video ke title/link bharne hain; hafte mein ek baar update.
+Note: live do time real latest 3 video of title/link bharne are; per week once update.
 
-### Seekhne ke topic (search shabdon ke liye)
-Ethical Hacking Hindi · Cyber Security Tips · Online Scam Se Bachav · Bug Bounty Beginner · Dark Web Sachhai · Home Lab Setup
+### Learning of topic (search words for)
+Ethical Hacking Hindi · Cyber Security Tips · Online Scam From Protection · Bug Bounty Beginner · Dark Web Sachhai · Home Lab Setup
 
 ### Footer
-© AIVI DARKNET — Cyber Security Hindi Mein. Sirf education ke liye; kisi ke system par bina permission testing mat karo.
+© AIVI DARKNET — Cyber Security In Hindi. Only education for; any of system on without permission testing do not do.
 
-## Live karne se pehle checklist (user approval ke baad)
-1. Free page ya apna domain — user chune.
-2. Latest 3 video ke asal title/link bharo.
-3. DP/logo lagao.
-4. Deploy ke baad: Google Search Console mein jodo + sitemap submit (user ke Google account se).
-5. YouTube About + Instagram bio mein website link lagao (user approval par).
+## Live doing before checklist (user approval after)
+1. Free page or own domain — user chosen.
+2. Latest 3 video of real title/link fill.
+3. DP/logo apply.
+4. Deploy after: Google Search Console in connect + sitemap submit (the user's Google account from).
+5. YouTube About + Instagram bio in website link apply (user approval on).
 
-*Taiyaar: Landing Page Agent, 20 Dec 2026. Kuch deploy/publish nahi hua.*
+*Ready: Landing Page Agent, 20 Dec 2026. Some deploy/publish not happened.*
 
 ## Design update (20 Dec 2026 evening)
-Page design premium motion graphics look se match: cream/ivory background (#FFF8EC), orange accents (#F97316 / #E85D04), floating white cards. HTML draft isi look mein update kar diya; deploy abhi bhi user ke faisle par hai.
+Page design premium motion graphics look from match: cream/ivory background (#FFF8EC), orange accents (#F97316 / #E85D04), floating white cards. HTML draft this same look in update did; deploy right now also the user's decisions on is.

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Mitel Trim Short v2: har sentence ke key words se related alag full-frame visual."""
+"""Mitel Trim Short v2: a separate full-frame visual related to the key words of every sentence."""
 import os, subprocess, json
 HERE=os.path.dirname(os.path.abspath(__file__)); os.chdir(HERE)
 T=json.load(open('timings.json')); STARTS,DURS,TOTAL=T['starts'],T['durs'],T['total']

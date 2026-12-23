@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
-# FOOTER BAN (Boss 22 Dec 2026): footer kabhi nahi. NOTE: current index.html Dark Neon
-# qa_layout_fix.py se bana hai (Style 2) — ye purana cream generate.py chalane se woh
-# overwrite ho jayega, mat chalao. Script/timings scenes_data.py + timings.json mein hain.
+# FOOTER BAN (Boss 22 Dec 2026): never a footer. NOTE: the current index.html Dark Neon
+# composition was made by qa_layout_fix.py (Style 2) — running this old cream generate.py would
+# overwrite it, do not run it. Script/timings are in scenes_data.py + timings.json.
 import json, html
 from scenes_data import S
 t=json.load(open('timings.json')); starts,ends,total=t['starts'],t['ends'],t['total']

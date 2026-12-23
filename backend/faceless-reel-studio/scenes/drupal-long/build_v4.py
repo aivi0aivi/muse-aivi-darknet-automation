@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
-"""Drupal Long v4 — har scene plan_visual se alag animated SVG graphic.
-Style 2 Dark Neon, Voice 1 audio waisa hi (final.m4a), footer kabhi nahi.
-Animation: har scene mein word-related harkat jo 45%->85% tak chalti hai."""
+"""Drupal Long v4 — a separate animated SVG graphic for every scene, from plan_visual.
+Style 2 Dark Neon, Voice 1 audio unchanged (final.m4a), never a footer.
+Animation: word-related movement in every scene that runs from 45% to 85%."""
 import json, html as H
 
 SC = json.load(open('scenes.json')); TM = json.load(open('timings.json'))
@@ -396,7 +396,7 @@ def c_question_orbit(D,mode='orbit'):
         svg += grp('nonum', line(300,380,1500,60,RD,sw=12))
         tws += [tw('.nonum',{'scaleX':0,'transformOrigin':'0% 100%'},{'scaleX':1,'transformOrigin':'0% 100%'},D*.55,D*.35,'power3.out'),
                 tto('.ecard1,.ecard3',{'y':-16},D*.78,D*.2,'sine.inOut','yoyo:true,repeat:1,stagger:.12')]
-    else: # data cards ? badges
+    else: # data cards? badges
         labs=['CUSTOMER','ORDER','EMAIL','REPORT']
         svg=''
         for i,lab in enumerate(labs):
@@ -1038,7 +1038,7 @@ def c_send(D,mode='dev'):
              tw('.pkt',{'x':0,'opacity':1},{'x':700,'opacity':1},D*.45,D*.45,'power2.inOut'),
              tto('.phone2',{'rotation':-4,'transformOrigin':'50% 50%'},D*.75,D*.24,'sine.inOut','yoyo:true,repeat:1'),
              tto('.sharebtn',{'scale':.96,'transformOrigin':'50% 50%'},D*.7,D*.28,'sine.inOut','yoyo:true,repeat:1')]
-    else: # notice to customers
+    else: # notice then customers
         svg = grp('notice', rect(300,70,560,320,YL,rx=22,sw=5)+txt(580,158,'SACH BATAO',48,YL)
                   + txt(580,238,'DATA BAHAR GAYA',36,WH)+txt(580,300,'MAAFI + FIX',36,GN))
         for i in range(3):

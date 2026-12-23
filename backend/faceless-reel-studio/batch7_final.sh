@@ -1,7 +1,7 @@
 #!/bin/bash
-# STOPPED 22 Dec 2026 — AuroraEx Long APPROVED hai, Boss faisla remake nahi.
-# Ye chain APPROVED AuroraEx Short/Fake Skills/AuroraEx Long overwrite kar sakti thi.
-echo "STOPPED: batch7_final.sh band hai — APPROVED files ko haath mat lagao."
+# STOPPED 22 Dec 2026 — the AuroraEx Long is APPROVED; the Boss decided against a remake.
+# This chain could have overwritten the APPROVED AuroraEx Short/Fake Skills/AuroraEx Long.
+echo "STOPPED: batch7_final.sh is disabled — do not touch the APPROVED files."
 exit 0
 export HYPERFRAMES_RENDER_DETACHED=1
 cd ~/workspace/faceless-reel-studio || exit 1

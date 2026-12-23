@@ -5,11 +5,11 @@
 - **Script:** `AIVI-Long-Script-Firefox-Extension-Bank-Support-Scam-2026-12-20.md`
 - **Source:** https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html
 - **Voice:** v3 final
-- **Animation:** Diagram style final; subtitles upar safe zone (~65–72% height)
-- **Accuracy note:** Malicious add-ons credentials, session cookies aur one-time codes harvest kar sakte the. Hook/title mein “teeno chale gaye” jaisa pakka daava nahi kiya gaya hai; “khatre mein” wording sahi rakhi gayi hai.
-- **Status:** Hook/title/thumbnail final. Chain aage: Shorts Scripter → Competitor Spy. Kuch publish/upload nahi karna; video batch time par banegi.
+- **Animation:** Diagram style final; subtitles above safe zone (~65–72% height)
+- **Accuracy note:** Malicious add-ons credentials, session cookies and one-time codes harvest do can the. Hook/in the title “teeno chale gaye” like no firm claim was done is; “khatre mein” wording correct kept went is.
+- **Status:** Hook/title/thumbnail final. Chain ahead: Shorts Scripter → Competitor Spy. Some publish/upload do not do; video batch on time will be made.
 
-## Final hook — pehle 3 second (95/100)
+## Final hook — first/before 3 second (95/100)
 
 > **“Ek extension, password-cookie-OTP khatre mein!”**
 
@@ -54,4 +54,4 @@ Thumbnail note: Phone/support call wala bada box, paas mein extension box par la
 - Topic 2: iPhone Private Relay IP leak — Short @AIVI-DARKNET-ETHICAL
 - Topic 3: ServiceNow AI sandbox escape — Short @AIVI-DARKNET-ETHICAL
 
-Queue topics script file ke aakhir mein hain; unpar kaam chain ke hisaab se hoga.
+Queue topics script file of finally in are; unpar work chain according to will be.

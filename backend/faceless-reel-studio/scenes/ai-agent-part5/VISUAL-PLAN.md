@@ -1,8 +1,8 @@
-# VISUAL-PLAN — ai-agent-part5 (pipeline format, 22 Dec 2026 raat)
+# VISUAL-PLAN — ai-agent-part5 (pipeline format, night of 22 Dec 2026)
 
-Style 2 Dark Neon Terminal. Rows script se exact match (subtitle/key words script se). Footer kabhi nahi.
+Style 2 Dark Neon Terminal. Rows script from exact match (subtitle/key words script from). Never a footer.
 
-| # | Title | Subtitle | Key words | EK bada full-frame visual | Visual kind | Label |
+|  #  |  Title  |  Subtitle  |  Key words  |  One large full-frame visual  |  Visual kind  |  Label  |
 |---|---|---|---|---|---|---|
 | 1 | HOOK SLAM | Ruko! Apna **AI Security Agent** chalane se pehle ye roadmap dekho | AI Security Agent, roadmap | Full-frame kinetic typography slam, AI agent core pulses and roadmap path lights up behind bold title | kinetic-typography-slam | AI SECURITY AGENT |
 | 2 | SERIES RECAP | Pichle 4 parts mein agent ki **taakat, khatre aur bachaav** samjha | taakat, khatre, bachaav | Four glowing episode cards connect in sequence into one central shield | episode-cards-connect | TAAKAT |
@@ -32,13 +32,13 @@ Style 2 Dark Neon Terminal. Rows script se exact match (subtitle/key words scrip
 | 26 | READ FIRST | Pehle sirf **read-only access** do, badlav wali access baad mein | read-only access | Eye icon scans files while edit pencil stays locked behind glass | read-only-eye | READ-ONLY ACCESS |
 | 27 | HUMAN APPROVAL | Important step se pehle **human approval** zaroori, agent khud faisla na le | human approval | Agent pauses before action door until human hand presses approve | human-approval-pause | HUMAN APPROVAL |
 | 28 | PROMPT SAFETY | Agent ko clear bolo: **scope ke bahar** ka order kabhi na maane | scope ke bahar, order | Prompt shield deflects an out-of-scope instruction arrow | prompt-shield-deflect | SCOPE KE BAHAR |
-| 29 | LOG HAR KADAM | Har kadam ka **log** rakho, baad mein pata chale kya hua | log, har kadam | Footstep trail transforms into timestamped log stream on terminal | footstep-log-stream | LOG |
+| 29 | LOG HAR KADAM | Har kadam ka **log** rakho, baad mein pata chale kya hua | log, har kadam | Footstep trail transforms into timestamped people stream on terminal | footstep-log-stream | LOG |
 | 30 | CHHOTI TESTING | Pehle **chhota test** karo, result sahi ho tabhi aage badho | chhota test, result | Small test circle expands step by step after green results | expanding-test-circle | CHHOTA TEST |
 | 31 | COST KA KHEL | AI agent baar-baar sochta hai, **cost chupchaap** tezi se badh sakti hai | cost, chupchaap | Coin meter spins faster as agent thought bubbles multiply | coin-meter-spin | COST |
 | 32 | BUDGET LIMIT | Shuru se **daily aur monthly budget limit** fix karo | budget limit, daily monthly | Budget gauge fills toward a hard red limit line and stops | budget-gauge-limit | BUDGET LIMIT |
 | 33 | TOKEN SAMJHO | Lamba context aur repeated jawab **token khaate** hain, short instruction do | token, short instruction | Long text compresses into short prompt, token counter drops | text-compression-tokens | TOKEN |
 | 34 | LOOP ROKO | Agent ek hi kaam dohraaye toh **auto-stop rule** zaroor lagao | auto-stop, loop | Circular loop arrow breaks when repeat counter hits limit | loop-break-counter | AUTO-STOP |
-| 35 | SASTA MODEL PEHLE | Aasan kaam ke liye **chhota model**, mushkil analysis ke liye bada | chhota model, bada model | Task router sends easy cards to small core, hard cards to big core | model-router-split | CHHOTA MODEL |
+| 35 | SASTA MODEL PEHLE | Aasan kaam ke liye **chhota model**, mushkil analysis ke liye bada | chhota model, bada model | Task router sends easy cards then small core, hard cards then big core | model-router-split | CHHOTA MODEL |
 | 36 | CACHE KA FAYDA | Repeated jaankari **cache** mein rakho, har baar nayi cost na lage | cache, cost | Cache vault returns saved answer instantly without coin loss | cache-vault-return | CACHE |
 | 37 | ALERT LAGAO | Cost limit ke **80 percent** par turant warning milni chahiye | 80 percent, warning | Cost bar reaches eighty percent and alert bell rings with glow | cost-alert-bell | 80 PERCENT |
 | 38 | COST CHECK | Budget, token, loop-stop, alert — **chaar control** cost bachayenge | chaar control, cost | Four cost control dials lock into safe green zone together | cost-dials-lock | CHAAR CONTROL |
@@ -47,22 +47,22 @@ Style 2 Dark Neon Terminal. Rows script se exact match (subtitle/key words scrip
 | 41 | KHUD VERIFY | Important nateeja **khud dobara check** karo, tabhi sahi maano | khud check, nateeja | Human tester repeats check manually and matches agent result | manual-recheck-match | KHUD CHECK |
 | 42 | FALSE POSITIVE | Kai warnings **galat** nikal sakti hain, ghabra kar faisla mat lo | galat warning, false positive | False alarm bell fades after verification reveals safe green state | false-alarm-fade | GALAT WARNING |
 | 43 | SEVERITY SAMJHO | Har problem ka level **asar dekh kar** fix karo, sirf shabd nahi | level, asar | Severity thermometer rises based on impact icons, not word size | severity-thermometer | LEVEL |
-| 44 | FIX BHI LIKHO | Report mein sirf problem nahi, **safe solution** bhi clear likho | safe solution, report | Problem card flips to reveal solution steps and shield icon | problem-solution-flip | SAFE SOLUTION |
+| 44 | FIX BHI LIKHO | Report mein sirf problem nahi, **safe solution** bhi clear likho | safe solution, report | Problem card flips then reveal solution steps and shield icon | problem-solution-flip | SAFE SOLUTION |
 | 45 | RETEST ZAROOR | Solution ke baad **dobara test** karo, problem sach mein gayi ya nahi | dobara test, retest | Retest scan sweeps fixed system and shows clean green result | retest-scan-sweep | DOBARA TEST |
 | 46 | REPORT CHECK | Saboot, check, level, solution, retest — yahi **bharosemand report** hai | bharosemand report | Five report sections assemble into a stamped verified document | verified-report-assemble | BHAROSEMAND REPORT |
-| 47 | GALTI 1 | Galti 1: agent ko **admin access** dena kabhi safe nahi | admin access, galti | Admin key tries to enter agent hand but safety cage blocks it | admin-key-cage | ADMIN ACCESS |
+| 47 | GALTI 1 | Galti 1: agent ko **admin access** dena kabhi safe nahi | admin access, galti | Admin key tries then enter agent hand but safety cage blocks it | admin-key-cage | ADMIN ACCESS |
 | 48 | GALTI 2 | Galti 2: secret keys prompt mein likhna, **safe vault** mein rakho | secret keys, safe vault | Secret key moves from exposed prompt into locked vault | key-to-vault | SECRET KEYS |
-| 49 | GALTI 3 | Galti 3: **log band** karna, phir galti ka kaaran nahi milega | log band, kaaran | Log stream switches off and question marks fill dark screen, then restarts | log-switch-restart | LOG BAND |
+| 49 | GALTI 3 | Galti 3: **log band** karna, phir galti ka kaaran nahi milega | log band, kaaran | People stream switches off and question marks fill dark screen, then restarts | log-switch-restart | LOG BAND |
 | 50 | GALTI 4 | Galti 4: ek saath **kai agent** chhodna, control haath se nikal sakta hai | kai agent, control | Multiple agent bots scatter while control panel overloads with alerts | agent-scatter-overload | KAI AGENT |
 | 51 | GALTI 5 | Galti 5: **update bhoolna**, purana tool nayi security problem ban sakta hai | update, purana tool | Old tool rusts and cracks while update patch repairs it | tool-rust-patch | UPDATE |
 | 52 | BACKUP RAKHO | Important config ka **safe backup** rakho, kharabi par turant wapsi ho | safe backup, config | Config files copy into backup vault with restore arrow glowing | config-backup-vault | SAFE BACKUP |
 | 53 | INCIDENT PLAN | Kuch galat ho toh **kise batana hai**, ye plan pehle ready rakho | incident plan, kise batana | Incident flowchart lights up contact, stop and restore steps in order | incident-flowchart | INCIDENT PLAN |
 | 54 | KILL SWITCH | Ek **emergency stop** hamesha ready rakho, agent turant ruke | emergency stop, kill switch | Kill switch lever pulls down and all agent activity freezes safely | kill-switch-freeze | EMERGENCY STOP |
-| 55 | FINAL CHECKLIST INTRO | Ab **final checklist** dekhte hain, har shuruaat se pehle dohrani hai | final checklist | Final checklist board rises with empty boxes waiting to tick | checklist-board-rise | FINAL CHECKLIST |
+| 55 | FINAL CHECKLIST INTRO | Ab **final checklist** dekhte hain, har shuruaat se pehle dohrani hai | final checklist | Final checklist board rises with empty boxes waiting then tick | checklist-board-rise | FINAL CHECKLIST |
 | 56 | CHECK 1-2 | Lab alag hai, snapshot ready hai — **ye do baatein** pehle check karo | lab alag, snapshot ready | Two checklist boxes tick beside lab dome and snapshot icons | two-ticks-lab-snapshot | LAB ALAG |
 | 57 | CHECK 3-4 | Likhit permission aur clear scope hai — bina inke **shuruaat mat karo** | likhit permission, clear scope | Permission paper and scope boundary tick on checklist board | permission-scope-ticks | LIKHIT PERMISSION |
 | 58 | CHECK 5-6 | Sirf zaroori tools aur human approval fix hai — ye **safety ki neev** hai | zaroori tools, human approval | Tool belt and approval hand tick as foundation blocks lock | foundation-blocks-lock | ZAROORI TOOLS |
-| 59 | CHECK 7-8 | Budget limit aur log on hain — **cost aur jawabdehi** control mein | budget limit, log on | Budget gauge and log stream tick with green control lights | budget-log-ticks | BUDGET LIMIT |
+| 59 | CHECK 7-8 | Budget limit aur log on hain — **cost aur jawabdehi** control mein | budget limit, log on | Budget gauge and people stream tick with green control lights | budget-log-ticks | BUDGET LIMIT |
 | 60 | CHECK 9-10 | Report check aur emergency stop ready — ab **shuruaat safe** maani ja sakti hai | report check, emergency stop | Final two ticks complete checklist and safe start gate opens | final-ticks-gate-open | REPORT CHECK |
 | 61 | SERIES RECAP FINAL | Poori series ka saar: agent taakatwar hai, par **control insaan** ke haath rahe | control insaan, series saar | Five episode shields merge into one human hand holding control core | five-shields-merge | CONTROL INSAAN |
 | 62 | AAKHRI BAAT | **Chhoti lab** se shuru karo, seekho, check karo, phir zimmedaari se aage badho | chhoti lab, seekho check karo | Small lab grows step by step into a secure professional setup | lab-growth-steps | CHHOTI LAB |

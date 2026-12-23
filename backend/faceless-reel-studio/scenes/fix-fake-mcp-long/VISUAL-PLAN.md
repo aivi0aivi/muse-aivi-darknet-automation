@@ -1,8 +1,8 @@
 # Fake MCP Long — Animation Visual Plan (Agent: Animation, 22 Dec 2026)
 
-86 scene, 389.41s (6:29), 1920x1080. Har scene: bada bold title + EK bada full-frame word-related visual (1800x446 neon environment + beech bada object) + label + subtitle 720px (66.7%) key word peela. Footer nahi, duplicate subtitle text nahi, ek kind max 2 baar.
+86 scene, 389.41s (6:29), 1920x1080. Every scene: big bold title + ONE big full-frame word-related visual (1800x446 neon environment + middle big object) + label + subtitle 720px (66.7%) key word yellow. No footer, no duplicate subtitle text, one kind max 2 times.
 
-| # | Start (s) | Title | Subtitle (key word peela screen par) | Visual kind | Label |
+|  #  |  Start (s)  |  Title  |  Subtitle (key word in yellow on screen)  |  Visual kind  |  Label  |
 |---|---|---|---|---|---|
 | 1 | 0.0 | CRYPTO CHORI! | AI ko tool  diya, aur crypto chori ho gaya! | wallet+warn+r0 | WALLET |
 | 2 | 3.7 | NAYA HELPER TOOL | Socho, tumne apne  AI coding agent ko ek naya helper tool diya. | robot+info+r1 | AI AGENT |

@@ -1,12 +1,12 @@
 # Drupal API Short — Visual Plan (22 Dec 2026 footer + style fix)
 
-**Style choice: Style 2 Dark Neon Terminal** — wajah: Drupal JSON:API flaw (CVE-2026-154269, live exploit) technical vulnerability content hai, scam/awareness ya process/practical guide nahi. 3-style rule (Boss, 22 Dec ~12:01 IST) mein technical/CVE ke liye Dark Neon hai. Ek video ek style, mix nahi.
+**Style choice: Style 2 Dark Neon Terminal** — reason: Drupal JSON:API flaw (CVE-2026-154269, live exploit) technical vulnerability content is, scam/awareness or process/practical guide not. 3-style rule (Boss, 22 Dec ~12:01 IST) in technical/CVE for Dark Neon is. One video, one style, no mixing.
 
-27 scene, 144.46s, 1080x1920. Title/caption/start/duration purani composition se exact same (27/27 har ek). Screen text Indian Hinglish Roman (Devanagari 0). Subtitle 66.7% (1280/1920) saaf band, key word peela. Footer kisi variant mein nahi. 21 alag visual objects, har kind max 1 baar, har object max 2 baar.
+27 scene, 144.46s, 1080x1920. Title/caption/start/duration old composition from exactly the same (27/27 each one). Screen text Indian Hinglish Roman (Devanagari 0). Subtitle 66.7% (1280/1920) clean band, key word yellow. No footer in any variant. 21 different visual objects, every kind max 1 times, every object max 2 times.
 
-Sach ki hadd wahi: sirf JSON:API-module wali sites affected (scene 13-14), kitni websites/data gaya team ne nahi bataya (scene 11-12, andaaza nahi), fix versions 12.0.1 / 11.5.1 / 11.4.15 / 10.6.24 (scene 17-18).
+Accuracy limit the same: only JSON:API-module one sites affected (scene 13-14), how much websites/data went team not told (scene 11-12, estimate not), fix versions 12.0.1 / 11.5.1 / 11.4.15 / 10.6.24 (scene 17-18).
 
-| # | Start | Title | Caption | Visual kind | Label |
+|  #  |  Start  |  Title  |  Caption  |  Visual kind  |  Label  |
 |---|---|---|---|---|---|
 | 1 | 0.00s | BINA PASSWORD? | Bina password, website  ka chhupa data bahar? | key+warn+r0 | CHAABI |
 | 2 | 3.72s | PRIVATE DATA BAHAR | Koi login hi  na kare, phir bhi site ka private data padh le. | doc+info+r1 | FILE / REPORT |

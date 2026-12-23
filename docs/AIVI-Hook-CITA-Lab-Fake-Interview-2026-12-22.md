@@ -5,14 +5,14 @@
 - **Script:** `AIVI-Long-Script-CITA-Lab-Fake-Interview-2026-12-22.md` (62 sentences)
 - **Topic:** Fake company CITA Lab, fake interview code test malware
 - **Source:** https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html
-- **Voice:** Voice 1 FINAL; Devanagari sirf voice/TTS ke liye, screen par nahi dikhegi
-- **Screen copy:** Title, description, pinned comment, thumbnail aur subtitles sab Indian Hinglish Roman
-- **Style:** Dark neon terminal — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + FAKE INTERVIEW topic tag, har scene par badalta bada bold title jo frame mein poora dikhe, script ke key words se related full-frame animation, Indian Hinglish subtitle 65–72% safe zone mein aur key word peela
-- **Checklist:** Generic card-template/emoji repeat nahi, ek template 2 se zyada scene mein nahi, title kata/overlap nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi, neeche footer bilkul nahi. Render se pehle pehle 3 scene ka self-check.
-- **Accuracy:** $6.3B link Bloomberg reporting hai, North Korea ne inkaar kiya hai. Git status wali baat alag campaign hai. Title/hook mein pakka claim nahi kiya gaya.
-- **Status:** Hook/title/thumbnail final. Chain aage: Shorts Scripter → Competitor Spy → batch production → Final Check APPROVED ke bina final nahi. Kuch publish/upload nahi karna.
+- **Voice:** Voice 1 FINAL; Devanagari only voice/TTS for, not on screen will be visible
+- **Screen copy:** Title, description, pinned comment, thumbnail and subtitles all Indian Hinglish Roman
+- **Style:** Dark neon terminal — black/dark navy background, red-blue neon glow, above AIVI DARKNET + FAKE INTERVIEW topic tag, every scene on changing big bold title which frame in is fully visible, script of key words from related full-frame animation, Indian Hinglish subtitle 65–72% safe zone in and the key word in yellow
+- **Checklist:** Generic card-template/emoji repeat not, one template 2 more than scene in not, title cut/no overlap, card inside duplicate subtitle text not, empty transition frame not, below absolutely no footer. Before rendering first/before 3 scene of self-check.
+- **Accuracy:** $6.3B link Bloomberg reporting is, North Korea denial did is. Git status thing separate campaign is. Title/hook in certain claim not was done.
+- **Status:** Hook/title/thumbnail final. Chain ahead: Shorts Scripter → Competitor Spy → batch production → Without Final Check APPROVED final not. Some publish/upload do not do.
 
-## Final hook — pehle 2 second kinetic slam (96/100)
+## Final hook — the first 2 seconds kinetic slam (96/100)
 
 > **“Fake company, fake interview!”**
 
@@ -71,4 +71,4 @@ Thumbnail note: Black/dark navy background, red-blue neon glow, nakli office bui
 - Telegram ValleyRAT Short
 - Quantum deadline Long
 
-Queue topics script file ke aakhir mein hain; unpar kaam chain ke hisaab se hoga.
+Queue topics script file of finally in are; unpar work chain according to will be.

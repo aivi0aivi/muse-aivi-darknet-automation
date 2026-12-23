@@ -3,12 +3,12 @@
 - **Date:** 20 Dec 2026
 - **Channel:** AIVI DARKNET (@AIVIDARKNET) — long video
 - **Script:** `AIVI-Long-Script-CCTV-Camera-Security-Practical-2026-12-20.md`
-- **Ethical position:** Apne camera ko surakshit karne ki practical video. Dusre ka camera hack/access karna nahi sikhana hai.
+- **Ethical position:** Own camera to safe doing of practical video. Other of camera hack/access to do not to teach is.
 - **Voice:** v3 final
-- **Animation:** Diagram style final (Password Reuse demo jaisa); subtitles upar safe zone (~65–72% height)
-- **Status:** Hook/title/thumbnail final. Chain aage: Shorts Scripter → Competitor Spy. Video agle batch (~11:36 IST) mein banegi. Kuch publish/upload nahi karna; internal approval AIVI Owner dega.
+- **Animation:** Diagram style final (Password Reuse demo like); subtitles above safe zone (~65–72% height)
+- **Status:** Hook/title/thumbnail final. Chain ahead: Shorts Scripter → Competitor Spy. Video next batch (~11:36 IST) in will be made. Some publish/upload do not do; internal approval AIVI Owner will give.
 
-## Final hook — pehle 3 second (96/100)
+## Final hook — first/before 3 second (96/100)
 
 > **“Tumhara CCTV camera koi aur dekh raha ho toh?”**
 
@@ -55,11 +55,11 @@ Thumbnail note: CCTV camera ka bada close-up/diagram, laal warning glow, text si
 - **Updated script:** `AIVI-Long-Script-CCTV-Hack-10-Minute-Practical-2026-12-20.md`
 - **Duration:** ~10 minute, @AIVIDARKNET long video
 
-### Final hook — pehle 3 second (unchanged, 96/100)
+### Final hook — first/before 3 second (unchanged, 96/100)
 
 > **“Tumhara CCTV camera koi aur dekh raha ho toh?”**
 
-### Hook ke baad practical promise (pehle 10 second ke andar)
+### Hook after practical promise (first/before 10 second inside)
 
 > **“Agle 10 minute mein apne camera ki 3 kamzoriyan aur 4 practical fix samjhenge — dusre ka camera hack karna nahi sikhenge.”**
 
@@ -75,20 +75,20 @@ Pichhle title se sudhaar: “10-Minute Practical Guide” jodne se viewer ko peh
 
 ### Research note
 
-Content Research ki latest tools/vulnerabilities research aane par verified points script ke Scene 5 mein source ke saath jode jayenge. Hook/title mein koi tool naam, number ya unverified daava nahi joda gaya hai.
+Content Research of latest tools/vulnerabilities research coming on verified points script of Scene 5 in source with connected will go. Hook/in the title any tool name, number or unverified no claim connected went is.
 
 ### Chain status
 
-Update Shorts Scripter ko bheja gaya taaki companion Short ka CTA/title reference 10-minute long video se match kare, phir Competitor Spy final check kare. Kuch publish/upload nahi karna; internal approval AIVI Owner dega.
+Update Shorts Scripter to was sent so that companion Short of CTA/title reference 10-minute long video from match do, then Competitor Spy final check do. Some publish/upload do not do; internal approval AIVI Owner will give.
 
 ---
 
 ## Research update received (20 Dec 2026)
 
-- Content Research ki CCTV research 10-minute script mein jod di gayi hai; duplicate script nahi banaya gaya.
+- Content Research of CCTV research 10-minute in the script add was given is; duplicate script not was made.
 - Research file: `AIVI-Research-CCTV-Hack-Practical-2026-12-20.md`
-- Script mein taaza vulnerabilities source ke saath, professionals ke lab tools sirf naam/kaam ke saath, Mirai default-password example, port forwarding/UPnP khatra aur expanded bachav checklist shamil hai.
+- In the script fresh vulnerabilities source with, professionals of lab tools only name/work with, Mirai default-password example, port forwarding/UPnP danger and expanded protection checklist shamil is.
 - Hook/thumbnail unchanged: “Tumhara CCTV camera koi aur dekh raha ho toh?” / **KOI DEKH RAHA?**
-- Upload ke liye revised final title hi use hoga: **CCTV Hack Se Kaise Bachein? Apne Camera Ke Liye 10-Minute Practical Guide**. Script header mein purana title dikhe toh use superseded samjha jaye.
-- Ethical angle unchanged: practical sirf apne camera/lab par; dusre ka camera hack/access karne ke instructions bilkul nahi.
-- Chain update Shorts Scripter ko bheja gaya, phir Competitor Spy final check karega. Kuch publish/upload nahi karna; video batch time par banegi.
+- Upload for revised final title it will be: **CCTV Hack From How Bachein? Own Camera For 10-Minute Practical Guide**. Script header in old title appears then it superseded understood jaye.
+- Ethical angle unchanged: practical only own camera/lab on; other of camera hack/access doing of instructions not at all.
+- Chain update Shorts Scripter to was sent, then Competitor Spy final check will do. Some publish/upload do not do; video batch on time will be made.

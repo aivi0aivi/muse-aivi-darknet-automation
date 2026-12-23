@@ -1,7 +1,7 @@
-CHANNEL: AIVI DARKNET (@AIVIDARKNET) — long video, main channel. NOTE: v5 remake vs as-is faisla user ka pending hai — upload queue mein pehle mat rakho.
+CHANNEL: AIVI DARKNET (@AIVIDARKNET) — long video, main channel. NOTE: v5 remake vs as-is decision the user's is pending — upload queue in first/before do not keep.
 AIVI DARKNET — UPLOAD PACK
 2026-12-19 - Build a Safe Home Cybersecurity Lab on Windows + VMware
-Long video + companion Short. Manual upload only — kuch auto-publish nahi hai.
+Long video + companion Short. Manual upload only — nothing is auto-published.
 
 ====================================================================
 1. LONG VIDEO — FINAL TITLE
@@ -59,11 +59,11 @@ Lab setup ho gaya? 👇 Comment mein batao — tum Windows 10 par ho ya Windows 
 5. MANUAL UPLOAD CHECKLIST (5 steps)
 ====================================================================
 
-1. YouTube Studio mein video.mp4 upload karo, upar wala final title aur poori description (disclaimer top par, chapters ke saath) paste karo, aur thumbnail.jpg custom thumbnail ke roop mein lagao.
-2. Tags wale section mein upar wale tags paste karo, audience/language settings check karo, aur video ko Unlisted rakhkar pehle khud poora play karke audio, chapters aur description verify karo.
-3. Sab sahi lage toh visibility Public karo (ya apne planned time par Schedule karo), phir pinned comment post karke use Pin kar do.
-4. Short ke liye short.mp4 upload karo, neeche wala Short title aur description paste karo, aur related video mein is long video ko attach/link karo.
-5. Dono publish ho jaayein toh long video ke description/comment mein Short ka link aur Short ke description mein long video ka link check karo, phir dono ke links note karke rakh lo.
+1. YouTube Studio in video.mp4 upload do, the above final title and complete description (disclaimer top on, chapters with) paste do, and thumbnail.jpg custom thumbnail of roop in apply.
+2. Tags section in the above tags paste do, audience/language settings check do, and video to Unlisted by keeping first/before itself complete play by doing audio, chapters and description verify do.
+3. All correct applied then visibility Public do (or own planned on time Schedule do), then pinned comment post by doing it Pin do do.
+4. Short for short.mp4 upload do, the below Short title and description paste do, and related in the video is long video to attach/link do.
+5. Both publish be jaayein then long video of description/in the comments Short of link and Short of in the description long video of link check do, then both of links note by doing rakh take.
 
 ====================================================================
 6. COMPANION SHORT — TITLE
@@ -85,6 +85,6 @@ All demonstrations are performed strictly inside an isolated, local virtual lab 
 8. COMPANION SHORT — RELATED VIDEO NOTE
 ====================================================================
 
-Short upload karte time YouTube Studio mein "Related video" option se is long video ko attach karo:
+Short upload do time YouTube Studio in "Related video" option from is long video to attach do:
 Build a Safe Home Cybersecurity Lab on Windows + VMware (Step-by-Step 2027 Guide)
-Taaki Short dekhne wale seedha poora step-by-step safe lab setup dekh sakein. Agar related video option us time na dikhe, toh Short ke description/pinned comment mein long video ka link manually daal do.
+So that Short viewers direct complete step-by-step safe lab setup can see. If related video option us time not appears, then Short of description/in the pinned comment long video of link manually daal do.

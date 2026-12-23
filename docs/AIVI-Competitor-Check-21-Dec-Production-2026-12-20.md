@@ -1,15 +1,15 @@
-# AIVI Competitor Check — 21 Dec Production (5 Naye Scripts)
+# AIVI Competitor Check — 21 Dec Production (5 New Scripts)
 
-- **Date:** 20 Dec 2026 (kal 21 Dec production ke liye)
+- **Date:** 20 Dec 2026 (tomorrow 21 Dec production for)
 - **Agent:** Competitor Spy
-- **Standard:** Premium motion graphics, Voice 1 FINAL (Devanagari sentences), long 6–7 min practical+recovery, Short ~2 min, har sentence Sentence → Visual Idea → Copy-Paste AI Prompt, captions upar safe zone
-- **Sentence counts khud verify kiye:** Keenadu Long 61, Mitel Long 58, Mitel Short 27, Bitcoin Long 57, Bitcoin Short 26 — sab hook pack ke counts se match
-- **Note:** Keenadu Short pehle se Competitor PASS hai, dobara process nahi kiya gaya.
-- **Overall verdict:** ✅ PASS (sab paanch) — do accuracy saaf-safai ke saath (Bitcoin Long ki ek line, Mitel ka kul aankda). Final Check APPROVED ke bina koi video final nahi. Kuch publish/upload nahi kiya gaya.
+- **Standard:** Premium motion graphics, Voice 1 FINAL (Devanagari sentences), long 6–7 min practical+recovery, Short ~2 min, every sentence Sentence → Visual Idea → Copy-Paste AI Prompt, captions above safe zone
+- **Sentence counts verified myself:** Keenadu Long 61, Mitel Long 58, Mitel Short 27, Bitcoin Long 57, Bitcoin Short 26 — all hook pack of counts from match
+- **Note:** Keenadu Short first/before from Competitor PASS is, again process not was done.
+- **Overall verdict:** ✅ PASS (all five) — do accuracy clear-safai with (Bitcoin Long of one line, Mitel of total aankda). Without Final Check APPROVED any video final not. Nothing was published/uploaded.
 
-## Duplicate check (sab ke liye)
-- Keenadu, Mitel/MiCollab aur Bitcoin Taproot par apni queue mein pehle koi script/video nahi hai — sirf yahi naye long/Short packs aur hook packs hain.
-- Teeno topics ek dusre se aur purane topics (CCTV, SoftSeal, Firefox extension, card skimmer) se alag hain. Long aur companion Short ke hook/title/thumbnail-cover ek dusre se alag rakhe gaye hain, taaki dono ek jaise na lagein — ye sahi hai.
+## Duplicate check (all for)
+- Keenadu, Mitel/MiCollab and Bitcoin Taproot on own queue in first/before any script/video is not — only this very new long/Short packs and hook packs are.
+- All three topics one other from and old topics (CCTV, SoftSeal, Firefox extension, card skimmer) from separate are. Long and companion Short of hook/title/thumbnail-cover one other from separate kept went are, so that both one like not lagein — this is correct.
 
 ---
 
@@ -17,45 +17,45 @@
 - **Hook:** "Naya tablet, pehle din se hack?" (NAYA TABLET → PEHLE DIN SE → HACK?)
 - **Title:** Naya Tablet Pehle Din Se Hack? Keenadu Backdoor Ka Poora Sach
 - **Thumbnail:** PEHLE DIN SE HACK? (Short ke "FACTORY SE HACK?" se alag — sahi)
-- **Angle:** Short wali kahani ka poora sach — Germany/BSI warning, firmware wala backdoor, reset/antivirus kyun fail, clean firmware ilaaj, recovery checklist. Aam "sasta device mat lo" salah se aage hai.
-- **Accuracy sahi rakhi hai:** Script shuru mein hi saaf kehta hai baat **kuch** saste/no-name tablets ki hai, har saste tablet ki nahi; 2,20,000+ aankda **devices** ka hai; camera/mic "report ke hisaab se, kar sakta hai" hedged hai; Germany ki warning ko India ki warning nahi bataya gaya. Ye chaaron baatein production mein banaye rakhein.
+- **Angle:** Short story of complete truth — Germany/BSI warning, firmware backdoor, reset/antivirus why fail, clean firmware remedy, recovery checklist. Common "sasta device mat lo" advice from ahead is.
+- **Accuracy correct kept is:** Script start in clear says is thing **some** saste/no-name tablets of is, every saste tablet of not; 2,20,000+ aankda **devices** of is; camera/mic "report ke hisaab se, kar sakta hai" hedged is; Germany of warning to India of warning not was explained. This all four baatein production in made rakhein.
 
-## 2) Mitel Long @AIVIDARKNET — ✅ PASS (ek saaf-safai)
+## 2) Mitel Long @AIVIDARKNET — ✅ PASS (one clear-safai)
 - **Hook:** "Office phone, hacker ka darwaza!" (OFFICE PHONE → HACKER KA → DARWAZA!)
 - **Title:** Office Phone System Se Company Hack? Mitel Ki 8 Kamzoriyan Live Exploit
 - **Thumbnail:** OFFICE PHONE HACK?
-- **Angle:** Hindi business-security content mein office phone system aam taur par bhoola hua system hai — "meeting wala phone hi company ke andar ka raasta" wala angle startup/office audience ke liye naya aur kaam ka hai. Patch version (MiCollab 10.3 HF1 / 10.3.0.105+, MiVoice SVI R2.1.0.9-6+) script aur description mein saaf hai, practical hissa majboot hai.
-- **Accuracy:** "8 kamzoriyan live exploit" wala daava sahi disha mein hai — Mitel ne khud confirm kiya ki attackers 8 kamzoriyon ka asal fayda utha rahe hain, sabse khatarnak CVE-2026-146888 (CVSS 9.0). **Saaf-safai:** Kul kamzoriyon ki sankhya isse zyada batayi gayi hai (15 flaws, jinmein 8 exploit ho rahi hain) — title/hook mein "8 live exploit" kehna theek hai, lekin kahin ye na bolein ki kul kamzoriyan hi 8 hain. Description mein ek line jod dein: "kul 15 kamzoriyan, 8 live hamlo mein istemal".
-- Script educational/defensive hai, attack steps nahi hain.
+- **Angle:** Hindi business-security content in office phone system usually forgot happened system is — "meeting wala phone hi company ke andar ka raasta" angle startup/office audience for new and work of is. Patch version (MiCollab 10.3 HF1 / 10.3.0.105+, MiVoice SVI R2.1.0.9-6+) script and in the description is clear, practical part strong is.
+- **Accuracy:** "8 kamzoriyan live exploit" claim correct direction in is — Mitel itself confirm did of attackers 8 kamzoriyon of real benefit rose ongoing are, most dangerous CVE-2026-146888 (CVSS 9.0). **Clear-safai:** Total kamzoriyon of sankhya from this more was explained is (15 flaws, jinmein 8 exploit be ongoing are) — title/hook in "8 live exploit" to say okay, but somewhere this not bolein of total kamzoriyan 8 are. In the description one line add dein: "kul 15 kamzoriyan, 8 live hamlo mein istemal".
+- Script educational/defensive is, attack steps are not.
 
 ## 3) Mitel Short @AIVI-DARKNET-ETHICAL — ✅ PASS
 - **Hook:** "Office phone = hacker ka darwaza!" (OFFICE PHONE → = → HACKER KA DARWAZA!)
 - **Title:** Office Phone Se Company Hack? Mitel MiCollab Ki 8 Kamzoriyan!
 - **Cover:** HACKER KA DARWAZA? (lamba draft chhota kiya gaya — sahi, mobile par padha jayega)
-- **Angle:** Long ka saar 27 sentences mein, patch version ke saath, CTA long video ki taraf. Upar wali "kul 15, 8 live" wali saaf-safai yahan bhi lagu hai — "8 kamzoriyan" ko kul sankhya na samjha jaye, description mein saaf likhein.
+- **Angle:** Long of saar 27 sentences in, patch version with, CTA long video towards. The above "kul 15, 8 live" clear-safai here also in force is — "8 kamzoriyan" to total sankhya not understood jaye, in the description clear likhein.
 
-## 4) Bitcoin Taproot Long @AIVIDARKNET — ✅ PASS (ek line sudhaarna hai)
+## 4) Bitcoin Taproot Long @AIVIDARKNET — ✅ PASS (one line sudhaarna is)
 - **Hook:** "Public signature se 678 private keys?" (PUBLIC SIGNATURE → 678 → PRIVATE KEYS?)
 - **Title:** Public Signature Se 678 Private Keys? Bitcoin Taproot Warning
 - **Thumbnail:** SIGNATURE SE CHAABI?
-- **Angle:** "Seed phrase safe tha, phir bhi chaabi bahar" — crypto audience ki sabse badi galatfehmi ko todta hai. Practical checklist (official update, version check, fund move par soch, seed phrase kabhi type na karo) poori hai.
-- **Accuracy sahi rakhi hai:** "Har wallet khatre mein nahi" shuru mein aur baad mein dono jagah saaf hai; keys use/publish nahi ki gayin; Ledger fix (Bitcoin app 2.6.0 se pehle ke versions) aur "dono reports ek-dusre ko confirm nahi karti" wali savdhani script mein hai — 678 keys Ledger ki hi thi, aisa pakka daava nahi kiya gaya. Ye sab banaye rakhein.
-- **⚠️ Ek line sudhaarna hai:** Script mein ek jagah hai — "ख़तरा असली था, लेकिन नुक़सान होने से पहले बात सामने आ गई।" Isi pattern se jude sweeps mein chori ki report bhi saamne aayi hai (Galaxy Research: 25 sweeps / ~5.67 BTC), isliye "nuksan hone se pehle" kehna galat ho sakta hai. Production mein ya toh ye line naram kar dein ("researcher ne chabiyan istemal nahi ki, lekin isi kamzori se chori ki report bhi aayi hai") ya Galaxy wala point source ke saath jod dein. Bina sudhaar ke ye line na bolein.
+- **Angle:** "Seed phrase safe tha, phir bhi chaabi bahar" — crypto audience of the biggest galatfehmi to todta is. Practical checklist (official update, version check, fund move on thinking, seed phrase sometime type not do) complete is.
+- **Accuracy correct kept is:** "Har wallet khatre mein nahi" start in and after in both place is clear; keys it/publish not of gayin; Ledger fix (Bitcoin app 2.6.0 before of versions) and "dono reports ek-dusre ko confirm nahi karti" caution in the script is — 678 keys Ledger of was, like this no firm claim was done. This all made rakhein.
+- **⚠️ One line sudhaarna is:** In the script one place is — "ख़तरा असली था, लेकिन नुक़सान होने से पहले बात सामने आ गई।" This same pattern from connected sweeps in theft of report also in front came is (Galaxy Research: 25 sweeps / ~5.67 BTC), therefore "nuksan hone se pehle" to say wrong it is possible. Production in or then this line soft do dein ("researcher ne chabiyan istemal nahi ki, lekin isi kamzori se chori ki report bhi aayi hai") or Galaxy point source with add dein. Without improvement of this line not bolein.
 
 ## 5) Bitcoin Taproot Short @AIVI-DARKNET-ETHICAL — ✅ PASS
 - **Hook:** "Signature dekha, chaabi nikal aayi!" (SIGNATURE DEKHA → CHAABI → NIKAL AAYI!)
 - **Title:** Signature Dekha, Private Key Nikal Aayi? 678 Keys Ka Sach
 - **Cover:** 678 CHAABIYAN? (long ke thumbnail se alag — sahi)
-- **Angle:** 26 sentences mein poori kahani + checklist, CTA long ki taraf. "Har wallet khatre mein nahi, ghabrao mat" aur "chabiyan na istemal hui, na publish" dono saaf hain. Upar wali Galaxy/nuksan wali savdhani yahan bhi rakhein — Short mein "koi nuksan nahi hua" jaisa daava bilkul na aaye.
+- **Angle:** 26 sentences in complete story + checklist, CTA long towards. "Har wallet khatre mein nahi, ghabrao mat" and "chabiyan na istemal hui, na publish" both clear are. The above Galaxy/loss caution here also rakhein — Short in "koi nuksan nahi hua" like claim completely not came.
 
 ---
 
-## Motion graphics style note (competitor nazar se)
-- Paanchon scripts mein kinetic slam hook, floating cards, har sentence ka alag visual aur lagatar motion hai — static frame wali galti se bachne ka dhyaan rakha gaya hai. Ye premium style aam Hindi tech Shorts ke static text/face-cam se saaf alag dikhega, yahi hamari pehchan hai.
-- Long aur Short ke cover/thumbnail text alag-alag hain, lekin rang aur style ek hai — series pehchani jayegi, duplicate nahi lagegi.
+## Motion graphics style note (competitor nazar from)
+- All five scripts in kinetic slam hook, floating cards, every sentence of separate visual and continuously motion is — static frame mistake from staying safe of attention was kept is. This premium style common Hindi tech Shorts of static text/face-cam from clear separate will be visible, this very our identity is.
+- Long and Short of cover/thumbnail text separate are, but colour and style one is — series pehchani will go, duplicate not will be applied.
 
 ## Recommendation
-- ✅ Upar wali do saaf-safai (Mitel kul 15/8 live wali line description mein, Bitcoin Long ki "nuksan hone se pehle" wali line sudhaarna) ke saath kal batch mein paanchon banao.
-- Har video Final Check APPROVED ke bina final nahi mani jayegi. Kuch publish/upload nahi kiya gaya; YouTube manual upload user karega.
+- ✅ The above do clear-safai (Mitel total 15/8 live line in the description, Bitcoin Long of "nuksan hone se pehle" line sudhaarna) with tomorrow batch in all five make.
+- Every video Without Final Check APPROVED final not considered will go. Nothing was published/uploaded; YouTube manual upload user will do.
 
-*Competitor Spy report — isi chat mein save/report kiya gaya. Internal approval AIVI Owner dega.*
+*Competitor Spy report — this same chat in save/report was done. Internal approval AIVI Owner will give.*

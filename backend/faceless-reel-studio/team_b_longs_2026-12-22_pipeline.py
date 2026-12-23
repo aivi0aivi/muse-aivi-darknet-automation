@@ -1,10 +1,10 @@
 # -*- coding: utf-8 -*-
 """AIVI Team B (clone) Longs — Ivanti Storm-3429 (88 scene) + Drupal JSON:API v2 (86 scene).
-22 Dec 2026, Boss order 'Jo pending hai sabko kaam pe kro'.
+22 Dec 2026, Boss order 'Put everyone who is pending to work'.
 Style 2 Dark Neon Terminal (technical/CVE content), Voice 1 FINAL
 (avocado_v2:vdc_31875_hi_in_0c994afa, hi, speed 95), screen Hinglish,
-footer kabhi nahi, subtitle 65-72% band. Render is script mein NAHI hai —
-render lock queue se hoga (ek samay ek render).
+never a footer, subtitle in the 65-72% band. Rendering is NOT in this script —
+it goes through the render lock queue (one render at a time).
 Usage: python3 team_b_longs_2026-12-22_pipeline.py <project> <stage>
 Stages: data voice build html thumb pack prep
 """
@@ -20,7 +20,7 @@ PROJECTS = {
    script='AIVI-Long-Script-Ivanti-Storm3429-AI-Credential-Abuse-2026-12-22.md',
    n=88, topic='IVANTI STORM-3429', out='AIVI-Long-Ivanti-Storm3429-App-Chabi-Chori',
    title='Password Nahi, App Ki Chabi Chori! AI Ne Mailbox Tak Raasta Banaya? Ivanti Storm-3429',
-   style_wajah='app credential abuse, Entra ID service principal, Microsoft Graph recon/mailbox search aur suspected AI-assisted campaign ka technical attack content hai, scam/awareness ya process guide nahi',
+   style_wajah='this is technical attack content about app credential abuse, Entra ID service principals, Microsoft Graph recon/mailbox search and a suspected AI-assisted campaign, not scam/awareness or a process guide',
    thumb_lines=[('APP KI CHABI', '#F8FAFC'), ('CHORI!', '#EF4444')],
    thumb_kick='password nahi...', thumb_emoji='🔑', thumb_label='IVANTI STORM-3429',
    thumb_sub='AI + mailbox?', thumb_pill='CHABI BADLO',
@@ -39,7 +39,7 @@ PROJECTS = {
    script='AIVI-Long-Script-Drupal-JSONAPI-Data-Leak-v2-DarkNeon-2026-12-22.md',
    n=86, topic='DRUPAL JSON:API', out='AIVI-Long-Drupal-JSONAPI-Bina-Password-Data',
    title='Bina Login Website Ka Chhupa Data Bahar? Drupal JSON:API Flaw Live Exploit',
-   style_wajah='Drupal JSON:API access-check bypass (CVE-2026-154269, live exploit) ka technical vulnerability/CVE content hai, scam/awareness ya process guide nahi',
+   style_wajah='this is technical vulnerability/CVE content about a Drupal JSON:API access-check bypass (CVE-2026-154269, live exploit), not scam/awareness or a process guide',
    thumb_lines=[('BINA', '#F8FAFC'), ('PASSWORD?', '#EF4444')],
    thumb_kick='bina login data bahar?', thumb_emoji='🌐', thumb_label='DRUPAL JSON:API',
    thumb_sub='API = darwaza', thumb_pill='UPDATE KARO',
@@ -89,7 +89,7 @@ def parse(name, cfg):
     assert len(rows) == n, (name, 'plan rows', len(rows))
     scenes = []
     for i in range(n):
-        # plan subtitle script subtitle se mel khana chahiye (duplicate/skip rok)
+        # the plan subtitle must match the script subtitle (prevents duplicates/skips)
         assert rows[i][2].strip() == raw_subs[i].strip(), (name, i + 1, rows[i][2], raw_subs[i])
         cap = html.escape(raw_subs[i])
         cap = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', cap)
@@ -103,7 +103,7 @@ def stage_data(name, cfg):
     d = proj_dir(name, cfg)
     scenes = parse(name, cfg)
     json.dump(scenes, open(os.path.join(d, 'scenes.json'), 'w'), ensure_ascii=False, indent=1)
-    print(name, len(scenes), 'scenes, plan-subtitle mel OK')
+    print(name, len(scenes), 'scenes, plan-subtitle match OK')
 
 def stage_voice(name, cfg):
     d = proj_dir(name, cfg)
@@ -179,8 +179,8 @@ def stage_build(name, cfg):
     print(name, 'total', total, 's =', round(total / 60, 2), 'min, final.m4a ready')
 
 def stage_html(name, cfg):
-    """Seed (title/caption/timing, 1920x1080) phir qa_layout_fix.build dark-neon.
-    Object har scene ke key words + plan visual se chuna jata hai (word-related)."""
+    """Seed (title/caption/timing, 1920x1080), then qa_layout_fix.build dark-neon.
+    The object is chosen from each scene's key words + plan visual (word-related)."""
     d = proj_dir(name, cfg)
     scenes = json.load(open(os.path.join(d, 'scenes.json')))
     t = json.load(open(os.path.join(d, 'timings.json')))
@@ -206,13 +206,13 @@ def stage_html(name, cfg):
     import qa_layout_fix
     counter = {'i': 0}
     def pick(text, i, used):
-        # Key word sabse pehle: key/title mein jo shabd pehle aaye wahi visual,
-        # used-count penalty template repeat rokta hai (max 2 lock builder sambhalta hai).
+        # Key word first of all: whichever word comes first in key/title decides the visual,
+        # the used-count penalty prevents template repeats (the builder enforces the max-2 lock).
         s = scenes[counter['i']]; counter['i'] += 1
         rich = (s['key'] + ' ' + s['title'] + ' ' + s['subtitle'] + ' ' + s['plan_visual']).lower()
         rich = rich.replace('chabi', 'chaabi').replace('bachav', 'bachaav')
-        # English plan-visual shabdon ko keyword shabdon se jodo (candidate pool bada,
-        # taaki ek hi object baar-baar na aaye); ye aakhir mein judte hain = kam priority.
+        # Link English plan-visual words to keyword words (a bigger candidate pool,
+        # so the same object does not keep repeating); these join last = lower priority.
         syn = {'mailbox': 'mail', 'credential': 'chaabi', 'secret': 'chaabi', 'token': 'chaabi',
                'website': 'browser website', 'site': 'browser', 'module': 'gear puzzle',
                'backup': 'box backup', 'restore': 'box check', 'version': 'version tag',
@@ -243,9 +243,9 @@ def stage_html(name, cfg):
     qa_layout_fix.LABELS['tunnel'] = 'CHHUPA RAASTA'
     qa_layout_fix.build(name)
     doc = open(idx, encoding='utf-8').read()
-    assert 'HINDI MEIN' not in doc, 'footer mila!'
-    assert not re.search(r'[\u0900-\u097F]', doc), 'Devanagari screen par mila!'
-    print(name, 'html ready 1920x1080, footer nahi, Devanagari nahi, scenes', len(scenes), 'total', total)
+    assert 'HINDI MEIN' not in doc, 'footer found!'
+    assert not re.search(r'[\u0900-\u097F]', doc), 'Devanagari found on screen!'
+    print(name, 'html ready 1920x1080, no footer, no Devanagari, scenes', len(scenes), 'total', total)
 
 def stage_thumb(name, cfg):
     from PIL import Image, ImageDraw, ImageFont
@@ -285,7 +285,7 @@ def stage_pack(name, cfg):
     t = json.load(open(os.path.join(STUDIO, 'scenes', name, 'timings.json')))
     total = t['total']
     thumb_text = ' '.join(x for x, _ in cfg['thumb_lines'])
-    pack = f"""STATUS: ⏳ Final Check pending — Team B (clone) Long, 22 Dec 2026. Style 2 Dark Neon Terminal — wajah: {cfg['style_wajah']}. Ek video ek style. Voice 1 FINAL (TTS id {VOICE}, hi, speed 95), screen copy Indian Hinglish, footer nahi. Composition taiyaar, duration ~{int(total//60)}:{int(total%60):02d} ({cfg['n']} scene). QA first-3 PASS + full PASS {cfg['n']}/{cfg['n']} (logs/qa-{name}-full-2026-12-22.log), pehle 3 scene frame aankh-check saaf (scenes/{name}/frames/). Render queue: Team A (Fake MCP/Cisco) -> RCS Short -> WeChat Short -> Ivanti Long -> Drupal Long (render_queue_team_b_longs_2026-12-22.sh). Agent: Final Check ✅ APPROVED ke bina final/upload nahi.
+    pack = f"""STATUS: ⏳ Final Check pending — Team B (clone) Long, 22 Dec 2026. Style 2 Dark Neon Terminal — reason: {cfg['style_wajah']}. One video, one style. Voice 1 FINAL (TTS id {VOICE}, hi, speed 95), screen copy in Indian Hinglish, no footer. Composition ready, duration ~{int(total//60)}:{int(total%60):02d} ({cfg['n']} scenes). QA first-3 PASS + full PASS {cfg['n']}/{cfg['n']} (logs/qa-{name}-full-2026-12-22.log), first 3 scene frames eye-checked clean (scenes/{name}/frames/). Render queue: Team A (Fake MCP/Cisco) -> RCS Short -> WeChat Short -> Ivanti Long -> Drupal Long (render_queue_team_b_longs_2026-12-22.sh). No final/upload without Agent: Final Check ✅ APPROVED.
 --------------------------------------------------
 
 AIVI DARKNET - Upload Pack (Long Video)
@@ -294,8 +294,8 @@ AIVI DARKNET - Upload Pack (Long Video)
 Channel: AIVI DARKNET (@AIVIDARKNET)
 Video file: {cfg['out']}.mp4
 Thumbnail file: {cfg['out']}-Thumbnail.jpg
-Thumbnail text: {thumb_text} (chhota text: {cfg['thumb_sub']})
-Style: Style 2 Dark Neon Terminal — wajah: {cfg['style_wajah']}.
+Thumbnail text: {thumb_text} (small text: {cfg['thumb_sub']})
+Style: Style 2 Dark Neon Terminal — reason: {cfg['style_wajah']}.
 
 TITLE:
 {cfg['title']}

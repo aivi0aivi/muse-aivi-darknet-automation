@@ -2,41 +2,41 @@
 
 - **Date:** 20 Dec 2026 (~08:43 IST chain handoff)
 - **Agent:** Competitor Spy
-- **Topic:** CCTV Hack practical video — apne camera ka default password badlo
+- **Topic:** CCTV Hack practical video — own camera of default password change
 - **Long:** AIVI DARKNET (@AIVIDARKNET) — "CCTV Hack Se Kaise Bachein? Apne Camera Ka Default Password Badlo"
-- **Short:** @AIVI-DARKNET-ETHICAL, ~2 minute, diagram animation, v3 voice, subtitles upar safe zone (~65–72%)
-- **Files checked:** Long script, Hook pack, Short script/pack (20 Dec 2026 wale teeno)
-- **Verdict:** ✅ PASS — batch (~11:36 IST) ke liye ready. Internal approval AIVI Owner dega. Kuch publish/upload nahi kiya gaya.
+- **Short:** @AIVI-DARKNET-ETHICAL, ~2 minute, diagram animation, v3 voice, subtitles above safe zone (~65–72%)
+- **Files checked:** Long script, Hook pack, Short script/pack (20 Dec 2026 all three)
+- **Verdict:** ✅ PASS — batch (~11:36 IST) for ready. Internal approval AIVI Owner will give. Nothing was published/uploaded.
 
-## Competitors kya kar rahe hain
+## Competitors what are doing
 
-1. **Hindi "hack karke dikhao" wale creators** — Kali/Nmap/Shodan se dusre ke camera mein ghusne wale tutorials bahut hain (default credential dhundhna, live feed kholna). Ye angle views laata hai lekin galat istemal sikhata hai aur platform/policy risk rakhta hai.
-2. **Hindi awareness Shorts/Reels** — "Ghar ka CCTV hack? admin123 password ka khatra" type ke Shorts abhi chal rahe hain; Gujarat/Rajkot CCTV leak case (Feb 2025, ~50,000 clips) ko hook banakar default password badalne ki salah dete hain. Matlab topic garam hai, audience pehle se darr/interest mein hai.
-3. **English lockdown guides** — "How hackers find your security camera (lock it down in 10 minutes)" type ke videos: default password, open ports/UPnP, purana firmware, kamzor account — phir checklist. Hamari checklist (strong password, firmware, remote access band, 2FA, guest Wi-Fi) isi best-practice se milti hai, matlab content sahi direction mein hai.
-4. **India-specific guides** — CERT-In advisories (CP PLUS models) aur installer ke default password par articles badh rahe hain; dukaan/business CCTV security par bhi content aa raha hai. Hamara ghar + dukaan dono wala angle isiliye sahi baitha hai.
+1. **Hindi "hack karke dikhao" creators** — Kali/Nmap/Shodan from other of camera in ghusne tutorials very are (default credential dhundhna, live feed to open). This angle views laata is but wrong istemal teaches is and platform/policy risk keeps is.
+2. **Hindi awareness Shorts/Reels** — "Ghar ka CCTV hack? admin123 password ka khatra" type of Shorts right now are running; Gujarat/Rajkot CCTV leak case (Feb 2025, ~50,000 clips) to hook by making default password changing of advice give are. Meaning topic hot is, audience first/before from fear/interest in is.
+3. **English lockdown guides** — "How hackers find your security camera (lock it down in 10 minutes)" type of videos: default password, open ports/UPnP, old firmware, weak account — then checklist. Our checklist (strong password, firmware, remote access band, 2FA, guest Wi-Fi) this same best-practice from resembles, meaning content correct direction in is.
+4. **India-specific guides** — CERT-In advisories (CP PLUS models) and installer of default password on articles badh ongoing are; shop/business CCTV security on also content is coming. Our home + shop both angle that is why correct sat is.
 
-## Hamara angle kitna alag/saaf hai
+## Our angle how much separate/is clear
 
-- **Ethical clarity pehle 10 second mein:** "Dusre ka camera hack karna nahi sikhenge — apna camera safe karenge." Ye line humein hack-tutorial wale bheed se alag karti hai aur family/shop audience ke liye bharosa banati hai. Yahi hamari pehchan (cyber security padhana) hai.
-- **Practical lab demo:** Sirf khabar/darr nahi, apne camera par 3 check (password badla? kaun juda hai? firmware update?) + 5 fix step-by-step. Awareness Shorts se aage ka kaam hai.
-- **Title saaf hai:** "CCTV Hack Se Kaise Bachein? Apne Camera Ka Default Password Badlo" — search words (CCTV Hack, Default Password) bhi hain, vaada bhi saaf hai, clickbait jhooth nahi hai.
-- **Thumbnail "KOI DEKH RAHA?"** — 3 words, hook se seedha judta hai. Competitor Shorts bhi isi darr par khel rahe hain, isliye ye angle proven hai, copy nahi lagta.
-- **Long + Short jodi:** Short (@AIVI-DARKNET-ETHICAL) se long (@AIVIDARKNET) par traffic — competitor awareness Shorts ke paas ye funnel aam taur par nahi hota.
+- **Ethical clarity first/before 10 second in:** "Dusre ka camera hack karna nahi sikhenge — apna camera safe karenge." This line humein hack-tutorial crowd from separate does is and family/shop audience for trust makes is. This very our identity (cyber security padhana) is.
+- **Practical lab demo:** Only news/fear not, own camera on 3 check (password changed? who connected is? firmware update?) + 5 fix step-by-step. Awareness Shorts from ahead of work is.
+- **Title is clear:** "CCTV Hack Se Kaise Bachein? Apne Camera Ka Default Password Badlo" — search words (CCTV Hack, Default Password) also are, promise also is clear, clickbait lie is not.
+- **Thumbnail "KOI DEKH RAHA?"** — 3 words, hook from direct connects is. Competitor Shorts also this same fear on game ongoing are, therefore this angle proven is, copy not seems.
+- **Long + Short connected:** Short (@AIVI-DARKNET-ETHICAL) from long (@AIVIDARKNET) on traffic — competitor awareness Shorts near this funnel usually not happens.
 
 ## Duplicate / risk check
 
-- **Apni queue mein duplicate nahi:** CCTV topic pehle sirf 21 Dec ke community poll option mein tha; koi purani CCTV script/video queue mein nahi hai. Ye pehli practical video hai, isliye series ki shuruaat ke roop mein bhi sahi hai.
-- **Policy risk kam hai:** Script mein koi hack step, tool command, default credential list ya dusre ke camera tak pahunchne ka tareeka nahi hai. Sirf apne camera ki settings check/fix hai.
-- **Ek dhyaan:** Title mein "CCTV Hack" shabd hai, isliye description/pinned comment mein ethical line (jo pack mein pehle se hai) zaroor rakhein, taaki search se aane wale ko turant saaf ho ki ye bachav ki video hai.
-- **Case ka zikr:** Script mein Rajkot/Gujarat case ka number nahi diya gaya — ye achha hai, bina verify kiye bade numbers bolne se bachein. Agar aage jodna ho toh pehle source verify karein.
+- **Own queue in duplicate not:** CCTV topic first/before only 21 Dec of community poll option in was; any old CCTV script/video queue in is not. This first practical video is, therefore series of beginning of roop in also is correct.
+- **Policy risk less is:** In the script any hack step, tool command, default credential list or other of camera until reaching of way is not. Only own camera of settings check/fix is.
+- **One attention:** In the title "CCTV Hack" word is, therefore description/in the pinned comment ethical line (which pack in first/before from is) definitely rakhein, so that search from coming to immediately clear be of this protection of video is.
+- **Case of mention:** In the script Rajkot/Gujarat case of number not was given — this good is, without verify did big numbers speaking from bachein. If ahead to connect be then first/before source verify do.
 
 ## Recommendation
 
-- ✅ Isi title/hook/thumbnail ke saath batch (~11:36 IST) mein video banao — long diagram style, Short diagram style + subtitles upar safe zone.
-- Short ke description/CTA se long video (@AIVIDARKNET) par traffic bhejo (pack mein ready hai).
-- Aage ki practical series ke liye ye format rakho: pehle ethical clarity, phir apni lab mein check, phir fix checklist.
+- ✅ This same title/hook/thumbnail with batch (~11:36 IST) in video make — long diagram style, Short diagram style + subtitles above safe zone.
+- Short of description/CTA from long video (@AIVIDARKNET) on traffic send (pack in is ready).
+- Ahead of practical series for this format keep: first/before ethical clarity, then own lab in check, then fix checklist.
 
-*Competitor Spy report — isi chat mein save/report kiya gaya. Kuch publish/upload nahi hua; YouTube manual upload user karega.*
+*Competitor Spy report — this same chat in save/report was done. Nothing was published/uploaded; YouTube manual upload user will do.*
 
 ---
 
@@ -46,30 +46,30 @@
 - **Revised title:** "CCTV Hack Se Kaise Bachein? Apne Camera Ke Liye 10-Minute Practical Guide" (@AIVIDARKNET)
 - **Hook + promise:** "Tumhara CCTV camera koi aur dekh raha ho toh?" → "Agle 10 minute mein apne camera ki 3 kamzoriyan aur 4 practical fix samjhenge — dusre ka camera hack karna nahi sikhenge."
 - **Thumbnail:** KOI DEKH RAHA? (unchanged)
-- **Verdict:** ✅ PASS (final) — batch production ke liye ready, neeche wale 2 chhote fix ke saath. Kuch publish/upload nahi kiya gaya.
+- **Verdict:** ✅ PASS (final) — batch production for ready, the below 2 small fix with. Nothing was published/uploaded.
 
 ### Alignment check
-- Short aur long dono mein **3 kamzoriyan** ek jaise hain: default password, purana firmware, khula remote access.
-- Dono mein **4 practical fix** ek jaise hain: strong password, firmware update, remote access band, app par 2FA.
-- Short ka CTA/description saaf taur par 10-minute practical guide (@AIVIDARKNET) ki taraf bhejta hai; Short mein koi tool naam/number invent nahi hai.
-- Ethical rule dono mein saaf hai: sirf apna camera safe karna, dusre ka camera hack/access karne ke instructions nahi.
+- Short and long both in **3 kamzoriyan** one like are: default password, old firmware, open remote access.
+- Both in **4 practical fix** one like are: strong password, firmware update, remote access band, app on 2FA.
+- Short of CTA/description clear way on 10-minute practical guide (@AIVIDARKNET) towards sends is; Short in any tool name/number invent is not.
+- Ethical rule both in is clear: only own camera safe to do, other of camera hack/access doing of instructions not.
 
-### Competitor angle ab aur majboot
-- "10-Minute Practical Guide" title viewer ko pehle hi bata deta hai ki ye sirf darane wali awareness Short nahi, poori seekhne wali practical video hai — hack-tutorial aur khabar wale competitors se saaf alag.
-- 3 kamzoriyan + 4 fix wala number-structure yaad rakhne aur share karne mein aasan hai, aur Short se long tak ek hi vaada chalta hai.
+### Competitor angle now and strong
+- "10-Minute Practical Guide" title viewer to first/before bata gives is of this only darane awareness Short not, complete learning practical video is — hack-tutorial and news competitors from clear separate.
+- 3 kamzoriyan + 4 fix number-structure memory keeping and share doing in is easy, and Short from long until only one promise runs is.
 
-### Production se pehle 2 chhote fix (batch mein dhyaan dein)
-1. **Promise line bolna:** Long script ke Scene 1 mein hook hai, lekin "3 kamzoriyan aur 4 practical fix" wali promise line shabdon mein nahi hai. Voiceover mein pehle 10 second ke andar ye line jod dein, taaki title/hook ka vaada video mein turant mile.
-2. **Title header sync:** Long script file ke header mein purana title ("...Default Password Badlo") likha hai; upload pack mein revised title ("...10-Minute Practical Guide") hi use karein. Saath hi Scene 5B/5C (taaza khabrein + professionals ke tools, sirf naam/kaam) judne se runtime 10 minute se thoda upar ja sakta hai — production mein timing ~10 minute ke aas-paas rakhein, title ka vaada na toote.
+### Production before 2 small fix (batch in attention dein)
+1. **Promise line to speak:** Long script of Scene 1 in hook is, but "3 kamzoriyan aur 4 practical fix" promise line words in is not. Voiceover in first/before 10 second inside this line add dein, so that title/hook of promise in the video immediately got.
+2. **Title header sync:** Long script file of header in old title ("...Default Password Badlo") written is; upload pack in revised title ("...10-Minute Practical Guide") it do. With Scene 5B/5C (fresh khabrein + professionals of tools, only name/work) judne from runtime 10 minute from a little above ja can — production in timing ~10 minute of around rakhein, title of promise not toote.
 
 ### Risk note
-- Long video mein tool naam (Nmap, Wireshark, OpenVAS/Nessus, OWASP ISTG, Burp/ZAP) sirf naam aur kaam ke roop mein hain, koi command/step nahi hai, aur permission wali ethical line saath hai — ye theek hai. Vulnerability scores ke source description mein diye gaye hain; bina source ke koi naya number na jodein.
+- Long in the video tool name (Nmap, Wireshark, OpenVAS/Nessus, OWASP ISTG, Burp/ZAP) only name and work of roop in are, any command/step is not, and permission ethical line with is — this okay. Vulnerability scores of source in the description gave went are; without source of any new number not jodein.
 
-*Competitor Spy final report — isi chat mein save/report kiya gaya. Internal approval AIVI Owner dega, YouTube manual upload user karega.*
+*Competitor Spy final report — this same chat in save/report was done. Internal approval AIVI Owner will give, YouTube manual upload user will do.*
 
 ### Research-alignment final note (20 Dec 2026, ~08:47 IST)
-- Short ab research-updated long video se align hai: Mirai default-password example, port forwarding/UPnP khatra, 3 kamzoriyan, 4 practical fix, aur expanded bachav checklist pinned comment mein.
-- Long video mein taaza vulnerabilities source ke saath hain aur lab tools sirf naam/kaam hain; Short mein koi tool step, command ya credential list nahi hai.
-- Final upload title: "CCTV Hack Se Kaise Bachein? Apne Camera Ke Liye 10-Minute Practical Guide" — script header ka purana title superseded hai.
-- Verdict: ✅ PASS (final, unchanged). Pichhle 2 chhote production fix (promise line pehle 10 second mein bolna, runtime ~10 minute rakhna) ab bhi lagu hain.
-- Kuch publish/upload nahi kiya gaya; video batch time par banegi.
+- Short now research-updated long video from align is: Mirai default-password example, port forwarding/UPnP danger, 3 kamzoriyan, 4 practical fix, and expanded protection checklist in the pinned comment.
+- Long in the video fresh vulnerabilities source with are and lab tools only name/work are; Short in any tool step, command or credential list is not.
+- Final upload title: "CCTV Hack Se Kaise Bachein? Apne Camera Ke Liye 10-Minute Practical Guide" — script header of old title superseded is.
+- Verdict: ✅ PASS (final, unchanged). Previous 2 small production fix (promise line first/before 10 second in to speak, runtime ~10 minute to keep) now also in force are.
+- Nothing was published/uploaded; video batch on time will be made.

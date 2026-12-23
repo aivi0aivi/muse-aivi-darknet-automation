@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
-"""V3: panel-template hatao, har scene kind ke hisaab se ALAG animated graphic.
-8 layout: terminal/chat/checklist/packet/progress/scan/door/bars. Koi duplicate
-title card nahi, counter sirf progress/bars mein matlab ka."""
+"""V3: remove the panel-template; a DIFFERENT animated graphic per scene kind.
+8 layouts: terminal/chat/checklist/packet/progress/scan/door/bars. No duplicate
+title card; counters only where they mean something, in progress/bars."""
 import os,re,sys,json,html,hashlib
 STUDIO=os.path.expanduser('~/workspace/faceless-reel-studio')
 def layout_for(kind,i):
@@ -15,7 +15,7 @@ for name in sys.argv[1:]:
     d=os.path.join(STUDIO,'scenes',name); p=os.path.join(d,'index.html')
     doc=open(p,encoding='utf-8').read()
     if 'v3g' in doc: print(name,'already v3'); continue
-    # v2 panel + uske tweens hatao
+    # remove the v2 panel + its tweens
     doc=re.sub(r'<div class="motion-panel" id="mpn\d+">.*?</div></div></div>','',doc,flags=re.S)
     doc=re.sub(r'tl\.(?:fromTo|to)\("#mpn[^;]*;','',doc)
     doc=re.sub(r'tl\.fromTo\("#mpt[^;]*;','',doc)
@@ -89,7 +89,7 @@ for name in sys.argv[1:]:
         pat=re.compile(r'(<section class="scene clip" id="sc'+sid+r'".*?)(</section>)',re.S)
         doc=pat.sub(lambda m:m.group(1)+overlay+m.group(2),doc,count=1)
         tweens.append(tw)
-        # asal icon bhi zor se hile
+        # the original icon should also move strongly
         tweens.append(f'tl.to("#sc{i} .obj",{{x:{60 if i%2 else -60},rotation:{8 if i%2 else -8},duration:1.0,yoyo:true,repeat:{max(2,int(du))},ease:"sine.inOut"}},{st:.2f});')
     doc=doc.replace('window.__timelines["main"]=tl;','\n'.join(tweens)+'\nwindow.__timelines["main"]=tl;',1)
     open(p,'w',encoding='utf-8').write(doc)

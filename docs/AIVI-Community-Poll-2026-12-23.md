@@ -1,14 +1,14 @@
-# Community Poll — 23 Dec 2026 (copy-paste ready, Boss post karega)
+# Community Poll — 23 Dec 2026 (copy-paste ready, Boss post will do)
 
-Kal shaam 7:30 baje iPhone Private Relay Short aa raha hai @aivi-darknet-ethical par
-(22–29 Dec Short queue lock ke hisaab se 23 Dec = iPhone Private Relay).
-Poll usi se joda hai taaki log Short dekhne aayein. Sirf Final Check APPROVED file
-slot mein lagegi — footer wali purani file nahi (fix + recheck baki hai, production team ke paas).
+Tomorrow evening 7:30 baje iPhone Private Relay Short is coming @aivi-darknet-ethical on
+(22–29 Dec Short queue lock according to 23 Dec = iPhone Private Relay).
+Poll that same from connected is so that log Short seeing aayein. Only Final Check APPROVED file
+slot in will be applied — footer old file not (fix + recheck remains, production team near).
 
 ## Poll sawal (copy-paste)
 iPhone use karte ho? Privacy ON hone ke baad bhi tumhara asli IP leak ho sakta hai, pata tha? 📱
 
-## Options (copy-paste, ek-ek line)
+## Options (copy-paste, one by one line)
 iPhone hai, ye baat pehli baar suni 😬
 iPhone hai, Private Relay ON hai ✅
 Android use karta hoon

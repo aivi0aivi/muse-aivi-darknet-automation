@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-"""Redis-demo level motion patch: har scene mein terminal/code lines scroll,
-packet ghumta, connection line banti, counter bars badhte — GSAP timeline par.
+"""Redis-demo level motion patch: terminal/code lines scroll in every scene,
+a packet moves around, a connection line draws, counter bars grow — on the GSAP timeline.
 Usage: python3 motion_patch.py <scene-dir> [more...]"""
 import os, re, sys
 STUDIO=os.path.expanduser('~/workspace/faceless-reel-studio')
@@ -14,7 +14,7 @@ for name in sys.argv[1:]:
     cream='data-style="cream"' in doc
     accent='#EA580C' if cream else '#38BDF8'
     accent2='#DC2626' if cream else '#EF4444'
-    # overlay geometry inside visual area, subtitle/title se door
+    # overlay geometry inside the visual area, away from subtitle/title
     if portrait:
         code_css='top:470px;left:56px;width:300px'
         code2_css='top:470px;right:56px;width:300px'

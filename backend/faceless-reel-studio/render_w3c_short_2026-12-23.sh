@@ -1,5 +1,5 @@
 #!/bin/bash
-# W3C Short render — QA 27/27 PASS ke baad, render lock queue (ek samay ek)
+# W3C Short render — after QA 27/27 PASS, render lock queue (one at a time)
 cd ~/workspace/faceless-reel-studio || exit 1
 mkdir -p .tmp logs
 export TMPDIR=$HOME/workspace/faceless-reel-studio/.tmp HYPERFRAMES_CACHE_DIR=/hf-cache-aivi
@@ -9,10 +9,10 @@ if [ -z "$CHROME_BIN" ] || [ ! -x "$CHROME_BIN" ]; then
   done
 fi
 export CHROME_BIN
-echo "render lock ka intezaar $(date +%H:%M:%S)"
+echo "waiting for the render lock $(date +%H:%M:%S)"
 exec 9>logs/render-queue.lock
 flock -w 10800 9 || { echo "LOCK TIMEOUT"; exit 1; }
-echo "lock mil gaya $(date +%H:%M:%S)"
+echo "lock acquired $(date +%H:%M:%S)"
 cd scenes/w3c-validator-short || exit 1
 rm -f silent.mp4
 timeout 7200 npx -y hyperframes@0.10.56 render --fps 30 --workers 2 --output silent.mp4

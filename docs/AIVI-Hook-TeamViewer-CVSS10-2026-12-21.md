@@ -5,13 +5,13 @@
 - **Script:** `AIVI-Short-Script-TeamViewer-CVSS10-2026-12-21.md` (28 sentences)
 - **Topic:** TeamViewer CVSS 10.0, CVE-2026-125690
 - **Source:** https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html
-- **Voice:** Voice 1 FINAL; Devanagari sirf voice/TTS ke liye, screen par nahi dikhegi
-- **Screen copy:** Title, description, pinned comment, cover aur subtitles sab Indian Hinglish Roman
-- **Animation:** Premium motion graphics FINAL, captions upar safe zone, key word highlight
-- **Accuracy:** Wild exploitation ka saboot abhi nahi hai, isliye pakka hamla nahi kaha gaya. DEX, Frontline aur Engage affected nahi hain.
-- **Status:** Hook/title/cover final. Chain aage: Shorts Scripter → Competitor Spy → batch production → Final Check APPROVED ke bina final nahi. Kuch publish/upload nahi karna.
+- **Voice:** Voice 1 FINAL; Devanagari only voice/TTS for, not on screen will be visible
+- **Screen copy:** Title, description, pinned comment, cover and subtitles all Indian Hinglish Roman
+- **Animation:** Premium motion graphics FINAL, captions above safe zone, key word highlight
+- **Accuracy:** Wild exploitation of proof right now is not, therefore certain attack not was said. DEX, Frontline and Engage affected are not.
+- **Status:** Hook/title/cover final. Chain ahead: Shorts Scripter → Competitor Spy → batch production → Without Final Check APPROVED final not. Some publish/upload do not do.
 
-## Final hook — pehle 2 second kinetic slam (96/100)
+## Final hook — the first 2 seconds kinetic slam (96/100)
 
 > **“TeamViewer update nahi kiya?”**
 
@@ -56,13 +56,13 @@ Badge:
 
 > **10.0**
 
-Cover note: Cream background, bada bold text orange accent mein, PC card ka panel khulta hua aur laal 10.0 danger badge. “NAHI KIYA?” red bold/italic.
+Cover note: Cream background, big bold text orange accent in, PC card of panel opens happened and red 10.0 danger badge. “NAHI KIYA?” red bold/italic.
 
 ### Cover options
 
 1. **UPDATE NAHI KIYA? 10.0** — final
-2. PC KHULA HAI?
-3. 10/10 KHATRA!
+2. PC OPEN IS?
+3. 10/10 DANGER!
 4. TEAMVIEWER WARNING!
 
 ## Queue note
@@ -70,4 +70,4 @@ Cover note: Cream background, bada bold text orange accent mein, PC card ka pane
 - Zimbra Long
 - HashiCorp Long
 
-Queue topics script file ke aakhir mein hain; unpar kaam chain ke hisaab se hoga.
+Queue topics script file of finally in are; unpar work chain according to will be.

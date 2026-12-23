@@ -1,9 +1,9 @@
 AIVI DARKNET — Instagram Reel Pack
-Date/slot: 2026-12-22 dopahar ~13:17 IST (@aivi0aivi)
-Status: Batch 5 Final Check APPROVED (20 Dec 2026) + 22 Dec footer-fix (Boss order: "AIVI DARKNET • CYBER SECURITY HINDI MEIN ye sab nhi likhna hai hatao") — footer har frame se hataya gaya, baaki visual/script/Voice 1 wahi. Upload se pehle Final Check re-verify + duplicate check zaroor.
-Video: files/AIVI-Short-ServiceNow-AI-Platform-CVE-2026-138442.mp4 (1080x1920, 2:07, audio hai, footer NAHI hai)
+Date/slot: 2026-12-22 afternoon ~13:17 IST (@aivi0aivi)
+Status: Batch 5 Final Check APPROVED (20 Dec 2026) + 22 Dec footer-fix (Boss order: "AIVI DARKNET • CYBER SECURITY HINDI MEIN ye sab nhi likhna hai hatao") — footer every frame from removed went, remaining visual/script/Voice 1 that same. Upload before Final Check re-verify + duplicate check definitely.
+Video: files/AIVI-Short-ServiceNow-AI-Platform-CVE-2026-138442.mp4 (1080x1920, 2:07, audio is, no footer is)
 Cover: files/AIVI-Short-ServiceNow-AI-Platform-CVE-2026-138442-Thumbnail.jpg (cover text: BINA LOGIN CODE?, footer nahi)
-Duplicate check: Instagram par WhatsApp SIM Binding, CCTV Hack aur iPhone Private Relay live hain; ServiceNow reel abhi Instagram par nahi gayi (upload ke time phir check karo).
+Duplicate check: On Instagram WhatsApp SIM Binding, CCTV Hack and iPhone Private Relay live are; ServiceNow reel right now On Instagram not went (upload at the time of then check do).
 
 Caption (exact):
 Bina login AI platform ke andar code chal gaya! 🤖
@@ -22,5 +22,5 @@ Tumhari company self-hosted hai ya hosted? Comment mein PATCH likho 👇
 #AIVIDARKNET #ServiceNow #AIPlatform #CyberSecurity #CyberSecurityHindi #CVE #PatchUpdate #TechTipsHindi #EthicalHacking #OnlineSafety
 
 Source: https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html
-Note: Ye jaankari sirf apni team ko safe karne ke liye hai, ethical teaching only.
+Note: This information only own team to safe to do is, ethical teaching only.
 Pinned comment: Bina login AI platform ke andar code chal gaya — aapki company mein AI tool kaun use karta hai? Comment mein AI likho.

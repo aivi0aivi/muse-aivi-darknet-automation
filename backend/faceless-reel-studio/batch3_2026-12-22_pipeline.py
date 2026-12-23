@@ -3,7 +3,7 @@
 Voice 1 TTS per sentence, dark-neon composition via qa_layout_fix.build
 (object per scene from VISUAL-PLAN.md mapping), music+SFX mix, thumbnail, frames.
 Usage: python3 batch3_2026-12-22_pipeline.py <project> <stage>
-Stages: data voice build html thumb frames  (render alag, render-lock queue se)
+Stages: data voice build html thumb frames  (rendering is separate, via the render-lock queue)
 """
 import json, os, re, html, subprocess, sys, shutil, concurrent.futures
 
@@ -47,7 +47,7 @@ def proj_dir(name):
         if not os.path.exists(dst):
             shutil.copy(os.path.join(src, f), dst)
     json.dump({"style": "dark-neon",
-               "wajah": "technical zero-click chain — 3-style rule se Style 2 Dark Neon Terminal"},
+               "wajah": "technical zero-click chain — Style 2 Dark Neon Terminal per the 3-style rule"},
               open(os.path.join(d, 'style.json'), 'w'), ensure_ascii=False)
     return d
 
@@ -56,7 +56,7 @@ def parse(name, cfg):
     sents = re.findall(r'^Sentence: (.+)$', t, re.M)
     raw_subs = re.findall(r'^Subtitle: (.+)$', t, re.M)
     visuals = re.findall(r'^Visual Idea: (.+)$', t, re.M)
-    # titles: VISUAL-PLAN.md scene table pehle (wahi final), warna script visual se
+    # titles: VISUAL-PLAN.md scene table first (that is final), otherwise from the script visual
     plan = open(os.path.join(STUDIO, 'scenes', name, 'VISUAL-PLAN.md'), encoding='utf-8').read()
     titles = re.findall(r'^\| \d+ \| ([^|]+) \|', plan, re.M)
     titles = [x.strip() for x in titles]
@@ -133,7 +133,7 @@ def stage_build(name, cfg):
     subprocess.run(['ffmpeg', '-y', '-v', 'error'] + inputs + ['-filter_complex', ';'.join(filters),
                    '-map', '[voice]', '-t', str(total), '-c:a', 'libmp3lame', '-b:a', '160k',
                    os.path.join(d, 'audio', 'voice.mp3')], check=True)
-    # final.m4a: voice + halka music + whoosh/pop (fix_pipeline mix jaisa)
+    # final.m4a: voice + soft music + whoosh/pop (like the fix_pipeline mix)
     inputs = ['-i', os.path.join(d, 'audio', 'voice.mp3'), '-stream_loop', '-1',
               '-i', os.path.join(STUDIO, 'assets/music/soft-pad-calm.mp3')]
     filters = ['[0:a]volume=1.0[voice]',
@@ -155,8 +155,8 @@ def stage_build(name, cfg):
     print(name, 'total', total, 's =', round(total / 60, 2), 'min, final.m4a ready')
 
 def stage_html(name, cfg):
-    """Seed index.html (title/caption/timing) phir qa_layout_fix.build dark-neon.
-    Object har scene ka visual-plan mapping se (pick_object monkeypatch)."""
+    """Seed index.html (title/caption/timing), then qa_layout_fix.build dark-neon.
+    The object comes from each scene's visual-plan mapping (pick_object monkeypatch)."""
     d = proj_dir(name)
     scenes = json.load(open(os.path.join(d, 'scenes.json')))
     t = json.load(open(os.path.join(d, 'timings.json')))
@@ -171,7 +171,7 @@ def stage_html(name, cfg):
             f'<div id="root" data-composition-id="main" data-start="0" data-duration="{total}" '
             f'data-width="1080" data-height="1920"><div id="topic">{html.escape(cfg["topic"])}</div>'
             + ''.join(secs) + '</div></body></html>')
-    # purana seed/build backup, phir seed likho (qa_layout_fix index-old-layout banayega)
+    # back up the old seed/build, then write the seed (qa_layout_fix will create index-old-layout)
     idx = os.path.join(d, 'index.html')
     if os.path.exists(idx):
         shutil.copy(idx, os.path.join(d, 'index-prev.html'))
@@ -189,12 +189,12 @@ def stage_html(name, cfg):
     qa_layout_fix.pick_object = pick
     qa_layout_fix.build(name)
     doc = open(idx, encoding='utf-8').read()
-    # flip transform GSAP animation se takra kar object gayab kar deta hai (frame check mein pakda) — hatao
+    # the flip transform clashes with the GSAP animation and makes the object vanish (caught in frame check) — remove it
     doc = doc.replace(' transform="translate(1000 0) scale(-1 1)"', '')
     open(idx, 'w', encoding='utf-8').write(doc)
-    assert 'CYBER SECURITY • HINDI MEIN' not in doc and 'HINDI MEIN' not in doc, 'footer mila!'
-    assert not re.search(r'[\u0900-\u097F]', doc), 'Devanagari screen par mila!'
-    print(name, 'html ready, footer nahi, Devanagari nahi, scenes', len(scenes), 'total', total)
+    assert 'CYBER SECURITY • HINDI MEIN' not in doc and 'HINDI MEIN' not in doc, 'footer found!'
+    assert not re.search(r'[\u0900-\u097F]', doc), 'Devanagari found on screen!'
+    print(name, 'html ready, no footer, no Devanagari, scenes', len(scenes), 'total', total)
 
 def stage_thumb(name, cfg):
     from PIL import Image, ImageDraw, ImageFont

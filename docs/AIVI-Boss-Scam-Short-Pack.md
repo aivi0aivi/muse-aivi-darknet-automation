@@ -1,16 +1,16 @@
 # Boss Scam Short — Production-Ready Pack
 
-**Series:** Boss Scam + WhatsApp Web (user ne 19 Dec 2026 ko lock ki)
-**Slot:** Post-launch, late January 2027 (Launch calendar disturb nahi hoga)
+**Series:** Boss Scam + WhatsApp Web (the user 19 Dec 2026 to lock of)
+**Slot:** Post-launch, late January 2027 (Launch calendar disturb will not happen)
 **Hook score:** 96/100 — "Boss ke asli WhatsApp se message aaya: 'abhi payment karo' — aur woh boss tha hi nahi."
 **Format:** YouTube Short, vertical 1080x1920, 35–45 second
 **Voice:** v3 FINAL — relaxed mid-range Hindi (India) male, conversational Hinglish, pauses 0.28–0.55s, speed 93–97, loudness-normalised
 **CTA word:** LINKED
-**Rule:** Ethical teaching only. Scam ka pattern samjhaya gaya hai, hacking ke steps nahi. Koi fake claim nahi.
+**Rule:** Ethical teaching only. Scam of pattern explained went is, hacking of steps not. Any fake claim not.
 
 ---
 
-## 1) Final script (bolne ke liye)
+## 1) Final script (for speaking)
 
 > Boss ke asli WhatsApp se message aaya — "abhi payment karo." Aur woh boss tha hi nahi.
 >
@@ -42,9 +42,9 @@
 
 ## 3) Title (final + 2 backup)
 
-**Final:** Boss Ke Asli WhatsApp Se Payment Ka Message? Ye Scam Hai! 😱
-**Backup 1:** WhatsApp Web Hijack — Boss Scam Se Kaise Bachein?
-**Backup 2:** Asli Number, Fake Boss — 40 Second Mein Bachav Seekho
+**Final:** Boss's Real WhatsApp From Payment Of Message? This Scam Is! 😱
+**Backup 1:** WhatsApp Web Hijack — Boss Scam From How Bachein?
+**Backup 2:** Real Number, Fake Boss — 40 Second In Protection Learn
 
 ## 4) Description (copy-paste ready)
 
@@ -81,18 +81,18 @@ Ye checklist apni family aur office team ko bhej do — ek share kisi ke paise b
 ## 8) Video Production handoff
 
 - **Canvas:** 1080x1920 vertical, 30fps, MP4
-- **Voice:** v3 FINAL profile (AIVI-Voice-Profile-v3.md) — relaxed Hindi male, pauses 0.28–0.55s, speed 93–97, loudness-normalised. Voice change nahi karna.
-- **Captions:** Upar wali table ke hisaab se, bade bold, safe zone mein
-- **Visuals:** Sirf apne banaye mockups aur apne phone ki screen recording. Koi copyrighted logo, photo ya music nahi. Background music sirf copyright-free.
+- **Voice:** v3 FINAL profile (AIVI-Voice-Profile-v3.md) — relaxed Hindi male, pauses 0.28–0.55s, speed 93–97, loudness-normalised. Voice change do not do.
+- **Captions:** The above table according to, big bold, safe zone in
+- **Visuals:** Only own made mockups and own phone of screen recording. Any copyrighted logo, photo or music not. Background music only copyright-free.
 - **End card:** AIVI DARKNET + "Comment: LINKED" 2 second
-- **Delivery:** Ready video + cover + upload-pack.txt Google Drive par — AIVI DARKNET / AI Videos / `YYYY-MM-DD - Boss Scam Short` folder mein. YouTube upload user manual karega.
-- **Publish se pehle:** User video dekh kar approve karega. Auto-publish nahi.
+- **Delivery:** Ready video + cover + upload-pack.txt Google On Drive — AIVI DARKNET / AI Videos / `YYYY-MM-DD - Boss Scam Short` folder in. YouTube upload user manual will do.
+- **Publish before:** User video see do approve will do. Auto-publish not.
 
-## 9) Source note (andar ki jaankari, video mein bolna zaroori nahi)
+## 9) Source note (inside of information, in the video to speak necessary not)
 
-Ye pattern I4C ki "Safe Use of WhatsApp Web" advisory (18 Nov 2026) par based Dec 2026 reports se liya gaya hai — fake `RBI.zip`/`MCA.zip`/`Statement of Account.zip` se WhatsApp Web session hijack aur asli account se payment orders. Script mein koi sankhya ya daava nahi jo verify na ho.
+This pattern I4C of "Safe Use of WhatsApp Web" advisory (18 Nov 2026) based on Dec 2026 reports from was taken is — fake `RBI.zip`/`MCA.zip`/`Statement of Account.zip` from WhatsApp Web session hijack and real account from payment orders. In the script any sankhya or no claim which verify not be.
 Sources: https://cybersathi.in/blog/boss-scam-fake-rbi-mca-zip-whatsapp-web-hijack-india ; https://trackfuture.ai/article/india-warns-of-whatsapp-account-hijacking-and-fraud-risks
 
 ---
 
-*Status: Pack ready hai. Video production user ke kehne par shuru hogi — abhi kuch publish nahi kiya gaya.*
+*Status: Pack is ready. Video production the user's kehne on will start — right now nothing was published.*

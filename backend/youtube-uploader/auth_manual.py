@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Manual OAuth: user browser mein Allow kare, phir redirect URL/code wapas de.
+"""Manual OAuth: the user clicks Allow in the browser, then returns the redirect URL/code.
 Usage:
   .venv/bin/python auth_manual.py url          -> Shorts login link (token.json)
   .venv/bin/python auth_manual.py code <code-or-full-redirect-url>
@@ -15,7 +15,7 @@ from google_auth_oauthlib.flow import InstalledAppFlow
 
 REDIRECT = "http://localhost:8765/"
 
-# Target: shorts (default, token.json) ya main (token_main.json) — dono alag, overwrite nahi
+# Target: shorts (default, token.json) or main (token_main.json) — both separate, no overwriting
 TARGETS = {
     "shorts": (TOKEN_FILE, os.path.join(BASE, ".pkce.json")),
     "main": (os.path.join(BASE, "token_main.json"),
@@ -33,7 +33,7 @@ if len(sys.argv) > 1 and sys.argv[1] == "url":
     flow = make_flow()
     url, _ = flow.authorization_url(access_type="offline", prompt="consent",
                                     include_granted_scopes="true")
-    # PKCE verifier save karo taaki code exchange chal sake
+    # Save the PKCE verifier so the code exchange can run
     with open(pkce_file, "w") as f:
         json.dump({"code_verifier": flow.code_verifier}, f)
     os.chmod(pkce_file, 0o600)
@@ -59,7 +59,7 @@ elif len(sys.argv) > 2 and sys.argv[1] == "code":
         f.write(creds.to_json())
     os.chmod(token_file, 0o600)
     os.remove(pkce_file)
-    print("Login ho gaya, token secure save ho gaya.")
+    print("Logged in, token saved securely.")
     # Channel verify
     from googleapiclient.discovery import build
     yt = build("youtube", "v3", http=authorized_http(creds))

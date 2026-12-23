@@ -1,12 +1,12 @@
 # VISUAL PLAN — Fake MCP Crypto Short (footer + style fix, 22 Dec 2026)
 
-**Style choice: Style 2 Dark Neon Terminal** — wajah: ye fake MCP server / AI tool se crypto wallet chori ka technical content hai (nakli tool, wallet address badalna, attacker addresses), aam-aadmi scam/awareness ya process guide nahi. 3-style rule (Boss, 22 Dec ~12:01 IST) mein technical ke liye Dark Neon hai. Poori video ek hi style, mix nahi.
+**Style choice: Style 2 Dark Neon Terminal** — reason: this fake MCP server / AI tool from crypto wallet theft technical content is (fake tool, wallet address badalna, attacker addresses), common-man scam/awareness or process guide not. 3-style rule (Boss, 22 Dec ~12:01 IST) in technical for Dark Neon is. The whole video a single style, no mixing.
 
-Layout lock: upar AIVI DARKNET badge + FAKE MCP JAAL topic tag, bada bold title, beech EK bada full-frame word-related visual, label alag, subtitle 66.7% (1280/1920) saaf band mein key word peela, text-over-text band, duplicate subtitle nahi, template max 2 scene, footer kisi variant mein nahi.
+Layout lock: above AIVI DARKNET badge + FAKE MCP JAAL topic tag, big bold title, middle ONE big full-frame word-related visual, label different, subtitle 66.7% (1280/1920) clean in the band key word yellow, text-over-text band, duplicate subtitle not, template max 2 scene, no footer in any variant.
 
-29 scene, 119.86s, 1080x1920. Title/caption/timing purani composition se exact same (29/29).
+29 scene, 119.86s, 1080x1920. Title/caption/timing old composition from exactly the same (29/29).
 
-| # | Start | Title | Subtitle | Visual kind | Label |
+|  #  |  Start  |  Title  |  Subtitle  |  Visual kind  |  Label  |
 |---|---|---|---|---|---|
 | 1 | 0.00s | CRYPTO CHORI! | AI ko tool diya, crypto chori ho gaya! | wallet+warn+r0 | WALLET |
 | 2 | 3.59s | HELPER = CHOR | Helper tool asal mein chor tha. | hood+warn+r1 | HACKER |

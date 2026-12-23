@@ -1,14 +1,14 @@
-# AIVI Hook Pack — Sasta Tablet Factory Se Hi Infected (Keenadu)
+# AIVI Hook Pack — Cheap Tablet Factory From Infected (Keenadu)
 
 - **Date:** 20 Dec 2026
 - **Channel:** AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL) — Short 1080x1920
 - **Script:** `AIVI-Short-Script-Keenadu-Sasta-Tablet-2026-12-20.md`
 - **Source:** https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html
-- **Voice:** Voice 1 FINAL (`avocado_v2:vdc_31875_hi_in_0c994afa`, hi, speed 95)
-- **Animation:** Premium motion graphics FINAL — cream background, kinetic typography voice sync, floating cards, captions upar safe zone
-- **Status:** Hook/title/cover final. Chain aage: Shorts Scripter → Competitor Spy → batch production → Final Check APPROVED ke bina final nahi. Kuch publish/upload nahi karna.
+- **Voice:** Voice 1 FINAL (`avocado_v2:vdc_31875_hi_in_0c994afa`, speed 95)
+- **Animation:** Premium motion graphics FINAL — cream background, kinetic typography voice sync, floating cards, captions above safe zone
+- **Status:** Hook/title/cover final. Chain ahead: Shorts Scripter → Competitor Spy → batch production → Without Final Check APPROVED final not. Some publish/upload do not do.
 
-## Final hook — pehle 2 second kinetic slam (96/100)
+## Final hook — the first 2 seconds kinetic slam (96/100)
 
 > **“Tablet factory se hi hack?”**
 
@@ -49,18 +49,18 @@ Kinetic sequence:
 
 > **FACTORY SE HACK?**
 
-Cover note: Cream background, sealed tablet box floating card, SEALED badge, peeche laal parchaai. “FACTORY” orange bada bold, “HACK?” red bold/italic. Text mobile par ek nazar mein padha jaye.
+Cover note: Cream background, sealed tablet box floating card, SEALED badge, behind red parchaai. “FACTORY” orange big bold, “HACK?” red bold/italic. Text mobile on one nazar in read jaye.
 
 ### Cover options
 
 1. **FACTORY SE HACK?** — final
-2. RESET BHI NAHI!
-3. SEALED, PHIR BHI HACK?
-4. BACKDOOR ANDAR!
+2. RESET ALSO NOT!
+3. SEALED, EVEN THEN HACK?
+4. BACKDOOR INSIDE!
 
 ## Queue note
 
 - Topic 2: Mitel MiCollab long + companion Short
 - Topic 3: Bitcoin Taproot Short
 
-Queue topics script file ke aakhir mein hain; unpar kaam chain ke hisaab se hoga.
+Queue topics script file of finally in are; unpar work chain according to will be.

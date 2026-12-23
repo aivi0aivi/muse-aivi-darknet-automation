@@ -27,7 +27,7 @@ r = subprocess.run(['ffmpeg', '-i', vid, '-vn', '-af',
                    capture_output=True, text=True)
 m = re.search(r'\{\s*"input_i".*?\}', r.stderr, re.S)
 print('LOUDNORM', m.group(0) if m else r.stderr[-500:])
-# frames sample: shuru, beech, aakhir se pehle
+# frame samples: start, middle, just before the end
 dur = float(json.loads(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',vid],capture_output=True,text=True).stdout))
 os.makedirs(os.path.join(d,'finalcheck-frames'), exist_ok=True)
 for tag, t in [('start', 2), ('mid', dur/2), ('end', dur-8)]:

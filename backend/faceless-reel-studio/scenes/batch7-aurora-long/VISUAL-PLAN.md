@@ -1,10 +1,10 @@
 # AuroraEx Long — Animation Visual Plan (Agent: Animation, 22 Dec 2026)
 
-**Style choice: Style 1 — Cream Premium Motion Graphics.** Wajah: ye investment-scam awareness content hai (aam aadmi ko farzi investment app se bachana), isliye Boss ki 3-style rule (22 Dec 2026 ~12:01 IST) ke hisaab se Cream sahi hai, Dark Neon technical/CVE topics ke liye hai. Poori video ek hi style (Cream) mein hai, mix nahi. Dark Neon version backup: `index-dark-neon.html`.
+**Style choice: Style 1 — Cream Premium Motion Graphics.** Reason: this investment-scam awareness content is (common man fake investment app from to protect), so Boss 3-style rule (22 Dec 2026 ~12:01 IST) according to Cream correct is, Dark Neon technical/CVE topics for is. The whole video a single style (Cream) is in, no mixing. Dark Neon version backup: `index-dark-neon.html`.
 
-88 scene, 382.24s (6:22), 1920x1080. Har scene: bada bold dark title cream background par + EK bada full-frame word-related visual (1800x446 cream/orange environment + beech bada object) + label + subtitle 720px (66.7%) dark pill par safed text, key word peela. Footer nahi, duplicate subtitle text nahi, ek kind max 2 baar.
+88 scene, 382.24s (6:22), 1920x1080. Every scene: big bold dark title cream background on + ONE big full-frame word-related visual (1800x446 cream/orange environment + middle big object) + label + subtitle 720px (66.7%) dark pill on white text, key word yellow. No footer, no duplicate subtitle text, one kind max 2 times.
 
-| # | Start (s) | Title | Subtitle (key word peela screen par) | Visual kind | Label |
+|  #  |  Start (s)  |  Title  |  Subtitle (key word in yellow on screen)  |  Visual kind  |  Label  |
 |---|---|---|---|---|---|
 | 1 | 0.00 | PHONE HI HACKER KA? | Investment app install kiya... aur phone hi hacker ka ho gaya! | coin+warn+r0 | PAISA |
 | 2 | 4.73 | PAISA BADHANA THA | Socho, tumne paisa badhane ke liye ek app lagaya. | phone+info+r1 | PHONE |

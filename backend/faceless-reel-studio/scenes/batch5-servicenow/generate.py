@@ -10,7 +10,7 @@ PILL = {"red": "#EF4444", "orange": "#F97316", "green": "#22C55E"}
 COL = {"red": "#EF4444", "orange": "#F97316", "green": "#16A34A"}
 
 def big_size(txt):
-    # frame check 20 Dec: 14-char lines at 152px overflow hue; width-safe formula
+    # frame check 20 Dec: 14-char lines at 152px overflowed; width-safe formula
     n = len(txt)
     return max(96, min(205, int(1750 / n)))
 
@@ -114,7 +114,7 @@ tl.seek(0);
 </html>'''
 open('index.html', 'w').write(doc)
 
-# Script MD (sentence-by-sentence, koi skip nahi)
+# Script MD (sentence-by-sentence, nothing skipped)
 lines = ["# ServiceNow AI Platform CVE-2026-138442 — Short Script (Batch 5, 20 Dec 2026)",
 "", "Channel: AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL) | Format: 1080x1920 vertical Short, ~2 minute",
 "Style: premium motion graphics FINAL (cream background, kinetic typography voice sync, floating cards, whoosh/click/pop SFX, captions upar safe zone ~68% height).",

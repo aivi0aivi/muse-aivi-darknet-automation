@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Devanagari TTS text, scenes_data_v2.S ke har sentence ke saath aligned
+# Devanagari TTS text, aligned with every sentence in scenes_data_v2.S
 T = [
 "बैंक सपोर्ट ने एक्सटेंशन इंस्टॉल करवाया, और पासवर्ड, कुकी, ओ टी पी तीनों चले गए!",
 "सोचो, फ़ोन आया, सामने वाला बोला मैं बैंक सपोर्ट से हूँ, आपके अकाउंट में प्रॉब्लम है, बस ये छोटा सा डायग्नोस्टिक टूल इंस्टॉल कर दीजिए।",

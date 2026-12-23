@@ -1,52 +1,52 @@
 # AIVI DARKNET — Channel Growth / SEO Playbook
 
-**Agent role:** Channel Growth / SEO Agent  
-**Channels:** @AIVIDARKNET aur @AIVI-DARKNET-ETHICAL  
-**Current baseline:** Dono channels mila kar 1,000 se kam subscribers  
-**2027 mission:** Community aur subscribers badhana  
-**Language:** Hinglish — simple, practical, beginner-friendly  
-**Golden rule:** Sirf ethical, educational aur permission-based security content. Bina permission kisi website, account ya system par testing nahi.
+**Agent role:** Channel Growth / SEO Agent 
+**Channels:** @AIVIDARKNET and @AIVI-DARKNET-ETHICAL 
+**Current baseline:** Both channels got do 1,000 less than subscribers 
+**2027 mission:** Community and subscribers to increase 
+**Language:** Hinglish — simple, practical, beginner-friendly 
+**Golden rule:** Only ethical, educational and permission-based security content. Without permission any website, account or system on testing not.
 
-> Audit yaad rakho: Titles 3/10, discoverability kamzor, multiple brand names se confusion, dono channels ka role clear nahi. Ethical disclaimer hamari strength hai — use har jagah rakhenge, lekin hook ke baad, pehle nahi.
+> Audit remember: Titles 3/10, discoverability weak, multiple brand names from confusion, both channels of role clear not. Ethical disclaimer our strength is — it everywhere will keep, but hook after, first/before not.
 
 ---
 
-## 1) Dono Channels Ka Clear Role
+## 1) Both Channels Of Clear Role
 
-### Ek line mein decision
+### One line in decision
 
-- **@AIVIDARKNET = HERO channel** — main community, long videos, live sessions, growth ka engine.
-- **@AIVI-DARKNET-ETHICAL = SUPPORT channel** — Shorts, clips, beginner tutorials, hero channel par traffic bhejne wala feeder.
+- **@AIVIDARKNET = HERO channel** — main community, long videos, live sessions, growth of engine.
+- **@AIVI-DARKNET-ETHICAL = SUPPORT channel** — Shorts, clips, beginner tutorials, hero on the channel traffic sending feeder.
 
-### Kyun hero-support model?
+### Why hero-support model?
 
-1,000 se kam subscribers par do channels ko barabar chalana matlab energy, uploads aur audience — teeno split. YouTube ko ek channel par clear signal chahiye: ye channel kis topic par hai, kaun dekhta hai, kitni der dekhta hai. Ek hero channel par saari mehnat lagegi toh signal strong hoga. Support channel ka kaam sirf itna hai: Shorts se naye log lao, unhe hero channel ke long video / live par bhejo.
+1,000 less than subscribers on do channels to barabar to run meaning energy, uploads and audience — all three split. YouTube to one on the channel clear signal is needed: this channel kis topic on is, who sees is, how much delay sees is. One hero on the channel all hard work will be applied then signal strong will be. Support channel of work only this much is: Shorts from new log lao, them hero channel of long video / live on send.
 
 ### Role table
 
 | Cheez | @AIVIDARKNET (Hero) | @AIVI-DARKNET-ETHICAL (Support) |
 |---|---|---|
-| Kaam | Community ka ghar | Discovery ka darwaza |
-| Content | Long videos (8–15 min), Sunday live, series | Shorts (30–50 sec), live ke clips, 1-minute tips |
-| Upload rhythm | Tue + Fri 7 PM long, Sun 5 PM live | Roz 1 Short (long video se kata hua ya fresh tip) |
+| Work | Community of home | Discovery of door |
+| Content | Long videos (8–15 min), Sunday live, series | Shorts (30–50 sec), live of clips, 1-minute tips |
+| Upload rhythm | Tue + Fri 7 PM long, Sun 5 PM live | Daily 1 Short (long video from cut happened or fresh tip) |
 | Audience promise | "Yahan seekhoge, live sawal poochhoge, community milegi" | "60 second mein ek security tip" |
-| Har video ka CTA | Comment mein level likho + Sunday live | "Poora video @AIVIDARKNET par hai" |
+| Every video of CTA | In the comments level write + Sunday live | "Poora video @AIVIDARKNET par hai" |
 | Success metric | Watch time, returning viewers, live attendance | Shorts views → hero channel clicks/subscribers |
 
-### Sakht rules (confusion khatam karne ke liye)
+### Strict rules (confusion finished to do)
 
-1. **Ek hi main brand naam: AIVI DARKNET.** "AIVI ETHICAL" aur "Darknet India" sirf team/member introduction mein aayenge, title/banner/description ki pehli line mein nahi.
-2. **Same video dono channels par upload nahi hoga.** Support par clip, hero par poora video — bas yahi model hai.
-3. **Har support Short ke description ki pehli line mein hero channel ka link** aur related long video ka link.
-4. **Banner dono par ek jaisa style** — same colours, same font, sirf ek shabd ka fark: hero par "Ethical Hacking Community", support par "60-Second Security Tips".
-5. **Profile photo dono par same logo.** Viewer ko ek nazar mein lage: ye ek hi family hai.
-6. Jab hero channel 10,000 subscribers cross kare, tab support channel ko dusri series (jaise sirf Bug Bounty) dene ka sochenge. Usse pehle nahi.
+1. **Only one main brand name: AIVI DARKNET.** "AIVI ETHICAL" and "Darknet India" only team/member introduction in will come, title/banner/description of first line in not.
+2. **Same video both channels on upload will not happen.** Support on clip, hero on the complete video — just this very model is.
+3. **Every support Short of description of first line in hero channel of link** and related long video of link.
+4. **Banner both on one like style** — same colours, same font, only one word of fark: hero on "Ethical Hacking Community", support on "60-Second Security Tips".
+5. **Profile photo both on same logo.** Viewer to one nazar in applied: this only one family is.
+6. When hero channel 10,000 subscribers cross do, then support channel to other series (like only Bug Bounty) giving of sochenge. From that first/before not.
 
 ### Channel trailer / featured video
 
-- Hero channel par channel trailer = "2027 Mein Ethical Hacker Kaise Banein? 90-Day Roadmap" (January ki pehli video).
-- Returning subscribers ke liye featured = sabse recent Sunday live ya sabse zyada views wala long video.
-- Support channel par featured = sabse zyada views wala Short, description mein hero channel ka link pinned.
+- Hero on the channel channel trailer = "2027 Mein Ethical Hacker Kaise Banein? 90-Day Roadmap" (January of first video).
+- Returning subscribers for featured = most recent Sunday live or the most views long video.
+- Support on the channel featured = the most views Short, in the description hero channel of link pinned.
 
 ---
 
@@ -98,103 +98,103 @@ Ek tip roz, saal bhar mein 365 tips. Subscribe karke saath chalo. 🛡️
 #CyberSecurityTips #EthicalHacking #AIVIDARKNET
 ```
 
-### About likhne ke peeche ka SEO logic
+### About writing behind of SEO logic
 
-- Pehli line mein teen search shabd: **ethical hacking, cybersecurity, community** — YouTube aur Google dono samjhenge channel kis baare mein hai.
-- Schedule About mein likha hai — viewer ko pata hai kab aana hai, ye returning viewers banata hai.
-- Dusre channel ka mention dono taraf — traffic dono direction mein flow karega, lekin hero ki taraf zyada.
-- Disclaimer hai, lekin hook ke baad — trust bhi, click bhi.
+- First line in three search word: **ethical hacking, cybersecurity, community** — YouTube and Google both samjhenge channel kis about is.
+- Schedule About in written is — viewer to is known when to come is, this returning viewers makes is.
+- Other channel of mention both towards — traffic both direction in flow will do, but hero towards more.
+- Disclaimer is, but hook after — trust also, click also.
 
 ---
 
-## 3) 5 Playlists — Naam Aur Unme Kya Jayega
+## 3) 5 Playlists — Name And Unme What Will go
 
-Playlist ka kaam: ek video dekhne wale ko dusra, teesra video dikhana. Session time badhega toh YouTube channel ko zyada recommend karega.
+Playlist of work: one video viewers to other, third video dikhana. Session time badhega then YouTube channel to more recommend will do.
 
-### Playlist 1: Ethical Hacker Bano — Beginner Roadmap
-- **Kya jayega:** Roadmap videos, networking/Linux basics, "kaise shuru karein" wale saare videos, career guidance.
-- **Order:** Pehla video = 90-Day Roadmap. Baaki videos seekhne ke order mein, upload date ke order mein nahi.
+### Playlist 1: Ethical Hacker Become — Beginner Roadmap
+- **What will go:** Roadmap videos, networking/Linux basics, "kaise shuru karein" saare videos, career guidance.
+- **Order:** First video = 90-Day Roadmap. Remaining videos learning of order in, upload date of order in not.
 - **Description:** "Zero se ethical hacker banne ka step-by-step roadmap. Pehle video se shuru karo, order mein dekho."
 
-### Playlist 2: Account Aur Phone Safety
-- **Kya jayega:** Password, OTP, 2FA, Google account checklist, phone hack signs, scam awareness.
-- **Kyun important:** Ye topics aam aadmi search karta hai — channel ke bahar ke log yahin se aayenge.
+### Playlist 2: Account And Phone Safety
+- **What will go:** Password, OTP, 2FA, Google account checklist, phone hack signs, scam awareness.
+- **Why important:** This topics common person search does is — channel outside of log yahin from will come.
 - **Description:** "Tumhara account, phone aur paisa safe rakhne ke practical tareeke — simple Hinglish mein."
 
 ### Playlist 3: Dark Web — Myth vs Reality
-- **Kya jayega:** Dark web/deep web explainers, Tor, myths todne wale videos.
-- **Dhyan:** Title aur thumbnail mein curiosity, andar sirf sach aur safety. Sensational illegal content bilkul nahi.
+- **What will go:** Dark web/deep web explainers, Tor, myths breaking videos.
+- **Attention:** Title and thumbnail in curiosity, inside only truth and safety. Sensational illegal content not at all.
 - **Description:** "Dark web ke baare mein jhooth bahut hai. Yahan sirf facts, safety aur sahi jaankari milegi."
 
-### Playlist 4: Bug Bounty Aur Pentesting Labs
-- **Kya jayega:** Bug bounty roadmap, legal lab walkthroughs, vulnerability samjhane wale videos, report writing.
-- **Rule:** Har video mein clear bolo — practice sirf legal labs / permission ke saath.
+### Playlist 4: Bug Bounty And Pentesting Labs
+- **What will go:** Bug bounty roadmap, legal lab walkthroughs, vulnerability samjhane videos, report writing.
+- **Rule:** Every in the video clear speak — practice only legal labs / permission with.
 - **Description:** "Bug bounty aur web pentesting seekho legal labs mein, sahi tareeke se."
 
 ### Playlist 5: Sunday Live Q&A — Community Sessions
-- **Kya jayega:** Har Sunday live ki recording, topic ke hisaab se title ke saath.
-- **Kaam:** Jo live miss kare, woh yahan dekhe; naye viewer ko community ki energy dikhe.
+- **What will go:** Every Sunday live of recording, topic according to title with.
+- **Work:** Which live miss do, that here saw; new viewer to community of energy appears.
 - **Description:** "Har Sunday 5 PM live session ki recordings. Agle live mein apna sawal lekar aao."
 
 ### Playlist rules
 
-1. Har long video upload ke turant baad sahi playlist mein add karo — bhoolna mana hai.
-2. Playlist ke pehle 3 videos hamesha sabse strong rakho (sabse zyada CTR/retention wale).
-3. Description template mein related playlist ka link hamesha do (neeche template dekho).
-4. Support channel par sirf 2 playlists: "60-Second Security Tips" aur "Scam Alert Shorts".
+1. Every long video upload of immediately after correct playlist in add do — to forget mana is.
+2. Playlist before 3 videos always most strong keep (the most CTR/retention).
+3. Description template in related playlist of link always do (below template see).
+4. Support on the channel only 2 playlists: "60-Second Security Tips" and "Scam Alert Shorts".
 
 ---
 
-## 4) Title Formula — 10 Examples (Purana Style vs Naya Style)
+## 4) Title Formula — 10 Examples (Old Style vs New Style)
 
 ### Formula
 
-**[Viewer ka sawal / darr / fayda] + [clear topic] + [number ya time, agar fit ho]**
+**[Viewer of question / fear / benefit] + [clear topic] + [number or time, if fit be]**
 
 Rules:
-- 50 characters ke andar rakhne ki koshish — mobile par poora title dikhe.
-- Pehle 5 shabd sabse important — wahi search aur click decide karte hain.
-- "||" aur channel ka naam title mein kabhi nahi. Channel naam thumbnail/logo se dikhta hai.
-- Ek title, ek vaada. Video mein woh vaada poora karo, warna retention girega.
-- Hinglish rakho — hamari audience waisa hi search karti hai: "kaise bane", "kaise karein", "kya hai".
+- 50 characters inside keeping of effort — mobile on complete title appears.
+- First/before 5 word most important — that same search and click decide do are.
+- "||" and channel of name in the title never. Channel name thumbnail/logo from looks.
+- One title, one promise. In the video that promise complete, otherwise retention girega.
+- Hinglish keep — our audience like that search does is: "kaise bane", "kaise karein", "kya hai".
 
 ### 10 examples
 
-| # | ❌ Purana kamzor style | ✅ Naya style | Kyun behtar hai |
+| # | ❌ Old weak style | ✅ New style | Why better is |
 |---|---|---|---|
-| 1 | cloud server exposure in web \|\| Bug Bounty \|\| contents hidden by Anymshacker047 II AIVI DARKNET | Cloud Server Galti Se Public Ho Gaya? Bug Bounty Mein Aise Milta Hai | Sawal + curiosity + topic clear |
-| 2 | ethical hacking tutorial part 1 \|\| AIVI DARKNET | Ethical Hacker Kaise Banein? 90-Day Roadmap (Beginners) | Search wala sawal seedha title mein |
-| 3 | password hacking methods explained hindi | Hacker Tumhara Password Kaise Guess Karta Hai? | Darr + curiosity, viewer khud ko dekhta hai |
-| 4 | dark web truth \|\| deep web secrets revealed | Dark Web — Myth vs Reality: Sach Kya Hai? | Myth todne ka vaada, sensational nahi |
-| 5 | mobile hack signs \|\| phone security tips | Phone Hack Hone Ke 7 Signs (Abhi Check Karo) | Number + turant action |
-| 6 | bug bounty for beginners \|\| full guide | Bug Bounty Mein Pehla Bug Kaise Milega? Beginner Roadmap | Result-focused: "pehla bug" |
-| 7 | google account security settings tutorial | Google Account Secure Karne Ki 10 Settings (5 Minute) | Number + time = asaan lagta hai |
-| 8 | otp scam awareness \|\| fraud call recording | OTP Maangne Wala Call Aaye Toh Ye Karo | Situation-based, share hone wala title |
-| 9 | website vulnerability check \|\| pentesting basics | Apni Website Secure Hai Ya Nahi? 5 Minute Mein Check Karo | "Apni" shabd = personal fayda |
-| 10 | tor browser kya hai \|\| darknet india live | Tor Browser Asliyat Mein Kya Karta Hai? | "Asliyat" = myth todne ki curiosity |
+| 1 | cloud server exposure in web \|\| Bug Bounty \|\| contents hidden by Anymshacker047 II AIVI DARKNET | Cloud Server Mistake From Public Is done? Bug Bounty In Like this Resembles | Question + curiosity + topic clear |
+| 2 | ethical hacking tutorial part 1 \|\| AIVI DARKNET | Ethical Hacker How Become? 90-Day Roadmap (Beginners) | Search question direct in the title |
+| 3 | password hacking methods explained hindi | Hacker Your Password How Guess Does Is? | Fear + curiosity, viewer itself to sees is |
+| 4 | dark web truth \|\| deep web secrets revealed | Dark Web — Myth vs Reality: Truth What Is? | Myth breaking of promise, sensational not |
+| 5 | mobile hack signs \|\| phone security tips | Phone Hack Being Of 7 Signs (Right now Check Do) | Number + immediately action |
+| 6 | bug bounty for beginners \|\| full guide | Bug Bounty In First Bug How Will be received? Beginner Roadmap | Result-focused: "pehla bug" |
+| 7 | google account security settings tutorial | Google Account Secure Doing Of 10 Settings (5 Minute) | Number + time = easy it seems |
+| 8 | otp scam awareness \|\| fraud call recording | OTP Maangne Call Came Then This Do | Situation-based, share being title |
+| 9 | website vulnerability check \|\| pentesting basics | Own Website Secure Is Or Not? 5 Minute In Check Do | "Apni" word = personal benefit |
+| 10 | tor browser what is \|\| darknet india live | Tor Browser Reality In What Does Is? | "Asliyat" = myth breaking of curiosity |
 
-### Title likhne se pehle 3 sawal
+### Title writing before 3 question
 
-1. Kya beginner ko 3 second mein samajh aayega video kis baare mein hai?
-2. Kya title mein viewer ka fayda, darr ya sawal hai — ya sirf topic ka naam?
-3. Kya ye wohi shabd hain jo log YouTube search mein likhte hain?
+1. What beginner to 3 second in understanding will come video kis about is?
+2. What in the title viewer of benefit, fear or question is — or only topic of name?
+3. What this wohi word are which log YouTube search in write are?
 
-Teeno ka jawab "haan" ho tabhi title final.
+All three of answer "haan" be only then title final.
 
 ---
 
 ## 5) Thumbnail Rules
 
-Thumbnail ka ek hi kaam hai: **scroll rokna**. Title jo kehta hai, thumbnail use dohrata nahi — use aage badhata hai.
+Thumbnail of only one work is: **scroll to stop**. Title which says is, thumbnail it dohrata not — it ahead badhata is.
 
-1. **Sirf 3–4 bade shabd.** Example: "HACKER BANNA HAI?", "PASSWORD SAFE HAI?", "7 SIGNS", "MYTH YA SACH?"
-2. **Title aur thumbnail alag baat kahein.** Title: "Phone Hack Hone Ke 7 Signs" → Thumbnail: "PHONE HACK?" Dono milkar poori kahani, alag-alag aadhi.
-3. **Ek face, bada expression** (hairani/darr/focus) ya ek bada object (phone, lock, shield). Bheed-bhaad wala thumbnail mobile par dikhta hi nahi.
-4. **2–3 colours max, high contrast.** Dark background + safed/peela text hamari brand pehchan banegi. Har thumbnail ek hi style — viewer bina naam padhe pehchan le: ye AIVI DARKNET hai.
-5. **Mobile size par test karo.** Thumbnail ko chhota karke dekho — agar 2 second mein padh nahi paaye, toh text bada karo, shabd kam karo.
-6. **Bottom-right corner khaali rakho** — wahan video duration ka stamp aata hai, important text wahan mat rakho.
-7. **Jhootha vaada nahi.** Thumbnail mein jo dikhaya, video ke pehle 60 second mein uska jawab shuru ho jana chahiye, warna log turant nikal jayenge aur retention marega.
-8. **Har video ke 2 thumbnail banao**, ek choose karo. Jo video 7 din mein channel average se kam CTR laaye, uska thumbnail badal kar dobara test karo (analytics section dekho).
+1. **Only 3–4 big word.** Example: "HACKER BANNA HAI?", "PASSWORD SAFE HAI?", "7 SIGNS", "MYTH YA SACH?"
+2. **Title and thumbnail separate thing kahein.** Title: "Phone Hack Hone Ke 7 Signs" → Thumbnail: "PHONE HACK?" Both milkar complete story, separate half.
+3. **One face, big expression** (surprise/fear/focus) or one big object (phone, lock, shield). Crowd-bhaad thumbnail mobile on looks not.
+4. **2–3 colours max, high contrast.** Dark background + white/yellow text our brand identity will be made. Every thumbnail only one style — viewer without name read identity le: this AIVI DARKNET is.
+5. **Mobile size on test do.** Thumbnail to small by doing see — if 2 second in padh not got, then text big do, word less do.
+6. **Bottom-right corner empty keep** — there video duration of stamp comes is, important text there do not keep.
+7. **False promise not.** Thumbnail in which showed, video before 60 second in its answer start be to go is needed, otherwise log immediately nikal will go and retention marega.
+8. **Every video of 2 thumbnail make**, one choose do. Which video 7 per day channel average less than CTR laaye, its thumbnail by changing again test do (analytics section see).
 
 ---
 
@@ -242,7 +242,7 @@ Roz ek security tip ke liye subscribe karo. 🛡️
 #CyberSecurityTips #EthicalHacking #AIVIDARKNET
 ```
 
-### 6C) Pinned comment templates (video ke hisaab se ek chuno)
+### 6C) Pinned comment templates (video according to one choose)
 
 1. **Level wala (default):** "Tumhara level kya hai — Beginner, Intermediate ya Advanced? Comment karo, next video main sabse zyada comments wale level par banaunga. 👇"
 2. **Sawal wala:** "Video dekhne ke baad ek sawal: tumne apne account par 2FA on kiya hai ya nahi? Sach-sach batao, koi judge nahi karega. 😄"
@@ -252,7 +252,7 @@ Roz ek security tip ke liye subscribe karo. 🛡️
 
 **Pinned comment rule:** Video publish hote hi pinned comment lagao, aur pehle 2 ghante har comment ka jawab do. Early comments = YouTube ko signal ki video par baatcheet ho rahi hai.
 
-### 6D) Community post ke 8 ready examples
+### 6D) Community post of 8 ready examples
 
 Hafte mein 2 post: Wednesday (poll/sawal) aur Saturday (teaser/challenge). Polls sabse zyada engagement laate hain kyunki jawab dena asaan hai.
 
@@ -272,87 +272,87 @@ Hafte mein 2 post: Wednesday (poll/sawal) aur Saturday (teaser/challenge). Polls
 
 ---
 
-## 7) Weekly Analytics Checklist — Numbers Dekh Kar Decision Kaise Lein
+## 7) Weekly Analytics Checklist — Numbers See Do Decision How Take
 
-### Kab aur kitni der
+### When and how much delay
 
-- **Har Monday, 30 minute.** Pichhle hafte ke numbers dekho, ek page par likho, ek decision lo.
-- Roz analytics mat dekho — chhote channel par roz ke numbers sirf mood kharab karte hain, signal hafte mein milta hai.
-- Compare hamesha **apne pichhle 4 hafte ke average** se karo, bade channels se nahi.
+- **Every Monday, 30 minute.** Last week of numbers see, one on the page write, one decision take.
+- Daily analytics do not see — small on the channel daily numbers only mood bad do are, signal per week resembles.
+- Compare always **own previous 4 week of average** from do, big channels from not.
 
-### Teen main numbers aur unka matlab
+### Three main numbers and their meaning
 
-#### 1) CTR (Click-Through Rate) — Title + Thumbnail ka report card
+#### 1) CTR (Click-Through Rate) — Title + Thumbnail of report card
 YouTube Studio → Content → video → Impressions click-through rate.
 
-| CTR | Matlab | Decision |
+| CTR | Meaning | Decision |
 |---|---|---|
-| 2% se kam | Title/thumbnail scroll nahi rok pa raha | Thumbnail badlo, title mein sawal/fayda lao. Topic wahi rakho, packaging badlo |
-| 2–5% | Chhote channel ke liye theek-thaak | Ek cheez test karo: ya thumbnail text, ya title ke pehle 5 shabd |
-| 5–8% | Achha hai | Is style ko note karo, agle videos mein repeat karo |
-| 8% se zyada | Bahut strong | Isi topic par sequel / part 2 banao |
+| 2% less than | Title/thumbnail scroll not rok pa ongoing | Thumbnail change, in the title question/benefit lao. Topic that same keep, packaging change |
+| 2–5% | Small channel for okay-thaak | One cheez test do: or thumbnail text, or title before 5 word |
+| 5–8% | Good is | Is style to note do, next videos in repeat do |
+| 8% more than | Very strong | This same topic on sequel / part 2 make |
 
-Dhyan: CTR tabhi matlab rakhta hai jab impressions kuchh sau se zyada hon. 50 impressions par CTR dekh kar ghabrana nahi.
+Attention: CTR only then meaning keeps is when impressions something sau more than be. 50 impressions on CTR see do ghabrana not.
 
-#### 2) Retention (Average View Duration / % viewed) — Video ke andar ki quality
+#### 2) Retention (Average View Duration / % viewed) — Video inside of quality
 YouTube Studio → Content → video → Audience retention graph.
 
-| Signal | Matlab | Decision |
+| Signal | Meaning | Decision |
 |---|---|---|
-| Pehle 30 second mein 50%+ log nikal gaye | Hook kamzor hai, intro lamba hai | Agli video seedha sawal/vaade se shuru karo, intro 10 second se kam |
-| Graph beech mein achanak gira | Woh hissa boring/confusing hai | Us topic ko chhota karo ya example se samjhao; chapters lagao |
-| Retention 40% se zyada (8–10 min video par) | Content pakad raha hai | Isi format/length ko repeat karo |
-| End tak 25%+ log ruke | Loyal audience ban rahi hai | End mein next video ka vaada karo, series banao |
+| First/before 30 second in 50%+ log nikal went | Hook weak is, intro long is | Next video direct question/vaade from start, intro 10 second less than |
+| Graph in the middle achanak fell | That part boring/confusing is | Us topic to small do or example from explain; chapters apply |
+| Retention 40% more than (8–10 min video on) | Content pakad ongoing is | This same format/length to repeat do |
+| End until 25%+ log stopped | Loyal audience is being made | End in next video of promise do, series make |
 
-#### 3) Subscribers per video — Kaun sa topic community banata hai
-YouTube Studio → Content → har video ke "Subscribers" column.
+#### 3) Subscribers per video — Which topic community makes is
+YouTube Studio → Content → every video of "Subscribers" column.
 
-| Signal | Matlab | Decision |
+| Signal | Meaning | Decision |
 |---|---|---|
-| Ek video baakiyon se 3x zyada subscribers laaya | Ye topic audience ko chahiye | Isi topic par 2–3 aur videos + playlist mein upar rakho |
-| Views zyada, subscribers kam | Log dekhe aur chale gaye — CTA/community promise kamzor | Video mein live/community ka vaada clear karo, pinned comment strong karo |
-| Shorts se subscribers aa rahe, long se nahi | Discovery Shorts se hai, gehraai long mein kam | Har Short ko related long video se jodo; long ka hook sudharo |
-| Koi video subscribers nahi la raha | Topic ya packaging dono kamzor | Pehle packaging (title/thumbnail) badlo, phir bhi na chale toh topic chhodo |
+| One video baakiyon from 3x more subscribers laaya | This topic audience to is needed | This same topic on 2–3 and videos + playlist in above keep |
+| Views more, subscribers less | Log saw and ran went — CTA/community promise weak | In the video live/community of promise clear do, pinned comment strong do |
+| Shorts from subscribers aa ongoing, long from not | Discovery Shorts from is, gehraai long in less | Every Short to related long video from connect; long of hook sudharo |
+| Any video subscribers not la ongoing | Topic or packaging both weak | First/before packaging (title/thumbnail) change, even then not ran then topic leave |
 
-### Monday 30-minute checklist (tick karte jao)
+### Monday 30-minute checklist (tick do go)
 
-- [ ] Pichhle hafte ki har video ka CTR, retention %, subscribers likha?
-- [ ] Sabse achhi video kaun si thi — aur **kyun**? (Topic? Title? Thumbnail?)
-- [ ] Sabse kamzor video ka ek hi kaaran chuna? (Packaging ya content — dono ek saath mat badlo, warna pata nahi chalega kya kaam kiya)
-- [ ] Traffic source dekha? (Search aa raha hai toh SEO kaam kar raha hai; Shorts se aa raha hai toh Shorts badhao; Suggested aa raha hai toh topic sahi direction mein hai)
-- [ ] Ek thumbnail ya title badal kar test par lagaya?
-- [ ] Is hafte ke 2 long video topics pichhle data se chune — jeetne wale topic ka sequel rakha?
-- [ ] Community post poll ka result video plan mein shamil kiya?
-- [ ] Numbers ek notebook/sheet mein date ke saath likhe? (Trend tabhi dikhega jab record hoga)
+- [ ] Last week of every video of CTR, retention %, subscribers written?
+- [ ] Most achhi video which was — and **why**? (Topic? Title? Thumbnail?)
+- [ ] Most weak video of only one reason lime? (Packaging or content — both together do not change, otherwise will not be known what work did)
+- [ ] Traffic source saw? (Search is coming then SEO working is; Shorts from is coming then Shorts badhao; Suggested is coming then topic correct direction in is)
+- [ ] One thumbnail or title by changing test on lagaya?
+- [ ] This week of 2 long video topics previous data from chosen — jeetne topic of sequel kept?
+- [ ] Community post poll of result video plan in shamil did?
+- [ ] Numbers one notebook/sheet in date with written? (Trend only then will be visible when record will be)
 
-### Decision ke 4 sunehre rules
+### Decision of 4 golden rules
 
-1. **Ek hafte mein ek hi badlav test karo.** Title aur thumbnail dono badal diye toh seekha kuch nahi.
-2. **Video ko 7 din do.** Pehle 24 ghante ke numbers par video ko fail ghoshit mat karo — search wale videos dheere uthte hain.
-3. **Jeetne wale topic ko double karo, haarne wale ko pehle sudharo phir chhodo.** Ek flop ka matlab topic galat nahi, packaging bhi ho sakti hai.
-4. **Subscribers se zyada returning viewers dekho.** Wapas aane wale log hi community hain; wahi live mein aayenge, wahi aage chal kar clients/team banenge.
+1. **One per week only one change test do.** Title and thumbnail both changed then learned nothing.
+2. **Video to 7 day do.** First/before 24 hours of numbers on video to fail ghoshit do not do — search videos slowly get up are.
+3. **Jeetne topic to double do, haarne to first/before sudharo then leave.** One flop of meaning topic wrong not, packaging also it is possible.
+4. **Subscribers more than returning viewers see.** Back coming log community are; that same live in will come, that same ahead run do clients/team will be made.
 
-### January ka data goal
+### January of data goal
 
-January ke end tak sirf ye pata lagana hai:
-1. Kaun sa pillar (Practical / Safety / Career) sabse zyada CTR + retention laata hai?
-2. Shorts se hero channel par kitne log aa rahe hain?
-3. Sunday live mein kitne log rukte hain aur sawal poochhte hain?
+January of end until only this to find out is:
+1. Which pillar (Practical / Safety / Career) the most CTR + retention laata is?
+2. Shorts from hero on the channel how many log aa ongoing are?
+3. Sunday live in how many log stop are and question poochhte are?
 
-February ka calendar inhi teen jawabon par banega — andaz se nahi, data se.
+February of calendar these same three jawabon on will be made — andaz from not, data from.
 
 ---
 
-## Quick Reference — Roz Ka System
+## Quick Reference — Daily System
 
-| Din | Hero (@AIVIDARKNET) | Support (@AIVI-DARKNET-ETHICAL) |
+| Day | Hero (@AIVIDARKNET) | Support (@AIVI-DARKNET-ETHICAL) |
 |---|---|---|
 | Monday | Analytics 30 min + script | Short upload |
-| Tuesday | **Long video 7 PM** + pinned comment | Short (usi video ki clip) |
+| Tuesday | **Long video 7 PM** + pinned comment | Short (that same video of clip) |
 | Wednesday | Community poll post | Short upload |
-| Thursday | Next video ki shooting/editing | Short upload |
-| Friday | **Long video 7 PM** + pinned comment | Short (usi video ki clip) |
+| Thursday | Next video of shooting/editing | Short upload |
+| Friday | **Long video 7 PM** + pinned comment | Short (that same video of clip) |
 | Saturday | Community teaser/challenge post | Short upload |
-| Sunday | **Live 5 PM** + recording playlist mein | Live ka best clip Short |
+| Sunday | **Live 5 PM** + recording playlist in | Live of best clip Short |
 
-**Ek line mein poora playbook:** Ek hero channel, ek vaada har video mein, title mein viewer ka sawal, thumbnail mein 3 shabd, aur har Monday data dekh kar ek decision.
+**One line in complete playbook:** One hero channel, one promise every in the video, in the title viewer of question, thumbnail in 3 word, and every Monday data see do one decision.

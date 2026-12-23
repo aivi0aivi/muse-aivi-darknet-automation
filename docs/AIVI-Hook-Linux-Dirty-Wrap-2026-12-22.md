@@ -5,16 +5,16 @@
 - **Script:** `AIVI-Short-Script-Linux-Dirty-Wrap-2026-12-22.md` (28 sentences)
 - **Topic:** Linux Dirty Wrap, CVE-2026-145930
 - **Style choice:** Style 2 Dark Neon Terminal
-- **Style wajah:** Hacker/technical/CVE topic hai.
+- **Style reason:** Hacker/technical/CVE topic is.
 - **Source:** https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html
-- **Voice:** Voice 1 FINAL; Devanagari sirf voice/TTS ke liye, screen par nahi dikhegi
-- **Screen copy:** Title, description, pinned comment, cover aur subtitles sab Indian Hinglish Roman
-- **Layout:** Upar AIVI DARKNET badge + LINUX DIRTY WRAP topic tag + bada bold title, beech mein sentence ke key word se related ek bada full-frame visual, subtitle 65–72% safe zone mein alag saaf band aur key word peela. Text ke upar text, duplicate subtitle text, khaali frame aur footer bilkul nahi. Template max 2 scene. Asal motion graphics chahiye, static icon band.
-- **QA:** Render se pehle automatic QA pass hona chahiye; pehle 3 scene saaf hon tabhi poora render.
-- **Accuracy:** Ye local privilege-escalation khami hai. Pehle machine par normal user/local access chahiye; bina login internet hamla nahi kehna.
-- **Status:** Hook/title/cover final. Chain aage: Shorts Scripter → Competitor Spy → batch production → QA + Final Check APPROVED ke bina final nahi. Kuch publish/upload nahi karna.
+- **Voice:** Voice 1 FINAL; Devanagari only voice/TTS for, not on screen will be visible
+- **Screen copy:** Title, description, pinned comment, cover and subtitles all Indian Hinglish Roman
+- **Layout:** AIVI DARKNET badge at the top + LINUX DIRTY WRAP topic tag + big bold title, in the middle sentence of related to the key word one big full-frame visual, subtitle 65–72% safe zone in separate clear band and the key word in yellow. Text over text, duplicate subtitle text, empty frame and absolutely no footer. Template max 2 scene. Real motion graphics is needed, no static icons.
+- **QA:** Before rendering automatic QA pass to be is needed; the first 3 scenes clean be only then the full render.
+- **Accuracy:** This local privilege-escalation flaw is. First/before machine on normal user/local access is needed; without login internet attack do not say.
+- **Status:** Hook/title/cover final. Chain ahead: Shorts Scripter → Competitor Spy → batch production → QA + Without Final Check APPROVED final not. Some publish/upload do not do.
 
-## Final hook — pehle 2 second kinetic slam (96/100)
+## Final hook — the first 2 seconds kinetic slam (96/100)
 
 > **“Normal user... ek second mein root?”**
 
@@ -55,11 +55,11 @@ Clarity line:
 
 > **EK SECOND MEIN ROOT?**
 
-Cover note: Dark neon terminal background, red-blue neon glow, normal user se root tak badhta terminal visual. Cover text frame mein poora dikhega, katega nahi. Neeche koi footer nahi.
+Cover note: Dark neon terminal background, red-blue neon glow, normal user from root until increases terminal visual. Cover text frame in will be fully visible, will not be cut off. Below any no footer.
 
 ### Cover options
 
 1. **EK SECOND MEIN ROOT?** — final
 2. NORMAL USER = ROOT?
 3. LINUX DIRTY WRAP?
-4. ROOT BAN GAYA!
+4. ROOT BECAME!

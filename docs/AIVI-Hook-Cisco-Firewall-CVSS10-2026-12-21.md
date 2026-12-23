@@ -3,16 +3,16 @@
 - **Date:** 21 Dec 2026
 - **Channel:** AIVI DARKNET (@AIVIDARKNET) — Long 1920x1080, 6–7 minute
 - **Script:** `AIVI-Long-Script-Cisco-Firewall-CVSS10-2026-12-21.md` (62 sentences)
-- **Topic:** Cisco Firewall CVSS 10.0, CVE-2026-131524, asal attacks mein exploit
+- **Topic:** Cisco Firewall CVSS 10.0, CVE-2026-131524, real attacks in exploit
 - **Source:** https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html
-- **Voice:** Voice 1 FINAL; Devanagari sirf voice/TTS ke liye, screen par nahi dikhegi
-- **Screen copy:** Title, description, pinned comment, thumbnail aur subtitles sab Indian Hinglish Roman
-- **Style:** Dark neon terminal — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + CISCO FIREWALL topic tag, har scene par badalta bada bold title, script ke key words se related full-frame animation, Indian Hinglish subtitle mein key word peela
-- **Footer:** Neeche “CYBER SECURITY • HINDI MEIN” footer/box bilkul nahi aayega
-- **Accuracy:** Flaw VPN web server mein hai. Remote-access VPN on hone ki shart title/description mein saaf rakhi gayi hai.
-- **Status:** Hook/title/thumbnail final. Chain aage: Shorts Scripter → Competitor Spy → batch production → Final Check APPROVED ke bina final nahi. Kuch publish/upload nahi karna.
+- **Voice:** Voice 1 FINAL; Devanagari only voice/TTS for, not on screen will be visible
+- **Screen copy:** Title, description, pinned comment, thumbnail and subtitles all Indian Hinglish Roman
+- **Style:** Dark neon terminal — black/dark navy background, red-blue neon glow, above AIVI DARKNET + CISCO FIREWALL topic tag, every scene on changing big bold title, script of key words from related full-frame animation, Indian Hinglish subtitle in the key word in yellow
+- **Footer:** Below “CYBER SECURITY • HINDI MEIN” footer/box not at all will come
+- **Accuracy:** Flaw VPN web server in is. Remote-access VPN on being of shart title/in the description clear kept went is.
+- **Status:** Hook/title/thumbnail final. Chain ahead: Shorts Scripter → Competitor Spy → batch production → Without Final Check APPROVED final not. Some publish/upload do not do.
 
-## Final hook — pehle 2 second kinetic slam (96/100)
+## Final hook — the first 2 seconds kinetic slam (96/100)
 
 > **“Firewall hi hack ho gaya?”**
 
@@ -71,4 +71,4 @@ Thumbnail note: Black/dark navy background, red-blue neon glow, crack hoti firew
 - SAP NetWeaver Long
 - AI Hacker Citrix Short
 
-Queue topics script file ke aakhir mein hain; unpar kaam chain ke hisaab se hoga.
+Queue topics script file of finally in are; unpar work chain according to will be.

@@ -8,63 +8,63 @@ import { api, type ApiResponse } from "./api";
 const FIELDS = actionFields<typeof Actions>();
 type Item = ApiResponse<typeof api, "getWorkspace">["items"][number];
 type Social = ApiResponse<typeof api, "getWorkspace">["socials"][number];
-type Filter = "sab" | "ready" | "scheduled" | "done";
+type Filter = "all" | "ready" | "scheduled" | "done";
 
 const SETUP_STEPS = [
   {
     key: "project",
-    title: "Google Cloud project banao",
+    title: "Create a Google Cloud project",
     detail:
-      "console.cloud.google.com par Aivi Ethical wale Google account se login karo, AIVI Uploader naam ka project banao.",
+      "Log in at console.cloud.google.com with the Google account for Aivi Ethical and create a project named AIVI Uploader.",
     link: "https://console.cloud.google.com",
-    linkLabel: "Google Cloud kholo",
+    linkLabel: "Open Google Cloud",
   },
   {
     key: "api",
-    title: "YouTube Data API v3 Enable karo",
+    title: "Enable the YouTube Data API v3",
     detail: "Left menu → APIs & Services → Library → YouTube Data API v3 → Enable.",
     link: "https://console.cloud.google.com/apis/library",
-    linkLabel: "API Library kholo",
+    linkLabel: "Open the API Library",
   },
   {
     key: "consent",
     title: "OAuth consent screen (External)",
     detail:
-      "App name AIVI Uploader rakho. Test users mein apna wahi email add karo jisse Aivi Ethical channel hai — ye zaroori hai, warna login nahi hoga.",
+      "Set the app name to AIVI Uploader. Under test users, add the same email that owns the Aivi Ethical channel — this is required, otherwise login will not work.",
     link: "https://console.cloud.google.com/apis/credentials/consent",
-    linkLabel: "Consent screen kholo",
+    linkLabel: "Open the consent screen",
   },
   {
     key: "credentials",
     title: "OAuth client ID — Desktop app — JSON download",
     detail:
-      "Credentials → Create Credentials → OAuth client ID → Desktop app → Download JSON. File Muse ko bhejo, yahan workspace mein secret mat dalo.",
+      "Credentials → Create Credentials → OAuth client ID → Desktop app → Download JSON. Send the file to Muse; do not put the secret in this workspace.",
     link: "https://console.cloud.google.com/apis/credentials",
-    linkLabel: "Credentials kholo",
+    linkLabel: "Open Credentials",
   },
   {
     key: "login",
-    title: "Ek baar login permission (Allow)",
+    title: "One-time login permission (Allow)",
     detail:
-      "Muse login chalayega, Boss account chun kar Allow karna. 'Google hasn't verified this app' aaye toh Advanced → Go to AIVI Uploader — apni hi app hai.",
+      "Muse will run the login; choose the Boss account and click Allow. If 'Google hasn't verified this app' appears, go to Advanced → Go to AIVI Uploader — it is our own app.",
     link: "",
     linkLabel: "",
   },
   {
     key: "test-upload",
-    title: "Pehla test upload",
+    title: "First test upload",
     detail:
-      "Ho gaya ✓ Dono channel par private test upload safal raha, private lock nahi laga.",
+      "Done ✓ Private test uploads succeeded on both channels and no private lock was applied.",
     link: "",
     linkLabel: "",
   },
   {
     key: "audit",
-    title: "YouTube API audit (agar lock aaye)",
+    title: "YouTube API audit (if a lock appears)",
     detail:
-      "Lock nahi laga, isliye audit ki zaroorat nahi padi. Aage kabhi lock aaye toh ye form bharenge.",
+      "No lock was applied, so no audit was needed. If a lock ever appears later, we will fill in this form.",
     link: "https://support.google.com/youtube/contact/yt_api_form",
-    linkLabel: "Audit form kholo",
+    linkLabel: "Open the audit form",
   },
 ];
 
@@ -73,11 +73,11 @@ const STATUS_LABEL: Record<Item["uploadStatus"], string> = {
   scheduled: "SCHEDULED",
   uploaded: "UPLOADED",
   public: "PUBLIC ✓",
-  paused: "ROKA HUA",
+  paused: "PAUSED",
 };
 const CHECK_LABEL: Record<Item["finalCheck"], string> = {
   approved: "FINAL CHECK ✓ APPROVED",
-  pending: "FINAL CHECK BAKI",
+  pending: "FINAL CHECK PENDING",
   rejected: "FINAL CHECK ✗ REJECTED",
 };
 const CHANNEL_LABEL: Record<Item["channel"], string> = {
@@ -91,7 +91,7 @@ const KIND_LABEL: Record<Item["kind"], string> = {
   reel: "REEL",
 };
 
-// Board ke teeno hisse — Boss ko sab ek list mein dikhe.
+// All three board sections — so the Boss sees everything in one list.
 const BOARD_SECTIONS: Array<{
   channel: Item["channel"];
   title: string;
@@ -104,29 +104,29 @@ const BOARD_SECTIONS: Array<{
     channel: "instagram",
     title: "Instagram Reels",
     handle: "@aivi0aivi",
-    schedule: "ROZ 2 REEL · DOPAHAR ~1:17 + SHAAM ~8:00 IST · SIRF FINAL CHECK ✓ APPROVED",
+    schedule: "2 REELS DAILY · AFTERNOON ~1:17 + EVENING ~8:00 IST · FINAL CHECK ✓ APPROVED ONLY",
     color: "#ff7aa8",
-    emptyText: "Abhi koi reel board par nahi hai.",
+    emptyText: "There is no reel on the board yet.",
   },
   {
     channel: "ethical",
     title: "YouTube Shorts",
     handle: "@AIVI-DARKNET-ETHICAL",
-    schedule: "ROZ 1 SHORT · SHAAM 7:30 IST PUBLIC",
+    schedule: "1 SHORT DAILY · PUBLIC 7:30 PM IST",
     color: "#ff2a3c",
-    emptyText: "Abhi koi Short queue mein nahi hai.",
+    emptyText: "There is no Short in the queue yet.",
   },
   {
     channel: "main",
     title: "YouTube Long",
     handle: "@AIVIDARKNET",
-    schedule: "MANGALVAAR + SHUKRAVAAR · SHAAM 7:00 IST",
+    schedule: "TUESDAY + FRIDAY · 7:00 PM IST",
     color: "#7db1ff",
-    emptyText: "Abhi koi long video board par nahi hai.",
+    emptyText: "There is no long video on the board yet.",
   },
 ];
 
-// Section ke andar: pehle scheduled (time ke hisaab se), phir ready, phir live/public.
+// Inside a section: scheduled first (by time), then ready, then live/public.
 function boardOrder(a: Item, b: Item): number {
   const rank = (i: Item) =>
     i.uploadStatus === "scheduled" ? 0 : i.uploadStatus === "ready" ? 1 : i.uploadStatus === "paused" ? 2 : 3;
@@ -136,7 +136,7 @@ function boardOrder(a: Item, b: Item): number {
 }
 
 function fmtIST(iso: string | null): string {
-  if (!iso) return "Slot nahi mila";
+  if (!iso) return "No slot assigned";
   const d = new Date(iso);
   if (Number.isNaN(d.getTime())) return iso;
   return (
@@ -152,7 +152,7 @@ function fmtIST(iso: string | null): string {
   );
 }
 
-// Aaj/kal ke slot ka ISO time IST mein (Asia/Calcutta = UTC+5:30, DST nahi).
+// ISO time in IST for today's/tomorrow's slot (Asia/Calcutta = UTC+5:30, no DST).
 function slotISO(daysAhead: number, hour = 19, minute = 30): string {
   const now = new Date();
   const istNow = new Date(now.getTime() + 5.5 * 60 * 60 * 1000);
@@ -167,27 +167,27 @@ function slotISO(daysAhead: number, hour = 19, minute = 30): string {
   return `${yy}-${mm}-${dd}T${hh}:${min}:00+05:30`;
 }
 
-// Har jagah ke slot presets: Shorts 7:30, Long 7:00, Instagram dopahar 1:17 / shaam 8:00.
+// Slot presets for each place: Shorts 7:30, Long 7:00, Instagram afternoon 1:17 / evening 8:00.
 function slotPresets(channel: Item["channel"]): Array<{ label: string; iso: string }> {
   if (channel === "instagram") {
     return [
-      { label: "Aaj dopahar ~1:17", iso: slotISO(0, 13, 17) },
-      { label: "Aaj shaam ~8:00", iso: slotISO(0, 20, 0) },
-      { label: "Kal dopahar ~1:17", iso: slotISO(1, 13, 17) },
-      { label: "Kal shaam ~8:00", iso: slotISO(1, 20, 0) },
+      { label: "Today afternoon ~1:17", iso: slotISO(0, 13, 17) },
+      { label: "Today evening ~8:00", iso: slotISO(0, 20, 0) },
+      { label: "Tomorrow afternoon ~1:17", iso: slotISO(1, 13, 17) },
+      { label: "Tomorrow evening ~8:00", iso: slotISO(1, 20, 0) },
     ];
   }
   if (channel === "main") {
     return [
-      { label: "Aaj 7:00", iso: slotISO(0, 19, 0) },
-      { label: "Kal 7:00", iso: slotISO(1, 19, 0) },
-      { label: "Parso 7:00", iso: slotISO(2, 19, 0) },
+      { label: "Today 7:00", iso: slotISO(0, 19, 0) },
+      { label: "Tomorrow 7:00", iso: slotISO(1, 19, 0) },
+      { label: "Day after tomorrow 7:00", iso: slotISO(2, 19, 0) },
     ];
   }
   return [
-    { label: "Aaj 7:30", iso: slotISO(0, 19, 30) },
-    { label: "Kal 7:30", iso: slotISO(1, 19, 30) },
-    { label: "Parso 7:30", iso: slotISO(2, 19, 30) },
+    { label: "Today 7:30", iso: slotISO(0, 19, 30) },
+    { label: "Tomorrow 7:30", iso: slotISO(1, 19, 30) },
+    { label: "Day after tomorrow 7:30", iso: slotISO(2, 19, 30) },
   ];
 }
 
@@ -200,20 +200,20 @@ function useCountdown(targetIso: string | null) {
   if (!targetIso) return "";
   const diff = new Date(targetIso).getTime() - now;
   if (Number.isNaN(diff)) return "";
-  if (diff <= 0) return "Time ho gaya — public check karo";
+  if (diff <= 0) return "The time has come — check that it is public";
   const mins = Math.floor(diff / 60000);
   const h = Math.floor(mins / 60);
   const m = mins % 60;
-  if (h >= 24) return `${Math.floor(h / 24)} din ${h % 24} ghante baki`;
-  if (h > 0) return `${h} ghante ${m} minute baki`;
-  return `${m} minute baki`;
+  if (h >= 24) return `${Math.floor(h / 24)} days ${h % 24} hours remaining`;
+  if (h > 0) return `${h} hours ${m} minutes remaining`;
+  return `${m} minutes remaining`;
 }
 
 export function App() {
   const queryClient = useQueryClient();
   const ws = useQuery({ queryKey: ["workspace"], queryFn: () => api.getWorkspace({}) });
   const invalidate = () => queryClient.invalidateQueries({ queryKey: ["workspace"] });
-  const [filter, setFilter] = useState<Filter>("sab");
+  const [filter, setFilter] = useState<Filter>("all");
   const [openId, setOpenId] = useState<number | null>(null);
   const [copied, setCopied] = useState("");
   const [notice, setNotice] = useState("");
@@ -221,16 +221,16 @@ export function App() {
   const update = useMutation({
     mutationFn: (args: Parameters<typeof api.updateItem>[0]) => api.updateItem(args),
     onSuccess: () => { setNotice(""); invalidate(); },
-    onError: (e) => setNotice(e instanceof Error ? e.message : "Save nahi hua, dobara try karo."),
+    onError: (e) => setNotice(e instanceof Error ? e.message : "It was not saved; please try again."),
   });
   const setStep = useMutation({
     mutationFn: (args: { stepKey: string; done: boolean }) => api.setSetupStep(args),
-    onError: (e) => setNotice(e instanceof Error ? e.message : "Step save nahi hua."),
+    onError: (e) => setNotice(e instanceof Error ? e.message : "The step was not saved."),
     onSettled: invalidate,
   });
   const remove = useMutation({
     mutationFn: (id: number) => api.deleteItem({ id }),
-    onError: (e) => setNotice(e instanceof Error ? e.message : "Delete nahi hua."),
+    onError: (e) => setNotice(e instanceof Error ? e.message : "It was not deleted."),
     onSettled: invalidate,
   });
 
@@ -268,7 +268,7 @@ export function App() {
       setCopied(label);
       setTimeout(() => setCopied(""), 2000);
     } catch {
-      setNotice("Copy nahi hua — text select karke copy kar lo.");
+      setNotice("Copy failed — select the text and copy it manually.");
     }
   }
 
@@ -279,7 +279,7 @@ export function App() {
         {/* Status strip */}
         <section aria-label="Uploader status" className="pt-5">
           <p className="font-term text-xs tracking-widest text-[var(--dim)]">
-            AIVI DARKNET <span className="text-[var(--accent)]">●</span> APNA UPLOADER · YOUTUBE OFFICIAL API · KOI THIRD PARTY NAHI
+            AIVI DARKNET <span className="text-[var(--accent)]">●</span> OUR OWN UPLOADER · OFFICIAL YOUTUBE API · NO THIRD PARTY
           </p>
           <div className="mt-3 flex flex-wrap items-center gap-2">
             <span
@@ -289,27 +289,27 @@ export function App() {
                 color: uploaderReady ? "var(--green)" : "var(--yellow)",
               }}
             >
-              {uploaderReady ? "UPLOADER READY ✓" : `SETUP BAKI HAI · ${setupCount}/${SETUP_STEPS.length} STEP`}
+              {uploaderReady ? "UPLOADER READY ✓" : `SETUP PENDING · ${setupCount}/${SETUP_STEPS.length} STEP`}
             </span>
             <span className="font-term rounded-full border border-[var(--border)] px-3 py-1 text-xs text-[var(--dim)]">
-              YOUTUBE SHORTS · ROZ SHAAM 7:30 IST
+              YOUTUBE SHORTS · DAILY 7:30 PM IST
             </span>
             <span className="font-term rounded-full border border-[var(--border)] px-3 py-1 text-xs text-[var(--dim)]">
-              YOUTUBE LONG · MANGALVAAR + SHUKRAVAAR 7:00 IST
+              YOUTUBE LONG · TUESDAY + FRIDAY 7:00 PM IST
             </span>
             <span
               className="font-term rounded-full border px-3 py-1 text-xs font-bold"
               style={{ borderColor: "#e1306c", color: "#ff7aa8" }}
             >
-              INSTAGRAM @aivi0aivi · CONNECTED ✓ · ROZ 2 REEL ~1:17 / ~8:00 IST
+              INSTAGRAM @aivi0aivi · CONNECTED ✓ · 2 REELS DAILY ~1:17 / ~8:00 IST
             </span>
           </div>
           <div className="mt-4 grid grid-cols-4 gap-2 text-center">
             {[
               { n: counts.ready, label: "READY" },
               { n: counts.scheduled, label: "SCHEDULED" },
-              { n: counts.done, label: "UPLOAD HO GAYE" },
-              { n: counts.pending, label: "CHECK BAKI" },
+              { n: counts.done, label: "UPLOADED" },
+              { n: counts.pending, label: "CHECK PENDING" },
             ].map((c) => (
               <div key={c.label} className="neon-card px-1 py-3">
                 <div className="font-display text-2xl font-black">{c.n}</div>
@@ -324,21 +324,21 @@ export function App() {
             {notice}
           </p>
         )}
-        {ws.isPending && <p className="py-16 text-center text-[var(--dim)]">Queue load ho rahi hai…</p>}
+        {ws.isPending && <p className="py-16 text-center text-[var(--dim)]">Loading the queue…</p>}
         {ws.error && (
           <div className="py-16 text-center">
-            <p className="text-[var(--dim)]">Workspace load nahi hua.</p>
+            <p className="text-[var(--dim)]">The workspace did not load.</p>
             <button type="button" onClick={() => ws.refetch()} className="mt-3 rounded-full bg-[var(--accent)] px-5 py-2 font-bold text-white">
-              Dobara try karo
+              Try again
             </button>
           </div>
         )}
 
         {ws.data && hero && (
-          <section aria-label="Agla upload" className="neon-hero mt-5 p-5">
+          <section aria-label="Next upload" className="neon-hero mt-5 p-5">
             <div className="flex flex-wrap items-center gap-2">
               <span className="font-term rounded bg-[var(--accent)] px-2 py-0.5 text-[11px] font-bold tracking-wider text-white">
-                {hero.uploadStatus === "scheduled" ? "AGLA UPLOAD" : "AGLA READY"}
+                {hero.uploadStatus === "scheduled" ? "NEXT UPLOAD" : "NEXT READY"}
               </span>
               <span className="font-term text-xs font-bold text-[var(--dim)]">
                 {KIND_LABEL[hero.kind]} · {CHANNEL_LABEL[hero.channel]}
@@ -355,7 +355,7 @@ export function App() {
             </div>
             <h1 className="font-display mt-3 text-[28px] font-black leading-tight">{hero.title}</h1>
             <p className="font-term mt-2 text-sm text-[var(--blue)]" style={{ color: "#7db1ff" }}>
-              {hero.scheduledAt ? fmtIST(hero.scheduledAt) : "Abhi slot nahi mila — neeche se slot do"}
+              {hero.scheduledAt ? fmtIST(hero.scheduledAt) : "No slot assigned yet — assign one below"}
               {countdown ? <span className="text-[var(--yellow)]"> · {countdown}</span> : null}
             </p>
             {hero.note && <p className="mt-2 text-sm text-[var(--dim)]">{hero.note}</p>}
@@ -375,13 +375,13 @@ export function App() {
                   rel="noreferrer"
                   className="inline-flex min-h-9 items-center rounded-full bg-[var(--blue)] px-4 py-2 text-sm font-bold text-white"
                 >
-                  Drive pack kholo ↗
+                  Drive pack open ↗
                 </a>
               )}
             </div>
             <p className="font-term mt-4 text-[11px] leading-relaxed text-[var(--dim)]">
               {hero.channel === "instagram"
-                ? "INSTAGRAM: SIRF FINAL CHECK ✓ APPROVED REEL JAYEGI · CAPTION + HASHTAGS READY"
+                ? "INSTAGRAM: ONLY FINAL CHECK ✓ APPROVED REELS GO OUT · CAPTION + HASHTAGS READY"
                 : "SETTINGS: MADE FOR KIDS = NO · AI DISCLOSURE = YES · HINDI · EDUCATION · COMMENTS ON"}
             </p>
           </section>
@@ -389,30 +389,30 @@ export function App() {
 
         {ws.data && !hero && (
           <section className="neon-hero mt-5 p-5">
-            <h1 className="font-display text-2xl font-black">Queue khaali hai</h1>
+            <h1 className="font-display text-2xl font-black">The queue is empty</h1>
             <p className="mt-2 text-sm text-[var(--dim)]">
-              Final Check APPROVED video ya reel aate hi neeche pack jodo — bina APPROVED wala upload ke liye aage nahi badhega, Boss.
+              As soon as a Final Check APPROVED video or reel arrives, add the pack below — anything without APPROVED will not move ahead to upload, Boss.
             </p>
           </section>
         )}
 
         {/* Queue */}
-        <section aria-label="Upload board teeno jagah" className="mt-8">
-          <h2 className="font-display text-xl font-black">Upload board — teeno jagah</h2>
-          <p className="mt-1 text-sm text-[var(--dim)]">YouTube Shorts, YouTube Long aur Instagram reels — sab ek hi list mein, Boss. Sirf Final Check ✓ APPROVED wala aage badhega.</p>
+        <section aria-label="Upload board all three place" className="mt-8">
+          <h2 className="font-display text-xl font-black">Upload board — all three place</h2>
+          <p className="mt-1 text-sm text-[var(--dim)]">YouTube Shorts, YouTube Long and Instagram reels — all in one list, Boss. Only Final Check ✓ APPROVED items move ahead.</p>
           <div className="mt-3 flex flex-wrap gap-2" role="tablist" aria-label="Queue filter">
             {(
               [
-                ["sab", "Sab"],
+                ["all", "All"],
                 ["ready", "Ready"],
                 ["scheduled", "Scheduled"],
-                ["done", "Upload ho gaye"],
+                ["done", "UPLOADED"],
               ] as Array<[Filter, string]>
             ).map(([key, label]) => (
               <button
                 key={key}
                 type="button"
-                role="tab"
+                role="then"
                 aria-selected={filter === key}
                 onClick={() => setFilter(key)}
                 className="rounded-full border px-4 py-1.5 text-sm font-bold"
@@ -431,7 +431,7 @@ export function App() {
             const sectionItems = visible
               .filter((i) => i.channel === section.channel)
               .sort(boardOrder);
-            if (filter !== "sab" && sectionItems.length === 0) return null;
+            if (filter !== "all" && sectionItems.length === 0) return null;
             return (
               <div key={section.channel} className="mt-6 first:mt-4">
                 <div
@@ -475,7 +475,7 @@ export function App() {
           })}
           {ws.data && visible.length === 0 && (
             <p className="neon-card mt-4 p-5 text-center text-sm text-[var(--dim)]">
-              Is filter mein kuch nahi hai.
+              There is nothing in this filter.
             </p>
           )}
         </section>
@@ -488,7 +488,7 @@ export function App() {
         {/* Setup */}
         <section aria-label="Uploader setup" className="mt-8">
           <div className="flex items-end justify-between gap-3">
-            <h2 className="font-display text-xl font-black">Setup — ek-ek step</h2>
+            <h2 className="font-display text-xl font-black">Setup — step by step</h2>
             <span className="font-term text-xs text-[var(--dim)]">{setupCount}/{SETUP_STEPS.length} HO GAYE</span>
           </div>
           <div className="mt-2 h-2 overflow-hidden rounded-full bg-[var(--surface2)]" role="progressbar" aria-valuenow={setupCount} aria-valuemin={0} aria-valuemax={SETUP_STEPS.length} aria-label="Setup progress">
@@ -504,7 +504,7 @@ export function App() {
                   <input
                     type="checkbox"
                     checked={step.done}
-                    aria-label={`Step ${idx + 1}: ${step.title} ho gaya`}
+                    aria-label={`Step ${idx + 1}: ${step.title} is done`}
                     onChange={(e) => setStep.mutate({ stepKey: step.key, done: e.target.checked })}
                     className="mt-1 h-5 w-5 shrink-0 accent-[#2ee06f]"
                   />
@@ -525,22 +525,20 @@ export function App() {
             ))}
           </ol>
           <p className="mt-3 rounded-xl border border-[rgba(46,224,111,0.45)] bg-[rgba(46,224,111,0.07)] px-4 py-3 text-sm leading-relaxed">
-            <strong style={{ color: "var(--green)" }}>Sab connect ho gaya ✓</strong> Dono YouTube channel apne
-            uploader se jude hain, test upload pass hai aur <strong>private lock nahi laga</strong> — ab agent
-            khud schedule-upload karega, manual ki zaroorat nahi. Secret file yahan kabhi mat dalna.
+            <strong style={{ color: "var(--green)" }}>Everything is connected ✓</strong> Both YouTube channels are connected through our own uploader, the test uploads passed and <strong>no private lock was applied</strong> — now the agent will schedule-upload itself; no manual work is needed. Never put a secret file here.
           </p>
         </section>
 
         <AddPackForm onDone={invalidate} onError={setNotice} />
 
-        <section aria-label="Upload ke niyam" className="neon-card mt-10 p-5">
-          <h2 className="font-display text-base font-black">Upload ke niyam</h2>
+        <section aria-label="Upload's niyam" className="neon-card mt-10 p-5">
+          <h2 className="font-display text-base font-black">Upload's niyam</h2>
           <ul className="mt-2 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-[var(--dim)]">
-            <li>Sirf <strong className="text-[var(--text)]">Final Check ✓ APPROVED</strong> video schedule/upload hogi — bina APPROVED wala yahan ruk jayega.</li>
-            <li>Shorts sirf <strong className="text-[var(--text)]">@AIVI-DARKNET-ETHICAL</strong>, long sirf <strong className="text-[var(--text)]">@AIVIDARKNET</strong>, reels sirf <strong className="text-[var(--text)]">Instagram @aivi0aivi</strong>.</li>
-            <li>Short roz shaam <strong className="text-[var(--text)]">7:30 IST</strong>, long <strong className="text-[var(--text)]">Mangalvaar + Shukravaar 7:00 IST</strong>, Instagram roz 2 reel <strong className="text-[var(--text)]">dopahar ~1:17 aur shaam ~8:00 IST</strong>.</li>
-            <li>Public hone ke pehle ghante comments ke reply zaroor do.</li>
-            <li>Koi third party nahi — channel ka access sirf Boss ke Google account ke paas.</li>
+            <li>Only <strong className="text-[var(--text)]">Final Check ✓ APPROVED</strong> videos will be scheduled/uploaded — anything without APPROVED stops here.</li>
+            <li>Shorts only on <strong className="text-[var(--text)]">@AIVI-DARKNET-ETHICAL</strong>, long only on <strong className="text-[var(--text)]">@AIVIDARKNET</strong>, reels only on <strong className="text-[var(--text)]">Instagram @aivi0aivi</strong>.</li>
+            <li>Short daily in the evening at <strong className="text-[var(--text)]">7:30 IST</strong>, long <strong className="text-[var(--text)]">Tuesday + Friday 7:00 IST</strong>, Instagram 2 reels daily <strong className="text-[var(--text)]">afternoon ~1:17 and evening ~8:00 IST</strong>.</li>
+            <li>Always reply to comments in the first hour after it goes public.</li>
+            <li>No third party — channel access stays only with the Boss's Google account.</li>
           </ul>
         </section>
       </main>
@@ -557,7 +555,7 @@ function CopyBtn({ label, copied, onClick }: { label: string; copied: boolean; o
       className="rounded-full border border-[var(--border)] bg-[rgba(255,255,255,0.04)] px-4 py-2 text-sm font-bold"
       style={copied ? { borderColor: "var(--green)", color: "var(--green)" } : undefined}
     >
-      {copied ? "Copy ho gaya ✓" : label}
+      {copied ? "Copied ✓" : label}
     </button>
   );
 }
@@ -600,7 +598,7 @@ function QueueCard({
 
   return (
     <article className="neon-card p-4">
-      <button type="button" onClick={onToggle} aria-expanded={open} aria-label={`${item.title} ki detail ${open ? "band" : "kholo"}`} className="block w-full text-left">
+      <button type="button" onClick={onToggle} aria-expanded={open} aria-label={`${item.title}'s detail ${open ? "close" : "open"}`} className="block w-full text-left">
         <div className="flex flex-wrap items-center gap-2">
           <span className="font-term rounded px-2 py-0.5 text-[11px] font-bold" style={{ color: statusColor, border: `1px solid ${statusColor}` }}>
             {STATUS_LABEL[item.uploadStatus]}
@@ -618,8 +616,8 @@ function QueueCard({
           {item.scheduledAt
             ? fmtIST(item.scheduledAt)
             : item.uploadStatus === "public"
-              ? "LIVE hai ✓"
-              : "Slot nahi mila"}
+              ? "LIVE ✓"
+              : "No slot assigned"}
           {item.coverText ? ` · Cover: ${item.coverText}` : ""}
         </p>
         {item.note && (item.uploadStatus === "public" || item.uploadStatus === "scheduled") && (
@@ -655,14 +653,14 @@ function QueueCard({
             )}
             {item.youtubeUrl && (
               <a href={item.youtubeUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-9 items-center rounded-full px-4 py-2 text-sm font-bold text-black" style={{ background: "var(--green)" }}>
-                {item.channel === "instagram" ? "Instagram par dekho ↗" : "YouTube par dekho ↗"}
+                {item.channel === "instagram" ? "View on Instagram ↗" : "View on YouTube ↗"}
               </a>
             )}
           </div>
 
           {item.description && (
             <details className="mt-3">
-              <summary className="cursor-pointer py-1 text-sm font-bold text-[#7db1ff]">Description padho</summary>
+              <summary className="cursor-pointer py-1 text-sm font-bold text-[#7db1ff]">Description read</summary>
               <p className="mt-2 whitespace-pre-wrap rounded-xl bg-[rgba(255,255,255,0.03)] p-3 text-sm leading-relaxed text-[var(--dim)]">
                 {item.description}
               </p>
@@ -675,7 +673,7 @@ function QueueCard({
               {(
                 [
                   ["approved", "✓ APPROVED"],
-                  ["pending", "Baki hai"],
+                  ["pending", "Pending"],
                   ["rejected", "✗ REJECTED"],
                 ] as Array<[Item["finalCheck"], string]>
               ).map(([key, label]) => (
@@ -701,7 +699,7 @@ function QueueCard({
 
           <div className="mt-4">
             <p className="font-term text-[11px] tracking-widest text-[var(--dim)]">
-              SLOT DO ({item.channel === "instagram" ? "DOPAHAR ~1:17 / SHAAM ~8:00 IST" : item.channel === "main" ? "SHAAM 7:00 IST" : "SHAAM 7:30 IST"})
+              SLOT DO ({item.channel === "instagram" ? "AFTERNOON ~1:17 / EVENING ~8:00 IST" : item.channel === "main" ? "7:00 PM IST" : "7:30 PM IST"})
             </p>
             <div className="mt-1.5 flex flex-wrap gap-2">
               {slotPresets(item.channel).map((preset, idx) => (
@@ -709,7 +707,7 @@ function QueueCard({
                   key={preset.label}
                   type="button"
                   disabled={busy || !approved}
-                  aria-label={`${item.title} ko slot do: ${preset.label}`}
+                  aria-label={`${item.title}  ASSIGN A SLOT: ${preset.label}`}
                   onClick={() => onUpdate({ uploadStatus: "scheduled", scheduledAt: preset.iso })}
                   className={
                     idx === 0
@@ -722,22 +720,22 @@ function QueueCard({
               ))}
               {item.scheduledAt && (
                 <button type="button" disabled={busy} onClick={() => onUpdate({ uploadStatus: "ready", scheduledAt: null })} className="rounded-full border border-[var(--border)] px-4 py-2 text-sm font-bold text-[var(--dim)] disabled:opacity-40">
-                  Slot hatao
+                  Slot remove
                 </button>
               )}
             </div>
-            {!approved && <p className="mt-1.5 text-xs text-[var(--yellow)]">Pehle Final Check APPROVED karo, phir slot milega.</p>}
+            {!approved && <p className="mt-1.5 text-xs text-[var(--yellow)]">Get Final Check APPROVED first, then it will get a slot.</p>}
           </div>
 
           <div className="mt-4">
-            <p className="font-term text-[11px] tracking-widest text-[var(--dim)]">UPLOAD HAALAT</p>
+            <p className="font-term text-[11px] tracking-widest text-[var(--dim)]">UPLOAD STATUS</p>
             <div className="mt-1.5 flex flex-wrap gap-2">
               {(
                 [
                   ["ready", "Ready"],
-                  ["uploaded", "Upload ho gaya"],
-                  ["public", "Public ho gaya ✓"],
-                  ["paused", "Roka hua"],
+                  ["uploaded", "Uploaded"],
+                  ["public", "Public ✓"],
+                  ["paused", "Paused"],
                 ] as Array<[Item["uploadStatus"], string]>
               ).map(([key, label]) => (
                 <button
@@ -745,7 +743,7 @@ function QueueCard({
                   type="button"
                   disabled={busy || (!approved && (key === "uploaded" || key === "public"))}
                   aria-pressed={item.uploadStatus === key}
-                  aria-label={`${item.title} haalat ${label}`}
+                  aria-label={`${item.title} STATUS ${label}`}
                   onClick={() => onUpdate({ uploadStatus: key })}
                   className="rounded-full border px-3 py-1.5 text-sm font-bold disabled:opacity-40"
                   style={
@@ -769,8 +767,8 @@ function QueueCard({
           >
             <input
               {...FIELDS.updateItem.youtubeUrl}
-              aria-label={`${item.title} ka ${item.channel === "instagram" ? "Instagram" : "YouTube"} link`}
-              placeholder={item.channel === "instagram" ? "Instagram reel link (upload ke baad)" : "YouTube link (upload ke baad)"}
+              aria-label={`${item.title}'s ${item.channel === "instagram" ? "Instagram" : "YouTube"} link`}
+              placeholder={item.channel === "instagram" ? "Instagram reel link (after upload)" : "YouTube link (after upload)"}
               value={ytUrl}
               onChange={(e) => setYtUrl(e.target.value)}
               className="min-w-0 flex-1 rounded-xl border border-[var(--border)] bg-[rgba(255,255,255,0.03)] px-3 py-2 text-sm"
@@ -783,17 +781,17 @@ function QueueCard({
           <div className="mt-4">
             {confirmDelete ? (
               <div className="flex flex-wrap items-center gap-2">
-                <span className="text-sm">Pakka queue se hatayein?</span>
+                <span className="text-sm">Remove from the queue for sure?</span>
                 <button type="button" onClick={onDelete} className="rounded-full bg-[var(--accent)] px-4 py-1.5 text-sm font-bold text-white">
-                  Haan, hatao
+                  Yes, remove
                 </button>
                 <button type="button" onClick={() => setConfirmDelete(false)} className="rounded-full border border-[var(--border)] px-4 py-1.5 text-sm font-bold">
-                  Nahi
+                  No
                 </button>
               </div>
             ) : (
-              <button type="button" onClick={() => setConfirmDelete(true)} aria-label={`${item.title} queue se hatao`} className="py-1 text-sm font-bold text-[var(--dim)] underline underline-offset-4">
-                Queue se hatao
+              <button type="button" onClick={() => setConfirmDelete(true)} aria-label={`${item.title} remove from the queue`} className="py-1 text-sm font-bold text-[var(--dim)] underline underline-offset-4">
+                Remove from the queue
               </button>
             )}
           </div>
@@ -837,21 +835,21 @@ function AddPackForm({ onDone, onError }: { onDone: () => void; onError: (msg: s
       setPinnedComment(""); setTags(""); setFinalCheck("pending"); setOpen(false);
       onDone();
     },
-    onError: (e) => onError(e instanceof Error ? e.message : "Pack nahi juda, dobara try karo."),
+    onError: (e) => onError(e instanceof Error ? e.message : "The pack was not added; please try again."),
   });
 
   const inputCls =
     "w-full rounded-xl border border-[var(--border)] bg-[rgba(255,255,255,0.03)] px-3 py-2.5 text-sm";
 
   return (
-    <section aria-label="Naya pack jodo" className="mt-10">
+    <section aria-label="Add a new pack" className="mt-10">
       <button
         type="button"
         aria-expanded={open}
         onClick={() => setOpen(!open)}
         className="font-display w-full rounded-2xl border border-dashed border-[#2a3a6e] py-4 text-base font-black"
       >
-        {open ? "Form band karo" : "+ Naya video pack queue mein jodo"}
+        {open ? "Close the form" : "+ Add a new video pack to the queue"}
       </button>
       {open && (
         <form
@@ -859,7 +857,7 @@ function AddPackForm({ onDone, onError }: { onDone: () => void; onError: (msg: s
           onSubmit={(e: FormEvent) => {
             e.preventDefault();
             if (!title.trim()) {
-              setTitleError("Title zaroori hai — video ka title likho.");
+              setTitleError("A title is required — enter the video title.");
               return;
             }
             setTitleError("");
@@ -891,7 +889,7 @@ function AddPackForm({ onDone, onError }: { onDone: () => void; onError: (msg: s
             <div>
               <label htmlFor="pack-check" className="font-term text-[11px] tracking-widest text-[var(--dim)]">FINAL CHECK</label>
               <select id="pack-check" value={finalCheck} onChange={(e) => setFinalCheck(e.target.value as "approved" | "pending" | "rejected")} className={inputCls}>
-                <option value="pending">Baki hai</option>
+                <option value="pending">Is pending</option>
                 <option value="approved">✓ APPROVED</option>
                 <option value="rejected">✗ REJECTED</option>
               </select>
@@ -920,7 +918,7 @@ function AddPackForm({ onDone, onError }: { onDone: () => void; onError: (msg: s
             <input id="pack-tags" {...FIELDS.addItem.tags} value={tags} onChange={(e) => setTags(e.target.value)} placeholder="cyber security hindi, aivi darknet" className={inputCls} />
           </div>
           <button type="submit" disabled={add.isPending} className="w-full rounded-xl bg-[var(--accent)] py-3 font-black text-white disabled:opacity-50">
-            {add.isPending ? "Jud raha hai…" : "Queue mein jodo"}
+            {add.isPending ? "Adding…" : "Add to the queue"}
           </button>
         </form>
       )}
@@ -931,9 +929,9 @@ function AddPackForm({ onDone, onError }: { onDone: () => void; onError: (msg: s
 const SOCIAL_STATUS: Record<Social["status"], { label: string; color: string }> = {
   connected: { label: "CONNECTED ✓", color: "var(--green)" },
   live: { label: "LIVE ✓", color: "var(--green)" },
-  setup: { label: "SETUP BAKI", color: "var(--yellow)" },
+  setup: { label: "SETUP PENDING", color: "var(--yellow)" },
   manual: { label: "MANUAL UPLOAD", color: "#7db1ff" },
-  paused: { label: "ROKA HUA", color: "var(--accent)" },
+  paused: { label: "PAUSED", color: "var(--accent)" },
 };
 
 const PLATFORM_COLORS: Array<[RegExp, string]> = [
@@ -973,12 +971,12 @@ function SocialSection({
   const update = useMutation({
     mutationFn: (args: Parameters<typeof api.updateSocial>[0]) => api.updateSocial(args),
     onSuccess: onDone,
-    onError: (e) => onError(e instanceof Error ? e.message : "Save nahi hua."),
+    onError: (e) => onError(e instanceof Error ? e.message : "It was not saved."),
   });
   const remove = useMutation({
     mutationFn: (id: number) => api.deleteSocial({ id }),
     onSuccess: onDone,
-    onError: (e) => onError(e instanceof Error ? e.message : "Delete nahi hua."),
+    onError: (e) => onError(e instanceof Error ? e.message : "It was not deleted."),
   });
   const add = useMutation({
     mutationFn: () =>
@@ -996,16 +994,16 @@ function SocialSection({
       setScheduleText(""); setStatus("manual"); setFormOpen(false);
       onDone();
     },
-    onError: (e) => onError(e instanceof Error ? e.message : "Account nahi juda."),
+    onError: (e) => onError(e instanceof Error ? e.message : "The account was not added."),
   });
 
   const inputCls =
     "w-full rounded-xl border border-[var(--border)] bg-[rgba(255,255,255,0.03)] px-3 py-2.5 text-sm";
 
   return (
-    <section aria-label="Sab social media" className="mt-8">
+    <section aria-label="All social media" className="mt-8">
       <div className="flex items-end justify-between gap-3">
-        <h2 className="font-display text-xl font-black">Sab social media</h2>
+        <h2 className="font-display text-xl font-black">All social media</h2>
         <span className="font-term text-xs text-[var(--dim)]">{socials.length} ACCOUNT</span>
       </div>
 
@@ -1021,7 +1019,7 @@ function SocialSection({
         ))}
         {socials.length === 0 && (
           <p className="neon-card p-5 text-sm text-[var(--dim)] sm:col-span-2">
-            Abhi koi social media account nahi juda. Neeche se pehla account jodo.
+            No social media account has been added yet. Add the first account below.
           </p>
         )}
       </div>
@@ -1032,7 +1030,7 @@ function SocialSection({
         onClick={() => setFormOpen(!formOpen)}
         className="font-display mt-3 w-full rounded-2xl border border-dashed border-[#2a3a6e] py-3.5 text-base font-black"
       >
-        {formOpen ? "Form band karo" : "+ Naya social media jodo"}
+        {formOpen ? "Close the form" : "+ Add new social media"}
       </button>
       {formOpen && (
         <form
@@ -1040,7 +1038,7 @@ function SocialSection({
           onSubmit={(e: FormEvent) => {
             e.preventDefault();
             if (!platform.trim()) {
-              setPlatformError("Platform ka naam zaroori hai — jaise Facebook, Telegram, X.");
+              setPlatformError("A platform name is required — for example Facebook, Telegram, X.");
               return;
             }
             setPlatformError("");
@@ -1053,7 +1051,7 @@ function SocialSection({
               <input id="social-platform" {...FIELDS.addSocial.platform} value={platform} onChange={(e) => setPlatform(e.target.value)} placeholder="Facebook / Telegram / X" className={inputCls} />
             </div>
             <div>
-              <label htmlFor="social-handle" className="font-term text-[11px] tracking-widest text-[var(--dim)]">HANDLE / NAAM</label>
+              <label htmlFor="social-handle" className="font-term text-[11px] tracking-widest text-[var(--dim)]">HANDLE / NAME</label>
               <input id="social-handle" {...FIELDS.addSocial.handle} value={handle} onChange={(e) => setHandle(e.target.value)} placeholder="@aividarknet" className={inputCls} />
             </div>
           </div>
@@ -1064,26 +1062,26 @@ function SocialSection({
           </div>
           <div className="grid grid-cols-2 gap-2">
             <div>
-              <label htmlFor="social-purpose" className="font-term text-[11px] tracking-widest text-[var(--dim)]">YAHAN KYA JAYEGA</label>
-              <input id="social-purpose" {...FIELDS.addSocial.purpose} value={purpose} onChange={(e) => setPurpose(e.target.value)} placeholder="Roz 1 post / reel" className={inputCls} />
+              <label htmlFor="social-purpose" className="font-term text-[11px] tracking-widest text-[var(--dim)]">WHAT GOES HERE</label>
+              <input id="social-purpose" {...FIELDS.addSocial.purpose} value={purpose} onChange={(e) => setPurpose(e.target.value)} placeholder="1 post / reel daily" className={inputCls} />
             </div>
             <div>
               <label htmlFor="social-schedule" className="font-term text-[11px] tracking-widest text-[var(--dim)]">SCHEDULE</label>
-              <input id="social-schedule" {...FIELDS.addSocial.scheduleText} value={scheduleText} onChange={(e) => setScheduleText(e.target.value)} placeholder="Roz shaam 8:00 IST" className={inputCls} />
+              <input id="social-schedule" {...FIELDS.addSocial.scheduleText} value={scheduleText} onChange={(e) => setScheduleText(e.target.value)} placeholder="Daily 8:00 PM IST" className={inputCls} />
             </div>
           </div>
           <div>
-            <label htmlFor="social-status" className="font-term text-[11px] tracking-widest text-[var(--dim)]">HAALAT</label>
+            <label htmlFor="social-status" className="font-term text-[11px] tracking-widest text-[var(--dim)]">STATUS</label>
             <select id="social-status" value={status} onChange={(e) => setStatus(e.target.value as Social["status"])} className={inputCls}>
               <option value="connected">Connected ✓</option>
-              <option value="live">Live chal raha hai</option>
+              <option value="live">Live and running</option>
               <option value="manual">Manual upload</option>
-              <option value="setup">Setup baki hai</option>
-              <option value="paused">Roka hua</option>
+              <option value="setup">SETUP PENDING</option>
+              <option value="paused">Paused</option>
             </select>
           </div>
           <button type="submit" disabled={add.isPending} className="w-full rounded-xl bg-[var(--accent)] py-3 font-black text-white disabled:opacity-50">
-            {add.isPending ? "Jud raha hai…" : "Social media jodo"}
+            {add.isPending ? "Adding…" : "Add social media"}
           </button>
         </form>
       )}
@@ -1133,15 +1131,15 @@ function SocialCard({
             href={social.url}
             target="_blank"
             rel="noreferrer"
-            aria-label={`${social.platform} ${social.handle} kholo`}
+            aria-label={`${social.platform} ${social.handle} open`}
             className="inline-flex min-h-9 items-center rounded-full px-4 py-2 text-sm font-bold text-white"
             style={{ background: color === "#eef2ff" ? "#2a3a6e" : color }}
           >
-            Account kholo ↗
+            Open account ↗
           </a>
         )}
         <select
-          aria-label={`${social.platform} ${social.handle} ki haalat badlo`}
+          aria-label={`${social.platform} ${social.handle} — change the status`}
           value={social.status}
           disabled={busy}
           onChange={(e) => onStatus(e.target.value as Social["status"])}
@@ -1150,30 +1148,30 @@ function SocialCard({
           <option value="connected">Connected ✓</option>
           <option value="live">Live</option>
           <option value="manual">Manual upload</option>
-          <option value="setup">Setup baki</option>
-          <option value="paused">Roka hua</option>
+          <option value="setup">Setup pending</option>
+          <option value="paused">Paused</option>
         </select>
       </div>
 
       <div className="mt-2">
         {confirmDelete ? (
           <span className="flex flex-wrap items-center gap-2 text-sm">
-            Pakka hatayein?
+            Remove for sure?
             <button type="button" onClick={onDelete} className="rounded-full bg-[var(--accent)] px-3 py-1 font-bold text-white">
-              Haan
+              Yes
             </button>
             <button type="button" onClick={() => setConfirmDelete(false)} className="rounded-full border border-[var(--border)] px-3 py-1 font-bold">
-              Nahi
+              No
             </button>
           </span>
         ) : (
           <button
             type="button"
             onClick={() => setConfirmDelete(true)}
-            aria-label={`${social.platform} ${social.handle} hatao`}
+            aria-label={`${social.platform} ${social.handle} remove`}
             className="py-1 text-xs font-bold text-[var(--dim)] underline underline-offset-4"
           >
-            Hatao
+            Remove
           </button>
         )}
       </div>
