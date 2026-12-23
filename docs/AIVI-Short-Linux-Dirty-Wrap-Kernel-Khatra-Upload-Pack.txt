@@ -1,0 +1,23 @@
+STATUS: ✅ APPROVED — Agent: Final Check Batch 4 verdict 22 Dec 2026 (Linux Dirty Wrap Short 1:42). Exact file AIVI-Short-Linux-Dirty-Wrap-Kernel-Khatra.mp4, 102.12s, 25791788 bytes, md5 9820133d792796f33e1e4e5ed6933bbe (22 Dec raat pack sync mein dobara verify). Neeche purani PENDING line is verdict se pehle ki hai, superseded hai.
+RENDER DONE 22 Dec 2026 Batch 4: AIVI-Short-Linux-Dirty-Wrap-Kernel-Khatra.mp4, 102.12s (1:42), 1080x1920, 25791788 bytes, md5 9820133d792796f33e1e4e5ed6933bbe, QA first3+full PASS 28/28, loudness -16.39 LUFS. Status: Final Check PENDING — APPROVED bina final/upload nahi, pack Drive REJECTED/pending mein hai.
+UPLOAD PACK — AIVI-Short-Linux-Dirty-Wrap-Kernel-Khatra
+Channel: @AIVI-DARKNET-ETHICAL (Short, 1080x1920)
+Style: Style 2 Dark Neon Terminal (hacker/technical topic)
+Voice: Voice 1 FINAL (avocado_v2:vdc_31875_hi_in_0c994afa, hi, speed 95)
+Expected file: AIVI-Short-Linux-Dirty-Wrap-Kernel-Khatra.mp4
+Thumbnail: AIVI-Short-Linux-Dirty-Wrap-Kernel-Khatra-Thumbnail.jpg
+Duration (timings): 1:42 (102.1s)
+Status: Final Check pending — APPROVED ke bina final/upload nahi
+
+Title: Normal User Ek Second Mein Root? Linux Dirty Wrap CVE-2026-145930
+
+Description: Socho, ek normal user bina admin password ke poori Linux machine ka malik ban jaye! Ye hai Dirty Wrap, CVE-2026-145930 — kernel ke kTLS hisse ki kamzori jo 2018 se chhupi thi. Dhyan do, pehle machine par local access chahiye, ye internet se seedha hamla nahi hai. Fix aa chuka hai, apne distro ka kernel update lagao aur reboot zaroor karo. Shared server chalate ho toh bilkul der mat karo. Comment mein likho LINUX aur batao tum kaun sa distro chalate ho.
+
+Pinned comment: Tum kaun sa Linux chalate ho — Ubuntu, Debian ya koi aur? Comment mein likho LINUX aur distro ka naam batao. Kernel update kiya ya abhi baki hai?
+
+Tags: linux dirty wrap, cve-2026-145930, linux kernel security, root exploit samjho, ktls, ubuntu security update, debian update, cyber security hindi, aivi darknet, linux hindi
+
+Cover text: EK SECOND MEIN ROOT?
+
+Settings: made-for-kids No, AI/altered-content disclosure Yes, language Hindi, category Education, comments on.
+Upload se pehle exact file naam + duration + Final Check APPROVED status + duplicate check lazmi.

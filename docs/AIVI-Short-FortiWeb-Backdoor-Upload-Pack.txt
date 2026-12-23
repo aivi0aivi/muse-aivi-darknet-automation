@@ -1,0 +1,18 @@
+CHANNEL: AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL) — Short, Shorts channel
+SUGGESTED PUBLISH: User manual upload karega (queue ke hisaab se)
+
+TITLE:
+Patch Kar Diya, Phir Bhi Hacker Andar? FortiWeb Backdoor Warning
+
+COVER TEXT: PATCH KIYA, PHIR BHI?
+
+DESCRIPTION:
+FortiWeb ki 9.8 wali khami se hacker backdoor admin account bana rahe hain — aur patch lagane se woh account hat-ta nahi hai. Update ke saath admin accounts check karo, secrets rotate karo, management interface internet se hatao.
+Poori baat long video mein: AIVI DARKNET (@AIVIDARKNET) par dekho.
+Source: The Hacker News. Ye video sirf educational purpose ke liye hai.
+
+TAGS:
+fortiweb, fortinet, waf security, patch management, cyber security hindi, aivi darknet
+
+PINNED COMMENT:
+Checklist: 1) FortiWeb fixed version par update 2) Saare admin accounts check 3) Shak ho toh secrets rotate 4) Management interface internet se hatao. Website chalate ho toh comment mein PATCH likho.

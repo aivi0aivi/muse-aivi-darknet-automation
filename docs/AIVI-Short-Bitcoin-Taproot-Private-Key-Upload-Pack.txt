@@ -1,0 +1,30 @@
+AIVI DARKNET — Upload Pack (Short)
+==================================
+
+Channel: AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL)
+Video file: AIVI-Short-Bitcoin-Taproot-Private-Key.mp4
+Thumbnail/cover file: AIVI-Short-Bitcoin-Taproot-Private-Key-Thumbnail.jpg
+Cover text: 678 CHAABIYAN?
+
+TITLE:
+Signature Dekha, Private Key Nikal Aayi? 678 Keys Ka Sach
+
+DESCRIPTION:
+Sirf public signature se 678 private keys recover ho gayin — nonce ke neeche 6 bits hamesha 000001 the. Keys use/publish nahi hui. Galaxy Research: 25 sweeps, 5.67 BTC chori is khaami se judi. Affected app 2.5.1 aur purane, fix 2.6.0; app + OS update karo, purane version se Taproot bheja tha toh funds naye address mein move karo. Pakka nahi ki saari keys Ledger ki thi — pattern milta-julta hai.
+Poori kahani aur checklist hamare main channel AIVI DARKNET (@AIVIDARKNET) ke long video mein milegi — wahan jaakar zaroor dekho.
+Sources: The Hacker News, Finmates, Live Bitcoin News. Educational purpose ke liye hai, financial advice nahi.
+
+TAGS:
+bitcoin taproot, private key, wallet safety, ledger update, crypto security hindi, aivi darknet
+
+PINNED COMMENT:
+Comment mein UPDATE likho agar aapne aaj apne wallet app ka version check kiya 👇
+
+---
+STATUS (22 Dec 2026 raat, footer-fix re-render): Final Check poora recheck PENDING — APPROVED bina final/upload nahi.
+Exact file: AIVI-Short-Bitcoin-Taproot-Private-Key.mp4, 139.64s (2:20), 1080x1920, size 32300644, md5 13ac8f3b7818b65da3da0540484f0086
+Style 2 Dark Neon, Voice 1, Indian Hinglish, footer nahi (frames check), QA first3+full PASS, loudness -16.47 LUFS.
+Slot: 25 Dec 2026 19:30 IST @aivi-darknet-ethical — sirf yahi nayi file, purani footer wali kabhi nahi.
+UPDATE (22 Dec 2026 ~23:50 IST): Final Check ❌ REJECTED — kuch scenes mein beech icon gayab (khaali frame). Wajah: flipped icon par GSAP transform override. Scene patch lag gaya (index.html se flip transform hataya), re-render queue render lock ke intezaar mein hai. Nayi file + poora recheck APPROVED bina slot/upload nahi. Upar wala md5 purani REJECTED file ka hai.
+ICON-FIX RE-RENDER (23 Dec 2026 ~01:30 IST): exact file AIVI-Short-Bitcoin-Taproot-Private-Key.mp4, 139.64s, size 33843460, md5 8191fd8e7cfab762dca9c7b1c744029e. QA PASS, footer nahi, 102.83 BTC + Ghabrao Mat wallet icon frames mein dikh raha hai, description placeholder hata diya. Final Check poora recheck PENDING — APPROVED bina slot/upload nahi.
+FINAL CHECK ✅ APPROVED (23 Dec 2026 ~01:27 IST): 25 Dec 19:30 IST slot @aivi-darknet-ethical ke liye final. Exact file md5 8191fd8e7cfab762dca9c7b1c744029e, 139.64s. Uploader sirf yahi file uthayega, duplicate check ke saath.

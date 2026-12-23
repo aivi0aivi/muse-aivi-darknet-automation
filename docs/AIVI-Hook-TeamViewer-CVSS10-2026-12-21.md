@@ -1,0 +1,73 @@
+# AIVI Hook Pack — TeamViewer CVSS 10.0
+
+- **Date:** 21 Dec 2026
+- **Channel:** AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL) — Short 1080x1920, ~2 minute
+- **Script:** `AIVI-Short-Script-TeamViewer-CVSS10-2026-12-21.md` (28 sentences)
+- **Topic:** TeamViewer CVSS 10.0, CVE-2026-125690
+- **Source:** https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html
+- **Voice:** Voice 1 FINAL; Devanagari sirf voice/TTS ke liye, screen par nahi dikhegi
+- **Screen copy:** Title, description, pinned comment, cover aur subtitles sab Indian Hinglish Roman
+- **Animation:** Premium motion graphics FINAL, captions upar safe zone, key word highlight
+- **Accuracy:** Wild exploitation ka saboot abhi nahi hai, isliye pakka hamla nahi kaha gaya. DEX, Frontline aur Engage affected nahi hain.
+- **Status:** Hook/title/cover final. Chain aage: Shorts Scripter → Competitor Spy → batch production → Final Check APPROVED ke bina final nahi. Kuch publish/upload nahi karna.
+
+## Final hook — pehle 2 second kinetic slam (96/100)
+
+> **“TeamViewer update nahi kiya?”**
+
+Doosra slam turant baad:
+
+> **“10/10 wali khami PC ko khula chhod sakti hai!”**
+
+Kinetic typography sequence:
+
+> **TEAMVIEWER** → **UPDATE NAHI KIYA?** → **10/10 KHAMI!**
+
+Key words: **UPDATE** orange bada bold, **NAHI KIYA?** red bold/italic, **10/10** bada circular danger badge. PC floating card ka panel darwaze ki tarah khulta hai, andar laal warning light dikhti hai.
+
+Clarity line:
+
+> **“Asli hamlo ka saboot abhi nahi mila, lekin update rukna nahi chahiye.”**
+
+## Hook options scored
+
+1. **96/100** — “TeamViewer update nahi kiya? 10/10 wali khami PC ko khula chhod sakti hai!”
+2. **93/100** — “PC khula chhoda hai? TeamViewer update check karo!”
+3. **91/100** — “10 mein se 10 khatra, phir bhi update pending?”
+4. **89/100** — “Remote access wala darwaza band karna bhool gaye?”
+5. **87/100** — “Purana TeamViewer chal raha hai? Ruk jao!”
+
+## Final title (95/100)
+
+> **TeamViewer Update Nahi Kiya? 10/10 Wali Khami PC Ko Khula Chhod Sakti Hai!**
+
+### Title options scored
+
+1. **95/100** — TeamViewer Update Nahi Kiya? 10/10 Wali Khami PC Ko Khula Chhod Sakti Hai!
+2. **92/100** — TeamViewer Mein 10/10 Khatra, Update Abhi Check Karo
+3. **90/100** — Purana TeamViewer PC Ke Liye Khatra Ban Sakta Hai
+4. **88/100** — Remote Access Khula Hai? TeamViewer Warning Samjho
+
+## Final cover text
+
+> **UPDATE NAHI KIYA?**
+
+Badge:
+
+> **10.0**
+
+Cover note: Cream background, bada bold text orange accent mein, PC card ka panel khulta hua aur laal 10.0 danger badge. “NAHI KIYA?” red bold/italic.
+
+### Cover options
+
+1. **UPDATE NAHI KIYA? 10.0** — final
+2. PC KHULA HAI?
+3. 10/10 KHATRA!
+4. TEAMVIEWER WARNING!
+
+## Queue note
+
+- Zimbra Long
+- HashiCorp Long
+
+Queue topics script file ke aakhir mein hain; unpar kaam chain ke hisaab se hoga.

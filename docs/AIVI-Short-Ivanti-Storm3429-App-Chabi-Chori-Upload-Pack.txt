@@ -1,0 +1,23 @@
+STATUS: ✅ APPROVED — Agent: Final Check Batch 4 verdict 22 Dec 2026 (Ivanti Short 1:48). Exact file AIVI-Short-Ivanti-Storm3429-App-Chabi-Chori.mp4, 107.64s, md5 f3f9122eac106cfba86615404488c1f9 (22 Dec ~20:40 IST pack sync mein dobara verify). Kal 23 Dec ~20:00 IST Instagram reel isi file se jayegi, Boss approval tap lagega. Neeche purani PENDING line is verdict se pehle ki hai.
+RENDER DONE 22 Dec 2026 Batch 4: AIVI-Short-Ivanti-Storm3429-App-Chabi-Chori.mp4, 107.64s (1:48), 1080x1920, 26844666 bytes, md5 f3f9122eac106cfba86615404488c1f9, QA first3+full PASS 28/28, loudness -16.63 LUFS. Status: Final Check PENDING — APPROVED bina final/upload nahi, pack Drive REJECTED/pending mein hai.
+UPLOAD PACK — AIVI-Short-Ivanti-Storm3429-App-Chabi-Chori
+Channel: @AIVI-DARKNET-ETHICAL (Short, 1080x1920)
+Style: Style 2 Dark Neon Terminal (hacker/technical topic)
+Voice: Voice 1 FINAL (avocado_v2:vdc_31875_hi_in_0c994afa, hi, speed 95)
+Expected file: AIVI-Short-Ivanti-Storm3429-App-Chabi-Chori.mp4
+Thumbnail: AIVI-Short-Ivanti-Storm3429-App-Chabi-Chori-Thumbnail.jpg
+Duration (timings): 1:47 (107.7s)
+Status: Final Check pending — APPROVED ke bina final/upload nahi
+
+Title: Password Nahi, App Ki Chabi Chori! Login Bina Mailbox Tak? Ivanti Storm-3429
+
+Description: Socho, kisi employee ne login hi nahi kiya, phir bhi attacker mailbox tak pahunch gaya! Ivanti ke app integration ki chabi (service principal credential) ka galat istemal hua, aur Microsoft ne is Storm-3429 campaign ko suspected AI-assisted kaha hai. Apne startup ke app integration ki list aaj hi check karo — purane app hatao, chabi vault mein rakho, login par nazar rakho. Poori jaankari hamari long video mein hai AIVI DARKNET channel par. Comment mein likho INTEGRATION, tumhare yahan kitne app jude hain?
+
+Pinned comment: Tumhare startup/company mein kitne app jude hue hain — mail, CRM, cloud? Comment mein likho INTEGRATION aur number batao. Poori baat long video mein samjhayi hai, AIVI DARKNET par dekho.
+
+Tags: ivanti storm-3429, app credential chori, service principal, entra id security, microsoft graph, mailbox hack, ai assisted attack, cyber security hindi, aivi darknet, startup security, app integration security
+
+Cover text: APP KI CHABI CHORI!
+
+Settings: made-for-kids No, AI/altered-content disclosure Yes, language Hindi, category Education, comments on.
+Upload se pehle exact file naam + duration + Final Check APPROVED status + duplicate check lazmi.

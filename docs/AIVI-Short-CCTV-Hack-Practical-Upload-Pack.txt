@@ -1,0 +1,58 @@
+AIVI Short — CCTV Hack Practical (companion Short)
+Video file: AIVI-Short-CCTV-Hack-Practical.mp4
+Cover file: AIVI-Short-CCTV-Hack-Practical-Cover.jpg
+Cover text: KOI DEKH RAHA?
+Pehli Instagram reel: Somvaar 21 Dec 2026, shaam ~7 baje IST, @aivi0aivi
+YouTube channel: AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL) — Shorts sirf is channel par
+Related long video: CCTV Hack Se Kaise Bachein? Apne Camera Ke Liye 10-Minute Practical Guide — AIVI DARKNET (@AIVIDARKNET)
+
+==================================================
+INSTAGRAM REEL (@aivi0aivi)
+==================================================
+
+Caption:
+Tumhara CCTV camera koi aur dekh raha ho toh? 👀
+
+Camera lagana security nahi hai — camera ko SAFE rakhna security hai.
+
+3 kamzoriyan jo aksar milti hain:
+1️⃣ Default password — jo company ne rakha, sabko pata hai
+2️⃣ Purana firmware — saalon se update hi nahi hua
+3️⃣ Khula remote access — port forwarding / UPnP
+
+4 practical fix:
+✅ Lamba, alag strong password
+✅ Firmware update, bilkul phone ki tarah
+✅ Port forwarding / UPnP band
+✅ Camera app par 2FA on
+
+Ye sirf apne camera ko safe karne ke liye hai — dusre ka camera hack karna nahi sikhaya gaya hai. 🔒
+
+Full video YouTube par — AIVI DARKNET (10-minute practical guide, poori bachav checklist ke saath)
+
+Comment mein CCTV likho 👇 Aur batao — tumne default password badla tha ya nahi?
+
+#CyberSecurity #CCTVSecurity #EthicalHacking #CyberSecurityHindi #CameraSecurity #HomeSecurity #InfoSec #AIVIDARKNET #TechHindi #OnlineSafety
+
+==================================================
+YOUTUBE SHORT (@AIVI-DARKNET-ETHICAL)
+==================================================
+
+Title:
+KOI DEKH RAHA? Tumhara CCTV Camera Safe Hai? #shorts
+
+Description:
+Tumhara CCTV camera koi aur dekh raha ho toh? Apne camera ki 3 kamzoriyan — default password, purana firmware, khula remote access — aur 4 practical fix samjho. Poori 10-minute practical guide AIVI DARKNET (@AIVIDARKNET) par hai, wahan jaakar dekho. Ye jaankari sirf apne camera ko safe karne ke liye hai, dusre ka camera hack karna nahi sikhaya gaya hai.
+
+Tags:
+cctv security, cctv camera safe kaise kare, default password, camera hacking se bachav, cyber security hindi, aivi darknet
+
+Pinned comment:
+Expanded checklist — 1) Har camera/recorder ka alag lamba password? 2) Firmware updated hai? 3) Port forwarding/UPnP band hai? 4) App par 2FA on hai? 5) Guest/demo account band aur anjaan user hata diya? Apna jawab comment mein likho 👇
+
+Upload settings (manual upload ke time):
+- Made for kids: No, it's not made for kids
+- AI / altered content disclosure: Yes
+- Language: Hindi
+- Category: Education
+- Comments: On

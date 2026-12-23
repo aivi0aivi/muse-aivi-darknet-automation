@@ -1,0 +1,8 @@
+{
+  "description": "A team page for the AIVI DARKNET cyber security community showing its four AI agents, their roles, completed work and 2027 growth mission.",
+  "entry": "index.html",
+  "name": "AIVI Team",
+  "platformVersion": 15,
+  "runtime": "static",
+  "slug": "aivi-team"
+}

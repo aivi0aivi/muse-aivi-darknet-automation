@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+}
+
+:root {
+  color-scheme: dark;
+  --bg: #05070f;
+  --surface: #0b1020;
+  --surface2: #101830;
+  --text: #eef2ff;
+  --dim: #8b96b8;
+  --border: #1c2745;
+  --accent: #ff2a3c;
+  --on-accent: #ffffff;
+  --blue: #2e7bff;
+  --yellow: #ffd21f;
+  --green: #2ee06f;
+  --radius: 14px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface2);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+body {
+  background:
+    radial-gradient(900px 420px at 85% -80px, rgba(46, 123, 255, 0.16), transparent 60%),
+    radial-gradient(700px 380px at -10% 0%, rgba(255, 42, 60, 0.14), transparent 60%),
+    var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.font-display { font-family: "Archivo", system-ui, sans-serif; }
+.font-term { font-family: "IBM Plex Mono", ui-monospace, monospace; }
+
+.neon-card {
+  background: linear-gradient(180deg, rgba(16, 24, 48, 0.92), rgba(9, 13, 28, 0.96));
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.neon-hero {
+  background:
+    radial-gradient(520px 240px at 90% -40px, rgba(46, 123, 255, 0.28), transparent 65%),
+    radial-gradient(460px 260px at 0% 110%, rgba(255, 42, 60, 0.26), transparent 65%),
+    linear-gradient(180deg, #0d1430, #070b1a);
+  border: 1px solid #2a3a6e;
+  border-radius: 18px;
+  box-shadow: 0 0 0 1px rgba(46, 123, 255, 0.12), 0 18px 44px rgba(0, 0, 0, 0.5);
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+  input, textarea, select {
+    color-scheme: dark;
+  }
+}

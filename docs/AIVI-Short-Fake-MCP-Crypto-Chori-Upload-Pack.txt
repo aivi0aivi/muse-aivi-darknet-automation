@@ -1,0 +1,31 @@
+AIVI DARKNET — Upload Pack (Short)
+==================================
+
+Channel: AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL)
+Video file: AIVI-Short-Fake-MCP-Crypto-Chori.mp4
+Thumbnail/cover file: AIVI-Short-Fake-MCP-Crypto-Chori-Thumbnail.jpg
+Cover text: TOOL = CHOR?
+
+TITLE:
+AI Tool Diya, Crypto Chori? Fake MCP Jaal!
+
+DESCRIPTION:
+AI ko tool diya, crypto chori ho gaya! GitHub par nakli MCP server asli exchange ke helper bankar rakhe gaye — copy kiya wallet address paste par badal jata tha aur payment chor ke wallet mein chala jata tha. Hamlaawar ke 23 address par kareeb $49,900 aaye (16 November ke bhaav par). Anjaan MCP server kabhi mat chalao, address poora milao, pehle chhota test payment bhejo. Poori jaankari ke liye AIVI DARKNET channel dekho.
+Source: https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html
+Ye video sirf educational purpose ke liye hai.
+
+TAGS:
+fake mcp server, ai tool, crypto chori, wallet address hijack, github, cyber security hindi, aivi darknet, shorts
+
+PINNED COMMENT:
+Agar tum AI tool istemaal karte ho toh comment mein likho TOOL CHECK — aur batao, tool jodne se pehle check karte ho ya nahi? 👇
+
+---
+STATUS (22 Dec 2026 raat, footer-fix re-render): Final Check poora recheck PENDING — APPROVED bina final/upload nahi.
+Exact file: AIVI-Short-Fake-MCP-Crypto-Chori.mp4, 119.80s (2:00), 1080x1920, size 27597917, md5 b2a826876afa371eab3b6717a1801fec
+Style 2 Dark Neon, Voice 1, Indian Hinglish, footer nahi (frames check), QA first3+full PASS, loudness -16.33 LUFS.
+Slot: 24 Dec 2026 19:30 IST @aivi-darknet-ethical — sirf yahi nayi file, purani footer wali kabhi nahi.
+UPDATE (22 Dec 2026 ~23:50 IST): Final Check ❌ REJECTED — kuch scenes mein beech icon gayab (khaali frame). Wajah: flipped icon par GSAP transform override. Scene patch lag gaya (index.html se flip transform hataya), re-render queue render lock ke intezaar mein hai. Nayi file + poora recheck APPROVED bina slot/upload nahi. Upar wala md5 purani REJECTED file ka hai.
+ICON-FIX RE-RENDER (23 Dec 2026 ~01:20 IST): exact file AIVI-Short-Fake-MCP-Crypto-Chori.mp4, 119.80s, size 29992715, md5 b148dc735c857b5d95167f3be2ddf5ff. QA PASS, footer nahi, ADDRESS BADAL + COMMENT scene icon frames mein dikh raha hai. Final Check poora recheck PENDING — APPROVED bina slot/upload nahi.
+TRANSITION-FIX RE-RENDER (23 Dec 2026 ~03:05 IST): Final Check REJECTED 1:31 transition khaali frame ke baad crossfade overlap patch (saare scene fade-in pehle scene ke fade-out ke saath), re-render ho gaya. Exact file AIVI-Short-Fake-MCP-Crypto-Chori.mp4, 119.80s, size 29314356, md5 ade5a41bb04f2e7860c18123a2e9a57b. QA PASS, footer nahi, transition frames saaf. Final Check poora recheck PENDING — APPROVED bina 24 Dec slot/upload nahi.
+FINAL CHECK ✅ APPROVED (23 Dec 2026 ~03:04 IST): 24 Dec 19:30 IST slot @aivi-darknet-ethical ke liye final. Exact file md5 ade5a41bb04f2e7860c18123a2e9a57b, 119.80s. Uploader sirf yahi file uthayega, duplicate check ke saath.

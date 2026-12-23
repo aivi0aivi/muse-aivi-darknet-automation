@@ -1,0 +1,33 @@
+STATUS: ✅ APPROVED — Agent: Final Check verdict 22 Dec 2026 (Cisco Short 1:43). Exact file AIVI-Short-Cisco-Firewall-VPN-Khatra.mp4, 102.58s, 23528637 bytes, md5 d57566c2acbe1c37f4035680231a8e53 (22 Dec raat pack sync mein dobara verify). Neeche purani REJECTED lines is verdict se pehle ki hain, superseded hain.
+STATUS: ❌ REJECTED — Final Check (21 Dec 2026) — Batch 4 Cisco Short (1:43)
+FIX UPDATE (22 Dec 2026): naya layout/QA par dobara bana — ek bada word-related full-frame visual har scene, subtitle 65-72% saaf band, text-on-text band, template max 2, footer nahi. QA first3 + full PASS. Status abhi bhi ❌ REJECTED hai jab tak Agent: Final Check poora recheck karke ✅ APPROVED na de. Upload mat karo.
+Ye pack Drive mein REJECTED status ke saath save hai. Final/upload queue mein NAHI hai, upload mat karo.
+Fix list ka khulasa: script/topic/Voice 1 pass, lekin visual generic chhota card-template hai, har sentence ke key words se related full-frame graphic nahi hai, title kat-ta/overlap hota hai, card ke andar duplicate subtitle text hai aur khaali transition frame hain.
+Agla step: asli bade word-related full-frame visuals ke saath fix/remake, Drive pack update, phir poora Final Check recheck. Sirf ✅ APPROVED hone par hi ye Final Videos aur Reels chat + upload queue mein jayega.
+--------------------------------------------------
+
+AIVI DARKNET - Upload Pack (Short)
+==================================
+
+Channel: AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL)
+Video file: AIVI-Short-Cisco-Firewall-VPN-Khatra.mp4
+Thumbnail file: AIVI-Short-Cisco-Firewall-VPN-Khatra-Thumbnail.jpg
+Cover text: FIREWALL HI HACK? (10.0 badge)
+
+TITLE:
+Firewall Hi Hack? Cisco VPN 10/10 Khatra!
+
+DESCRIPTION:
+Firewall hi hack ho gaya? Cisco ASA aur FTD ke VPN web server mein CVSS 10.0 wali khami hai (CVE-2026-131524), jab remote-access VPN chalu ho. Ye asal hamlo mein use ho rahi hai. Version check karo, backup lekar fixed release par update karo. Poori practical guide AIVI DARKNET (@AIVIDARKNET) ke long video mein dekho.
+Source: The Hacker News. Ye video sirf educational purpose ke liye hai.
+
+TAGS:
+cisco firewall, cvss 10, vpn safety, cyber security hindi, firewall update, aivi darknet
+
+PINNED COMMENT:
+Aapke office ka firewall updated hai ya purana? Comment mein likho - updated ya purana. Aur ye video apni IT team ko bhej do!
+
+--------------------------------------------------
+RECHECK 22 Dec 2026 ~10:23 IST — ❌ REJECTED (fix candidate 102.58s, md5 f2fa14f49effff1d217af1eb3635be1f)
+Wajah: subtitle panel rows ke upar overlap (scene 1,2,6,8,14,15,16,18,22,26; gauge scene 4-5 mein CVSS line aadhi chhupi); ek panel template 2 scene se zyada repeat (VPN login 7,10,11,17,19,24; advisory 12-15; update 16,18,25).
+Fix: subtitle panel se alag saaf jagah, template repeat max 2 scene, phir Drive REJECTED pack update + poora Final Check recheck. APPROVED bina upload nahi.

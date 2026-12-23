@@ -1,0 +1,24 @@
+AIVI DARKNET — Instagram Reel Pack
+Date/slot: 2026-12-21 dopahar ~13:17 IST (@aivi0aivi)
+Status: Final Check APPROVED (Batch 5, 20 Dec 2026), premium motion graphics + Voice 1
+Video: files/AIVI-Short-iPhone-Private-Relay-IP-Leak.mp4 (1080x1920, 2:18, audio hai)
+Cover: files/AIVI-Short-iPhone-Private-Relay-IP-Leak-Thumbnail.jpg (cover text: PRIVACY ON, IP LEAK?)
+Duplicate check: WhatsApp SIM Binding aur CCTV Hack hi Instagram par live hain; ye reel abhi Instagram par nahi gayi.
+
+Caption (exact):
+Privacy ON thi, phir bhi real IP leak? 📱
+
+iPhone ke iCloud Private Relay mein ek purana IP leak bug WebTransport ke raaste wapas aaya hai, researchers ka kehna hai. Dhyaan do — report sirf real IP leak ki hai, password ya photo leak ki nahi.
+
+Checklist:
+1️⃣ Apna iOS version check karo
+2️⃣ Private Relay setting dekho
+3️⃣ Patch aate hi update karo
+
+Full video YouTube par — AIVI DARKNET ▶️
+Tum Private Relay use karte ho toh comment mein IP likho 👇
+
+#AIVIDARKNET #iPhonePrivacy #PrivateRelay #IPLeak #CyberSecurity #CyberSecurityHindi #OnlineSafety #PrivacyTips #TechTipsHindi #EthicalHacking
+
+Source: https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html
+Note: Official patch ka intezaar hai. Lockdown Mode report mein ek sakht upaay bataya gaya hai — samajhkar hi on karein, caption mein uska daava mat badhao.

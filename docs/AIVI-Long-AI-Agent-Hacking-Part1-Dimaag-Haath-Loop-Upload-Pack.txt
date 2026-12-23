@@ -1,0 +1,26 @@
+STATUS: ✅ APPROVED — Final Check 22 Dec 2026 raat V5 (md5 4e15b4ba5c1ebbd1c8abeda4d2a98388, 312.125s). AI Agents series Part 1, @AIVIDARKNET long slot ke liye final. Upload schedule par hoga.
+--------------------------------------------------
+
+AIVI DARKNET - Upload Pack (Long Video)
+=======================================
+
+Channel: AIVI DARKNET (@AIVIDARKNET)
+Video file: AIVI-Long-AI-Agent-Hacking-Part1-Dimaag-Haath-Loop.mp4
+Thumbnail file: AIVI-Long-AI-Agent-Hacking-Part1-Dimaag-Haath-Loop-Thumbnail.jpg
+Thumbnail text: AGENT = DIMAAG+HAATH? (chhota text: loop samjho)
+Upload settings: made-for-kids No, AI/altered-content disclosure Yes, Hindi, Education, comments on.
+
+TITLE:
+AI Agent Hacking Mein Kya Hota Hai? Dimaag, Haath Aur Loop Samjho! | Part 1
+
+DESCRIPTION:
+Chatbot sirf bolta hai, agent kaam karta hai! Is video mein samjho AI agent hacking mein kya hota hai — LLM matlab dimaag, tools matlab haath, aur agent loop: socho, tool chalao, result dekho, agla step lo. Lab ki misal, galti aur hallucination ka risk, human control aur permission wali safety bhi poori samjhayi hai.
+Ye series sirf educational hai. Testing sirf apne lab mein ya likhit permission ke saath karein.
+Agla part: Bug Bounty Automation Agent.
+#AIAgent #CyberSecurity #EthicalHacking #AIVIDarknet
+
+TAGS:
+ai agent hacking, ai agent kya hai, llm agent, chatbot vs agent, cyber security hindi, ethical hacking hindi, aivi darknet
+
+PINNED COMMENT:
+Tumhe chatbot aur agent ka farak samajh aaya? Comment mein likho AGENT, aur batao agla part bug bounty par dekho ge?

@@ -1,0 +1,22 @@
+AIVI DARKNET - Upload Pack (Short)
+==================================
+
+Channel: AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL)
+Video file: AIVI-Short-TeamViewer-Update-Nahi-Kiya.mp4
+Thumbnail/cover file: AIVI-Short-TeamViewer-Update-Nahi-Kiya-Thumbnail.jpg
+Cover text: UPDATE NAHI KIYA? 10.0
+
+TITLE:
+TeamViewer Update Nahi Kiya? 10/10 Wali Khami PC Ko Khula Chhod Sakti Hai!
+
+DESCRIPTION:
+TeamViewer update nahi kiya to ruk jao! Remote, Tensor aur ONE clients mein CVSS 10.0 wali khami mili hai (CVE-2026-125690), network se device par code chal sakta tha. Company ke hisaab se asli hamlo ka saboot abhi nahi mila, lekin iska matlab khatra khatm nahi hua. DEX, Frontline aur Engage affected nahi hain. Asli ilaaj ek hi hai - turant latest update karo. Update na ho sake to app ya service band rakho, aur office ya startup hai to har system ki list banakar check karo.
+Aisi hi cyber security aasan bhasha mein seekhne ke liye main channel AIVI DARKNET (@AIVIDARKNET) par long videos bhi dekho.
+Source: The Hacker News - https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html
+Ye video sirf educational purpose ke liye hai.
+
+TAGS:
+teamviewer update, cvss 10.0, cve-2026-125690, remote access safety, pc safety hindi, cyber security hindi, aivi darknet, shorts
+
+PINNED COMMENT:
+Aapka TeamViewer updated hai ya purana? Comment mein likho - updated ya purana. Aur ye video us dost ko bhejo jo remote access khula chhod deta hai!

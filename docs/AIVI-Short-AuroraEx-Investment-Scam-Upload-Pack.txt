@@ -1,0 +1,20 @@
+STATUS: ✅ APPROVED — Agent: Final Check recheck verdict 22 Dec 2026 (AuroraEx Short 99.90s). Exact file AIVI-Short-AuroraEx-Investment-Scam.mp4, md5 2aaff3b4d4754efa15b391dc7d0dcf55 (pack sync mein verify, Drive pack se restore ki gayi approved file). Neeche purani REJECTED/pending lines verdict se pehle ki history hain.
+STATUS: ❌ REJECTED — Final Check recheck pending (22 Dec 2026)
+FIX UPDATE (22 Dec 2026): naya layout/QA par dobara bana — ek bada word-related full-frame visual har scene, subtitle 65-72% saaf band, text-on-text band, template max 2, footer nahi. QA first3 + full PASS. Status abhi bhi ❌ REJECTED hai jab tak Agent: Final Check poora recheck karke ✅ APPROVED na de. Upload mat karo.
+Title: Investment App Lagaya? Phone Hacker Ka Ho Sakta Hai!
+Channel: @AIVI-DARKNET-ETHICAL (Short)
+Thumbnail text: PHONE HI HACKER KA?
+Video: 1.66 min (99.9s), 1080x1920, 27 scenes, Voice 1, dark neon terminal v7 full-frame visuals (har scene 3 word-related bade objects, 6 layout variants, card container nahi), Indian Hinglish subtitles (key word peela, safe zone ~68%)
+Status: Batch 1, 22 Dec 2026 — v7 visual redesign render ready (batch7_pipeline.py), Final Check verdict pending (main agent lega). APPROVED ke bina final/upload nahi, Drive pack abhi purana rejected version hai.
+
+Description:
+Investment app lagaya, phone hi hacker ka ho sakta hai? AuroraEx fake investment platform par Android ke liye GhostBroker aur iPhone ke liye DarkSwordBroker ka khatra bataya gaya hai, 150+ crypto wallet target par hain. Kitna phaila hai ye abhi saaf nahi. Anjaan investment app install mat karo, app sirf official store se lo. Poori practical guide AIVI DARKNET (@AIVIDARKNET) ke long video mein dekho.
+Source: The Hacker News. Ye video sirf educational purpose ke liye hai.
+
+Pinned Comment:
+Koi online dost investment app bheje toh aap kya karoge — install ya block? Comment mein likho. Aur ye video us dost ko bhejo jo online investment karta hai!
+
+Tags: investment scam, auroraex, ghostbroker, crypto wallet safety, cyber security hindi, aivi darknet
+
+STATUS UPDATE 22 Dec 2026 ~11:23 IST — ❌ REJECTED pack (pehla batch6 candidate Final Check reject hua tha). Batch7 v7 naya candidate 99.90s, md5 4371ceea39fbb44a32fb87cee7cd4e08 Final Check recheck ke liye bheja gaya hai. APPROVED bina final/upload nahi, uploader ko mat do.
+RECHECK 22 Dec 2026 ~11:25 IST — ❌ REJECTED v7 candidate (99.90s, md5 4371ceea39fbb44a32fb87cee7cd4e08). Wajah: subtitle ~35% height par hai, 65-72% safe zone mein nahi; scene 11 title kata, scene 5,9,13,17,19,23 label kata/overlap; icon-collage, ek bada saaf full-frame visual nahi. Fix ke baad Drive REJECTED pack update + poora recheck. APPROVED bina upload nahi.

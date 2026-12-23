@@ -1,0 +1,20 @@
+CHANNEL: AIVI DARKNET (@AIVIDARKNET) — Long video, main channel
+SUGGESTED PUBLISH: User manual upload karega (queue ke hisaab se)
+
+TITLE:
+Website Ka Backup Hi Hacker Ka Darwaza? Acronis cPanel Warning
+
+THUMBNAIL TEXT: BACKUP SE HACK?
+
+DESCRIPTION:
+Acronis Backup plugin for cPanel & WHM ke 2 high-severity flaws (CVE-2026-152070 aur CVE-2026-152079, dono 8.8/10) limited targeted attacks mein exploit hue hain. Shared hosting par normal customer account se access badh sakta hai, aur backup plugin ke paas website, database aur mailbox ka data hota hai.
+
+Checklist: 1) Fixed build 1.9.3.1039 par update karo (1.9.4 branch ka fix ban raha hai, tab tak 1.9.3 par downgrade ki guidance hai) 2) Protection plans mein unknown pre/post-commands check karo 3) Hosting company se plugin version confirm karo.
+
+Source: The Hacker News. Ye video sirf educational purpose ke liye hai. Kisi bhi system ko bina permission test karna galat hai.
+
+TAGS:
+acronis, cpanel security, website backup, privilege escalation, cyber security hindi, startup website security, ethical hacking hindi, aivi darknet
+
+PINNED COMMENT:
+Checklist: 1) Acronis plugin fixed build 1.9.3.1039 par update 2) 1.9.4 par ho toh 1.9.3 downgrade guidance dekho 3) Protection plan mein unknown commands check karo. Website cPanel par hai toh comment mein CPANEL likho.

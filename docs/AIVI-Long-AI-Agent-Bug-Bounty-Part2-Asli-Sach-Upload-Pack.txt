@@ -1,0 +1,25 @@
+STATUS: Final Check APPROVED (22 Dec 2026 raat, md5 0739bd722627a170f6b205f3ca9efa42, 4:55) — final pack, upload schedule par hoga, abhi publish nahi — AI Agents in Hacking series, Boss order 22 Dec 2026. Original script, reference copy nahi. Style 2 Dark Neon Terminal — wajah: AI agent / hacking automation ka technical topic hai, scam-awareness ya process guide nahi. Voice 1 FINAL (TTS id avocado_v2:vdc_31875_hi_in_0c994afa, hi, speed 95), screen copy Indian Hinglish, footer nahi. Duration ~4:55 (60 scene). 
+--------------------------------------------------
+
+AIVI DARKNET - Upload Pack (Long Video)
+=======================================
+
+Channel: AIVI DARKNET (@AIVIDARKNET)
+Video file: AIVI-Long-AI-Agent-Bug-Bounty-Part2-Asli-Sach.mp4
+Thumbnail file: AIVI-Long-AI-Agent-Bug-Bounty-Part2-Asli-Sach-Thumbnail.jpg
+Thumbnail text: AGENT BUG DHUNDHEGA? (chhota text: asli sach)
+Upload settings: made-for-kids No, AI/altered-content disclosure Yes, Hindi, Education, comments on.
+
+TITLE:
+AI Agent Bug Dhundhega? Bug Bounty Automation Ka Asli Sach! | Part 2
+
+DESCRIPTION:
+Kya AI agent khud bug dhundh sakta hai? Is video mein bug bounty automation ka asli sach — permission aur scope pehle, recon aur map, auth aur IDOR ka concept sirf apne test accounts se, false positive, theoretical bug vs real impact, aur human verify kyun sabse zaroori hai.
+Sirf educational. Bina permission kisi site par testing mat karo.
+#AIAgent #BugBounty #CyberSecurity #AIVIDarknet
+
+TAGS:
+bug bounty automation, ai agent bug bounty, idor concept, recon, ethical hacking hindi, cyber security hindi, aivi darknet
+
+PINNED COMMENT:
+Tum bug bounty seekh rahe ho ya abhi shuru karna hai? Comment mein apna level likho!

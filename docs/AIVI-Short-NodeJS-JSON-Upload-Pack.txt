@@ -1,0 +1,15 @@
+CHANNEL: AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL) — Short, Shorts channel
+TITLE: Sirf Ek JSON File... Server Crash? Node.js 26 Warning
+THUMBNAIL TEXT: EK JSON FILE / SERVER CRASH?
+FORMAT: Short 1080x1920 (~2 minute), v3 voice, v5 hoodie-character animation
+SUGGESTED PUBLISH: User manual upload (queue ke hisaab se)
+
+DESCRIPTION:
+Node.js 26 mein JSON.parse() ki ek critical kamzori (CVE-2026-143945, 9.8/10) mili hai — bina login ke server crash ka risk, aur khaas sharton mein code execution ka demo bhi dikha. Fix: 26.15.1 ya usse aage update + restart. Node 22/24 affected nahi hain.
+Source: The Hacker News (17 Dec 2026) https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html
+Ye video sirf educational purpose ke liye hai. Kisi bhi system ko bina permission test karna galat hai.
+
+TAGS: nodejs, nodejs security, json parse, cve-2026-143945, cyber security hindi, server security, aivi darknet
+
+PINNED COMMENT:
+Check: server par `node --version` — agar v26.x hai aur 26.15.1 se pehle ka hai, toh update + restart karo. Comment mein apna Node version likho.

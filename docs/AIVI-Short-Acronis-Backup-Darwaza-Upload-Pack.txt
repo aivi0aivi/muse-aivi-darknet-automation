@@ -1,0 +1,16 @@
+TITLE: Website Ka Backup Hi Hacker Ka Darwaza? Acronis cPanel Warning
+THUMBNAIL/COVER TEXT: BACKUP SE HACK?
+CHANNEL: AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL) — Short
+FORMAT: Short 1080x1920 (~2 minute), v3 voice, diagram animation style (dark background, glowing boxes, animated connecting lines, upar bada title, neeche Hinglish caption box, progress bar)
+SUGGESTED PUBLISH: User manual upload (queue ke hisaab se)
+
+DESCRIPTION:
+Website ka backup lene wala plugin hi attacker ka darwaza ban sakta hai. Acronis Backup cPanel plugin ke 2 flaws (dono 8.8/10, CVE-2026-152070 aur CVE-2026-152079) limited targeted attacks mein asal mein exploit hue hain. Update karo: fixed build 1.9.3.1039. 1.9.4 branch par ho toh fix ban raha hai, tab tak 1.9.3 par downgrade ki guidance hai.
+Poori checklist long video mein: AIVI DARKNET (@AIVIDARKNET) par dekho.
+Source: The Hacker News https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html
+Ye video sirf educational purpose ke liye hai. Kisi bhi system ko bina permission test karna galat hai.
+
+TAGS: acronis, cpanel security, website backup, privilege escalation, cyber security hindi, startup website security, ethical hacking hindi, aivi darknet
+
+PINNED COMMENT:
+Checklist: 1) Acronis plugin fixed build 1.9.3.1039 par update 2) 1.9.4 par ho toh 1.9.3 downgrade guidance dekho 3) Protection plan mein unknown pre/post-commands check karo. Website cPanel par hai toh comment mein CPANEL likho.

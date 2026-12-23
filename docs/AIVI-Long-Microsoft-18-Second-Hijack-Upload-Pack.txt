@@ -1,0 +1,20 @@
+CHANNEL: AIVI DARKNET (@AIVIDARKNET) — long video, main channel
+SUGGESTED PUBLISH: User manual upload karega (queue ke hisaab se)
+
+TITLE:
+Password Badal Liya, Phir Bhi Hacker Andar? 18 Second Hijack
+
+THUMBNAIL TEXT: 18 SECOND HACK!
+
+DESCRIPTION:
+Hostile Harbor naam ka adversary-in-the-middle phishing kit fake Microsoft sign-in page se login ke ~18 second ke andar attacker ka authenticator enroll kar deta hai, isliye password reset ke baad bhi access bacha rehta hai. Huntress ke hisaab se 2,890 se zyada successful logins, 286 identities, 265 partner organizations.
+
+Checklist: 1) Login address khud type karo, email link se mat kholo 2) My Sign-Ins/authenticator list regularly check karo, unknown authenticator hatao 3) Shak ho toh password ke saath sessions sign out karo aur team ko batao.
+
+Source: The Hacker News. Ye video sirf educational purpose ke liye hai. Kisi bhi system ko bina permission test karna galat hai.
+
+TAGS:
+microsoft account hack, phishing, hostile harbor, authenticator, business email compromise, cyber security hindi, startup security, aivi darknet
+
+PINNED COMMENT:
+Checklist: 1) Login address khud type karo 2) Authenticator list check karo, unknown hatao 3) Shak ho toh sessions sign out + team ko batao. Team Microsoft use karti hai toh comment mein CHECK likho.

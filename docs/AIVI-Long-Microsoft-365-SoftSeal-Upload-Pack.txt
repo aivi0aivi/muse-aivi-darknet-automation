@@ -1,0 +1,16 @@
+Channel: AIVI DARKNET (@AIVIDARKNET) — Long video
+Title: Email GitHub Se Aaya, Saare Security Check PASS — Phir Bhi Nakli Tha!
+Thumbnail text: SAB PASS, NAKLI?
+
+Description:
+Microsoft 365 ki ek kamzori se attackers ne GitHub, Cisco, Hilton समेत 100 se zyada brands ke naam se nakli email bheje, aur email SPF, DMARC, ARC teeno check pass kar rahe the. Guardio ne campaign ko SoftSeal naam diya. Microsoft ne 6 December 2026 ko fix bheja.
+
+Seekh: sender sahi dikhna kaafi nahi. Link, paisa ya password maangne wali email ko alag channel se confirm karo.
+
+Source: The Hacker News. Ye video sirf educational purpose ke liye hai.
+
+Tags: microsoft 365, softseal, nakli email, phishing, email security, spf dmarc, cyber security hindi, aivi darknet
+
+Pinned comment: Checklist: 1) Link/attachment par ruko 2) Paisa/password wali email alag channel se confirm karo 3) Jaldi karwane wali bhasha = shak 4) 2FA on rakho. Ajeeb email kabhi aaya hai toh comment mein EMAIL likho.
+
+Upload settings: Not made for kids, AI/altered content disclosure Yes, Hindi, Education, comments on. Manual upload user karega.

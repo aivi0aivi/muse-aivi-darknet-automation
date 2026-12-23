@@ -1,0 +1,15 @@
+TITLE: Website Ka Guard Hi Hacker Ki Chhupi Request Andar Bhej Raha Tha? Apache Traffic Server Warning
+THUMBNAIL/COVER TEXT: GUARD HI DHOKHA? / 39 FLAWS, 2 SCORE 10.0
+CHANNEL: AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL) — Short
+FORMAT: Short 1080x1920 (~2 minute), v3 voice, diagram animation style (dark background, glowing boxes, animated connecting lines, upar bada title, neeche Hinglish caption box, progress bar)
+SUGGESTED PUBLISH: User manual upload (queue ke hisaab se)
+
+DESCRIPTION:
+Apache Traffic Server — jo badi websites aur CDN ke saamne guard ki tarah khada hota hai — usmein 39 security flaws fix hue hain. Do ka score 10.0/10 hai (CVE-2026-150577, CVE-2026-150543), ek 9.3 ka hai (CVE-2026-150536). Request smuggling se chhupi request bina check hue website tak ja sakti thi. Abhi tak asal attack report nahi hua hai. Update karo: 9.x → 9.2.17, 10.x → 10.2.2. Poori checklist long video mein: AIVI DARKNET (@AIVIDARKNET).
+Source: The Hacker News https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html
+Ye video sirf educational purpose ke liye hai. Kisi bhi system ko bina permission test karna galat hai.
+
+TAGS: apache traffic server, request smuggling, cdn security, server security hindi, cyber security hindi, ethical hacking hindi, startup website security, aivi darknet
+
+PINNED COMMENT:
+Checklist: 1) 9.x par ho toh 9.2.17 update 2) 10.x par ho toh 10.2.2 update 3) Guard wala software hamesha sabse pehle update karo. Server check kar liya toh comment mein UPDATE likho.

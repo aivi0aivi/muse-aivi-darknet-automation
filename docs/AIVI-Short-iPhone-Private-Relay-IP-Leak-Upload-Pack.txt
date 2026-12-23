@@ -1,0 +1,36 @@
+AIVI DARKNET — Short Upload Pack (Batch 5, 20 Dec 2026)
+
+Channel: AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL)
+Video file: AIVI-Short-iPhone-Private-Relay-IP-Leak.mp4
+Thumbnail / cover: AIVI-Short-iPhone-Private-Relay-IP-Leak-Thumbnail.jpg (cover text: PRIVACY ON, IP LEAK?)
+Format: 1080x1920 vertical Short, ~2 minute
+Upload: User manual upload karega. Auto-publish nahi.
+
+Title:
+Privacy ON Thi, Phir Bhi Real IP Leak! iPhone Private Relay Bug
+
+Description:
+iOS 27.3 ke saath iCloud Private Relay ka purana IP leak bug WebTransport ke raaste wapas aaya, researchers Talal Haj Bakry aur Tommy Mysk ka kehna hai. Report sirf real IP leak ki hai — password ya photo leak ka daava nahi. Official patch ka intezaar hai, Apple se comment manga gaya tha; report mein Lockdown Mode ek upaay bataya gaya hai jo WebTransport band kar deta hai, lekin woh ek sakht mode hai, samajhkar hi on karo.
+
+Apna iOS version aur Private Relay setting check karo, aur patch aate hi update karo.
+
+Full cyber security guide main channel AIVI DARKNET (@AIVIDARKNET) par milti hai — wahan zaroor dekho.
+
+Source: https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html
+
+Ye jaankari sirf apni privacy samajhne aur safe rehne ke liye hai. Ethical teaching only.
+
+Tags:
+iphone privacy, icloud private relay, ip leak, ios 27.3, lockdown mode, webtransport, cyber security hindi, aivi darknet
+
+Pinned comment:
+Tum Private Relay use karte ho? Comment mein IP likho 👇
+
+---
+STATUS (22 Dec 2026 raat, footer-fix re-render): Final Check poora recheck PENDING — APPROVED bina final/upload nahi.
+Exact file: AIVI-Short-iPhone-Private-Relay-IP-Leak.mp4, 137.78s (2:18), 1080x1920, size 31895691, md5 5557c0b448efea25cf5384dc0fccf577
+Style 2 Dark Neon, Voice 1, Indian Hinglish, footer nahi (frames check), QA first3+full PASS, loudness -16.64 LUFS.
+Slot: 23 Dec 2026 19:30 IST @aivi-darknet-ethical — sirf yahi nayi file, purani footer wali kabhi nahi. Upload agent schedule karega (manual wala purana note superseded).
+UPDATE (22 Dec 2026 ~23:50 IST): Final Check ❌ REJECTED — kuch scenes mein beech icon gayab (khaali frame). Wajah: flipped icon par GSAP transform override. Scene patch lag gaya (index.html se flip transform hataya), re-render queue render lock ke intezaar mein hai. Nayi file + poora recheck APPROVED bina slot/upload nahi. Upar wala md5 purani REJECTED file ka hai.
+ICON-FIX RE-RENDER (23 Dec 2026 ~00:50 IST): exact file AIVI-Short-iPhone-Private-Relay-IP-Leak.mp4, 137.78s, size 34615398, md5 b2848d8e0f16346b3914e68fab3137a1. QA PASS, footer nahi, scene16 WebTransport icon frames mein dikh raha hai. Final Check poora recheck PENDING — APPROVED bina slot/upload nahi.
+FINAL CHECK ✅ APPROVED (23 Dec 2026 ~01:24 IST): 23 Dec 19:30 IST slot @aivi-darknet-ethical ke liye final. Exact file md5 b2848d8e0f16346b3914e68fab3137a1, 137.78s. Uploader sirf yahi file uthayega, duplicate check ke saath.

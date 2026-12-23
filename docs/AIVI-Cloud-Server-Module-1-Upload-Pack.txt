@@ -1,0 +1,44 @@
+AIVI DARKNET — UPLOAD PACK
+CHANNEL: AIVI DARKNET (@AIVIDARKNET) — long video, main channel (final split 19 Dec: long sirf main channel)
+Series: Cloud Server Learning Roadmap — Module 1
+Publish: User manual upload karega (date/time user decide karega)
+
+=== LONG VIDEO TITLE ===
+Cloud Computing Fundamentals, VPS vs VM vs Dedicated Server & Linux/Windows Basics (Module 1)
+
+=== DESCRIPTION ===
+VPS lein, Cloud VM lein, ya Dedicated Server? Cloud Server Learning Roadmap ke Module 1 mein teen foundations bilkul clear: Cloud Computing Fundamentals (IaaS, PaaS, SaaS), VPS vs Cloud VM vs Dedicated Server ka real architecture aur cost difference, aur Linux + Windows Server ke essential administration basics.
+
+Disclaimer: This tutorial is created strictly for educational, architectural, and defensive cloud administration learning purposes. Always practice server hardening and configuration tests inside isolated local labs or cloud environments you own and are authorized to manage.
+
+Chapters:
+00:00 Intro & Module 1 Overview
+00:45 Cloud Computing Fundamentals (IaaS, PaaS, SaaS)
+04:15 VPS vs Cloud VM vs Dedicated Server
+08:30 Linux Server Administration Basics
+12:15 Windows Server Basics & Security Rules
+14:45 Quick Revision & Next Module
+
+Comment mein likho: pehle Linux Server practice karoge ya Windows Server? Apna level bhi likho — Beginner / Intermediate / Advanced.
+
+AIVI DARKNET — cyber security seekho, ethical aur safe tareeke se.
+#CloudComputing #VPS #CloudServer #LinuxServer #WindowsServer #CyberSecurity #AIVIDARKNET
+
+=== TAGS ===
+cloud computing fundamentals, vps vs cloud vm, dedicated server kya hai, iaas paas saas hindi, linux server basics, windows server basics, cloud server module 1, vps vs dedicated server hindi, cloud engineering hindi, aivi darknet
+
+=== PINNED COMMENT ===
+📌 Module 1 ka one-line recap: VPS = ek server ka fixed hissa | Cloud VM = elastic cluster | Dedicated = poori machine sirf aapki. Comment mein likho — pehle Linux practice karoge ya Windows? Aur apna level: Beginner / Intermediate / Advanced. Module 2 mein AWS vs Azure vs GCP + VPC Networking aayega.
+
+=== COMPANION SHORT ===
+Title: VPS vs Cloud VM vs Dedicated Server in 45 Seconds
+Description: VPS, Cloud VM aur Dedicated Server mein farak 45 seconds mein. Poora Module 1 related video mein dekho. #CloudComputing #VPS #Shorts #AIVIDARKNET
+Related video: Upar wali Module 1 long video attach karna.
+
+=== MANUAL UPLOAD CHECKLIST ===
+1. Drive folder se video.mp4 download karke YouTube Studio mein upload karo.
+2. Title aur description upar se copy-paste karo, chapters timestamps video ke hisaab se confirm karo.
+3. thumbnail.jpg custom thumbnail mein lagao.
+4. Tags aur pinned comment copy-paste karo, comment pin karo.
+5. Short (short.mp4) alag se upload karo aur related video mein Module 1 long video attach karo.
+6. Publish/schedule apne time par khud karo — kuch auto-publish nahi hua hai.

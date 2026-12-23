@@ -1,0 +1,18 @@
+CHANNEL: AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL) — Short, Shorts channel
+SUGGESTED PUBLISH: User manual upload karega (queue ke hisaab se)
+
+TITLE:
+Email Bachane Wala Device Hi Hacker Ke Kabze Mein? Barracuda Warning
+
+THUMBNAIL TEXT: EMAIL GUARD HI HACK?
+
+DESCRIPTION:
+Email bachane wala Barracuda Email Security Gateway hi hacker ke kabze mein aa gaya — CVE-2026-151754 (9.2/10), bina login command chal sakta tha, limited devices par asal attack hua. Patch BNSF-40690 lagao, 9.1 ya purane par firmware 9.4.0.033 upgrade karo, aur patch ke baad bhi chhipi files check karo.
+Poori cyber security simple Hinglish mein: AIVI DARKNET (@AIVIDARKNET) par dekho.
+Source: The Hacker News (17 Dec 2026). Ye video sirf educational purpose ke liye hai.
+
+TAGS:
+barracuda, email security gateway, cve-2026-151754, patch update, cyber security hindi, aivi darknet
+
+PINNED COMMENT:
+Checklist: 1) Patch BNSF-40690 installed hai ya nahi dekho 2) 9.1 ya purana hai toh 9.4.0.033 upgrade 3) Anjaan file/log gap dikhe toh support se baat karo. Company mein email gateway hai toh comment mein PATCH likho.

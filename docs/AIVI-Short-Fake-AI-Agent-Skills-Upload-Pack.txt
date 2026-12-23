@@ -1,0 +1,17 @@
+STATUS: ✅ APPROVED — Agent: Final Check recheck verdict 22 Dec 2026 (Fake AI Agent Skills Short 1:51). Exact file AIVI-Short-Fake-AI-Agent-Skills.mp4, 111.25s, 27180214 bytes, md5 3712bc788dea398f9c741d3e66037a74 (22 Dec raat pack sync mein dobara verify). Neeche purani REJECTED/pending lines is verdict se pehle ki hain, superseded hain.
+STATUS: ❌ REJECTED — Final Check recheck pending (22 Dec 2026)
+FIX UPDATE (22 Dec 2026): naya layout/QA par dobara bana — ek bada word-related full-frame visual har scene, subtitle 65-72% saaf band, text-on-text band, template max 2, footer nahi. QA first3 + full PASS. Status abhi bhi ❌ REJECTED hai jab tak Agent: Final Check poora recheck karke ✅ APPROVED na de. Upload mat karo.
+Title: AI Agent Ne Khud Hacker Ka Script Chala Diya? Fake Skills Jaal!
+Channel: @AIVI-DARKNET-ETHICAL (Short)
+Thumbnail text: BINA POOCHHE SCRIPT?
+Video: 1.85 min (111.3s), 1080x1920, 27 scenes, Voice 1, dark neon terminal v7 full-frame visuals (har scene 3 word-related bade objects, 6 layout variants, card container nahi), Indian Hinglish subtitles (key word peela, safe zone ~68%)
+Status: Batch 1, 22 Dec 2026 — v7 visual redesign render ready (batch7_pipeline.py), Final Check verdict pending (main agent lega). APPROVED ke bina final/upload nahi, Drive pack abhi purana rejected version hai.
+
+Description:
+AI agent ne khud hacker ka script chala diya — bina tumse poochhe! Skills.sh par kareeb 5,000 fake AI agent skills mili hain, jinki SKILL.md file agent ko install hote hi doctor.mjs script chalane ko kehti thi. Peeche Windows infostealer tha jo browser password, cookies aur wallet nishane par rakhta tha. Abhi tak koi victim saamne nahi aaya hai. Koi bhi skill jodne se pehle SKILL.md zaroor padho, install-time script dikhe toh ruk jao.
+Source: The Hacker News / JFrog. Ye video sirf educational purpose ke liye hai.
+
+Pinned Comment:
+Aap apne AI agent mein skill jodne se pehle SKILL.md padhte ho ya seedha install kar dete ho? Sach-sach comment mein likho, aur ye video us dost ko bhejo jo roz nayi AI skill try karta hai!
+
+Tags: fake ai skills, ai agent security, claude code, cursor, cyber security hindi, aivi darknet

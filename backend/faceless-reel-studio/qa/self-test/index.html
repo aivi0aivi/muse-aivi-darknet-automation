@@ -1,0 +1,24 @@
+<!doctype html><html><head><meta charset="UTF-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#020617;color:#fff;font-family:sans-serif}
+#badge{position:absolute;top:50px;left:56px;font-size:36px}
+#title{position:absolute;top:200px;left:0;right:0;text-align:center;font-size:100px}
+.scene{position:absolute;left:36px;right:36px;top:500px;height:760px;display:none}
+.panel-label{position:absolute;top:300px;left:200px;font-size:64px;color:#7df3ff}
+.panel-label2{position:absolute;top:330px;left:260px;font-size:64px;color:#ff4657}
+.behind-caption{position:absolute;top:1310px;left:150px;font-size:56px;color:#ffe93c}
+#caption{position:absolute;top:1290px;left:0;right:0;text-align:center}
+#caption span{display:inline-block;background:rgba(2,12,26,.9);font-size:48px;padding:20px 38px;border-radius:26px}
+</style></head><body>
+<div id="badge">AIVI DARKNET</div>
+<div id="title">SELF TEST</div>
+<div class="scene" id="sc0">
+  <div class="panel-label">PANEL TEXT EK</div>
+  <div class="panel-label2">PANEL TEXT DO</div>
+</div>
+<div class="behind-caption">SUBTITLE KE PEECHE WALA TEXT</div>
+<div id="caption"><span>Ye subtitle hai, peeche text nahi hona chahiye</span></div>
+<script>
+window.renderAt=function(t){document.getElementById('sc0').style.display='block';};
+window.__ready=true;
+</script></body></html>

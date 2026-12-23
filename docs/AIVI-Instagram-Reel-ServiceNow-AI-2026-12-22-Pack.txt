@@ -1,0 +1,26 @@
+AIVI DARKNET — Instagram Reel Pack
+Date/slot: 2026-12-22 dopahar ~13:17 IST (@aivi0aivi)
+Status: Batch 5 Final Check APPROVED (20 Dec 2026) + 22 Dec footer-fix (Boss order: "AIVI DARKNET • CYBER SECURITY HINDI MEIN ye sab nhi likhna hai hatao") — footer har frame se hataya gaya, baaki visual/script/Voice 1 wahi. Upload se pehle Final Check re-verify + duplicate check zaroor.
+Video: files/AIVI-Short-ServiceNow-AI-Platform-CVE-2026-138442.mp4 (1080x1920, 2:07, audio hai, footer NAHI hai)
+Cover: files/AIVI-Short-ServiceNow-AI-Platform-CVE-2026-138442-Thumbnail.jpg (cover text: BINA LOGIN CODE?, footer nahi)
+Duplicate check: Instagram par WhatsApp SIM Binding, CCTV Hack aur iPhone Private Relay live hain; ServiceNow reel abhi Instagram par nahi gayi (upload ke time phir check karo).
+
+Caption (exact):
+Bina login AI platform ke andar code chal gaya! 🤖
+
+ServiceNow AI Platform ki ek sandbox escape kamzori (CVE-2026-138442, severity 9.3) se bina login andar ka code chal sakta tha. Limited exploitation detect hui, hosted par update lag gaya — self-hosted walo ko khud patch karna hai. Kitni organizations affected hain, ye disclose nahi hua, isliye koi number hum nahi bol rahe.
+
+Checklist:
+1️⃣ Apna instance type pata karo — hosted ya self-hosted
+2️⃣ Self-hosted hai toh patch aaj hi lagao
+3️⃣ Patch ke baad version check karo
+4️⃣ Poori team ko khabar do
+
+Full video YouTube par — AIVI DARKNET ▶️
+Tumhari company self-hosted hai ya hosted? Comment mein PATCH likho 👇
+
+#AIVIDARKNET #ServiceNow #AIPlatform #CyberSecurity #CyberSecurityHindi #CVE #PatchUpdate #TechTipsHindi #EthicalHacking #OnlineSafety
+
+Source: https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html
+Note: Ye jaankari sirf apni team ko safe karne ke liye hai, ethical teaching only.
+Pinned comment: Bina login AI platform ke andar code chal gaya — aapki company mein AI tool kaun use karta hai? Comment mein AI likho.

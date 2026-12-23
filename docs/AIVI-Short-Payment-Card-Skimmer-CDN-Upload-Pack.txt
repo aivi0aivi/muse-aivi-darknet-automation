@@ -1,0 +1,18 @@
+CHANNEL: AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL) — Short, Shorts channel
+SUGGESTED PUBLISH: User manual upload karega (queue ke hisaab se)
+
+TITLE:
+Asli Payment Page, Phir Bhi Card Chori? Nakli Script Ka Khatra
+
+THUMBNAIL TEXT: CARD CHORI?
+
+DESCRIPTION:
+Asli payment page, phir bhi card chori? Hackers ne 8 websites par asli CDN se aayi nakli script ke zariye card skimmer lagaya, jo payment page par daali gayi card details churata tha. Bank alerts on rakho, aur apni website hai toh trusted gateway ka hosted payment page use karo.
+Poori cyber security simple Hinglish mein: AIVI DARKNET (@AIVIDARKNET) par dekho.
+Source: The Hacker News. Ye video sirf educational purpose ke liye hai.
+
+TAGS:
+card skimmer, payment page hack, online shopping safety, cyber security hindi, bank alert, aivi darknet
+
+PINNED COMMENT:
+Aaj hi bank transaction alerts check karo — on hain ya nahi? Online shopping karte ho toh comment mein ALERT likho.

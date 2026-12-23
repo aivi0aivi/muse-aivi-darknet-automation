@@ -1,0 +1,90 @@
+CHANNEL: AIVI DARKNET (@AIVIDARKNET) — long video, main channel. NOTE: v5 remake vs as-is faisla user ka pending hai — upload queue mein pehle mat rakho.
+AIVI DARKNET — UPLOAD PACK
+2026-12-19 - Build a Safe Home Cybersecurity Lab on Windows + VMware
+Long video + companion Short. Manual upload only — kuch auto-publish nahi hai.
+
+====================================================================
+1. LONG VIDEO — FINAL TITLE
+====================================================================
+
+Build a Safe Home Cybersecurity Lab on Windows + VMware (Step-by-Step 2027 Guide)
+
+====================================================================
+2. LONG VIDEO — DESCRIPTION (copy-paste)
+====================================================================
+
+All demonstrations in this video are performed strictly inside an isolated, local virtual lab environment for educational and defensive learning purposes only.
+
+Build a completely isolated home cybersecurity lab on Windows + VMware Workstation — step by step. In this video, we set up Kali Linux and a practice target machine on a dedicated Host-Only network (192.168.56.0/24), take a Clean Base State snapshot, and run a safety test to prove the lab cannot reach the internet. Perfect for beginners and B.Tech / cybersecurity exam practical preparation.
+
+⚠️ Safety rule: Practice and testing must stay inside your own isolated local lab only. Never test on public internet websites, live servers, or anyone else's network without written permission.
+
+What you'll learn:
+• Bridged vs NAT vs Host-Only — which mode is safe for a lab and why
+• System requirements: 8GB RAM minimum (16GB ideal), 4-core CPU, 60–80GB SSD, Intel VT-x / AMD-V check
+• Official downloads only: VMware Workstation Pro, Kali Linux pre-built VMware image, Metasploitable 2 / Ubuntu Server
+• Virtual Network Editor setup with a dedicated Host-Only subnet and local DHCP
+• Kali setup (2–4GB RAM, 2 cores), one-time update with sudo apt update, then switch to Host-Only
+• Target VM setup (1–2GB RAM) and Clean Base State snapshot
+• Safety verification: ip a, ping -c 4 inside the lab, and ping 8.8.8.8 must FAIL
+
+Chapters:
+00:00 Opening — Why Isolation Matters
+00:45 Lab Architecture & Network Isolation Basics
+03:00 System Requirements & Downloads Checklist
+04:45 VMware Virtual Network Editor Configuration
+07:30 Kali Linux & Target VM Setup
+11:30 Connectivity Verification & Safety Test
+14:30 Summary & Next Video
+
+Next video: OSI / TCP-IP model + Wireshark packet analysis inside this same lab. Save the playlist so you don't miss it.
+
+Comment below: Are you on Windows 10 or Windows 11, and what's your level — Beginner, Intermediate, or Advanced?
+
+#CyberSecurity #KaliLinux #VMware #HomeLab #EthicalHacking #NetworkSecurity #AIVIDarknet
+
+====================================================================
+3. LONG VIDEO — TAGS (comma separated, copy-paste)
+====================================================================
+
+cybersecurity lab, home cybersecurity lab, safe lab setup, vmware lab setup, kali linux vmware, host only network, vmware network modes, bridged vs nat vs host only, virtual network editor, 192.168.56.0/24, isolated lab, ethical hacking for beginners, cybersecurity for beginners, kali linux setup windows, metasploitable 2, vm snapshot, network isolation, btech cybersecurity practical, aivi darknet
+
+====================================================================
+4. LONG VIDEO — PINNED COMMENT (copy-paste)
+====================================================================
+
+Lab setup ho gaya? 👇 Comment mein batao — tum Windows 10 par ho ya Windows 11 par, aur tumhara level kya hai: Beginner / Intermediate / Advanced? Saath mein apni RAM bhi likh do (8GB ya 16GB), taaki main agli videos tumhare system ke hisaab se bana sakoon. Aur yaad rakho — practice sirf apne isolated lab mein, live website par kabhi nahi. 🔒
+
+====================================================================
+5. MANUAL UPLOAD CHECKLIST (5 steps)
+====================================================================
+
+1. YouTube Studio mein video.mp4 upload karo, upar wala final title aur poori description (disclaimer top par, chapters ke saath) paste karo, aur thumbnail.jpg custom thumbnail ke roop mein lagao.
+2. Tags wale section mein upar wale tags paste karo, audience/language settings check karo, aur video ko Unlisted rakhkar pehle khud poora play karke audio, chapters aur description verify karo.
+3. Sab sahi lage toh visibility Public karo (ya apne planned time par Schedule karo), phir pinned comment post karke use Pin kar do.
+4. Short ke liye short.mp4 upload karo, neeche wala Short title aur description paste karo, aur related video mein is long video ko attach/link karo.
+5. Dono publish ho jaayein toh long video ke description/comment mein Short ka link aur Short ke description mein long video ka link check karo, phir dono ke links note karke rakh lo.
+
+====================================================================
+6. COMPANION SHORT — TITLE
+====================================================================
+
+3 VMware Network Mistakes That Expose Your Cybersecurity Lab
+
+====================================================================
+7. COMPANION SHORT — DESCRIPTION (copy-paste)
+====================================================================
+
+All demonstrations are performed strictly inside an isolated, local virtual lab environment for educational and defensive learning purposes only.
+
+3 VMware network mistakes that expose your cybersecurity lab: 1) Leaving your VM on Bridged Mode, 2) Forgetting to switch from NAT to Host-Only after updates, 3) Not taking a Clean Base State snapshot. Watch the full step-by-step safe lab setup in the related video. Comment your level — Beginner, Intermediate, or Advanced?
+
+#CyberSecurity #VMware #KaliLinux #HomeLab #Shorts
+
+====================================================================
+8. COMPANION SHORT — RELATED VIDEO NOTE
+====================================================================
+
+Short upload karte time YouTube Studio mein "Related video" option se is long video ko attach karo:
+Build a Safe Home Cybersecurity Lab on Windows + VMware (Step-by-Step 2027 Guide)
+Taaki Short dekhne wale seedha poora step-by-step safe lab setup dekh sakein. Agar related video option us time na dikhe, toh Short ke description/pinned comment mein long video ka link manually daal do.

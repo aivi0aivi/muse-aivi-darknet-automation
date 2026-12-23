@@ -1,0 +1,12 @@
+Tumhara CCTV camera koi aur dekh raha ho toh? Is 10-minute practical video mein samjhenge camera kaise kaam karta hai, kamzori kahan hoti hai — default password, purana firmware, khula remote access — aur apne lab camera par demo ke saath 4 bachav ke steps: strong password, firmware update, remote access band, aur app par 2FA.
+
+Ye video sirf apne camera ko surakshit karne ke liye hai. Dusre ke camera ko bina permission access karna galat aur gair-kanooni hai.
+
+Sources (research 20 Dec 2026):
+- Hikvision / Dahua / TP-Link vulnerabilities: https://jdneer.com/blog/cctv-manufacturer-vulnerabilities-q4-2026
+- D-Link DCS-6501LH: https://theexploitdesk.tech/article/d-link-dcs-6501lh-ip-camera-rce-vulnerability-exposes-smart-homes-1b2060 , https://www.cloudanix.com/vulndb/cve/CVE-2026-151306
+- V380 CVE-2026-12527: http://feedly.com/cve/CVE-2026-12527
+- KMW / CISA advisory: https://www.cisa.gov/news-events/ics-advisories/icsa-26-148-06
+- Mirai default password aur bachav: https://senecasecurity.com/learn/how-to-secure-security-cameras-from-hackers/
+- Port forwarding / UPnP khatra: https://sonduongglobal.com/en/news/ip-camera-nvr-security
+- Bachav checklist: https://allsafesolution.com/en/blog/ip-camera-cctv-security-business/

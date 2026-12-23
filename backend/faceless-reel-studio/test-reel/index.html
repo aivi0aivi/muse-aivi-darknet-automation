@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1080px;height:1920px;overflow:hidden;background:#0b1026;font-family:"Noto Sans",sans-serif}
+  #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:linear-gradient(180deg,#0b1026,#1b2a5e 60%,#2a1b4e)}
+  .clip{position:absolute;inset:0}
+  #caption{position:absolute;top:150px;left:60px;right:60px;text-align:center;font-size:74px;font-weight:800;color:#fff;line-height:1.15;text-shadow:0 6px 24px rgba(0,0,0,.5)}
+  #caption .hl{color:#ffd23f}
+  #title{position:absolute;bottom:260px;left:0;right:0;text-align:center;font-size:96px;font-weight:900;color:#fff;letter-spacing:-2px}
+  #sub{position:absolute;bottom:190px;left:0;right:0;text-align:center;font-size:44px;font-weight:700;color:#9fd8ff}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="3" data-width="1080" data-height="1920">
+  <svg id="scene" class="clip" data-start="0" data-duration="3" data-track-index="0" viewBox="0 0 1080 1920" width="1080" height="1920">
+    <g id="starsFar" fill="#ffffff" opacity="0.55">
+      <circle cx="120" cy="300" r="5"/><circle cx="300" cy="520" r="4"/><circle cx="880" cy="380" r="5"/>
+      <circle cx="700" cy="700" r="4"/><circle cx="180" cy="900" r="4"/><circle cx="950" cy="950" r="5"/>
+      <circle cx="450" cy="240" r="4"/><circle cx="60" cy="1300" r="5"/><circle cx="1000" cy="1400" r="4"/>
+    </g>
+    <g id="starsNear" fill="#ffe9a8">
+      <circle cx="220" cy="420" r="8"/><circle cx="820" cy="560" r="7"/><circle cx="140" cy="1100" r="7"/>
+      <circle cx="920" cy="1200" r="8"/><circle cx="560" cy="320" r="6"/>
+    </g>
+    <circle id="planet" cx="850" cy="1500" r="300" fill="#3a6fd8"/>
+    <ellipse id="ring" cx="850" cy="1500" rx="430" ry="90" fill="none" stroke="#ffd23f" stroke-width="26" opacity="0.85" transform="rotate(-14 850 1500)"/>
+    <g id="rocket">
+      <path d="M540 520 C640 660 660 840 640 1020 L440 1020 C420 840 440 660 540 520Z" fill="#f4f6fb"/>
+      <circle cx="540" cy="790" r="72" fill="#29b6f6" stroke="#1b2a5e" stroke-width="14"/>
+      <path d="M445 940 C360 1030 340 1140 350 1220 L450 1120Z" fill="#ef476f"/>
+      <path d="M635 940 C720 1030 740 1140 730 1220 L630 1120Z" fill="#ef476f"/>
+      <rect x="470" y="1000" width="140" height="46" rx="20" fill="#1b2a5e"/>
+      <path id="flame" d="M480 1050 C500 1180 540 1260 540 1330 C540 1260 580 1180 600 1050Z" fill="#ffb703"/>
+      <path d="M505 1050 C520 1140 540 1190 540 1240 C540 1190 560 1140 575 1050Z" fill="#fff3b0"/>
+    </g>
+  </svg>
+  <div id="caption" class="clip" data-start="0" data-duration="3" data-track-index="1">Studio <span class="hl">ready</span> hai!</div>
+  <div id="title" class="clip" data-start="0" data-duration="3" data-track-index="2">TEST REEL</div>
+  <div id="sub" class="clip" data-start="0" data-duration="3" data-track-index="3">1080 x 1920 • HyperFrames • GSAP</div>
+</div>
+<script>
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#rocket",{y:260,scale:.85,transformOrigin:"540px 900px"},{y:-60,scale:1.05,duration:3,ease:"power1.inOut"},0);
+  tl.fromTo("#starsFar",{y:0},{y:90,duration:3,ease:"none"},0);
+  tl.fromTo("#starsNear",{y:0},{y:190,duration:3,ease:"none"},0);
+  tl.fromTo("#planet",{y:120},{y:0,duration:3,ease:"power1.out"},0);
+  tl.fromTo("#flame",{scaleY:.75,transformOrigin:"540px 1050px"},{scaleY:1.25,duration:.28,yoyo:true,repeat:9,ease:"sine.inOut"},0);
+  tl.fromTo("#caption",{y:-60,opacity:0},{y:0,opacity:1,duration:.5,ease:"back.out(1.8)"},0.15);
+  tl.fromTo("#title",{y:80,opacity:0,scale:.8},{y:0,opacity:1,scale:1,duration:.6,ease:"back.out(1.6)"},0.5);
+  tl.fromTo("#sub",{opacity:0},{opacity:1,duration:.6},1.0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

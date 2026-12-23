@@ -1,0 +1,18 @@
+CHANNEL: AIVI DARKNET (@AIVIDARKNET) — long video, main channel
+TITLE: Ek Chhoti Key Se Poora AI System Hack? LiteLLM Warning
+THUMBNAIL TEXT: MASTER CHAABI GAYI?
+FORMAT: Long video 1920x1080, v3 voice, v5 hoodie-character animation
+SUGGESTED PUBLISH: User manual upload (queue ke hisaab se)
+
+DESCRIPTION:
+LiteLLM mein 2 critical kamzoriyan (9.9 aur 9.8/10) mili hain, jisse ek chhoti virtual key se full admin control aur AI provider API keys tak ka risk ban sakta tha. Is video mein simple Hinglish mein samjhaya hai: LiteLLM kya hai, khatra kya hai, aur startup founders ko aaj kya karna chahiye — update, key rotation, aur master key ki hifazat.
+
+Fixed versions: 1.108.33, 1.112.9, 1.113.7, 1.114.1
+Source: The Hacker News (18 Dec 2026) https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html
+
+Ye video sirf educational purpose ke liye hai. Kisi bhi system ko bina permission test karna galat hai.
+
+TAGS: litellm, api key security, ai app security, cyber security hindi, startup security, ethical hacking hindi, aivi darknet
+
+PINNED COMMENT:
+Checklist: 1) LiteLLM update karo (fixed versions description mein) 2) API keys + master key rotate karo 3) AI usage/bill par nazar rakho. Comment mein UPDATE likho agar aap AI app bana rahe ho.

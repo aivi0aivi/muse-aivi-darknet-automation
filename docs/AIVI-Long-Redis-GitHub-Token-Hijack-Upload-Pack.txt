@@ -1,0 +1,29 @@
+STATUS: ✅ APPROVED — Agent: Final Check verdict 22 Dec 2026 (Redis Long 5:23). Exact file AIVI-Long-Redis-GitHub-Token-Hijack.mp4, 322.60s, 72814803 bytes, md5 23ddefa8fd5a487ccbc5e3aca8480c08 (22 Dec raat pack sync mein dobara verify). Neeche purani PENDING line is verdict se pehle ki hai, superseded hai.
+STATUS: ⏳ Final Check PENDING (22 Dec 2026) — Redis Long 58 scene, 322.6s (5:23), 1920x1080, md5 23ddefa8fd5a487ccbc5e3aca8480c08, QA full 58/58 PASS. APPROVED ke bina final/upload nahi.
+
+AIVI DARKNET - Upload Pack (Long)
+=================================
+
+Channel: AIVI DARKNET (@AIVIDARKNET)
+Video file: AIVI-Long-Redis-GitHub-Token-Hijack.mp4
+Thumbnail file: AIVI-Long-Redis-GitHub-Token-Hijack-Thumbnail.jpg
+Thumbnail text: TOKEN CHORI! / CHAABI KHATRE MEIN
+Made for kids: No
+AI/altered content disclosure: Yes
+Language: Hindi
+Category: Education
+Comments: On
+
+TITLE:
+Ek Stolen GitHub Token Aur Redis Ki Chaabi Khatre Mein! Supply Chain Samjho
+
+DESCRIPTION:
+Ek stolen GitHub token se 9 Redis repos mein secret-dumping workflow push hue aur baat Linux package signing key tak pahunch gayi. Is video mein samjho kya confirm hua, kya confirm nahi hua, aur apni team ke token, workflow aur signing key ko surakshit kaise rakhein. Kam scope, required reviewer, alag signing key aur alert — ye chaar deewarein har startup ko chahiye. AIVI DARKNET par cyber security aasan Hinglish mein seekho.
+Sach ki hadd: package tampering ka confirmed saboot review mein nahi mila, signing key sirf khatre mein batayi gayi hai.
+Source: The Hacker News. Ye video sirf educational purpose ke liye hai.
+
+TAGS:
+redis, github token, supply chain security, signing key, cyber security hindi, aivi darknet, devops security, startup security
+
+PINNED COMMENT:
+Tumhari team mein token ka scope check hota hai ya sabko full access mila hai? Comment mein sach batao, aur aaj hi apne token ki list check karo.

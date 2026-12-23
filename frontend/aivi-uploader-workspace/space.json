@@ -1,0 +1,8 @@
+{
+  "description": "AIVI YouTube uploader workspace to manage Shorts upload queue, schedule and setup steps for Aivi Ethical channel.",
+  "entry": "client/dist/index.html",
+  "name": "AIVI Uploader Workspace",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "aivi-uploader-workspace"
+}

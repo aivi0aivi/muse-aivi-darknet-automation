@@ -1,0 +1,43 @@
+CHANNEL: AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL) — Short, Shorts channel. Long Roadmap video main channel @AIVIDARKNET par aayega.
+AIVI DARKNET — Short Upload Pack
+Suggested publish: Tuesday 29 Dec 2026 (Launch calendar; 1 Jan 2027 Roadmap long video ka teaser)
+Format: Vertical Short 1080x1920, 34 second, v3 voice (relaxed Hindi (India) male, conversational Hinglish, speed 93-97, varied pauses, loudness-normalised), animated explainer scenes, bade captions, background music nahi.
+YouTube upload: user manual karega. Publish ke baad pinned comment lagana zaroori hai.
+
+TITLE (final)
+90 Din, Roz 1 Ghanta — Ethical Hacker Ki Neev
+
+Title option 2
+Tum Day 1 Par Ho? 90-Day Challenge Shuru
+
+THUMBNAIL / COVER TEXT
+90 DIN · DAY 1 (thumbnail.jpg isi folder mein hai)
+
+DESCRIPTION
+90 din, roz sirf 1 ghanta — ethical hacker ki neev ban sakti hai. Koi job/income ki guarantee nahi, bas sahi direction aur saath chalne wali community. Pehle networking aur computer basics, phir Linux, phir apne lab mein safe practice — bina permission kisi ke system par testing bilkul nahi.
+1 Jan 2027 ko poora 90-Day Roadmap video aayega. Comment mein DAY1 likho, Sunday live mein progress saath check karenge.
+#AIVIDARKNET #EthicalHacking #CyberSecurity #90DayChallenge #BeginnerRoadmap
+
+PINNED COMMENT (publish ke turant baad lagao)
+DAY1 wale dost, yahan apna naam aur roz ka 1 ghanta kab doge, woh likho 👇
+Aaj ka kaam: notebook banao + pehla topic "internet kaam kaise karta hai?" likho.
+1 Jan ko poora roadmap video aayega, aur har Sunday live mein hum progress check karenge. Saath chalte hain 💪
+
+TAGS
+ethical hacking beginner, cyber security roadmap hindi, 90 day challenge, ethical hacker kaise bane, networking basics hindi, linux beginner hindi, aivi darknet, cyber security hindi, beginner roadmap, hacking seekho hindi
+
+HASHTAGS
+#AIVIDARKNET #EthicalHacking #CyberSecurity #90DayChallenge #BeginnerRoadmap #Shorts
+
+SPOKEN SCRIPT (34 second)
+"90 din, roz sirf 1 ghanta — ethical hacker ki neev ban sakti hai. Tum Day 1 par ho? Job ki guarantee nahi de raha, dost. Bas sahi direction de raha hoon. Pehle networking aur computer basics, phir Linux, phir apne lab mein safe practice. Aaj ka step simple hai: ek notebook banao, roz ka 1 ghanta fix karo, aur pehla topic likho — internet kaam kaise karta hai? Comment mein DAY1 likho. Sunday live mein hum saath progress check karenge."
+
+SHOT TABLE + ANIMATION NOTES
+0:00-0:07 HOOK | 90 khaano wala calendar ek-ek karke tick hota hai, Day 1 par peela circle pulse | Caption: 90 din, roz 1 ghanta
+0:07-0:12 SAMJHAO | "GUARANTEE" shabd par laal cross-line, phir "SAHI DIRECTION" card + aage badhta arrow | Caption: Guarantee nahi, direction hai
+0:12-0:18 SAMJHAO | Teen step cards ek-ek karke: 1 Networking -> 2 Linux -> 3 Apna Lab | Caption: Networking, Linux, phir lab
+0:18-0:28 PRACTICAL STEP | Notebook page par lines type hoti hain tick ke saath, phir pehla topic highlight | Caption: Aaj notebook banao
+0:28-0:34 CTA | Comment box mein "DAY1" type hota hai, Sunday Live card | Caption: Comment mein DAY1 likho
+
+NOTE
+1 Jan 2027 Roadmap long video publish hote hi uska link description ke pehle hisse mein jod dena. Abhi koi link nahi hai — invent mat karna.

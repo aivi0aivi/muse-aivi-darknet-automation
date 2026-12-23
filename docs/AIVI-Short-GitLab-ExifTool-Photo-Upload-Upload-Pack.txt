@@ -1,0 +1,37 @@
+STATUS: ✅ APPROVED — Agent: Final Check recheck verdict 22 Dec 2026 (GitLab ExifTool Short 2:02). Exact file AIVI-Short-GitLab-ExifTool-Photo-Upload.mp4, 121.92s, 28574413 bytes, md5 f277a40b34ea91bea2838b0fc8811f55 (22 Dec raat pack sync mein dobara verify). Neeche purani REJECTED lines is verdict se pehle ki hain, superseded hain.
+STATUS: ❌ REJECTED — Final Check (21 Dec 2026) — Batch 4 GitLab ExifTool Short (2:02)
+FIX UPDATE (22 Dec 2026): naya layout/QA par dobara bana — ek bada word-related full-frame visual har scene, subtitle 65-72% saaf band, text-on-text band, template max 2, footer nahi. QA first3 + full PASS. Status abhi bhi ❌ REJECTED hai jab tak Agent: Final Check poora recheck karke ✅ APPROVED na de. Upload mat karo.
+Ye pack Drive mein REJECTED status ke saath save hai. Final/upload queue mein NAHI hai, upload mat karo.
+Fix list ka khulasa: script/topic/Voice 1 pass, lekin visual generic chhota card-template hai, har sentence ke key words se related full-frame graphic nahi hai, title kat-ta/overlap hota hai, card ke andar duplicate subtitle text hai aur khaali transition frame hain.
+Agla step: asli bade word-related full-frame visuals ke saath fix/remake, Drive pack update, phir poora Final Check recheck. Sirf ✅ APPROVED hone par hi ye Final Videos aur Reels chat + upload queue mein jayega.
+--------------------------------------------------
+
+AIVI DARKNET - Upload Pack (Short)
+==================================
+
+Channel: AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL)
+Video file: AIVI-Short-GitLab-ExifTool-Photo-Upload.mp4
+Thumbnail file: AIVI-Short-GitLab-ExifTool-Photo-Upload-Thumbnail.jpg
+Cover text: PHOTO SE HACK?
+
+TITLE:
+Photo Upload Se Server Hack? GitLab ExifTool Khatra!
+
+DESCRIPTION:
+Ek photo upload se server khatre mein pad sakta tha! GitLab ke photo saaf karne wale tool ExifTool mein critical khami mili, CVE-2026-151084. Apna GitLab khud chalate ho toh turant update karo: 19.6.4, 19.5.11 ya 19.4.13, aur ExifTool 13.68 ya naya rakho. GitLab.com pehle se theek hai. Comment mein batao, tumhari team GitLab khud chalati hai ya cloud par hai? AIVI DARKNET par cyber security aasan Hinglish mein seekho.
+Ye video sirf educational purpose ke liye hai.
+
+TAGS:
+gitlab, exiftool, cve-2026-151084, photo upload hack, server security, cyber security hindi, hinglish, aivi darknet, ethical hacking, update warning
+
+PINNED COMMENT:
+Apna GitLab version check kiya kya? Comment mein likho UPDATE, aur batao kaunsa version chal raha hai.
+
+--------------------------------------------------
+RECHECK 22 Dec 2026 ~10:23 IST — ❌ REJECTED (fix candidate 121.92s, md5 b2ebbb5148ef55d67af03f1993715a40)
+Wajah: exif scenes (4,5,6,7,8,17,22) par literal code text "{esc(key.title()))} — metadata panel"; metadata/update panel template 2 scene se zyada repeat (update 11,13-16,18,19,25); scene 14-16 subtitle row overlap.
+Fix: code text hata kar asal metadata labels, subtitle panel se alag saaf jagah, template repeat max 2 scene, phir Drive REJECTED pack update + poora Final Check recheck. APPROVED bina upload nahi.
+
+RECHECK-2 22 Dec 2026 ~11:08 IST — ❌ REJECTED (candidate 121.92s, md5 10cedd4770b8758f4f64a9676a0c01e2)
+Code-text bug fix ho gaya. Wajah: metadata panel scene 4,5,6,7,8,17,22 aur update panel 11,13,14,15,16,18,19,25 template repeat max-2 rule todta hai; scene 14-16 aur 26 subtitle overlap.
+Fix: har sentence ka alag bada word-related visual, template max 2 scene, subtitle saaf alag jagah; phir Drive REJECTED pack update + poora recheck. APPROVED bina upload nahi.

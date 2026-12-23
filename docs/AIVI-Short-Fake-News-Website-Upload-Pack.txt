@@ -1,0 +1,18 @@
+CHANNEL: AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL) — Short, Shorts channel
+SUGGESTED PUBLISH: User manual upload karega (queue ke hisaab se)
+
+TITLE:
+Fake News Website! Ek Paste Se Computer Hacker Ka Ho Gaya
+
+THUMBNAIL TEXT: FAKE NEWS WEBSITE!
+
+DESCRIPTION:
+Fake Atlantic Council aur CBS News jaisi dikhne wali websites par bogus verification ke bahane command paste karwaya gaya — ek paste se backdoor download ho gaya jo har 5 minute hacker ke server se judta tha. Rule yaad rakho: koi asli website tumse command paste nahi karwati.
+Poori cyber security simple Hinglish mein: AIVI DARKNET (@AIVIDARKNET) par dekho.
+Source: The Hacker News (18 Dec 2026). Ye video sirf educational purpose ke liye hai.
+
+TAGS:
+clickfix, fake news website, phishing, backdoor, cyber security hindi, scam se bacho, aivi darknet
+
+PINNED COMMENT:
+3 rule: 1) Website command paste bole toh ruko 2) Address akshar-akshar check karo 3) Meeting link alag raaste se verify karo. Aisi site dekhi hai toh comment mein PASTE NAHI likho.

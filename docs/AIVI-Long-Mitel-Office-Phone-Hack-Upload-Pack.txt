@@ -1,0 +1,22 @@
+AIVI DARKNET — Upload Pack (Long Video)
+=======================================
+
+Channel: AIVI DARKNET (@AIVIDARKNET)
+Video file: AIVI-Long-Mitel-Office-Phone-Hack.mp4
+Thumbnail file: AIVI-Long-Mitel-Office-Phone-Hack-Thumbnail.jpg
+Thumbnail text: OFFICE PHONE HACK? (chhota text: 15 FLAWS, 8 LIVE)
+
+TITLE:
+Office Phone System Se Company Hack? 15 Kamzoriyan, 8 Live Exploit
+
+DESCRIPTION:
+Office ka phone system bhi hacker ka darwaza ban sakta hai! Mitel MiCollab aur MiVoice Business mein kul 15 kamzoriyan mili hain, aur 8 ka hamlaawar asal mein fayda utha rahe hain. Sabse badi kami CVE-2026-146868 hai, CVSS 9.9. Is video mein samjho hamla kaise hua, web shell kya hota hai, aur apni company ko kaise bachayein — version check, sahi update, inventory aur recovery ke practical kadam ke saath.
+MiCollab fix: 10.3 HF1 ya naya (build 10.3.0.105+). MiVoice Business fix: R2.1.0.9-6 ya naya.
+Sources: The Hacker News — http://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html
+Ye video sirf educational purpose ke liye hai. Testing sirf apne system par ya likhit permission ke saath karein.
+
+TAGS:
+mitel micollab, office phone hack, cve-2026-146868, company security hindi, cyber security hindi, phone system security, startup security, aivi darknet
+
+PINNED COMMENT:
+Tumhare office mein phone system ka update kaun dekhta hai? Comment mein batao — aur ye video apni IT team ko zaroor bhejo 👇

@@ -1,0 +1,30 @@
+AIVI DARKNET — Upload Pack (Short)
+==================================
+
+Channel: AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL)
+Video file: AIVI-Short-Drupal-API-Data-Bahar.mp4
+Thumbnail/cover file: AIVI-Short-Drupal-API-Data-Bahar-Thumbnail.jpg
+Cover text: DATA BAHAR?
+
+TITLE:
+Bina Login Chhupa Data Bahar? Drupal API Flaw!
+
+DESCRIPTION:
+Bina password website ka chhupa data bahar ja sakta hai! Drupal ke JSON:API module ki kamzori CVE-2026-154269 asal mein istemaal ho rahi hai. Sirf wahi sites affected hain jinmein ye module laga hai. Fix update: 12.0.1 / 11.5.1 / 11.4.15, Drupal 10 ke liye 10.6.24. Poori jaankari ke liye AIVI DARKNET channel par lamba video dekho.
+Source: https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html
+Ye video sirf educational purpose ke liye hai.
+
+TAGS:
+drupal, json api, cve-2026-154269, website security hindi, data leak, cyber security hindi, aivi darknet, shorts
+
+PINNED COMMENT:
+Tumhari website Drupal par hai kya? Comment mein batao, aur module check kiya ya nahi? 👇
+
+---
+STATUS (22 Dec 2026 raat, footer-fix re-render): Final Check poora recheck PENDING — APPROVED bina final/upload nahi.
+Exact file: AIVI-Short-Drupal-API-Data-Bahar.mp4, 144.40s (2:24), 1080x1920, size 32723918, md5 1d71327f1df79d7d37011131ae950a94
+Style 2 Dark Neon, Voice 1, Indian Hinglish, footer nahi (frames check), QA first3+full PASS, loudness -16.40 LUFS.
+Slot: 27 Dec 2026 19:30 IST @aivi-darknet-ethical — sirf yahi nayi file, purani footer wali kabhi nahi.
+UPDATE (22 Dec 2026 ~23:50 IST): Final Check ❌ REJECTED — kuch scenes mein beech icon gayab (khaali frame). Wajah: flipped icon par GSAP transform override. Scene patch lag gaya (index.html se flip transform hataya), re-render queue render lock ke intezaar mein hai. Nayi file + poora recheck APPROVED bina slot/upload nahi. Upar wala md5 purani REJECTED file ka hai.
+ICON-FIX RE-RENDER (23 Dec 2026 ~01:35 IST): exact file AIVI-Short-Drupal-API-Data-Bahar.mp4, 144.40s, size 35232120, md5 553a05670f0ad97e5cb3051ead0be689. QA PASS, footer nahi, ACCESS CHECK FAIL icon frames mein dikh raha hai. Final Check poora recheck PENDING — APPROVED bina slot/upload nahi.
+FINAL CHECK ✅ APPROVED (23 Dec 2026 ~01:33 IST): 27 Dec 19:30 IST slot @aivi-darknet-ethical ke liye final. Exact file md5 553a05670f0ad97e5cb3051ead0be689, 144.40s. Uploader sirf yahi file uthayega, duplicate check ke saath.

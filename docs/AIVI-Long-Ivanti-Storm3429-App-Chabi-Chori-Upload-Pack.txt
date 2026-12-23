@@ -1,0 +1,25 @@
+RENDER DONE v3 23 Dec raat: AIVI-Long-Ivanti-Storm3429-App-Chabi-Chori.mp4, 389.01s (6:29), 1920x1080, 100657166 bytes, md5 146d6047b08353f09cda480f3877e94c, QA first3+full PASS 88/88, loudness -16.64 LUFS. Label-hide + icon motion fix (pehle label aadha chhupa tha, REJECTED). Status: ✅ Final Check APPROVED — 389.01s (6:29), 100657166 bytes, md5 146d6047b08353f09cda480f3877e94c. Pack Drive AI Videos mein hai (REJECTED se move confirm, 23 Dec 2026).
+STATUS: ✅ Final Check APPROVED — Team B (clone) Long, 22 Dec 2026, duration 389.01s (6:29), md5 146d6047b08353f09cda480f3877e94c. Style 2 Dark Neon Terminal — wajah: app credential abuse, Entra ID service principal, Microsoft Graph recon/mailbox search aur suspected AI-assisted campaign ka technical attack content hai, scam/awareness ya process guide nahi. Ek video ek style. Voice 1 FINAL (TTS id avocado_v2:vdc_31875_hi_in_0c994afa, hi, speed 95), screen copy Indian Hinglish, footer nahi. Composition taiyaar, duration ~6:29 (88 scene). QA first-3 PASS + full PASS 88/88 (logs/qa-ivanti-long-full-2026-12-22.log), pehle 3 scene frame aankh-check saaf (scenes/ivanti-long/frames/). Render queue: Team A (Fake MCP/Cisco) -> RCS Short -> WeChat Short -> Ivanti Long -> Drupal Long (render_queue_team_b_longs_2026-12-22.sh). Agent: Final Check ✅ APPROVED mil gaya hai — ye pack final hai.
+--------------------------------------------------
+
+AIVI DARKNET - Upload Pack (Long Video)
+=======================================
+
+Channel: AIVI DARKNET (@AIVIDARKNET)
+Video file: AIVI-Long-Ivanti-Storm3429-App-Chabi-Chori.mp4
+Thumbnail file: AIVI-Long-Ivanti-Storm3429-App-Chabi-Chori-Thumbnail.jpg
+Thumbnail text: APP KI CHABI CHORI! (chhota text: AI + mailbox?)
+Style: Style 2 Dark Neon Terminal — wajah: app credential abuse, Entra ID service principal, Microsoft Graph recon/mailbox search aur suspected AI-assisted campaign ka technical attack content hai, scam/awareness ya process guide nahi.
+
+TITLE:
+Password Nahi, App Ki Chabi Chori! AI Ne Mailbox Tak Raasta Banaya? Ivanti Storm-3429
+
+DESCRIPTION:
+Password nahi, app ki chabi chori hui — aur mailbox tak raasta ban gaya. Microsoft ne Storm-3429 naam ke suspected AI-assisted campaign ki jaankari di hai, jisme Ivanti service principals aur Entra ID app integrations nishane par the. Graph access, recon, mailbox search aur persistence — bina kisi employee ke login kiye. Is video mein samjho app credential abuse kya hota hai, integration list kaise banao, unused app kaise hatao, chabi ki miyaad aur vault kaise rakho, aur shak ho toh recovery kaise karo. Saaf baat: AI-assisted hona suspected hai, pakka daava nahi; zero-day ka evidence nahi hai.
+Source: The Hacker News (Microsoft ki report par). Ye video sirf educational purpose ke liye hai.
+
+TAGS:
+ivanti storm-3429, app credential abuse, entra id, microsoft graph, mailbox security, cyber security hindi, startup security, aivi darknet
+
+PINNED COMMENT:
+Tumhare startup mein kitne app jude hain? Comment mein likho INTEGRATION, aur batao unused app hataye ya nahi!

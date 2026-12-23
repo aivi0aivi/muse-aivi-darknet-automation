@@ -1,0 +1,18 @@
+CHANNEL: AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL) — Short, Shorts channel
+SUGGESTED PUBLISH: User manual upload karega (queue ke hisaab se)
+
+TITLE:
+VM Ke Andar Ka Hacker Asli Computer Tak? VMware Update Warning
+
+COVER TEXT: VM SE ESCAPE!
+
+DESCRIPTION:
+VMware mein 13 security khamiyaan mili hain, 3 critical (9.3) — VM ke andar se host computer par code chal sakta hai. Workstation/Fusion 26H2 aur Remote Console 13.1.2 par update karo, zaroorat na ho toh 3D graphics aur shared folder band rakho.
+Poori baat long video mein: AIVI DARKNET (@AIVIDARKNET) par dekho.
+Source: The Hacker News. Ye video sirf educational purpose ke liye hai.
+
+TAGS:
+vmware, vm escape, vmware update, cyber security hindi, ethical hacking lab, aivi darknet
+
+PINNED COMMENT:
+Checklist: 1) Workstation/Fusion 26H2 update 2) Remote Console 13.1.2 3) 3D graphics band (zaroorat na ho toh) 4) Shared folder sirf zaroorat par. Lab chalate ho toh comment mein UPDATE likho.

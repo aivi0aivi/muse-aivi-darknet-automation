@@ -1,0 +1,70 @@
+# AIVI Hook Pack — AuroraEx Investment Scam
+
+- **Date:** 21 Dec 2026
+- **Channel:** AIVI DARKNET (@AIVIDARKNET) — Long 1920x1080, 6–7 minute
+- **Script:** `AIVI-Long-Script-AuroraEx-Investment-Scam-2026-12-21.md` (64 sentences)
+- **Topic:** AuroraEx investment scam — Android GhostBroker root aur iPhone DarkSwordBroker, 150+ crypto wallet target
+- **Source:** https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html
+- **Voice:** Voice 1 FINAL; Devanagari sirf voice/TTS ke liye, screen par nahi dikhegi
+- **Screen copy:** Title, description, pinned comment, thumbnail aur subtitles sab Indian Hinglish Roman
+- **Style:** Dark neon terminal — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + INVESTMENT SCAM topic tag, har scene par badalta bada bold title, script ke key words se related full-frame animation, Indian Hinglish subtitle mein key word peela
+- **Footer:** Neeche “CYBER SECURITY • HINDI MEIN” footer/box bilkul nahi aayega
+- **Accuracy:** Kitna phaila aur successful compromise hua ya nahi, ye clear nahi hai. Isliye title/hook mein pakka kabza claim nahi kiya gaya. Fake APK paused topic isse alag hai, use ismein nahi milaya gaya.
+- **Status:** Hook/title/thumbnail final. Chain aage: Shorts Scripter → Competitor Spy → batch production → Final Check APPROVED ke bina final nahi. Kuch publish/upload nahi karna.
+
+## Final hook — pehle 2 second kinetic slam (96/100)
+
+> **“Investment app lagaya?”**
+
+Doosra slam turant baad:
+
+> **“Phone hi hacker ka ho sakta hai!”**
+
+Kinetic typography sequence:
+
+> **INVESTMENT APP** → **LAGAYA?** → **PHONE HACKER KA?**
+
+Key words: **INVESTMENT APP** blue neon bada bold, **PHONE** peela highlight, **HACKER KA?** red neon bold/italic. Dark neon frame mein phone par investment graph dikhta hai, phir laal neon chains aur root-key lock phone ko gher lete hain. Upar AIVI DARKNET + INVESTMENT SCAM tag rahega, neeche footer nahi.
+
+Clarity line:
+
+> **“Android par GhostBroker aur iPhone par DarkSwordBroker ka khatra bataya gaya hai.”**
+
+## Hook options scored
+
+1. **96/100** — “Investment app lagaya? Phone hi hacker ka ho sakta hai!”
+2. **93/100** — “Paisa badhana tha, phone kabze mein ja sakta tha!”
+3. **91/100** — “Profit graph ke peeche root wala jaal?”
+4. **89/100** — “150+ wallet nishane par, app phir bhi lagaya?”
+5. **87/100** — “Online dost ne app bheja? Pehle ruk jao!”
+
+## Final title (95/100)
+
+> **Investment App Lagaya, Phone Hacker Ka Ho Sakta Hai? AuroraEx Scam**
+
+### Title options scored
+
+1. **95/100** — Investment App Lagaya, Phone Hacker Ka Ho Sakta Hai? AuroraEx Scam
+2. **92/100** — AuroraEx Scam: Investment App Ke Peeche Phone Kabze Ka Jaal
+3. **90/100** — Android Aur iPhone Dono Nishane Par, Fake Investment App Se Bacho
+4. **88/100** — 150+ Crypto Wallet Target, Investment App Lagane Se Pehle Dekho
+
+## Final thumbnail text
+
+> **PHONE HI HACKER KA?**
+
+Thumbnail note: Black/dark navy background, red-blue neon glow, phone par investment graph, laal neon chains aur root-key lock. Bada bold safed/peela text. Neeche koi footer nahi.
+
+### Thumbnail options
+
+1. **PHONE HI HACKER KA?** — final
+2. APP LAGAYA, PHONE GAYA?
+3. INVESTMENT JAAL!
+4. WALLET KHATRE MEIN?
+
+## Queue note
+
+- Fake AI Agent Skills Short
+- Gemini CLI PR Short
+
+Queue topics script file ke aakhir mein hain; unpar kaam chain ke hisaab se hoga.

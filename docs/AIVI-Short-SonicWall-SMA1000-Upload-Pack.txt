@@ -1,0 +1,13 @@
+Channel: AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL) — Short
+Title: Bina Password Company Ka Darwaza Khula? SonicWall SMA 1000 Warning
+Cover text: BINA PASSWORD?
+
+Description:
+Bina password company ke remote-access darwaze ki setting badli ja sakti thi? SonicWall SMA 1000 (6210/7210/8200v) ki critical kamzori CVE-2026-152654, CVSS 9.8 — management API mein authentication bypass. Exploitation ki koshishon ka shak hai, customer systems par confirm nahi. Fix: firmware 12.4.3-04052 ya upar update karo, management access trusted admin network tak rakho.
+Source: The Hacker News / SonicWall advisory. Ye video sirf educational purpose ke liye hai.
+
+Tags: sonicwall, sma 1000, cve-2026-152654, authentication bypass, remote access security, cyber security hindi, aivi darknet
+
+Pinned comment: Checklist: 1) Firmware 12.4.3-04052+ update 2) Management access sirf trusted admin network 3) SSH sirf admin IP 4) Logs mein bina-login requests / anjaan SSH login dekho. Tumne update check kiya? Comment mein UPDATE likho 👇
+
+Upload settings: Not made for kids, AI/altered content disclosure Yes, Hindi, Education, comments on. Manual upload user karega.

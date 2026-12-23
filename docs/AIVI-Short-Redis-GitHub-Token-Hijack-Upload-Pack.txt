@@ -1,0 +1,23 @@
+STATUS: ✅ APPROVED — Final Check (22 Dec 2026) — Redis GitHub Token Hijack Short, 27 scene, Style 2 Dark Neon Terminal. Boss ne demo dekh kar animation approve kiya, poora Short usi level par bana. QA first3 + full 27/27 PASS render se pehle. Duration 99.6s (1:40), 27 scene, md5 687b90fa263b8345fb86928d8505c52b.
+
+AIVI DARKNET - Upload Pack (Short)
+==================================
+
+Channel: AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL)
+Video file: AIVI-Short-Redis-GitHub-Token-Hijack.mp4
+Thumbnail file: AIVI-Short-Redis-GitHub-Token-Hijack-Thumbnail.jpg
+Cover text: TOKEN CHORI!
+
+TITLE:
+Ek Stolen GitHub Token, Redis Ki Chaabi Khatre Mein!
+
+DESCRIPTION:
+Ek stolen GitHub token aur Redis ki signing chaabi khatre mein! 9 repo, 15 minute, 27 commit — lekin package tampering ka confirmed saboot nahi mila. Token ka scope kam rakho, reviewer rakho, signing key alag rakho.
+Poori detail long video mein main channel @AIVIDARKNET par dekho.
+Source: The Hacker News. Ye video sirf educational purpose ke liye hai.
+
+TAGS:
+redis, github token, supply chain, signing key, cyber security hindi, aivi darknet
+
+PINNED COMMENT:
+Tumhari team mein token ka scope check hota hai ya sabko full access mila hai? Comment mein batao!

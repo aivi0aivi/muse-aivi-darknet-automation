@@ -1,0 +1,32 @@
+Channel: AIVI DARKNET (@AIVIDARKNET) — long video
+Title: CCTV Hack Se Kaise Bachein? Apne Camera Ke Liye 10-Minute Practical Guide
+Thumbnail text: KOI DEKH RAHA?
+Video file: AIVI-Long-CCTV-Hack-Practical.mp4
+Thumbnail file: AIVI-Long-CCTV-Hack-Practical-Thumbnail.jpg
+
+Upload settings (manual upload ke time):
+- Made for kids: No, it's not made for kids
+- AI / altered content disclosure: Yes
+- Language: Hindi
+- Category: Education
+- Comments: On
+
+Description:
+Tumhara CCTV camera koi aur dekh raha ho toh? Is 10-minute practical video mein samjhenge camera kaise kaam karta hai, kamzori kahan hoti hai — default password, purana firmware, khula remote access — aur apne lab camera par demo ke saath 4 bachav ke steps: strong password, firmware update, remote access band, aur app par 2FA.
+
+Ye video sirf apne camera ko surakshit karne ke liye hai. Dusre ke camera ko bina permission access karna galat aur gair-kanooni hai.
+
+Sources (research 20 Dec 2026):
+- Hikvision / Dahua / TP-Link vulnerabilities: https://jdneer.com/blog/cctv-manufacturer-vulnerabilities-q4-2026
+- D-Link DCS-6501LH: https://theexploitdesk.tech/article/d-link-dcs-6501lh-ip-camera-rce-vulnerability-exposes-smart-homes-1b2060 , https://www.cloudanix.com/vulndb/cve/CVE-2026-151306
+- V380 CVE-2026-12527: http://feedly.com/cve/CVE-2026-12527
+- KMW / CISA advisory: https://www.cisa.gov/news-events/ics-advisories/icsa-26-148-06
+- Mirai default password aur bachav: https://senecasecurity.com/learn/how-to-secure-security-cameras-from-hackers/
+- Port forwarding / UPnP khatra: https://sonduongglobal.com/en/news/ip-camera-nvr-security
+- Bachav checklist: https://allsafesolution.com/en/blog/ip-camera-cctv-security-business/
+
+Tags:
+cctv hack, cctv camera security, default password, camera password change, firmware update, home security, cyber security hindi, practical, aivi darknet
+
+Pinned comment:
+Checklist: 1) Default password badlo 2) Firmware update karo 3) Remote access band rakho 4) 2FA on karo. Password abhi tak nahi badla hai toh comment mein CAMERA likho.

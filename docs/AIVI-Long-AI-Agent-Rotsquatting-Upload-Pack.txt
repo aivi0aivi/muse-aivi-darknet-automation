@@ -1,0 +1,18 @@
+TITLE: AI Agent Khud Hacker Ka Package Download Kar Raha Hai? Rotsquatting Warning
+THUMBNAIL TEXT: AGENT PHANSA?
+CHANNEL: AIVI DARKNET (@AIVIDARKNET) — long video
+FORMAT: Long video 1920x1080, v3 voice, v5 hoodie-character animation
+SUGGESTED PUBLISH: User manual upload (queue ke hisaab se)
+
+DESCRIPTION:
+AI agents ke liye ek naya supply-chain khatra saamne aaya hai — skill rotsquatting. Researchers ne khaali pade package naam register karke harmless placeholder rakha, aur Fortune 500 companies tak ke AI agents ne 48 ghanton mein 2 lakh se zyada baar woh packages download kar liye. Is video mein simple Hinglish mein samjhaya hai: AI agent skill kya hoti hai, rotsquatting kaise kaam karta hai, aur builders ko bachav ke liye kya karna chahiye.
+
+Source: The Hacker News (17 Dec 2026) — Bloom Security research
+https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html
+
+Ye video sirf educational purpose ke liye hai. Kisi bhi system ko bina permission test karna galat hai.
+
+TAGS: ai agent security, skill rotsquatting, supply chain attack, cyber security hindi, ai security hindi, ethical hacking hindi, aivi darknet
+
+PINNED COMMENT:
+Checklist: 1) Skill mein exact version/commit likho 2) Publish se pehle saaf machine par test karo 3) Agent install se pehle approval + kam permissions rakho. Comment mein AGENT likho agar aap AI agents use karte ho.

@@ -1,0 +1,22 @@
+AIVI DARKNET — Upload Pack (Long Video)
+=======================================
+
+Channel: AIVI DARKNET (@AIVIDARKNET)
+Video file: AIVI-Long-Keenadu-Tablet-Backdoor.mp4
+Thumbnail file: AIVI-Long-Keenadu-Tablet-Backdoor-Thumbnail.jpg
+Thumbnail text: PEHLE DIN SE HACK?
+
+TITLE:
+Naya Tablet Pehle Din Se Hack? Keenadu Backdoor Ka Poora Sach
+
+DESCRIPTION:
+Sasta tablet factory se hi infected ho sakta hai — Keenadu backdoor kuch saste/no-name Android tablets mein firmware ya pehle se dale gaye apps ke andar baitha aata hai. Germany ki cyber agency BSI ne infected devices ki screen par khud warning dikhani shuru ki. Kaspersky ke November telemetry ke hisaab se 2026 ke pehle 10 mahino mein ye 220,000 se zyada devices par mila. Antivirus scan aur factory reset firmware tak nahi pahunchte, isliye asli ilaaj sirf clean firmware update hai; tab tak aise device par banking/password use na karein. Link, password ya banking detail maangne wala pop-up asli warning nahi hai.
+Warning banner 15 second band nahi hota, 8 ghante baad dobara aata hai; clean firmware ke baad 2 din warning na aaye toh device saaf mana jata hai.
+Sources: The Hacker News — https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html , https://intel.neosec.eu/en/blog/bsi-keenadu-warn-popup-android-tablets-ab-werk-infiziert
+Ye video sirf educational purpose ke liye hai. Companion Short AIVI-DARKNET-ETHICAL par dekhein.
+
+TAGS:
+keenadu, sasta tablet, factory infected tablet, android backdoor, firmware malware, tablet safety hindi, cyber security hindi, supply chain attack, aivi darknet
+
+PINNED COMMENT:
+Agar aapke ghar mein bhi koi sasta tablet hai, toh comment mein TABLET likho — aur batao, us par banking karte ho ya nahi? 👇

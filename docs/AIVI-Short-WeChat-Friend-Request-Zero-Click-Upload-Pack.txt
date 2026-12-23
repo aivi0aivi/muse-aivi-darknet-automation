@@ -1,0 +1,25 @@
+STATUS: ✅ APPROVED — Agent: Final Check Batch 3 verdict 22 Dec 2026 (WeChat Short 2:08). Exact file AIVI-Short-WeChat-Friend-Request-Zero-Click.mp4, 127.76s, md5 25bb8cd7321f7cb252bba3444033ebdd (pack sync mein verify). Neeche purani pending line verdict se pehle ki hai.
+STATUS: ⏳ Final Check pending — Batch 3 (22 Dec 2026) naya Short, Style 2 Dark Neon Terminal (technical zero-click chain). Exact file AIVI-Short-WeChat-Friend-Request-Zero-Click.mp4, 127.76s, 1080x1920, 31026679 bytes, md5 25bb8cd7321f7cb252bba3444033ebdd, QA first3+full PASS 28/28, loudness -16.48 LUFS, freeze 0, transcript aakhri line tak, footer nahi. Agent: Final Check ✅ APPROVED ke bina final/upload nahi; tab tak pack Drive REJECTED/pending mein rahega.
+--------------------------------------------------
+
+AIVI DARKNET - Upload Pack (Short)
+==================================
+
+Channel: AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL)
+Video file: AIVI-Short-WeChat-Friend-Request-Zero-Click.mp4
+Thumbnail file: AIVI-Short-WeChat-Friend-Request-Zero-Click-Thumbnail.jpg
+Thumbnail text: ACCEPT NAHI, CODE CHALA?
+Style: Style 2 Dark Neon Terminal — wajah: WeChat Android ki technical zero-click chain hai (crafted avatar address, SQL injection, path traversal, nakli XWeb), scam/awareness ya process guide nahi.
+
+TITLE:
+Friend Request Accept Hi Nahi Ki, Phir Bhi App Ke Andar Code? WeChat Zero-Click
+
+DESCRIPTION:
+Friend request accept hi nahi ki, phir bhi app ke andar code chal gaya? Citizen Lab ne WeChat Android ki ek zero-click chain dobara bana kar dikhayi, jiski kadi Candiru naam ki spyware company se judi. Lekin sach ki hadd saaf hai: koi phone asal mein infected sabit nahi hua, data gaya ya nahi ye bhi pata nahi, aur code sirf WeChat app ki ijazat se chala, poore phone ka kabza nahi tha. 6 kamzoriyan 1 October ko Tencent ko batayi gayin, server fix 8 October tak aa gaya. Safe rehne ke liye WeChat 8.0.80 ya naya version rakho.
+Source: The Hacker News / Citizen Lab. Ye video sirf educational purpose ke liye hai. Exploit banane ka tareeka is video mein nahi sikhaya gaya.
+
+TAGS:
+wechat zero click, friend request exploit, citizen lab, candiru, android security, sql injection, cyber security hindi, aivi darknet
+
+PINNED COMMENT:
+Apna WeChat version check karo — 8.0.80 ya naya hai toh comment mein likho UPDATE!

@@ -1,0 +1,31 @@
+AIVI DARKNET — Upload Pack (Short, Trim v2)
+Channel: @AIVI-DARKNET-ETHICAL (Shorts channel)
+Video: AIVI-Short-Mitel-Office-Phone-Hack.mp4
+Thumbnail: AIVI-Short-Mitel-Office-Phone-Hack-Thumbnail.jpg
+Cover text: HACKER KA DARWAZA?
+Status: Final Check ke liye ready hai. APPROVED ke bina final nahi. Upload user manual karega, kuch publish nahi hua.
+
+TITLE (Indian Hinglish)
+Office Phone Se Company Hack? 15 Kamzoriyan, 8 Live Exploit!
+
+DESCRIPTION (Indian Hinglish)
+Office ka phone hi hacker ka darwaza ban gaya! Mitel MiCollab aur MiVoice Business mein kul 15 kamzoriyan hain, 8 ka attackers asal fayda utha rahe hain. Sabse badi CVE-2026-146868 (CVSS 9.9), dusri CVE-2026-146888 (CVSS 9.0). Fix check karo: MiCollab 10.3.0.105 ya upar, MiVoice Business SVI R2.1.0.9-6 ya upar. Apne office IT ko ye video zaroor bhejo.
+
+Poori detail aur checklist main channel AIVI DARKNET (@AIVIDARKNET) ke long video mein hai, wahan jaakar zaroor dekho: [LONG VIDEO LINK YAHAN DAALO]
+
+Ye jaankari sirf seekhne aur apne system ko safe karne ke liye hai. Bina permission kisi ke system mein ghusna illegal hai.
+
+Comment mein PATCH likho aur batao, tumhare office ke phone system ka last update kab hua tha?
+
+TAGS
+mitel micollab, mitel mivoice business, cve-2026-146868, cve-2026-146888, office phone hack, cyber security hindi, ethical hacking hindi, startup security, patch management, aivi darknet
+
+PINNED COMMENT (Indian Hinglish)
+Apne office IT ko ye bheja kya? Comment mein PATCH likho aur batao, tumhare yahan Mitel hai ya koi aur phone system?
+
+UPLOAD SETTINGS
+- Made for kids: No, it's not made for kids
+- AI / altered content disclosure: Yes
+- Language: Hindi
+- Category: Education
+- Comments: On

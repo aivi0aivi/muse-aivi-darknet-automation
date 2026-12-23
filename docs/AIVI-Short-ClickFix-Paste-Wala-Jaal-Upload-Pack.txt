@@ -1,0 +1,20 @@
+TITLE: Website Bole "Ye Command Paste Karo" — Toh Samjho Hack Shuru
+THUMBNAIL/COVER TEXT: PASTE KARO = HACK?
+CHANNEL: AIVI-DARKNET-ETHICAL (@AIVI-DARKNET-ETHICAL) — Short
+FORMAT: Short 1080x1920, v3 voice, diagram animation style
+SUGGESTED PUBLISH: User manual upload (queue ke hisaab se)
+
+DESCRIPTION:
+Website bole "ye command paste karo" toh ruk jao — ye ClickFix jaal hai. Compromised WordPress sites se aane wala ye popup SUOMIRAT backdoor install karwata hai, jo screenshot, commands aur network mein failne tak ki taakat rakhta hai. Asli verification kabhi command paste nahi karwata.
+
+Poori checklist long video mein: AIVI DARKNET (@AIVIDARKNET) par dekho.
+
+Source: The Hacker News (18 Dec 2026) — Elastic Security Labs research
+https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html
+
+Ye video sirf educational purpose ke liye hai. Kisi bhi system ko bina permission test karna galat hai.
+
+TAGS: clickfix, suomirat, malware, paste command scam, cyber security hindi, website safety, aivi darknet
+
+PINNED COMMENT:
+Rule yaad rakho: website bole command paste karo = kabhi mat karo. Aisa popup kabhi dekha hai toh comment mein PASTE likho.

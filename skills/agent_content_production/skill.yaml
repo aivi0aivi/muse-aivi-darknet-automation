@@ -1,0 +1,8 @@
+name: "agent_content_production"
+title: "Agent Content Production"
+description: "Coordinate a named multi-agent content team that researches, scripts, animates, independently checks and packages channel videos and reels, vets external tools before use, keeps truthful live status, applies every workflow rule everywhere it is recorded, and publishes through the approved route once at the agreed time."
+category: "Creation"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

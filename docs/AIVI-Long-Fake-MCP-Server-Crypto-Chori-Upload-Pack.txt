@@ -1,0 +1,72 @@
+STATUS: ✅ APPROVED — Agent: Final Check verdict 22 Dec 2026 ~17:47 IST (Fake MCP Long 6:29). Exact file AIVI-Long-Fake-MCP-Server-Crypto-Chori.mp4, 389.42s, md5 c40d1191b6522fbd3249e63d0aa8faea (pack sync mein verify). Pack AI Videos final jagah mein hai. Neeche purani REJECTED lines is verdict se pehle ki history hain.
+STATUS: ❌ REJECTED — Final Check (21 Dec 2026) — Fake MCP Long v5 (6:29, 86 sentences)
+FIX UPDATE (22 Dec 2026): naya layout/QA par dobara bana — ek bada word-related full-frame visual har scene, subtitle 65-72% saaf band, text-on-text band, template max 2, footer nahi. QA first3 + full PASS. Status abhi bhi ❌ REJECTED hai jab tak Agent: Final Check poora recheck karke ✅ APPROVED na de. Upload mat karo.
+Ye pack Drive mein REJECTED status ke saath save hai. Final/upload queue mein NAHI hai, upload mat karo.
+Fix list ka khulasa: script/topic/Voice 1 pass, lekin visual generic chhota card-template hai, har sentence ke key words se related full-frame graphic nahi hai, title kat-ta/overlap hota hai, card ke andar duplicate subtitle text hai aur khaali transition frame hain.
+Agla step: asli bade word-related full-frame visuals ke saath fix/remake, Drive pack update, phir poora Final Check recheck. Sirf ✅ APPROVED hone par hi ye Final Videos aur Reels chat + upload queue mein jayega.
+--------------------------------------------------
+
+AIVI DARKNET - Upload Pack (Long Video)
+=======================================
+
+Channel: AIVI DARKNET (@AIVIDARKNET)
+Video file: AIVI-Long-Fake-MCP-Server-Crypto-Chori.mp4
+Thumbnail file: AIVI-Long-Fake-MCP-Server-Crypto-Chori-Thumbnail.jpg
+Thumbnail text: AI TOOL = CHOR? (chhota text: FAKE MCP SERVER)
+Duration: 6:29 (86 sentences, Voice 1, dark neon terminal style)
+
+TITLE:
+AI Ko Tool Diya, Crypto Chori! Fake MCP Server Ka Jaal
+
+DESCRIPTION:
+AI coding agent ko ek helper tool diya, aur crypto chori ho gaya? GitHub par Lighter aur Aster exchange ke helper bankar fake MCP server rakhe gaye the. Agent ke pehle tool call se pehle hi chhupa stealer aur clipboard hijacker chal padta tha, aur copy kiya hua wallet address paste hote hi badal jata tha. Report ke hisaab se hamlaawar ke 23 address par kareeb $49,900 aaye, ye keemat 16 November ke bhaav par gini gayi thi.
+
+Is video mein aasan bhasha mein samjho:
+- MCP server hota kya hai, aur agent ko tool dena matlab kya hai
+- Approval prompt bhi is jaal ko kyun nahi rok paya
+- Clipboard hijacker address kaise badalta tha
+- Practical demo: repo ka malik, naam, umar, install code aur ijaazat kaise check karo
+- Paste kiya address akshar-akshar milana aur pehle chhota test payment kyun zaroori hai
+- Shak ho toh recovery: machine compromised maano, saaf device se fund aur password badlo
+
+Chapters:
+0:00 AI ko tool diya, crypto chori!
+0:18 MCP server hota kya hai?
+0:41 GitHub par nakli helper repo
+1:06 Stealer pehle tool call se pehle
+1:29 Clipboard wala khel
+1:49 $49,900 chor ke address par
+2:13 GitHub search bhi moda gaya
+2:32 Bachaav: tool jodne se pehle
+3:14 Shak ho toh recovery
+4:08 Practical demo: repo check
+5:10 Wallet demo: address milao
+5:56 Sabse badi seekh
+
+Source: The Hacker News - https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html
+Ye video sirf seekhne ke liye hai. Testing sirf apne system par ya likhit permission ke saath hi karo.
+
+TAGS:
+fake mcp server, mcp server security, ai coding agent, crypto chori, clipboard hijacker, github fake repo, ai tool security, cyber security hindi, aivi darknet
+
+PINNED COMMENT:
+Tum AI tool istemaal karte ho toh comment mein likho TOOL CHECK 👇 Tool jodne se pehle repo ka malik check karte ho, ya sirf naam aur star dekhkar bharosa kar lete ho?
+
+UPLOAD SETTINGS:
+- Made for kids: No, it's not made for kids
+- AI / altered content disclosure: Yes
+- Language: Hindi
+- Category: Education
+- Comments: On
+
+--------------------------------------------------
+RECHECK 22 Dec 2026 ~10:51 IST — ❌ REJECTED (fix candidate 389.42s, md5 40d01f20be06545dde5d79e5b19bf421)
+Wajah: GitHub search panel template 2 scene se zyada repeat; subtitle panel rows/sidebar overlap; ~275s aur ~300s khaali frame (sirf title+subtitle); wallet $49,900 visual repeat aur kuch sentence se match nahi.
+Fix: har scene alag full-frame word-related visual, template max 2 scene, subtitle panel se alag saaf jagah, khaali frame band, wallet number sirf rakam wale sentence mein. Phir Drive REJECTED pack update + poora Final Check recheck. APPROVED bina upload nahi.
+
+--------------------------------------------------
+RECHECK 22 Dec 2026 ~17:07 IST — ❌ REJECTED (pehla label-fix render 389.416667s, size 100910861, md5 8a6f5a78591b0ccd308d354254b55d0c, QA 86/86 PASS, Drive REJECTED exact match)
+Wajah sirf: ~300s SIRF ZAROORI IJAAZAT scene mein KANOON label icon ke base ke peeche aadha chhupa aur subtitle band ke paas tha.
+FIX 22 Dec 2026 ~17:12 IST: scenes/fix-fake-mcp-long/index.html mein sirf lb68 aur lb69 KANOON vlabel display:none + khaali element (text bilkul nahi dikhega, animation JS ids safe), backup index-pre-kanoon-label-remove-2026-12-22-1709IST.html. Baaki composition/audio/script untouched. QA first3 PASS, QA full 86/86 PASS. Naya render + Drive REJECTED exact-match update ke baad poora Final Check recheck baki hai. Status ❌ REJECTED hi hai jab tak ✅ APPROVED verdict na aaye — upload mat karo.
+NAYA RENDER 22 Dec 2026 ~17:39 IST: AIVI-Long-Fake-MCP-Server-Crypto-Chori.mp4 duration 389.416667s, size 98358539, md5 c40d1191b6522fbd3249e63d0aa8faea, loudness input_i -16.37 / input_tp -1.25, 1920x1080. Frames 295/297/299/301/303/305s check: KANOON text kahin nahi, subtitle saaf. Drive REJECTED pack exact-match update ke baad poora Final Check recheck baki hai. Status ❌ REJECTED hi hai jab tak ✅ APPROVED verdict na aaye — upload mat karo.
+FINAL CHECK VERDICT 22 Dec 2026 ~17:47 IST — ✅ APPROVED (poora recheck pass: 6:29, 1920x1080, 86 scenes, script/topic/practical-recovery poora, Voice 1, Dark Neon match, ~300s KANOON label bilkul nahi, subtitle saaf, footer nahi, QA 86/86 PASS, Drive exact md5 match). Pack REJECTED folder se AI Videos final jagah move ho gaya, Final Videos aur Reels chat mein entry ho gayi. Upload schedule par hoga, abhi publish nahi hua.
