@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="hi" data-resolution="portrait"><head><meta charset="UTF-8"/>
+<meta name="viewport" content="width=1080, height=1920"/>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:Cond;src:url(fonts/NotoSansDisplay-CondensedBold.ttf)}
+@font-face{font-family:Sans;src:url(fonts/NotoSans-Regular.ttf)}
+@font-face{font-family:SansB;src:url(fonts/NotoSans-Bold.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#020617;font-family:Sans,sans-serif}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;color:#F8FAFC;
+background:radial-gradient(1200px 800px at 90% 0%,rgba(239,68,68,.38) 0%,rgba(2,6,23,0) 55%),
+radial-gradient(1100px 900px at 0% 100%,rgba(37,99,235,.45) 0%,rgba(2,6,23,0) 55%),#020617}
+#progress{position:absolute;top:0;left:0;height:12px;width:1080px;background:linear-gradient(90deg,#EF4444,#38BDF8);box-shadow:0 0 24px #EF4444;transform-origin:left;z-index:60}
+#badge{position:absolute;top:40px;left:56px;z-index:60;font-family:SansB;font-size:38px;letter-spacing:2px;text-shadow:0 0 18px #38BDF8}
+#badge i{display:inline-block;width:22px;height:22px;border-radius:50%;background:#EF4444;box-shadow:0 0 18px #EF4444;margin-right:14px}
+#topic{position:absolute;top:36px;right:56px;z-index:60;font-family:SansB;font-size:30px;color:#FCA5A5;background:rgba(127,29,29,.6);border:2px solid #EF4444;padding:12px 28px;border-radius:999px}
+.scene{position:absolute;inset:0;opacity:0}
+.title{position:absolute;font-family:Cond,sans-serif;color:#F8FAFC;letter-spacing:1px;
+text-shadow:0 0 30px rgba(56,189,248,.75),0 0 64px rgba(239,68,68,.4);z-index:20}
+.winwrap{position:absolute;z-index:10}
+.win{position:relative;width:100%;height:100%;background:rgba(8,15,34,.96);border:4px solid #38BDF8;border-radius:36px;
+box-shadow:0 0 60px rgba(37,99,235,.55),0 0 100px rgba(239,68,68,.28),inset 0 0 50px rgba(56,189,248,.10);overflow:hidden}
+.win.v1{border-radius:20px}.win.v2{border-radius:48px}
+.whead{display:flex;align-items:center;gap:13px;padding:20px 30px;border-bottom:3px solid rgba(56,189,248,.45);background:rgba(15,23,42,.9)}
+.dot{width:24px;height:24px;border-radius:50%}
+.urlbar{flex:1;font-family:SansB;font-size:31px;color:#7DD3FC;background:rgba(2,6,23,.85);border:2px solid rgba(56,189,248,.5);border-radius:999px;padding:10px 28px;white-space:nowrap;overflow:hidden}
+.live{font-family:SansB;font-size:25px;color:#fff;border-radius:999px;padding:11px 24px;white-space:nowrap}
+.wbody{display:flex;gap:34px;padding:36px;height:calc(100% - 92px)}
+.side{display:flex;flex-direction:column;gap:16px}
+.sitem{font-family:SansB;font-size:31px;color:#94A3B8;border:3px solid rgba(56,189,248,.3);border-radius:18px;padding:20px 24px;background:rgba(15,23,42,.8)}
+.sitem.on{background:rgba(37,99,235,.35)}
+.main{display:flex;flex-direction:column;gap:20px;min-width:0}
+.main.wide{flex:1}
+.row{display:flex;justify-content:space-between;align-items:center;gap:24px;font-family:SansB;color:#E2E8F0;
+background:rgba(15,23,42,.88);border:3px solid rgba(56,189,248,.35);border-radius:20px}
+.row.hot{background:rgba(127,29,29,.45);box-shadow:0 0 34px rgba(239,68,68,.45)}
+.rval{white-space:nowrap}.mono{font-family:monospace}
+.ptitle{font-family:SansB;color:#F8FAFC;text-shadow:0 0 22px rgba(56,189,248,.7)}
+.searchbar{font-family:SansB;font-size:38px;background:rgba(2,6,23,.9);border:3px solid #38BDF8;border-radius:999px;padding:22px 34px;display:flex;justify-content:space-between;align-items:center}
+.tag{font-size:26px;color:#fff;border-radius:999px;padding:9px 22px;font-family:SansB;white-space:nowrap}
+.btnrow{display:flex;gap:24px;margin-top:6px}
+.btn{flex:1;text-align:center;font-family:SansB;font-size:37px;color:#fff;border-radius:999px;padding:24px 18px;box-shadow:0 0 36px rgba(239,68,68,.4)}
+.btn.ghost{background:rgba(2,6,23,.7);border:3px solid}
+.bars{display:flex;align-items:flex-end;gap:12px;height:150px;margin-top:auto;padding-top:16px}
+.bar{flex:1;border-radius:10px 10px 0 0;opacity:.85}
+.field .flab{font-family:SansB;font-size:32px;color:#94A3B8;margin-bottom:12px}
+.field .fval{font-size:36px;color:#F8FAFC;background:rgba(2,6,23,.9);border:3px solid;border-radius:18px;padding:22px 28px;word-break:break-all}
+.swaparrow{text-align:center;font-family:SansB;font-size:40px;color:#FDE047;text-shadow:0 0 24px rgba(253,224,71,.8)}
+.promptbox,.loginbox,.alertbox,.endbox{display:flex;flex-direction:column;gap:22px;background:rgba(15,23,42,.75);border:3px dashed rgba(253,224,71,.6);border-radius:30px;padding:36px}
+.term{background:#010409;border:3px solid rgba(56,189,248,.5);border-radius:24px;padding:34px;display:flex;flex-direction:column;gap:20px}
+.tline{font-family:monospace;font-weight:bold}
+.bignum{font-family:Cond,sans-serif;line-height:1;text-shadow:0 0 44px rgba(239,68,68,.65)}
+.bigsub{font-family:SansB;font-size:40px;color:#CBD5E1}
+.gaugewrap{display:flex;flex-direction:column;gap:16px;align-items:center;text-align:center}
+.gauge{width:760px;max-width:92%}
+.progwrap{height:36px;background:rgba(2,6,23,.9);border:3px solid rgba(56,189,248,.5);border-radius:999px;overflow:hidden}
+.progfill{height:100%;transform-origin:left;border-radius:999px}
+.flowrow{display:flex;align-items:center;gap:20px}
+.fnode{flex:1;text-align:center;font-family:SansB;background:rgba(37,99,235,.3);border:3px solid #38BDF8;border-radius:24px;box-shadow:0 0 34px rgba(56,189,248,.5)}
+.hotnode{background:rgba(220,38,38,.35)!important;border-color:#F87171!important;box-shadow:0 0 40px rgba(239,68,68,.65)!important}
+.farr{font-size:52px;color:#FDE047}
+.flowcol{display:flex;flex-direction:column;align-items:stretch;gap:8px}
+.fstep{text-align:center;font-family:SansB;background:rgba(37,99,235,.3);border:3px solid #38BDF8;border-radius:24px}
+.fdown{text-align:center;font-size:44px;color:#FDE047;line-height:1}
+.dropzone{border:5px dashed #38BDF8;border-radius:32px;text-align:center;background:rgba(37,99,235,.16)}
+.dztext{font-family:SansB;font-size:46px}.dzsub{font-size:33px;color:#94A3B8;margin-top:10px}
+.rack{display:flex;flex-direction:column;gap:20px}
+.rackrow{display:flex;align-items:center;gap:26px;font-family:SansB;font-size:38px;background:rgba(15,23,42,.9);border:3px solid rgba(56,189,248,.4);border-radius:20px;padding:26px 30px}
+.rackrow .rlab{flex:1}.led{width:30px;height:30px;border-radius:50%;box-shadow:0 0 20px currentColor}
+.profrow{display:flex;align-items:center;gap:28px}
+.avatar{width:120px;height:120px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:SansB;font-size:64px;color:#fff}
+.pname{font-family:SansB;font-size:48px}.psub{font-size:33px;color:#94A3B8;margin-top:8px}
+.alerttitle{font-family:Cond,sans-serif;font-size:76px;color:#F87171;text-shadow:0 0 34px rgba(239,68,68,.7)}
+.endtitle{font-family:Cond,sans-serif;text-shadow:0 0 40px rgba(56,189,248,.7)}
+.endbox{align-items:center;text-align:center}.endbox .btnrow,.endbox .row{width:100%}
+.scan{position:absolute;left:0;right:0;height:5px;background:linear-gradient(90deg,transparent,#38BDF8,#EF4444,transparent);opacity:.55;pointer-events:none}
+.caption{position:absolute;left:0;right:0;text-align:center;z-index:40}
+.caption span{display:inline-block;background:rgba(2,6,23,.92);border:3px solid rgba(56,189,248,.65);color:#F8FAFC;
+font-family:SansB;line-height:1.32;padding:18px 42px;border-radius:28px;max-width:940px;box-shadow:0 0 34px rgba(2,6,23,.8)}
+.caption b{color:#FDE047}
+
+.title{top:196px;left:40px;width:1000px;text-align:center;line-height:1.05}
+.t2{color:#F87171}
+.winwrap{left:36px;top:452px;width:1008px;height:1396px}
+.caption{top:1268px;padding:0 36px}
+.side{display:none}.main{flex:1}.row{font-size:37px;padding:21px 24px}.ptitle{font-size:48px}
+.bignum{font-size:190px}.bignum.huge{font-size:210px}.tline{font-size:34px}
+.fnode{font-size:30px;padding:20px 16px}.fstep{font-size:46px;padding:30px}
+.dropzone{padding:42px}.dzicon{font-size:104px}.capspace{height:148px}.endtitle{font-size:104px}
+.wbody{padding:30px}.field .fval{font-size:30px}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="15" data-width="1080" data-height="1920">
+<div id="progress"></div><div id="badge"><i></i>AIVI DARKNET</div><div id="topic">CISCO FIREWALL</div>
+
+<section class="scene clip" id="sc1" data-start="0.00" data-duration="2.50" data-track-index="0">
+  <div class="title" id="ti1" style="font-size:116px">FIREWALL HI<br><span class="t2">HACK?</span></div>
+  <div class="winwrap" id="ww1"><div class="win v1" style="border-color:#EF4444"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">firewall admin / ASA • FTD dashboard</span><span class="live" style="background:#EF4444">● LIVE DEMO</span></div><div class="wbody"><div class="side"><div class="sitem" style="">Dashboard</div><div class="sitem on" style="border-color:#EF4444;color:#F8FAFC">VPN</div><div class="sitem" style="">Rules</div><div class="sitem" style="">Logs</div><div class="sitem" style="">Update</div></div><div class="main"><div class="flowrow"><span class="fnode">🌐 INTERNET</span><span class="farr">➜</span><span class="fnode hotnode">🧱 FIREWALL GATE</span><span class="farr">➜</span><span class="fnode">🏢 OFFICE NETWORK</span></div><div class="row r1 " style=""><span class="rlab">Ek firewall, poora office</span><span class="rval" style="color:#FDE047">ZIMMEDARI BADI</span></div><div class="capspace"></div><div class="row r1  hot" style="border-color:#EF4444"><span class="rlab">Device crash bhi</span><span class="rval" style="color:#EF4444">KHAMI SE</span></div><div class="row r1 " style=""><span class="rlab">Gate kamzor toh peeche sab</span><span class="rval" style="color:#EF4444">RISK MEIN</span></div><div class="row r1 " style=""><span class="rlab">Guard ko bhi update chahiye</span><span class="rval" style="color:#22C55E">YAAD RAKHO</span></div><div class="bars"><span class="bar" style="height:62%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:45%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:80%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:55%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:92%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:48%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:70%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:85%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:52%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:66%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:95%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:58%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:74%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:88%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span></div></div></div><div class="scan scan1"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Firewall hi <b>hack</b> ho gaya?</span></div>
+</section>
+<section class="scene clip" id="sc2" data-start="2.50" data-duration="2.32" data-track-index="0">
+  <div class="title" id="ti2" style="font-size:116px">ANDAR KAUN<br><span class="t2">BACHEGA?</span></div>
+  <div class="winwrap" id="ww2"><div class="win v2" style="border-color:#38BDF8"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">firewall admin / ASA • FTD dashboard</span><span class="live" style="background:#38BDF8">● LIVE DEMO</span></div><div class="wbody"><div class="side"><div class="sitem" style="">Dashboard</div><div class="sitem on" style="border-color:#38BDF8;color:#F8FAFC">VPN</div><div class="sitem" style="">Rules</div><div class="sitem" style="">Logs</div><div class="sitem" style="">Update</div></div><div class="main"><div class="flowrow"><span class="fnode">🌐 INTERNET</span><span class="farr">➜</span><span class="fnode hotnode">🧱 FIREWALL GATE</span><span class="farr">➜</span><span class="fnode">🏢 OFFICE NETWORK</span></div><div class="row r2 " style=""><span class="rlab">Model note karo</span><span class="rval" style="color:#38BDF8">ASA YA FTD</span></div><div class="capspace"></div><div class="row r2 " style=""><span class="rlab">Chal raha version</span><span class="rval" style="color:#FDE047">LIKH KAR RAKHO</span></div><div class="row r2  hot" style="border-color:#38BDF8"><span class="rlab">VPN chalu hai kya</span><span class="rval" style="color:#FDE047">POOCHHO</span></div><div class="row r2 " style=""><span class="rlab">Chalu hai toh update pehle</span><span class="rval" style="color:#EF4444">TURANT</span></div><div class="bars"><span class="bar" style="height:45%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:80%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:55%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:92%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:48%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:70%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:85%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:52%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:66%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:95%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:58%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:74%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:88%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:44%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span></div></div></div><div class="scan scan2"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Toh andar <b>kaun bachega</b>?</span></div>
+</section>
+<section class="scene clip" id="sc3" data-start="4.82" data-duration="4.48" data-track-index="0">
+  <div class="title" id="ti3" style="font-size:116px">MAIN<br><span class="t2">DARWAZA</span></div>
+  <div class="winwrap" id="ww3"><div class="win v0" style="border-color:#38BDF8"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">firewall admin / ASA • FTD dashboard</span><span class="live" style="background:#38BDF8">● LIVE DEMO</span></div><div class="wbody"><div class="side"><div class="sitem" style="">Dashboard</div><div class="sitem on" style="border-color:#38BDF8;color:#F8FAFC">VPN</div><div class="sitem" style="">Rules</div><div class="sitem" style="">Logs</div><div class="sitem" style="">Update</div></div><div class="main"><div class="flowrow"><span class="fnode">🌐 INTERNET</span><span class="farr">➜</span><span class="fnode hotnode">🧱 FIREWALL GATE</span><span class="farr">➜</span><span class="fnode">🏢 OFFICE NETWORK</span></div><div class="row r3 " style=""><span class="rlab">Cisco ASA / FTD</span><span class="rval" style="color:#EF4444">KHATRE MEIN</span></div><div class="capspace"></div><div class="row r3 " style=""><span class="rlab">VPN web server</span><span class="rval" style="color:#EF4444">KHAMI YAHAN</span></div><div class="row r3 " style=""><span class="rlab">Andar ke system</span><span class="rval" style="color:#FDE047">SAB RISK MEIN</span></div><div class="row r3  hot" style="border-color:#38BDF8"><span class="rlab">Gate mazboot = sab safe</span><span class="rval" style="color:#22C55E">UPDATE KARO</span></div><div class="bars"><span class="bar" style="height:80%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:55%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:92%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:48%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:70%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:85%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:52%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:66%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:95%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:58%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:74%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:88%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:44%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:38%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span></div></div></div><div class="scan scan3"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Firewall company ka <b>main darwaza</b> hai.</span></div>
+</section>
+<section class="scene clip" id="sc4" data-start="9.30" data-duration="4.68" data-track-index="0">
+  <div class="title" id="ti4" style="font-size:116px">CISCO<br><span class="t2">KHAMI</span></div>
+  <div class="winwrap" id="ww4"><div class="win v1" style="border-color:#EF4444"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">cisco advisory / severity score</span><span class="live" style="background:#EF4444">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="gaugewrap"><svg viewBox="0 0 640 360" class="gauge"><path d="M70 320 A260 260 0 0 1 570 320" fill="none" stroke="#38BDF8" stroke-width="52"/><path d="M430 110 A260 260 0 0 1 570 320" fill="none" stroke="#EF4444" stroke-width="52"/><line x1="320" y1="320" x2="500" y2="150" stroke="#FDE047" stroke-width="20" stroke-linecap="round"/><circle cx="320" cy="320" r="34" fill="#F8FAFC"/></svg><div class="bignum" style="color:#EF4444">CRITICAL</div><div class="bigsub">CVSS score — sabse ooncha khatra</div><div class="row r4  hot" style="border-color:#EF4444"><span class="rlab">Asli hamlo mein istemal</span><span class="rval" style="color:#EF4444">HAAN</span></div><div class="capspace"></div><div class="row r4 " style=""><span class="rlab">Halke mein mat lo</span><span class="rval" style="color:#FDE047">TURANT ACTION</span></div></div></div></div><div class="scan scan4"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Cisco ASA aur FTD mein <b>critical khami</b>.</span></div>
+</section>
+<section class="scene clip" id="sc5" data-start="13.98" data-duration="3.05" data-track-index="0">
+  <div class="title" id="ti5" style="font-size:116px">10/10<br><span class="t2">KHATRA</span></div>
+  <div class="winwrap" id="ww5"><div class="win v2" style="border-color:#EF4444"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">cisco advisory / severity score</span><span class="live" style="background:#EF4444">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="gaugewrap"><svg viewBox="0 0 640 360" class="gauge"><path d="M70 320 A260 260 0 0 1 570 320" fill="none" stroke="#38BDF8" stroke-width="52"/><path d="M430 110 A260 260 0 0 1 570 320" fill="none" stroke="#EF4444" stroke-width="52"/><line x1="320" y1="320" x2="500" y2="150" stroke="#FDE047" stroke-width="20" stroke-linecap="round"/><circle cx="320" cy="320" r="34" fill="#F8FAFC"/></svg><div class="bignum" style="color:#EF4444">10.0</div><div class="bigsub">CVSS score — sabse ooncha khatra</div><div class="row r5 " style=""><span class="rlab">Asli hamlo mein istemal</span><span class="rval" style="color:#EF4444">HAAN</span></div><div class="capspace"></div><div class="row r5  hot" style="border-color:#EF4444"><span class="rlab">Halke mein mat lo</span><span class="rval" style="color:#FDE047">TURANT ACTION</span></div></div></div></div><div class="scan scan5"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Score <b>10/10</b>, sabse ooncha khatra.</span></div>
+</section>
+<section class="scene clip" id="sc6" data-start="17.03" data-duration="2.83" data-track-index="0">
+  <div class="title" id="ti6" style="font-size:116px">ASLI<br><span class="t2">HAMLE</span></div>
+  <div class="winwrap" id="ww6"><div class="win v0" style="border-color:#38BDF8"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">security alert / warning</span><span class="live" style="background:#38BDF8">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="alertbox"><div class="alerttitle">⚠ ASLI HAMLE</div><div class="row r6  hot" style="border-color:#38BDF8"><span class="rlab">Khatra asli hai</span><span class="rval" style="color:#EF4444">DHYAAN DO</span></div><div class="capspace"></div><div class="row r6 " style=""><span class="rlab">Bina soche click mat karo</span><span class="rval" style="color:#FDE047">RUKO</span></div><div class="row r6 " style=""><span class="rlab">Pehle jaancho, phir bharosa</span><span class="rval" style="color:#22C55E">SAFE STEP</span></div><div class="btnrow"><span class="btn pulse" style="background:#EF4444">Ruko aur jaancho</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Aage ka step dekho</span></div></div><div class="bars"><span class="bar" style="height:48%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:70%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:85%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:52%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:66%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:95%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:58%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:74%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:88%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:44%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:38%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:62%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:45%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:80%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span></div></div></div><div class="scan scan6"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Ye <b>asli hamlo</b> mein use ho rahi hai.</span></div>
+</section>
+<section class="scene clip" id="sc7" data-start="19.86" data-duration="3.80" data-track-index="0">
+  <div class="title" id="ti7" style="font-size:116px">BINA LOGIN<br><span class="t2">ROOT</span></div>
+  <div class="winwrap" id="ww7"><div class="win v1" style="border-color:#EF4444"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">vpn.company.com / remote access login</span><span class="live" style="background:#EF4444">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="loginbox"><div class="ptitle">🔐 Cisco VPN Login</div><div class="field"><div class="flab">Username</div><div class="fval mono" style="border-color:#38BDF8;">admin</div></div><div class="field"><div class="flab">Password</div><div class="fval mono" style="border-color:#38BDF8;">••••••••••</div></div><div class="row r7 " style=""><span class="rlab">VPN har roz chalu</span><span class="rval" style="color:#FDE047">TEAM GHAR SE</span></div><div class="capspace"></div><div class="row r7  hot" style="border-color:#EF4444"><span class="rlab">Update taala toh</span><span class="rval" style="color:#EF4444">RASTA KHULA</span></div><div class="row r7 " style=""><span class="rlab">Version check</span><span class="rval" style="color:#22C55E">AAJ HI</span></div><div class="btnrow"><span class="btn pulse" style="background:#2563EB">Login</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Version check karo</span></div></div></div></div><div class="scan scan7"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Bina login <b>root code</b> chal sakta hai.</span></div>
+</section>
+<section class="scene clip" id="sc8" data-start="23.66" data-duration="3.68" data-track-index="0">
+  <div class="title" id="ti8" style="font-size:116px">ROOT =<br><span class="t2">MALIK</span></div>
+  <div class="winwrap" id="ww8"><div class="win v2" style="border-color:#EF4444"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">network flow / hamla ka rasta</span><span class="live" style="background:#EF4444">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="flowcol"><div class="fstep r8 hotnode">🌐 INTERNET</div><div class="fdown">⬇</div><div class="fstep r8">🔐 VPN GATE</div><div class="fdown">⬇</div><div class="fstep r8">👑 ROOT ACCESS</div><div class="fdown">⬇</div><div class="fstep r8">🏢 ANDAR NETWORK</div></div><div class="row r8  hot" style="border-color:#EF4444"><span class="rlab">Bina login rasta</span><span class="rval" style="color:#EF4444">BAND KARO</span></div><div class="capspace"></div><div class="row r8 " style=""><span class="rlab">Gate par jaanch</span><span class="rval" style="color:#22C55E">ZARURI</span></div></div></div><div class="scan scan8"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Root matlab <b>sabse bada adhikar</b>.</span></div>
+</section>
+<section class="scene clip" id="sc9" data-start="27.34" data-duration="3.55" data-track-index="0">
+  <div class="title" id="ti9" style="font-size:116px">DEVICE<br><span class="t2">CRASH</span></div>
+  <div class="winwrap" id="ww9"><div class="win v0" style="border-color:#EF4444"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">firewall admin / ASA • FTD dashboard</span><span class="live" style="background:#EF4444">● LIVE DEMO</span></div><div class="wbody"><div class="side"><div class="sitem" style="">Dashboard</div><div class="sitem on" style="border-color:#EF4444;color:#F8FAFC">VPN</div><div class="sitem" style="">Rules</div><div class="sitem" style="">Logs</div><div class="sitem" style="">Update</div></div><div class="main"><div class="flowrow"><span class="fnode">🌐 INTERNET</span><span class="farr">➜</span><span class="fnode hotnode">🧱 FIREWALL GATE</span><span class="farr">➜</span><span class="fnode">🏢 OFFICE NETWORK</span></div><div class="row r9 " style=""><span class="rlab">Cisco ASA / FTD</span><span class="rval" style="color:#EF4444">KHATRE MEIN</span></div><div class="capspace"></div><div class="row r9  hot" style="border-color:#EF4444"><span class="rlab">VPN web server</span><span class="rval" style="color:#EF4444">KHAMI YAHAN</span></div><div class="row r9 " style=""><span class="rlab">Andar ke system</span><span class="rval" style="color:#FDE047">SAB RISK MEIN</span></div><div class="row r9 " style=""><span class="rlab">Gate mazboot = sab safe</span><span class="rval" style="color:#22C55E">UPDATE KARO</span></div><div class="bars"><span class="bar" style="height:52%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:66%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:95%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:58%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:74%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:88%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:44%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:38%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:62%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:45%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:80%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:55%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:92%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:48%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span></div></div></div><div class="scan scan9"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Khami device ko <b>crash</b> bhi kar sakti hai.</span></div>
+</section>
+<section class="scene clip" id="sc10" data-start="30.89" data-duration="3.00" data-track-index="0">
+  <div class="title" id="ti10" style="font-size:116px">VPN<br><span class="t2">SERVER</span></div>
+  <div class="winwrap" id="ww10"><div class="win v1" style="border-color:#38BDF8"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">vpn.company.com / remote access login</span><span class="live" style="background:#38BDF8">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="loginbox"><div class="ptitle">🔐 Cisco VPN Login</div><div class="field"><div class="flab">Username</div><div class="fval mono" style="border-color:#38BDF8;">admin</div></div><div class="field"><div class="flab">Password</div><div class="fval mono" style="border-color:#38BDF8;">••••••••••</div></div><div class="row r10 " style=""><span class="rlab">Management rasta</span><span class="rval" style="color:#EF4444">SABKE LIYE NAHI</span></div><div class="capspace"></div><div class="row r10  hot" style="border-color:#38BDF8"><span class="rlab">Internet par khula device</span><span class="rval" style="color:#FDE047">EXPOSURE CHECK</span></div><div class="row r10 " style=""><span class="rlab">Admin login</span><span class="rval" style="color:#22C55E">LIMITED RAKHO</span></div><div class="btnrow"><span class="btn pulse" style="background:#2563EB">Login</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Version check karo</span></div></div></div></div><div class="scan scan10"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Khami <b>VPN web server</b> mein hai.</span></div>
+</section>
+<section class="scene clip" id="sc11" data-start="33.89" data-duration="4.64" data-track-index="0">
+  <div class="title" id="ti11" style="font-size:116px">VPN ON<br><span class="t2">= RASTA</span></div>
+  <div class="winwrap" id="ww11"><div class="win v2" style="border-color:#38BDF8"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">vpn.company.com / remote access login</span><span class="live" style="background:#38BDF8">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="loginbox"><div class="ptitle">🔐 Cisco VPN Login</div><div class="field"><div class="flab">Username</div><div class="fval mono" style="border-color:#38BDF8;">admin</div></div><div class="field"><div class="flab">Password</div><div class="fval mono" style="border-color:#38BDF8;">••••••••••</div></div><div class="row r11 " style=""><span class="rlab">VPN har roz chalu</span><span class="rval" style="color:#FDE047">TEAM GHAR SE</span></div><div class="capspace"></div><div class="row r11 " style=""><span class="rlab">Update taala toh</span><span class="rval" style="color:#EF4444">RASTA KHULA</span></div><div class="row r11  hot" style="border-color:#38BDF8"><span class="rlab">Version check</span><span class="rval" style="color:#22C55E">AAJ HI</span></div><div class="btnrow"><span class="btn pulse" style="background:#2563EB">Login</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Version check karo</span></div></div></div></div><div class="scan scan11"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Remote-access VPN <b>on</b> ho toh rasta khula.</span></div>
+</section>
+<section class="scene clip" id="sc12" data-start="38.53" data-duration="3.46" data-track-index="0">
+  <div class="title" id="ti12" style="font-size:116px">NOVEMBER<br><span class="t2">ALERT</span></div>
+  <div class="winwrap" id="ww12"><div class="win v0" style="border-color:#38BDF8"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">cisco.com / security advisory</span><span class="live" style="background:#38BDF8">● LIVE DEMO</span></div><div class="wbody"><div class="side"><div class="sitem on" style="border-color:#38BDF8;color:#F8FAFC">Advisory</div><div class="sitem" style="">Affected</div><div class="sitem" style="">Fixed release</div><div class="sitem" style="">Workaround</div></div><div class="main"><div class="ptitle">📄 Security Advisory</div><div class="row r12  hot" style="border-color:#38BDF8"><span class="rlab">CVE detail</span><span class="rval" style="color:#EF4444">CRITICAL</span></div><div class="capspace"></div><div class="row r12 " style=""><span class="rlab">CISA KEV list</span><span class="rval" style="color:#EF4444">SHAAMIL</span></div><div class="row r12 " style=""><span class="rlab">November mein pata chala</span><span class="rval" style="color:#FDE047">HAMLE CHAL RAHE</span></div><div class="row r12 " style=""><span class="rlab">Fix September release mein</span><span class="rval" style="color:#22C55E">UPDATE KARO</span></div><div class="btnrow"><span class="btn pulse" style="background:#22C55E">Fixed release lagao</span><span class="btn ghost" style="border-color:#38BDF8;color:#38BDF8">Version note karo</span></div></div></div><div class="scan scan12"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Cisco ko <b>November</b> mein pata chala.</span></div>
+</section>
+<section class="scene clip" id="sc13" data-start="41.99" data-duration="4.10" data-track-index="0">
+  <div class="title" id="ti13" style="font-size:116px">FIX AA<br><span class="t2">CHUKA THA</span></div>
+  <div class="winwrap" id="ww13"><div class="win v1" style="border-color:#22C55E"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">cisco.com / security advisory</span><span class="live" style="background:#22C55E">● LIVE DEMO</span></div><div class="wbody"><div class="side"><div class="sitem on" style="border-color:#22C55E;color:#F8FAFC">Advisory</div><div class="sitem" style="">Affected</div><div class="sitem" style="">Fixed release</div><div class="sitem" style="">Workaround</div></div><div class="main"><div class="ptitle">📄 Security Advisory</div><div class="row r13 " style=""><span class="rlab">CVE detail</span><span class="rval" style="color:#EF4444">CRITICAL</span></div><div class="capspace"></div><div class="row r13  hot" style="border-color:#22C55E"><span class="rlab">CISA KEV list</span><span class="rval" style="color:#EF4444">SHAAMIL</span></div><div class="row r13 " style=""><span class="rlab">November mein pata chala</span><span class="rval" style="color:#FDE047">HAMLE CHAL RAHE</span></div><div class="row r13 " style=""><span class="rlab">Fix September release mein</span><span class="rval" style="color:#22C55E">UPDATE KARO</span></div><div class="btnrow"><span class="btn pulse" style="background:#22C55E">Fixed release lagao</span><span class="btn ghost" style="border-color:#38BDF8;color:#38BDF8">Version note karo</span></div></div></div><div class="scan scan13"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Fix <b>16 September</b> release mein aa chuka tha.</span></div>
+</section>
+<section class="scene clip" id="sc14" data-start="46.09" data-duration="4.18" data-track-index="0">
+  <div class="title" id="ti14" style="font-size:116px">4 AUR<br><span class="t2">KHAMIYAN</span></div>
+  <div class="winwrap" id="ww14"><div class="win v2" style="border-color:#38BDF8"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">cisco.com / security advisory</span><span class="live" style="background:#38BDF8">● LIVE DEMO</span></div><div class="wbody"><div class="side"><div class="sitem on" style="border-color:#38BDF8;color:#F8FAFC">Advisory</div><div class="sitem" style="">Affected</div><div class="sitem" style="">Fixed release</div><div class="sitem" style="">Workaround</div></div><div class="main"><div class="ptitle">📄 Security Advisory</div><div class="row r14 " style=""><span class="rlab">CVE detail</span><span class="rval" style="color:#EF4444">CRITICAL</span></div><div class="capspace"></div><div class="row r14 " style=""><span class="rlab">CISA KEV list</span><span class="rval" style="color:#EF4444">SHAAMIL</span></div><div class="row r14  hot" style="border-color:#38BDF8"><span class="rlab">November mein pata chala</span><span class="rval" style="color:#FDE047">HAMLE CHAL RAHE</span></div><div class="row r14 " style=""><span class="rlab">Fix September release mein</span><span class="rval" style="color:#22C55E">UPDATE KARO</span></div><div class="btnrow"><span class="btn pulse" style="background:#22C55E">Fixed release lagao</span><span class="btn ghost" style="border-color:#38BDF8;color:#38BDF8">Version note karo</span></div></div></div><div class="scan scan14"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Saath mein <b>4 aur VPN khamiyan</b>.</span></div>
+</section>
+<section class="scene clip" id="sc15" data-start="50.27" data-duration="3.89" data-track-index="0">
+  <div class="title" id="ti15" style="font-size:116px">CISA<br><span class="t2">KEV</span></div>
+  <div class="winwrap" id="ww15"><div class="win v0" style="border-color:#22C55E"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">cisco.com / security advisory</span><span class="live" style="background:#22C55E">● LIVE DEMO</span></div><div class="wbody"><div class="side"><div class="sitem on" style="border-color:#22C55E;color:#F8FAFC">Advisory</div><div class="sitem" style="">Affected</div><div class="sitem" style="">Fixed release</div><div class="sitem" style="">Workaround</div></div><div class="main"><div class="ptitle">📄 Security Advisory</div><div class="row r15 " style=""><span class="rlab">CVE detail</span><span class="rval" style="color:#EF4444">CRITICAL</span></div><div class="capspace"></div><div class="row r15 " style=""><span class="rlab">CISA KEV list</span><span class="rval" style="color:#EF4444">SHAAMIL</span></div><div class="row r15 " style=""><span class="rlab">November mein pata chala</span><span class="rval" style="color:#FDE047">HAMLE CHAL RAHE</span></div><div class="row r15  hot" style="border-color:#22C55E"><span class="rlab">Fix September release mein</span><span class="rval" style="color:#22C55E">UPDATE KARO</span></div><div class="btnrow"><span class="btn pulse" style="background:#22C55E">Fixed release lagao</span><span class="btn ghost" style="border-color:#38BDF8;color:#38BDF8">Version note karo</span></div></div></div><div class="scan scan15"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Ye <b>CISA KEV</b> list mein bhi hai.</span></div>
+</section>
+<section class="scene clip" id="sc16" data-start="54.16" data-duration="3.50" data-track-index="0">
+  <div class="title" id="ti16" style="font-size:116px">VERSION<br><span class="t2">CHECK</span></div>
+  <div class="winwrap" id="ww16"><div class="win v1" style="border-color:#22C55E"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">device / software update</span><span class="live" style="background:#22C55E">● LIVE DEMO</span></div><div class="wbody"><div class="side"><div class="sitem" style="">Version</div><div class="sitem" style="">Backup</div><div class="sitem on" style="border-color:#22C55E;color:#F8FAFC">Update</div><div class="sitem" style="">Test</div></div><div class="main"><div class="ptitle">⬆ Update panel</div><div class="row r16  hot" style="border-color:#22C55E"><span class="rlab">Chal raha version</span><span class="rval" style="color:#FDE047">NOTE KARO</span></div><div class="capspace"></div><div class="row r16 " style=""><span class="rlab">Fixed release</span><span class="rval" style="color:#22C55E">ADVISORY WALA</span></div><div class="row r16 " style=""><span class="rlab">Config backup</span><span class="rval" style="color:#FDE047">PEHLE LO</span></div><div class="row r16 " style=""><span class="rlab">Update ke baad test</span><span class="rval" style="color:#22C55E">PHIR JAANCHO</span></div><div class="progwrap"><div class="progfill fill16" style="background:linear-gradient(90deg,#22C55E,#38BDF8)"></div></div><div class="btnrow"><span class="btn pulse" style="background:#FDE047">Backup pehle</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Phir update</span></div></div></div><div class="scan scan16"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Pehla kaam, <b>version check</b> karo.</span></div>
+</section>
+<section class="scene clip" id="sc17" data-start="57.66" data-duration="4.06" data-track-index="0">
+  <div class="title" id="ti17" style="font-size:116px">VPN CHALU<br><span class="t2">HAI?</span></div>
+  <div class="winwrap" id="ww17"><div class="win v2" style="border-color:#38BDF8"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">vpn.company.com / remote access login</span><span class="live" style="background:#38BDF8">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="loginbox"><div class="ptitle">🔐 Cisco VPN Login</div><div class="field"><div class="flab">Username</div><div class="fval mono" style="border-color:#38BDF8;">admin</div></div><div class="field"><div class="flab">Password</div><div class="fval mono" style="border-color:#38BDF8;">••••••••••</div></div><div class="row r17 " style=""><span class="rlab">SSL VPN setting</span><span class="rval" style="color:#FDE047">JAANCHO</span></div><div class="capspace"></div><div class="row r17 " style=""><span class="rlab">IKEv2 setting</span><span class="rval" style="color:#FDE047">JAANCHO</span></div><div class="row r17  hot" style="border-color:#38BDF8"><span class="rlab">Unused VPN</span><span class="rval" style="color:#EF4444">BAND KARO</span></div><div class="btnrow"><span class="btn pulse" style="background:#2563EB">Login</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Version check karo</span></div></div></div></div><div class="scan scan17"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Dekho VPN <b>chalu</b> hai ya nahi.</span></div>
+</section>
+<section class="scene clip" id="sc18" data-start="61.72" data-duration="4.30" data-track-index="0">
+  <div class="title" id="ti18" style="font-size:116px">BACKUP +<br><span class="t2">UPDATE</span></div>
+  <div class="winwrap" id="ww18"><div class="win v0" style="border-color:#22C55E"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">device / software update</span><span class="live" style="background:#22C55E">● LIVE DEMO</span></div><div class="wbody"><div class="side"><div class="sitem" style="">Version</div><div class="sitem" style="">Backup</div><div class="sitem on" style="border-color:#22C55E;color:#F8FAFC">Update</div><div class="sitem" style="">Test</div></div><div class="main"><div class="ptitle">⬆ Update panel</div><div class="row r18 " style=""><span class="rlab">Chal raha version</span><span class="rval" style="color:#FDE047">NOTE KARO</span></div><div class="capspace"></div><div class="row r18 " style=""><span class="rlab">Fixed release</span><span class="rval" style="color:#22C55E">ADVISORY WALA</span></div><div class="row r18  hot" style="border-color:#22C55E"><span class="rlab">Config backup</span><span class="rval" style="color:#FDE047">PEHLE LO</span></div><div class="row r18 " style=""><span class="rlab">Update ke baad test</span><span class="rval" style="color:#22C55E">PHIR JAANCHO</span></div><div class="progwrap"><div class="progfill fill18" style="background:linear-gradient(90deg,#22C55E,#38BDF8)"></div></div><div class="btnrow"><span class="btn pulse" style="background:#FDE047">Backup pehle</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Phir update</span></div></div></div><div class="scan scan18"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Backup lekar <b>update</b> karo.</span></div>
+</section>
+<section class="scene clip" id="sc19" data-start="66.02" data-duration="4.44" data-track-index="0">
+  <div class="title" id="ti19" style="font-size:116px">UNUSED VPN<br><span class="t2">BAND</span></div>
+  <div class="winwrap" id="ww19"><div class="win v1" style="border-color:#38BDF8"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">vpn.company.com / remote access login</span><span class="live" style="background:#38BDF8">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="loginbox"><div class="ptitle">🔐 Cisco VPN Login</div><div class="field"><div class="flab">Username</div><div class="fval mono" style="border-color:#38BDF8;">admin</div></div><div class="field"><div class="flab">Password</div><div class="fval mono" style="border-color:#38BDF8;">••••••••••</div></div><div class="row r19 " style=""><span class="rlab">VPN har roz chalu</span><span class="rval" style="color:#FDE047">TEAM GHAR SE</span></div><div class="capspace"></div><div class="row r19  hot" style="border-color:#38BDF8"><span class="rlab">Update taala toh</span><span class="rval" style="color:#EF4444">RASTA KHULA</span></div><div class="row r19 " style=""><span class="rlab">Version check</span><span class="rval" style="color:#22C55E">AAJ HI</span></div><div class="btnrow"><span class="btn pulse" style="background:#2563EB">Login</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Version check karo</span></div></div></div></div><div class="scan scan19"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Unused VPN <b>band</b> rakho.</span></div>
+</section>
+<section class="scene clip" id="sc20" data-start="70.46" data-duration="4.81" data-track-index="0">
+  <div class="title" id="ti20" style="font-size:116px">MANAGEMENT<br><span class="t2">BAND</span></div>
+  <div class="winwrap" id="ww20"><div class="win v2" style="border-color:#38BDF8"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">admin / user accounts</span><span class="live" style="background:#38BDF8">● LIVE DEMO</span></div><div class="wbody"><div class="side"><div class="sitem on" style="border-color:#38BDF8;color:#F8FAFC">Users</div><div class="sitem" style="">Groups</div><div class="sitem" style="">Signup</div><div class="sitem" style="">Permissions</div></div><div class="main"><div class="row r20  hot" style="border-color:#38BDF8"><span class="rlab">Purana / anjaan khaata</span><span class="rval" style="color:#EF4444">BAND KARO</span></div><div class="capspace"></div><div class="row r20 " style=""><span class="rlab">Khula signup</span><span class="rval" style="color:#FDE047">BAND RAKHO</span></div><div class="row r20 " style=""><span class="rlab">Naya admin bana?</span><span class="rval" style="color:#EF4444">JAANCHO</span></div><div class="row r20 " style=""><span class="rlab">Zimmedar banda</span><span class="rval" style="color:#22C55E">TAY KARO</span></div><div class="btnrow"><span class="btn pulse" style="background:#38BDF8">Account list milao</span><span class="btn ghost" style="border-color:#FDE047;color:#FDE047">Signup band karo</span></div><div class="bars"><span class="bar" style="height:55%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:92%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:48%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:70%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:85%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:52%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:66%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:95%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:58%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:74%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:88%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:44%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:38%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:62%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span></div></div></div><div class="scan scan20"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Management rasta <b>sabke liye khula</b> nahi.</span></div>
+</section>
+<section class="scene clip" id="sc21" data-start="75.27" data-duration="3.00" data-track-index="0">
+  <div class="title" id="ti21" style="font-size:116px">LOGS<br><span class="t2">CHECK</span></div>
+  <div class="winwrap" id="ww21"><div class="win v0" style="border-color:#22C55E"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">admin / logs aur accounts</span><span class="live" style="background:#22C55E">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="ptitle">🗂 Log record — kaun, kab, kya</div><div class="row r21"><span class="rlab mono">02:14 &nbsp; anjaan IP</span><span class="rval" style="color:#EF4444">VPN login try</span></div><div class="capspace"></div><div class="row r21 hot"><span class="rlab mono">02:15 &nbsp; admin</span><span class="rval" style="color:#EF4444">rule badla?</span></div><div class="row r21"><span class="rlab mono">09:30 &nbsp; team member</span><span class="rval" style="color:#22C55E">normal login</span></div><div class="row r21"><span class="rlab mono">11:02 &nbsp; naya account</span><span class="rval" style="color:#FDE047">kisne banaya?</span></div><div class="row r21"><span class="rlab mono">13:45 &nbsp; system</span><span class="rval" style="color:#FDE047">crash note</span></div><div class="btnrow"><span class="btn pulse" style="background:#FDE047">Anjaan entry dhoondho</span><span class="btn ghost" style="border-color:#38BDF8;color:#38BDF8">Admin list milao</span></div></div></div><div class="scan scan21"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Logs mein <b>anjaan access</b> dhoondho.</span></div>
+</section>
+<section class="scene clip" id="sc22" data-start="78.27" data-duration="3.38" data-track-index="0">
+  <div class="title" id="ti22" style="font-size:116px">NAYA<br><span class="t2">ADMIN?</span></div>
+  <div class="winwrap" id="ww22"><div class="win v1" style="border-color:#38BDF8"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">admin / logs aur accounts</span><span class="live" style="background:#38BDF8">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="ptitle">🗂 Log record — kaun, kab, kya</div><div class="row r22"><span class="rlab mono">02:14 &nbsp; anjaan IP</span><span class="rval" style="color:#EF4444">VPN login try</span></div><div class="capspace"></div><div class="row r22"><span class="rlab mono">02:15 &nbsp; admin</span><span class="rval" style="color:#EF4444">rule badla?</span></div><div class="row r22 hot"><span class="rlab mono">09:30 &nbsp; team member</span><span class="rval" style="color:#22C55E">normal login</span></div><div class="row r22"><span class="rlab mono">11:02 &nbsp; naya account</span><span class="rval" style="color:#FDE047">kisne banaya?</span></div><div class="row r22"><span class="rlab mono">13:45 &nbsp; system</span><span class="rval" style="color:#FDE047">crash note</span></div><div class="btnrow"><span class="btn pulse" style="background:#FDE047">Anjaan entry dhoondho</span><span class="btn ghost" style="border-color:#38BDF8;color:#38BDF8">Admin list milao</span></div></div></div><div class="scan scan22"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Koi <b>naya admin</b> toh nahi bana?</span></div>
+</section>
+<section class="scene clip" id="sc23" data-start="81.65" data-duration="3.97" data-track-index="0">
+  <div class="title" id="ti23" style="font-size:116px">PASSWORD<br><span class="t2">BADLO</span></div>
+  <div class="winwrap" id="ww23"><div class="win v2" style="border-color:#EF4444"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">account / password aur keys</span><span class="live" style="background:#EF4444">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="loginbox"><div class="ptitle">🔑 Password / key badlo</div><div class="field"><div class="flab">Purana admin password</div><div class="fval mono" style="border-color:#EF4444;text-decoration:line-through;opacity:.55;">••••••••</div></div><div class="field"><div class="flab">Naya mazboot password</div><div class="fval mono" style="border-color:#22C55E;">••••••••••••••</div></div><div class="row r23 " style=""><span class="rlab">Zaroori kunjiyan</span><span class="rval" style="color:#FDE047">NAYI BANAO</span></div><div class="capspace"></div><div class="row r23  hot" style="border-color:#EF4444"><span class="rlab">Saaf device se badlo</span><span class="rval" style="color:#22C55E">SAFE STEP</span></div><div class="btnrow"><span class="btn pulse" style="background:#EF4444">Abhi badlo</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Saaf device use karo</span></div></div></div></div><div class="scan scan23"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Shak ho toh <b>password badal</b> do.</span></div>
+</section>
+<section class="scene clip" id="sc24" data-start="85.62" data-duration="3.25" data-track-index="0">
+  <div class="title" id="ti24" style="font-size:116px">PHIR SE<br><span class="t2">CHECK</span></div>
+  <div class="winwrap" id="ww24"><div class="win v0" style="border-color:#22C55E"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">vpn.company.com / remote access login</span><span class="live" style="background:#22C55E">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="loginbox"><div class="ptitle">🔐 Cisco VPN Login</div><div class="field"><div class="flab">Username</div><div class="fval mono" style="border-color:#38BDF8;">admin</div></div><div class="field"><div class="flab">Password</div><div class="fval mono" style="border-color:#38BDF8;">••••••••••</div></div><div class="row r24  hot" style="border-color:#22C55E"><span class="rlab">Login bina andar rasta</span><span class="rval" style="color:#EF4444">KHULA?</span></div><div class="capspace"></div><div class="row r24 " style=""><span class="rlab">Remote-access VPN</span><span class="rval" style="color:#FDE047">ON hai</span></div><div class="row r24 " style=""><span class="rlab">Pehchan jaanch</span><span class="rval" style="color:#EF4444">BYPASS KHATRA</span></div><div class="btnrow"><span class="btn pulse" style="background:#2563EB">Login</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Version check karo</span></div></div></div></div><div class="scan scan24"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Update ke baad VPN <b>phir check</b> karo.</span></div>
+</section>
+<section class="scene clip" id="sc25" data-start="88.87" data-duration="3.30" data-track-index="0">
+  <div class="title" id="ti25" style="font-size:116px">UPDATE MAANGTA<br><span class="t2">HAI</span></div>
+  <div class="winwrap" id="ww25"><div class="win v1" style="border-color:#22C55E"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">device / software update</span><span class="live" style="background:#22C55E">● LIVE DEMO</span></div><div class="wbody"><div class="side"><div class="sitem" style="">Version</div><div class="sitem" style="">Backup</div><div class="sitem on" style="border-color:#22C55E;color:#F8FAFC">Update</div><div class="sitem" style="">Test</div></div><div class="main"><div class="ptitle">⬆ Update panel</div><div class="row r25 " style=""><span class="rlab">Chal raha version</span><span class="rval" style="color:#FDE047">NOTE KARO</span></div><div class="capspace"></div><div class="row r25  hot" style="border-color:#22C55E"><span class="rlab">Fixed release</span><span class="rval" style="color:#22C55E">ADVISORY WALA</span></div><div class="row r25 " style=""><span class="rlab">Config backup</span><span class="rval" style="color:#FDE047">PEHLE LO</span></div><div class="row r25 " style=""><span class="rlab">Update ke baad test</span><span class="rval" style="color:#22C55E">PHIR JAANCHO</span></div><div class="progwrap"><div class="progfill fill25" style="background:linear-gradient(90deg,#22C55E,#38BDF8)"></div></div><div class="btnrow"><span class="btn pulse" style="background:#FDE047">Backup pehle</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Phir update</span></div></div></div><div class="scan scan25"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Security device bhi <b>update</b> maangta hai.</span></div>
+</section>
+<section class="scene clip" id="sc26" data-start="92.17" data-duration="4.52" data-track-index="0">
+  <div class="title" id="ti26" style="font-size:116px">AAJ HI<br><span class="t2">CHECK</span></div>
+  <div class="winwrap" id="ww26"><div class="win v2" style="border-color:#22C55E"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">aivi checklist / practical steps</span><span class="live" style="background:#22C55E">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="ptitle">✅ Practical checklist</div><div class="row r26"><span class="rlab">1. Version check karo</span><span class="rval" style="color:#22C55E">✓ HO GAYA</span></div><div class="row r26"><span class="rlab">2. Backup pehle lo</span><span class="rval" style="color:#22C55E">✓ HO GAYA</span></div><div class="capspace"></div><div class="row r26 hot"><span class="rlab">3. Fixed release update</span><span class="rval" style="color:#FDE047">KARNA HAI</span></div><div class="row r26"><span class="rlab">4. Logs jaancho</span><span class="rval" style="color:#FDE047">KARNA HAI</span></div><div class="row r26"><span class="rlab">5. Password badlo</span><span class="rval" style="color:#FDE047">KARNA HAI</span></div><div class="row r26"><span class="rlab">6. Phir test karo</span><span class="rval" style="color:#FDE047">KARNA HAI</span></div><div class="btnrow"><span class="btn pulse" style="background:#22C55E">Aaj hi shuru karo</span><span class="btn ghost" style="border-color:#38BDF8;color:#38BDF8">Har mahine dohrao</span></div></div></div><div class="scan scan26"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Cisco hai toh <b>aaj hi check</b> karo.</span></div>
+</section>
+<section class="scene clip" id="sc27" data-start="96.69" data-duration="5.96" data-track-index="0">
+  <div class="title" id="ti27" style="font-size:116px">LONG VIDEO<br><span class="t2">DEKHO</span></div>
+  <div class="winwrap" id="ww27"><div class="win v0" style="border-color:#38BDF8"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">aivi darknet / subscribe</span><span class="live" style="background:#38BDF8">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="endbox"><div class="endtitle">AIVI <span style="color:#EF4444">DARKNET</span></div><div class="bigsub">Roz aasan Hinglish mein cyber security</div><div class="btnrow"><span class="btn pulse" style="background:#EF4444">▶ SUBSCRIBE karo</span><span class="btn ghost" style="border-color:#38BDF8;color:#38BDF8">💬 Comment karo</span></div><div class="row r27 " style=""><span class="rlab">Long video</span><span class="rval" style="color:#38BDF8">MAIN CHANNEL</span></div><div class="capspace"></div><div class="row r27  hot" style="border-color:#38BDF8"><span class="rlab">Shorts</span><span class="rval" style="color:#22C55E">ETHICAL CHANNEL</span></div></div></div></div><div class="scan scan27"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Poori jaankari ke liye <b>long video</b> dekho.</span></div>
+</section>
+</div>
+<script>
+window.__timelines=window.__timelines||{};
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#progress",{scaleX:0},{scaleX:1,duration:102.65,ease:"none"},0);
+
+tl.fromTo("#sc1",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},0.00);
+tl.fromTo("#ti1",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},0.02);
+tl.fromTo("#ww1",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},0.12);
+tl.fromTo(".r1",{x:-50,opacity:0},{x:0,opacity:1,duration:.4,stagger:.14,ease:"power2.out"},0.35);
+tl.to("#ww1",{y:-10,duration:1.3,yoyo:true,repeat:2,ease:"sine.inOut"},0.80);
+tl.fromTo(".scan1",{top:"6%"},{top:"88%",duration:1.70,yoyo:true,repeat:1,ease:"sine.inOut"},0.40);
+tl.fromTo(".fill1",{scaleX:.08},{scaleX:.92,duration:1.50,ease:"sine.inOut"},0.50);tl.to("#sc1",{opacity:0,x:-60,duration:.38,ease:"power2.in"},2.32);
+tl.fromTo("#sc2",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},2.30);
+tl.fromTo("#ti2",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},2.52);
+tl.fromTo("#ww2",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},2.62);
+tl.fromTo(".r2",{x:-50,opacity:0},{x:0,opacity:1,duration:.4,stagger:.14,ease:"power2.out"},2.85);
+tl.to("#ww2",{y:-10,duration:1.3,yoyo:true,repeat:2,ease:"sine.inOut"},3.30);
+tl.fromTo(".scan2",{top:"6%"},{top:"88%",duration:1.60,yoyo:true,repeat:1,ease:"sine.inOut"},2.90);
+tl.fromTo(".fill2",{scaleX:.08},{scaleX:.92,duration:1.32,ease:"sine.inOut"},3.00);tl.to("#sc2",{opacity:0,x:-60,duration:.38,ease:"power2.in"},4.64);
+tl.fromTo("#sc3",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},4.62);
+tl.fromTo("#ti3",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},4.84);
+tl.fromTo("#ww3",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},4.94);
+tl.fromTo(".r3",{x:-50,opacity:0},{x:0,opacity:1,duration:.4,stagger:.14,ease:"power2.out"},5.17);
+tl.to("#ww3",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},5.62);
+tl.fromTo(".scan3",{top:"6%"},{top:"88%",duration:3.68,yoyo:true,repeat:1,ease:"sine.inOut"},5.22);
+tl.fromTo(".fill3",{scaleX:.08},{scaleX:.92,duration:3.48,ease:"sine.inOut"},5.32);tl.to("#sc3",{opacity:0,x:-60,duration:.38,ease:"power2.in"},9.12);
+tl.fromTo("#sc4",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},9.10);
+tl.fromTo("#ti4",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},9.32);
+tl.fromTo("#ww4",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},9.42);
+tl.fromTo(".r4",{x:-50,opacity:0},{x:0,opacity:1,duration:.4,stagger:.14,ease:"power2.out"},9.65);
+tl.to("#ww4",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},10.10);
+tl.fromTo(".scan4",{top:"6%"},{top:"88%",duration:3.88,yoyo:true,repeat:1,ease:"sine.inOut"},9.70);
+tl.fromTo(".fill4",{scaleX:.08},{scaleX:.92,duration:3.68,ease:"sine.inOut"},9.80);tl.to("#sc4",{opacity:0,x:-60,duration:.38,ease:"power2.in"},13.80);
+tl.fromTo("#sc5",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},13.78);
+tl.fromTo("#ti5",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},14.00);
+tl.fromTo("#ww5",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},14.10);
+tl.fromTo(".r5",{x:-50,opacity:0},{x:0,opacity:1,duration:.4,stagger:.14,ease:"power2.out"},14.33);
+tl.to("#ww5",{y:-10,duration:1.3,yoyo:true,repeat:2,ease:"sine.inOut"},14.78);
+tl.fromTo(".scan5",{top:"6%"},{top:"88%",duration:2.25,yoyo:true,repeat:1,ease:"sine.inOut"},14.38);
+tl.fromTo(".fill5",{scaleX:.08},{scaleX:.92,duration:2.05,ease:"sine.inOut"},14.48);tl.to("#sc5",{opacity:0,x:-60,duration:.38,ease:"power2.in"},16.85);
+tl.fromTo("#sc6",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},16.83);
+tl.fromTo("#ti6",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},17.05);
+tl.fromTo("#ww6",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},17.15);
+tl.fromTo(".r6",{x:-50,opacity:0},{x:0,opacity:1,duration:.4,stagger:.14,ease:"power2.out"},17.38);
+tl.to("#ww6",{y:-10,duration:1.3,yoyo:true,repeat:2,ease:"sine.inOut"},17.83);
+tl.fromTo(".scan6",{top:"6%"},{top:"88%",duration:2.03,yoyo:true,repeat:1,ease:"sine.inOut"},17.43);
+tl.fromTo(".fill6",{scaleX:.08},{scaleX:.92,duration:1.83,ease:"sine.inOut"},17.53);tl.to("#sc6",{opacity:0,x:-60,duration:.38,ease:"power2.in"},19.68);
+tl.fromTo("#sc7",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},19.66);
+tl.fromTo("#ti7",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},19.88);
+tl.fromTo("#ww7",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},19.98);
+tl.fromTo(".r7",{x:-50,opacity:0},{x:0,opacity:1,duration:.4,stagger:.14,ease:"power2.out"},20.21);
+tl.to("#ww7",{y:-10,duration:1.3,yoyo:true,repeat:2,ease:"sine.inOut"},20.66);
+tl.fromTo(".scan7",{top:"6%"},{top:"88%",duration:3.00,yoyo:true,repeat:1,ease:"sine.inOut"},20.26);
+tl.fromTo(".fill7",{scaleX:.08},{scaleX:.92,duration:2.80,ease:"sine.inOut"},20.36);tl.to("#sc7",{opacity:0,x:-60,duration:.38,ease:"power2.in"},23.48);
+tl.fromTo("#sc8",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},23.46);
+tl.fromTo("#ti8",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},23.68);
+tl.fromTo("#ww8",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},23.78);
+tl.fromTo(".r8",{x:-50,opacity:0},{x:0,opacity:1,duration:.4,stagger:.14,ease:"power2.out"},24.01);
+tl.to("#ww8",{y:-10,duration:1.3,yoyo:true,repeat:2,ease:"sine.inOut"},24.46);
+tl.fromTo(".scan8",{top:"6%"},{top:"88%",duration:2.88,yoyo:true,repeat:1,ease:"sine.inOut"},24.06);
+tl.fromTo(".fill8",{scaleX:.08},{scaleX:.92,duration:2.68,ease:"sine.inOut"},24.16);tl.to("#sc8",{opacity:0,x:-60,duration:.38,ease:"power2.in"},27.16);
+tl.fromTo("#sc9",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},27.14);
+tl.fromTo("#ti9",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},27.36);
+tl.fromTo("#ww9",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},27.46);
+tl.fromTo(".r9",{x:-50,opacity:0},{x:0,opacity:1,duration:.4,stagger:.14,ease:"power2.out"},27.69);
+tl.to("#ww9",{y:-10,duration:1.3,yoyo:true,repeat:2,ease:"sine.inOut"},28.14);
+tl.fromTo(".scan9",{top:"6%"},{top:"88%",duration:2.75,yoyo:true,repeat:1,ease:"sine.inOut"},27.74);
+tl.fromTo(".fill9",{scaleX:.08},{scaleX:.92,duration:2.55,ease:"sine.inOut"},27.84);tl.to("#sc9",{opacity:0,x:-60,duration:.38,ease:"power2.in"},30.71);
+tl.fromTo("#sc10",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},30.69);
+tl.fromTo("#ti10",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},30.91);
+tl.fromTo("#ww10",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},31.01);
+tl.fromTo(".r10",{x:-50,opacity:0},{x:0,opacity:1,duration:.4,stagger:.14,ease:"power2.out"},31.24);
+tl.to("#ww10",{y:-10,duration:1.3,yoyo:true,repeat:2,ease:"sine.inOut"},31.69);
+tl.fromTo(".scan10",{top:"6%"},{top:"88%",duration:2.20,yoyo:true,repeat:1,ease:"sine.inOut"},31.29);
+tl.fromTo(".fill10",{scaleX:.08},{scaleX:.92,duration:2.00,ease:"sine.inOut"},31.39);tl.to("#sc10",{opacity:0,x:-60,duration:.38,ease:"power2.in"},33.71);
+tl.fromTo("#sc11",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},33.69);
+tl.fromTo("#ti11",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},33.91);
+tl.fromTo("#ww11",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},34.01);
+tl.fromTo(".r11",{x:-50,opacity:0},{x:0,opacity:1,duration:.4,stagger:.14,ease:"power2.out"},34.24);
+tl.to("#ww11",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},34.69);
+tl.fromTo(".scan11",{top:"6%"},{top:"88%",duration:3.84,yoyo:true,repeat:1,ease:"sine.inOut"},34.29);
+tl.fromTo(".fill11",{scaleX:.08},{scaleX:.92,duration:3.64,ease:"sine.inOut"},34.39);tl.to("#sc11",{opacity:0,x:-60,duration:.38,ease:"power2.in"},38.35);
+tl.fromTo("#sc12",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},38.33);
+tl.fromTo("#ti12",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},38.55);
+tl.fromTo("#ww12",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},38.65);
+tl.fromTo(".r12",{x:-50,opacity:0},{x:0,opacity:1,duration:.4,stagger:.14,ease:"power2.out"},38.88);
+tl.to("#ww12",{y:-10,duration:1.3,yoyo:true,repeat:2,ease:"sine.inOut"},39.33);
+tl.fromTo(".scan12",{top:"6%"},{top:"88%",duration:2.66,yoyo:true,repeat:1,ease:"sine.inOut"},38.93);
+tl.fromTo(".fill12",{scaleX:.08},{scaleX:.92,duration:2.46,ease:"sine.inOut"},39.03);tl.to("#sc12",{opacity:0,x:-60,duration:.38,ease:"power2.in"},41.81);
+tl.fromTo("#sc13",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},41.79);
+tl.fromTo("#ti13",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},42.01);
+tl.fromTo("#ww13",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},42.11);
+tl.fromTo(".r13",{x:-50,opacity:0},{x:0,opacity:1,duration:.4,stagger:.14,ease:"power2.out"},42.34);
+tl.to("#ww13",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},42.79);
+tl.fromTo(".scan13",{top:"6%"},{top:"88%",duration:3.30,yoyo:true,repeat:1,ease:"sine.inOut"},42.39);
+tl.fromTo(".fill13",{scaleX:.08},{scaleX:.92,duration:3.10,ease:"sine.inOut"},42.49);tl.to("#sc13",{opacity:0,x:-60,duration:.38,ease:"power2.in"},45.91);
+tl.fromTo("#sc14",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},45.89);
+tl.fromTo("#ti14",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},46.11);
+tl.fromTo("#ww14",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},46.21);
+tl.fromTo(".r14",{x:-50,opacity:0},{x:0,opacity:1,duration:.4,stagger:.14,ease:"power2.out"},46.44);
+tl.to("#ww14",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},46.89);
+tl.fromTo(".scan14",{top:"6%"},{top:"88%",duration:3.38,yoyo:true,repeat:1,ease:"sine.inOut"},46.49);
+tl.fromTo(".fill14",{scaleX:.08},{scaleX:.92,duration:3.18,ease:"sine.inOut"},46.59);tl.to("#sc14",{opacity:0,x:-60,duration:.38,ease:"power2.in"},50.09);
+tl.fromTo("#sc15",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},50.07);
+tl.fromTo("#ti15",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},50.29);
+tl.fromTo("#ww15",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},50.39);
+tl.fromTo(".r15",{x:-50,opacity:0},{x:0,opacity:1,duration:.4,stagger:.14,ease:"power2.out"},50.62);
+tl.to("#ww15",{y:-10,duration:1.3,yoyo:true,repeat:2,ease:"sine.inOut"},51.07);
+tl.fromTo(".scan15",{top:"6%"},{top:"88%",duration:3.09,yoyo:true,repeat:1,ease:"sine.inOut"},50.67);
+tl.fromTo(".fill15",{scaleX:.08},{scaleX:.92,duration:2.89,ease:"sine.inOut"},50.77);tl.to("#sc15",{opacity:0,x:-60,duration:.38,ease:"power2.in"},53.98);
+tl.fromTo("#sc16",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},53.96);
+tl.fromTo("#ti16",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},54.18);
+tl.fromTo("#ww16",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},54.28);
+tl.fromTo(".r16",{x:-50,opacity:0},{x:0,opacity:1,duration:.4,stagger:.14,ease:"power2.out"},54.51);
+tl.to("#ww16",{y:-10,duration:1.3,yoyo:true,repeat:2,ease:"sine.inOut"},54.96);
+tl.fromTo(".scan16",{top:"6%"},{top:"88%",duration:2.70,yoyo:true,repeat:1,ease:"sine.inOut"},54.56);
+tl.fromTo(".fill16",{scaleX:.08},{scaleX:.92,duration:2.50,ease:"sine.inOut"},54.66);tl.to("#sc16",{opacity:0,x:-60,duration:.38,ease:"power2.in"},57.48);
+tl.fromTo("#sc17",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},57.46);
+tl.fromTo("#ti17",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},57.68);
+tl.fromTo("#ww17",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},57.78);
+tl.fromTo(".r17",{x:-50,opacity:0},{x:0,opacity:1,duration:.4,stagger:.14,ease:"power2.out"},58.01);
+tl.to("#ww17",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},58.46);
+tl.fromTo(".scan17",{top:"6%"},{top:"88%",duration:3.26,yoyo:true,repeat:1,ease:"sine.inOut"},58.06);
+tl.fromTo(".fill17",{scaleX:.08},{scaleX:.92,duration:3.06,ease:"sine.inOut"},58.16);tl.to("#sc17",{opacity:0,x:-60,duration:.38,ease:"power2.in"},61.54);
+tl.fromTo("#sc18",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},61.52);
+tl.fromTo("#ti18",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},61.74);
+tl.fromTo("#ww18",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},61.84);
+tl.fromTo(".r18",{x:-50,opacity:0},{x:0,opacity:1,duration:.4,stagger:.14,ease:"power2.out"},62.07);
+tl.to("#ww18",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},62.52);
+tl.fromTo(".scan18",{top:"6%"},{top:"88%",duration:3.50,yoyo:true,repeat:1,ease:"sine.inOut"},62.12);
+tl.fromTo(".fill18",{scaleX:.08},{scaleX:.92,duration:3.30,ease:"sine.inOut"},62.22);tl.to("#sc18",{opacity:0,x:-60,duration:.38,ease:"power2.in"},65.84);
+tl.fromTo("#sc19",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},65.82);
+tl.fromTo("#ti19",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},66.04);
+tl.fromTo("#ww19",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},66.14);
+tl.fromTo(".r19",{x:-50,opacity:0},{x:0,opacity:1,duration:.4,stagger:.14,ease:"power2.out"},66.37);
+tl.to("#ww19",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},66.82);
+tl.fromTo(".scan19",{top:"6%"},{top:"88%",duration:3.64,yoyo:true,repeat:1,ease:"sine.inOut"},66.42);
+tl.fromTo(".fill19",{scaleX:.08},{scaleX:.92,duration:3.44,ease:"sine.inOut"},66.52);tl.to("#sc19",{opacity:0,x:-60,duration:.38,ease:"power2.in"},70.28);
+tl.fromTo("#sc20",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},70.26);
+tl.fromTo("#ti20",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},70.48);
+tl.fromTo("#ww20",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},70.58);
+tl.fromTo(".r20",{x:-50,opacity:0},{x:0,opacity:1,duration:.4,stagger:.14,ease:"power2.out"},70.81);
+tl.to("#ww20",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},71.26);
+tl.fromTo(".scan20",{top:"6%"},{top:"88%",duration:4.01,yoyo:true,repeat:1,ease:"sine.inOut"},70.86);
+tl.fromTo(".fill20",{scaleX:.08},{scaleX:.92,duration:3.81,ease:"sine.inOut"},70.96);tl.to("#sc20",{opacity:0,x:-60,duration:.38,ease:"power2.in"},75.09);
+tl.fromTo("#sc21",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},75.07);
+tl.fromTo("#ti21",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},75.29);
+tl.fromTo("#ww21",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},75.39);
+tl.fromTo(".r21",{x:-50,opacity:0},{x:0,opacity:1,duration:.4,stagger:.14,ease:"power2.out"},75.62);
+tl.to("#ww21",{y:-10,duration:1.3,yoyo:true,repeat:2,ease:"sine.inOut"},76.07);
+tl.fromTo(".scan21",{top:"6%"},{top:"88%",duration:2.20,yoyo:true,repeat:1,ease:"sine.inOut"},75.67);
+tl.fromTo(".fill21",{scaleX:.08},{scaleX:.92,duration:2.00,ease:"sine.inOut"},75.77);tl.to("#sc21",{opacity:0,x:-60,duration:.38,ease:"power2.in"},78.09);
+tl.fromTo("#sc22",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},78.07);
+tl.fromTo("#ti22",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},78.29);
+tl.fromTo("#ww22",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},78.39);
+tl.fromTo(".r22",{x:-50,opacity:0},{x:0,opacity:1,duration:.4,stagger:.14,ease:"power2.out"},78.62);
+tl.to("#ww22",{y:-10,duration:1.3,yoyo:true,repeat:2,ease:"sine.inOut"},79.07);
+tl.fromTo(".scan22",{top:"6%"},{top:"88%",duration:2.58,yoyo:true,repeat:1,ease:"sine.inOut"},78.67);
+tl.fromTo(".fill22",{scaleX:.08},{scaleX:.92,duration:2.38,ease:"sine.inOut"},78.77);tl.to("#sc22",{opacity:0,x:-60,duration:.38,ease:"power2.in"},81.47);
+tl.fromTo("#sc23",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},81.45);
+tl.fromTo("#ti23",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},81.67);
+tl.fromTo("#ww23",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},81.77);
+tl.fromTo(".r23",{x:-50,opacity:0},{x:0,opacity:1,duration:.4,stagger:.14,ease:"power2.out"},82.00);
+tl.to("#ww23",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},82.45);
+tl.fromTo(".scan23",{top:"6%"},{top:"88%",duration:3.17,yoyo:true,repeat:1,ease:"sine.inOut"},82.05);
+tl.fromTo(".fill23",{scaleX:.08},{scaleX:.92,duration:2.97,ease:"sine.inOut"},82.15);tl.to("#sc23",{opacity:0,x:-60,duration:.38,ease:"power2.in"},85.44);
+tl.fromTo("#sc24",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},85.42);
+tl.fromTo("#ti24",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},85.64);
+tl.fromTo("#ww24",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},85.74);
+tl.fromTo(".r24",{x:-50,opacity:0},{x:0,opacity:1,duration:.4,stagger:.14,ease:"power2.out"},85.97);
+tl.to("#ww24",{y:-10,duration:1.3,yoyo:true,repeat:2,ease:"sine.inOut"},86.42);
+tl.fromTo(".scan24",{top:"6%"},{top:"88%",duration:2.45,yoyo:true,repeat:1,ease:"sine.inOut"},86.02);
+tl.fromTo(".fill24",{scaleX:.08},{scaleX:.92,duration:2.25,ease:"sine.inOut"},86.12);tl.to("#sc24",{opacity:0,x:-60,duration:.38,ease:"power2.in"},88.69);
+tl.fromTo("#sc25",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},88.67);
+tl.fromTo("#ti25",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},88.89);
+tl.fromTo("#ww25",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},88.99);
+tl.fromTo(".r25",{x:-50,opacity:0},{x:0,opacity:1,duration:.4,stagger:.14,ease:"power2.out"},89.22);
+tl.to("#ww25",{y:-10,duration:1.3,yoyo:true,repeat:2,ease:"sine.inOut"},89.67);
+tl.fromTo(".scan25",{top:"6%"},{top:"88%",duration:2.50,yoyo:true,repeat:1,ease:"sine.inOut"},89.27);
+tl.fromTo(".fill25",{scaleX:.08},{scaleX:.92,duration:2.30,ease:"sine.inOut"},89.37);tl.to("#sc25",{opacity:0,x:-60,duration:.38,ease:"power2.in"},91.99);
+tl.fromTo("#sc26",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},91.97);
+tl.fromTo("#ti26",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},92.19);
+tl.fromTo("#ww26",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},92.29);
+tl.fromTo(".r26",{x:-50,opacity:0},{x:0,opacity:1,duration:.4,stagger:.14,ease:"power2.out"},92.52);
+tl.to("#ww26",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},92.97);
+tl.fromTo(".scan26",{top:"6%"},{top:"88%",duration:3.72,yoyo:true,repeat:1,ease:"sine.inOut"},92.57);
+tl.fromTo(".fill26",{scaleX:.08},{scaleX:.92,duration:3.52,ease:"sine.inOut"},92.67);tl.to("#sc26",{opacity:0,x:-60,duration:.38,ease:"power2.in"},96.51);
+tl.fromTo("#sc27",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},96.49);
+tl.fromTo("#ti27",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},96.71);
+tl.fromTo("#ww27",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},96.81);
+tl.fromTo(".r27",{x:-50,opacity:0},{x:0,opacity:1,duration:.4,stagger:.14,ease:"power2.out"},97.04);
+tl.to("#ww27",{y:-10,duration:1.3,yoyo:true,repeat:4,ease:"sine.inOut"},97.49);
+tl.fromTo(".scan27",{top:"6%"},{top:"88%",duration:5.16,yoyo:true,repeat:1,ease:"sine.inOut"},97.09);
+tl.fromTo(".fill27",{scaleX:.08},{scaleX:.92,duration:4.96,ease:"sine.inOut"},97.19);
+window.__timelines["main"]=tl;tl.seek(0);
+</script></body></html>

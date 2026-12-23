@@ -1,0 +1,239 @@
+<!doctype html><html lang="en" data-resolution="portrait"><head><meta charset="UTF-8"/>
+<meta name="viewport" content="width=1080, height=1920"/>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:Cond;src:url(fonts/NotoSansDisplay-CondensedBold.ttf)}
+@font-face{font-family:Sans;src:url(fonts/NotoSans-Regular.ttf)}
+@font-face{font-family:SansB;src:url(fonts/NotoSans-Bold.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#050208;font-family:Sans,sans-serif}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;color:#ffe9ec}
+.clip{position:absolute;inset:0}
+.scene{position:absolute;inset:0;opacity:0;z-index:10;overflow:hidden}
+.redbg{background:radial-gradient(900px 800px at 50% 30%,#3d0208 0%,#160106 55%,#050208 100%)}
+.bluebg{background:radial-gradient(950px 850px at 50% 26%,#07304e 0%,#020d1d 58%,#01040c 100%)}
+#progress{position:absolute;top:0;left:0;height:10px;width:1080px;background:linear-gradient(90deg,#ff2a3c,#00c8ff);transform-origin:left;z-index:80;box-shadow:0 0 18px #ff2a3c}
+#badge{position:absolute;top:54px;left:56px;z-index:80;font-family:SansB;font-size:36px;letter-spacing:3px;color:#ffd7db;text-shadow:0 0 16px #ff2a3c}
+#badge i{display:inline-block;width:20px;height:20px;border-radius:50%;background:#ff2a3c;box-shadow:0 0 16px #ff2a3c;margin-right:14px}
+#topic{position:absolute;top:126px;left:56px;z-index:80;font-family:SansB;font-size:30px;color:#ffb3ba;border:2px solid rgba(255,42,60,.7);padding:10px 26px;border-radius:999px;background:rgba(60,0,10,.55);box-shadow:0 0 18px rgba(255,42,60,.4)}
+.caption{position:absolute;top:1245px;left:0;right:0;text-align:center;z-index:70;padding:0 44px}
+.caption span{display:inline-block;background:rgba(5,2,10,.85);border:2px solid rgba(255,90,110,.55);color:#fff2f3;font-family:SansB;font-size:47px;line-height:1.28;padding:20px 38px;border-radius:26px;max-width:940px;box-shadow:0 0 26px rgba(255,42,60,.35)}
+.caption b{color:#ffe93c;text-shadow:0 0 12px rgba(255,220,0,.8)}
+.big{font-family:Cond;text-transform:uppercase;line-height:.98;font-size:124px;text-align:center;color:#fff;text-shadow:0 0 26px rgba(255,42,60,.8),0 0 80px rgba(255,42,60,.45)}
+.big .red{color:#ff4657}.big .cyan{color:#3df2ff;text-shadow:0 0 26px rgba(0,200,255,.9)}
+#footer{position:absolute;left:0;right:0;top:1635px;text-align:center;font-family:SansB;font-size:34px;letter-spacing:4px;color:#9adcf5;z-index:70;text-shadow:0 0 14px rgba(0,200,255,.6)}
+.term{position:absolute;left:70px;top:520px;width:940px;height:640px;border:5px solid #ff2a3c;border-radius:26px;background:rgba(20,0,4,.88);box-shadow:0 0 50px rgba(255,42,60,.65),inset 0 0 60px rgba(255,42,60,.25);overflow:hidden}
+.termbar{height:64px;background:rgba(255,42,60,.22);border-bottom:3px solid rgba(255,42,60,.7);padding:16px 24px;font-family:SansB;font-size:30px;color:#ffb3ba;letter-spacing:2px}
+.termbar i{display:inline-block;width:22px;height:22px;border-radius:50%;margin-right:12px;vertical-align:middle}
+.codewrap{position:absolute;left:0;right:0;top:64px;bottom:0;overflow:hidden}
+.code{position:absolute;left:36px;right:36px;top:0;font-family:monospace;font-size:31px;line-height:1.55;color:#ff7a86;text-shadow:0 0 10px rgba(255,42,60,.8);white-space:pre}
+.code .dim{color:#8f1d2a}.code .hi{color:#ffd7db}
+.scan{position:absolute;left:0;right:0;height:90px;background:linear-gradient(180deg,transparent,rgba(255,42,60,.28),transparent);z-index:5}
+.worldmap{position:absolute;left:0;right:0;top:300px;text-align:center;font-size:300px;opacity:.16;filter:drop-shadow(0 0 30px #ff2a3c)}
+.desk{position:absolute;left:0;right:0;top:980px;height:34px;background:linear-gradient(180deg,#123a5c,#04101f);box-shadow:0 0 40px rgba(0,180,255,.5)}
+.monitor{position:absolute;border:5px solid #1d4e79;border-radius:18px;background:#02101f;box-shadow:0 0 44px rgba(0,180,255,.55),inset 0 0 50px rgba(0,140,255,.25);overflow:hidden}
+.monitor .mcode{position:absolute;left:18px;right:18px;top:0;font-family:monospace;font-size:22px;line-height:1.5;color:#4fd8ff;text-shadow:0 0 8px rgba(0,200,255,.9);white-space:pre}
+.monitor .mcode .dim{color:#14507e}
+.mstand{position:absolute;width:26px;height:90px;background:#0a2c4a}
+.hood{position:absolute;left:390px;top:700px;width:300px;height:420px;z-index:20}
+.hood .head{position:absolute;left:55px;top:0;width:190px;height:230px;border-radius:50% 50% 46% 46%;background:radial-gradient(120px 150px at 50% 32%,#1c2f45,#02070f 72%);box-shadow:0 0 0 5px rgba(0,180,255,.35),0 0 60px rgba(0,180,255,.45)}
+.hood .face{position:absolute;left:92px;top:62px;width:116px;height:140px;border-radius:50%;background:#000;box-shadow:inset 0 0 34px rgba(0,200,255,.35)}
+.hood .body{position:absolute;left:0;top:205px;width:300px;height:230px;border-radius:140px 140px 30px 30px;background:linear-gradient(180deg,#12283f,#02070f);box-shadow:0 0 0 5px rgba(0,180,255,.28),0 0 60px rgba(0,180,255,.35)}
+.chair{position:absolute;left:430px;top:1010px;width:220px;height:300px;border-radius:36px 36px 18px 18px;background:linear-gradient(180deg,#0b2138,#02070f);border:4px solid rgba(0,180,255,.35);z-index:5}
+.glowfloor{position:absolute;left:0;right:0;top:1120px;height:340px;background:radial-gradient(720px 240px at 50% 0%,rgba(0,180,255,.4),transparent 70%)}
+.appcard{position:absolute;width:270px;height:300px;border-radius:30px;background:rgba(10,0,16,.88);border:4px solid rgba(255,42,60,.8);box-shadow:0 0 40px rgba(255,42,60,.5);text-align:center;padding-top:44px}
+.appcard .ic{font-size:104px;filter:drop-shadow(0 0 22px rgba(255,42,60,.9))}
+.appcard .lb{font-family:SansB;font-size:40px;color:#ffd7db;margin-top:22px;letter-spacing:1px}
+.appcard .st{font-family:monospace;font-size:27px;color:#ff7a86;margin-top:12px}
+.packet{position:absolute;width:66px;height:48px;border-radius:10px;background:#ffe9eb;border:4px solid #ff2a3c;box-shadow:0 0 30px #ff2a3c;z-index:30}
+.linepath{position:absolute;height:9px;border-radius:6px;background:#ff2a3c;box-shadow:0 0 22px #ff2a3c;transform-origin:left center}
+.warntag{position:absolute;font-family:SansB;font-size:42px;color:#ffb3ba;border:3px solid #ff2a3c;border-radius:16px;padding:14px 28px;background:rgba(90,0,12,.55);box-shadow:0 0 28px rgba(255,42,60,.65);white-space:nowrap;z-index:35}
+.glass{position:absolute;left:100px;width:880px;border-radius:34px;padding:42px 48px;background:rgba(3,20,38,.82);border:3px solid rgba(61,242,255,.55);box-shadow:0 0 42px rgba(0,180,255,.35)}
+.row{display:flex;align-items:center;gap:28px;font-family:SansB;font-size:53px;color:#eaf9ff;padding:20px 0}
+.check{width:66px;height:66px;border-radius:50%;border:4px solid #19f5d2;color:#19f5d2;font-size:45px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 22px rgba(25,245,210,.65);flex:none}
+.shield{position:absolute;left:0;right:0;top:470px;text-align:center;font-size:340px;filter:drop-shadow(0 0 46px rgba(0,229,255,.95))}
+.particle{position:absolute;border-radius:50%;z-index:2}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="41.34" data-width="1080" data-height="1920">
+<div class="particle" id="p0" style="left:20px;top:80px;width:5px;height:5px;background:#59e6ff;box-shadow:0 0 14px #00d5ff;opacity:.55"></div><div class="particle" id="p1" style="left:193px;top:391px;width:9px;height:9px;background:#ff5a6e;box-shadow:0 0 14px #ff2a3c;opacity:.55"></div><div class="particle" id="p2" style="left:366px;top:702px;width:13px;height:13px;background:#59e6ff;box-shadow:0 0 14px #00d5ff;opacity:.55"></div><div class="particle" id="p3" style="left:539px;top:1013px;width:5px;height:5px;background:#ff5a6e;box-shadow:0 0 14px #ff2a3c;opacity:.55"></div><div class="particle" id="p4" style="left:712px;top:1324px;width:9px;height:9px;background:#59e6ff;box-shadow:0 0 14px #00d5ff;opacity:.55"></div><div class="particle" id="p5" style="left:885px;top:135px;width:13px;height:13px;background:#ff5a6e;box-shadow:0 0 14px #ff2a3c;opacity:.55"></div><div class="particle" id="p6" style="left:1058px;top:446px;width:5px;height:5px;background:#59e6ff;box-shadow:0 0 14px #00d5ff;opacity:.55"></div><div class="particle" id="p7" style="left:191px;top:757px;width:9px;height:9px;background:#ff5a6e;box-shadow:0 0 14px #ff2a3c;opacity:.55"></div><div class="particle" id="p8" style="left:364px;top:1068px;width:13px;height:13px;background:#59e6ff;box-shadow:0 0 14px #00d5ff;opacity:.55"></div><div class="particle" id="p9" style="left:537px;top:1379px;width:5px;height:5px;background:#ff5a6e;box-shadow:0 0 14px #ff2a3c;opacity:.55"></div><div class="particle" id="p10" style="left:710px;top:190px;width:9px;height:9px;background:#59e6ff;box-shadow:0 0 14px #00d5ff;opacity:.55"></div><div class="particle" id="p11" style="left:883px;top:501px;width:13px;height:13px;background:#ff5a6e;box-shadow:0 0 14px #ff2a3c;opacity:.55"></div><div class="particle" id="p12" style="left:1056px;top:812px;width:5px;height:5px;background:#59e6ff;box-shadow:0 0 14px #00d5ff;opacity:.55"></div><div class="particle" id="p13" style="left:189px;top:1123px;width:9px;height:9px;background:#ff5a6e;box-shadow:0 0 14px #ff2a3c;opacity:.55"></div><div class="particle" id="p14" style="left:362px;top:1434px;width:13px;height:13px;background:#59e6ff;box-shadow:0 0 14px #00d5ff;opacity:.55"></div><div class="particle" id="p15" style="left:535px;top:245px;width:5px;height:5px;background:#ff5a6e;box-shadow:0 0 14px #ff2a3c;opacity:.55"></div><div class="particle" id="p16" style="left:708px;top:556px;width:9px;height:9px;background:#59e6ff;box-shadow:0 0 14px #00d5ff;opacity:.55"></div><div class="particle" id="p17" style="left:881px;top:867px;width:13px;height:13px;background:#ff5a6e;box-shadow:0 0 14px #ff2a3c;opacity:.55"></div><div class="particle" id="p18" style="left:1054px;top:1178px;width:5px;height:5px;background:#59e6ff;box-shadow:0 0 14px #00d5ff;opacity:.55"></div><div class="particle" id="p19" style="left:187px;top:1489px;width:9px;height:9px;background:#ff5a6e;box-shadow:0 0 14px #ff2a3c;opacity:.55"></div><div class="particle" id="p20" style="left:360px;top:300px;width:13px;height:13px;background:#59e6ff;box-shadow:0 0 14px #00d5ff;opacity:.55"></div><div class="particle" id="p21" style="left:533px;top:611px;width:5px;height:5px;background:#ff5a6e;box-shadow:0 0 14px #ff2a3c;opacity:.55"></div><div class="particle" id="p22" style="left:706px;top:922px;width:9px;height:9px;background:#59e6ff;box-shadow:0 0 14px #00d5ff;opacity:.55"></div><div class="particle" id="p23" style="left:879px;top:1233px;width:13px;height:13px;background:#ff5a6e;box-shadow:0 0 14px #ff2a3c;opacity:.55"></div><div class="particle" id="p24" style="left:1052px;top:1544px;width:5px;height:5px;background:#59e6ff;box-shadow:0 0 14px #00d5ff;opacity:.55"></div><div class="particle" id="p25" style="left:185px;top:355px;width:9px;height:9px;background:#ff5a6e;box-shadow:0 0 14px #ff2a3c;opacity:.55"></div><div id="progress"></div><div id="badge"><i></i>AIVI DARKNET</div><div id="topic">PASSWORD LEAK • DEMO</div>
+<section class="scene clip redbg" id="sc1" data-start="0.00" data-duration="4.51" data-track-index="0"><div class="worldmap">🌐</div><div class="big" id="big1" style="position:absolute;top:225px;left:0;right:0">Password <span class="red">Leak!</span></div><div class="term" id="term1"><div class="termbar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i>root@darknet: ~/attack</div><div class="codewrap"><div class="code" id="code1"><span class="dim">user: admin  452</span>
+<span class="">[WARN] 2FA absent  213</span>
+<span class="">> dump creds  870</span>
+<span class="dim">login_attempt >>  796</span>
+<span class="">login_attempt >>  876</span>
+<span class="">auth bypass ...  258</span>
+<span class="dim">> escalate priv  851</span>
+<span class="hi">login_attempt >>  745</span>
+<span class="">> inject payload  976</span>
+<span class="dim">token captured  687</span>
+<span class="">hash: 5f4dcc3b  509</span>
+<span class="">$ connect --target  354</span>
+<span class="dim">[OK] session open  198</span>
+<span class="">[WARN] 2FA absent  846</span>
+<span class="hi">retry 03/50  434</span>
+<span class="dim">hash: 5f4dcc3b  374</span>
+<span class="">retry 03/50  729</span>
+<span class="">login_attempt >>  777</span>
+<span class="dim">[WARN] 2FA absent  804</span>
+<span class="">scan ports 22 80 443  765</span>
+<span class="">user: admin  676</span>
+<span class="dim">auth bypass ...  653</span>
+<span class="">> dump creds  238</span>
+<span class="">root shell ready  327</span>
+<span class="dim">> dump creds  361</span>
+<span class="">[WARN] 2FA absent  726</span>
+<span class="">root shell ready  809</span>
+<span class="dim">root shell ready  881</span>
+<span class="hi">retry 03/50  375</span>
+<span class="">$ connect --target  655</span></div><div class="scan" id="scan1"></div></div></div><div class="warntag" id="warn1" style="left:330px;top:1120px">⚠️ PASSWORD LEAKED</div><div class="caption" id="cap0"><span>Password <b>leak</b> ho gaya toh hacker kya karta hai?</span></div></section><section class="scene clip bluebg" id="sc2" data-start="4.51" data-duration="5.57" data-track-index="0"><div class="big" id="big2" style="position:absolute;top:235px;left:0;right:0;font-size:112px">Hacker <span class="cyan">Try</span> Karta Hai</div><div class="glowfloor"></div><div class="monitor" id="d2m1" style="left:36px;top:560px;width:330px;height:400px"><div class="mcode" id="d2m1code"><span class="dim">login_attempt >>  392</span>
+<span class="">[OK] session open  573</span>
+<span class="">hash: 5f4dcc3b  787</span>
+<span class="dim">pass: ********  564</span>
+<span class="">root shell ready  723</span>
+<span class="">$ connect --target  626</span>
+<span class="dim">[WARN] 2FA absent  690</span>
+<span class="hi">hash: 5f4dcc3b  739</span>
+<span class="">[WARN] 2FA absent  503</span>
+<span class="dim">0x7F3A9C21  159</span>
+<span class="">pass: ********  939</span>
+<span class="">pass: ********  484</span>
+<span class="dim">[OK] session open  198</span>
+<span class="">0x7F3A9C21  624</span>
+<span class="hi">root shell ready  231</span>
+<span class="dim">retry 03/50  711</span>
+<span class="">auth bypass ...  688</span>
+<span class="">0x7F3A9C21  485</span>
+<span class="dim">user: admin  150</span>
+<span class="">login_attempt >>  291</span>
+<span class="">login_attempt >>  959</span>
+<span class="dim">0x7F3A9C21  403</span>
+<span class="">auth bypass ...  178</span>
+<span class="">pass: ********  976</span>
+<span class="dim">login_attempt >>  196</span>
+<span class="">> escalate priv  905</span></div></div><div class="mstand" style="left:188px;top:960px"></div><div class="monitor" id="d2m2" style="left:392px;top:500px;width:300px;height:380px"><div class="mcode" id="d2m2code"><span class="dim">[WARN] 2FA absent  632</span>
+<span class="">pass: ********  280</span>
+<span class="">retry 03/50  330</span>
+<span class="dim">token captured  129</span>
+<span class="">> inject payload  219</span>
+<span class="">$ connect --target  202</span>
+<span class="dim">0x7F3A9C21  893</span>
+<span class="hi">token captured  810</span>
+<span class="">retry 03/50  705</span>
+<span class="dim">retry 03/50  884</span>
+<span class="">> dump creds  466</span>
+<span class="">user: admin  446</span>
+<span class="dim">token captured  732</span>
+<span class="">0x7F3A9C21  214</span>
+<span class="hi">user: admin  702</span>
+<span class="dim">pass: ********  376</span>
+<span class="">> dump creds  210</span>
+<span class="">token captured  135</span>
+<span class="dim">hash: 5f4dcc3b  495</span>
+<span class="">pass: ********  588</span>
+<span class="">root shell ready  295</span>
+<span class="dim">scan ports 22 80 443  233</span>
+<span class="">auth bypass ...  865</span>
+<span class="">> inject payload  895</span>
+<span class="dim">login_attempt >>  144</span>
+<span class="">[WARN] 2FA absent  826</span></div></div><div class="mstand" style="left:529px;top:880px"></div><div class="monitor" id="d2m3" style="left:714px;top:560px;width:330px;height:400px"><div class="mcode" id="d2m3code"><span class="dim">auth bypass ...  527</span>
+<span class="">root shell ready  363</span>
+<span class="">user: admin  410</span>
+<span class="dim">> dump creds  122</span>
+<span class="">user: admin  595</span>
+<span class="">$ connect --target  217</span>
+<span class="dim">token captured  927</span>
+<span class="hi">pass: ********  418</span>
+<span class="">login_attempt >>  739</span>
+<span class="dim">user: admin  238</span>
+<span class="">auth bypass ...  914</span>
+<span class="">[OK] session open  316</span>
+<span class="dim">[WARN] 2FA absent  176</span>
+<span class="">[WARN] 2FA absent  246</span>
+<span class="hi">login_attempt >>  132</span>
+<span class="dim">0x7F3A9C21  428</span>
+<span class="">auth bypass ...  465</span>
+<span class="">> dump creds  196</span>
+<span class="dim">[WARN] 2FA absent  191</span>
+<span class="">$ connect --target  869</span>
+<span class="">> dump creds  424</span>
+<span class="dim">retry 03/50  815</span>
+<span class="">auth bypass ...  707</span>
+<span class="">login_attempt >>  604</span>
+<span class="dim">hash: 5f4dcc3b  314</span>
+<span class="">hash: 5f4dcc3b  259</span></div></div><div class="mstand" style="left:866px;top:960px"></div><div class="chair"></div><div class="desk"></div><div class="hood" id="d2hood"><div class="body"></div><div class="head"></div><div class="face"></div></div><div class="caption" id="cap1"><span>Woh wahi password <b>har jagah</b> aazmata hai</span></div></section><section class="scene clip redbg" id="sc3" data-start="10.08" data-duration="4.60" data-track-index="0"><div class="big" id="big3" style="position:absolute;top:235px;left:0;right:0;font-size:112px">Sab Jagah <span class="red">Ek Saath!</span></div><div class="term" id="term3" style="left:290px;top:470px;width:500px;height:250px"><div class="termbar">leaked_password.txt</div><div style="text-align:center;font-family:monospace;font-size:52px;color:#ffd7db;padding-top:52px;text-shadow:0 0 16px #ff2a3c">••••••••••</div></div><div class="appcard" id="app0" style="left:70px;top:860px"><div class="ic">✉️</div><div class="lb">EMAIL</div><div class="st" id="appst0">trying...</div></div><div class="appcard" id="app1" style="left:405px;top:860px"><div class="ic">🏦</div><div class="lb">BANK</div><div class="st" id="appst1">trying...</div></div><div class="appcard" id="app2" style="left:740px;top:860px"><div class="ic">📸</div><div class="lb">INSTAGRAM</div><div class="st" id="appst2">trying...</div></div><div class="linepath" id="lp3a" style="left:430px;top:735px;width:200px;transform:rotate(38deg)"></div><div class="linepath" id="lp3b" style="left:540px;top:720px;width:9px;height:140px"></div><div class="linepath" id="lp3c" style="left:620px;top:735px;width:200px;transform:rotate(-38deg)"></div><div class="packet" id="pkt3a" style="left:500px;top:700px"></div><div class="packet" id="pkt3b" style="left:505px;top:700px"></div><div class="packet" id="pkt3c" style="left:510px;top:700px"></div><div class="caption" id="cap2"><span>Email, bank, Instagram — <b>sab par ek saath</b> try!</span></div></section><section class="scene clip bluebg" id="sc4" data-start="14.68" data-duration="5.02" data-track-index="0"><div class="big" id="big4" style="position:absolute;top:235px;left:0;right:0;font-size:112px">OTP Bhi <span class="red">Khatre Mein!</span></div><div class="glowfloor"></div><div class="monitor" id="d4m1" style="left:36px;top:560px;width:330px;height:400px"><div class="mcode" id="d4m1code"><span class="dim">login_attempt >>  392</span>
+<span class="">[OK] session open  573</span>
+<span class="">hash: 5f4dcc3b  787</span>
+<span class="dim">pass: ********  564</span>
+<span class="">root shell ready  723</span>
+<span class="">$ connect --target  626</span>
+<span class="dim">[WARN] 2FA absent  690</span>
+<span class="hi">hash: 5f4dcc3b  739</span>
+<span class="">[WARN] 2FA absent  503</span>
+<span class="dim">0x7F3A9C21  159</span>
+<span class="">pass: ********  939</span>
+<span class="">pass: ********  484</span>
+<span class="dim">[OK] session open  198</span>
+<span class="">0x7F3A9C21  624</span>
+<span class="hi">root shell ready  231</span>
+<span class="dim">retry 03/50  711</span>
+<span class="">auth bypass ...  688</span>
+<span class="">0x7F3A9C21  485</span>
+<span class="dim">user: admin  150</span>
+<span class="">login_attempt >>  291</span>
+<span class="">login_attempt >>  959</span>
+<span class="dim">0x7F3A9C21  403</span>
+<span class="">auth bypass ...  178</span>
+<span class="">pass: ********  976</span>
+<span class="dim">login_attempt >>  196</span>
+<span class="">> escalate priv  905</span></div></div><div class="mstand" style="left:188px;top:960px"></div><div class="monitor" id="d4m2" style="left:392px;top:500px;width:300px;height:380px"><div class="mcode" id="d4m2code"><span class="dim">[WARN] 2FA absent  632</span>
+<span class="">pass: ********  280</span>
+<span class="">retry 03/50  330</span>
+<span class="dim">token captured  129</span>
+<span class="">> inject payload  219</span>
+<span class="">$ connect --target  202</span>
+<span class="dim">0x7F3A9C21  893</span>
+<span class="hi">token captured  810</span>
+<span class="">retry 03/50  705</span>
+<span class="dim">retry 03/50  884</span>
+<span class="">> dump creds  466</span>
+<span class="">user: admin  446</span>
+<span class="dim">token captured  732</span>
+<span class="">0x7F3A9C21  214</span>
+<span class="hi">user: admin  702</span>
+<span class="dim">pass: ********  376</span>
+<span class="">> dump creds  210</span>
+<span class="">token captured  135</span>
+<span class="dim">hash: 5f4dcc3b  495</span>
+<span class="">pass: ********  588</span>
+<span class="">root shell ready  295</span>
+<span class="dim">scan ports 22 80 443  233</span>
+<span class="">auth bypass ...  865</span>
+<span class="">> inject payload  895</span>
+<span class="dim">login_attempt >>  144</span>
+<span class="">[WARN] 2FA absent  826</span></div></div><div class="mstand" style="left:529px;top:880px"></div><div class="monitor" id="d4m3" style="left:714px;top:560px;width:330px;height:400px"><div class="mcode" id="d4m3code"><span class="dim">auth bypass ...  527</span>
+<span class="">root shell ready  363</span>
+<span class="">user: admin  410</span>
+<span class="dim">> dump creds  122</span>
+<span class="">user: admin  595</span>
+<span class="">$ connect --target  217</span>
+<span class="dim">token captured  927</span>
+<span class="hi">pass: ********  418</span>
+<span class="">login_attempt >>  739</span>
+<span class="dim">user: admin  238</span>
+<span class="">auth bypass ...  914</span>
+<span class="">[OK] session open  316</span>
+<span class="dim">[WARN] 2FA absent  176</span>
+<span class="">[WARN] 2FA absent  246</span>
+<span class="hi">login_attempt >>  132</span>
+<span class="dim">0x7F3A9C21  428</span>
+<span class="">auth bypass ...  465</span>
+<span class="">> dump creds  196</span>
+<span class="dim">[WARN] 2FA absent  191</span>
+<span class="">$ connect --target  869</span>
+<span class="">> dump creds  424</span>
+<span class="dim">retry 03/50  815</span>
+<span class="">auth bypass ...  707</span>
+<span class="">login_attempt >>  604</span>
+<span class="dim">hash: 5f4dcc3b  314</span>
+<span class="">hash: 5f4dcc3b  259</span></div></div><div class="mstand" style="left:866px;top:960px"></div><div class="chair"></div><div class="desk"></div><div class="hood" id="d4hood"><div class="body"></div><div class="head"></div><div class="face"></div></div><div class="warntag" id="warn4a" style="left:90px;top:430px">⚠️ ACCOUNT OPEN</div><div class="warntag" id="warn4b" style="left:620px;top:430px">⚠️ OTP RISK</div><div class="caption" id="cap3"><span>Ek account khula toh <b>OTP bhi khatre</b> mein!</span></div></section><section class="scene clip bluebg" id="sc5" data-start="19.70" data-duration="4.68" data-track-index="0"><div class="big" id="big5" style="position:absolute;top:235px;left:0;right:0;font-size:112px">Bachav: <span class="cyan">2FA ON</span></div><div class="shield" id="shield5">🛡️</div><div class="glass" id="card5" style="top:900px"><div class="row"><span class="check">✓</span>Password + OTP, Do Taale</div><div class="row"><span class="check">✓</span>Hacker Akele Password Se Fail</div></div><div class="caption" id="cap4"><span>Har account par <b>2FA ON</b> karo</span></div></section><section class="scene clip bluebg" id="sc6" data-start="24.38" data-duration="10.12" data-track-index="0"><div class="big" id="big6" style="position:absolute;top:235px;left:0;right:0;font-size:108px">3 Kaam <span class="cyan">Aaj Hi</span></div><div class="glass" id="card6" style="top:520px"><div class="row"><span class="check">✓</span>Har Jagah Alag Password</div><div class="row"><span class="check">✓</span>Password Manager Use Karo</div><div class="row"><span class="check">✓</span>Leak Par Turant Badlo</div></div><div class="term" id="term6" style="left:190px;top:960px;width:700px;height:210px"><div class="termbar">security_check</div><div style="font-family:monospace;font-size:40px;color:#19f5d2;padding:34px 40px;text-shadow:0 0 14px #19f5d2">&gt; all accounts protected ✓</div></div><div class="caption" id="cap5"><span><b>Har jagah alag password</b> rakho</span></div><div class="caption" id="cap6"><span>Password manager use karo, leak par <b>turant badlo</b></span></div></section><section class="scene clip bluebg" id="sc7" data-start="34.50" data-duration="6.84" data-track-index="0"><div style="position:absolute;left:0;top:0;width:540px;height:1920px;background:radial-gradient(600px 700px at 30% 35%,rgba(255,42,60,.4),transparent 70%)"></div><div style="position:absolute;right:0;top:0;width:540px;height:1920px;background:radial-gradient(600px 700px at 70% 35%,rgba(0,180,255,.4),transparent 70%)"></div><div class="big" id="big7" style="position:absolute;top:640px;left:0;right:0;font-size:116px"><span class="red">AIVI</span> <span class="cyan">DARKNET</span></div><div id="sub7" style="position:absolute;top:800px;left:0;right:0;text-align:center;font-family:SansB;font-size:47px;color:#eaf9ff">Cyber Security, Aasan Bhasha Mein</div><div id="sub7b" style="position:absolute;top:895px;left:0;right:0;text-align:center;font-family:SansB;font-size:44px;color:#ffe93c">Subscribe Karo 🔔</div><div class="caption" id="cap7"><span><b>AIVI DARKNET</b> ko subscribe karo</span></div></section><div id="footer">CYBER SECURITY • HINDI MEIN</div></div>
+<script>window.__timelines=window.__timelines||{};const tl=gsap.timeline({paused:true});tl.fromTo("#progress",{scaleX:0},{scaleX:1,duration:41.34,ease:"none"},0);tl.to("#p0",{y:-120,opacity:.15,duration:6,yoyo:true,repeat:12,ease:"sine.inOut"},0);tl.to("#p1",{y:-180,opacity:.15,duration:8,yoyo:true,repeat:12,ease:"sine.inOut"},0);tl.to("#p2",{y:-240,opacity:.15,duration:10,yoyo:true,repeat:12,ease:"sine.inOut"},0);tl.to("#p3",{y:-300,opacity:.15,duration:12,yoyo:true,repeat:12,ease:"sine.inOut"},0);tl.to("#p4",{y:-360,opacity:.15,duration:6,yoyo:true,repeat:12,ease:"sine.inOut"},0);tl.to("#p5",{y:-120,opacity:.15,duration:8,yoyo:true,repeat:12,ease:"sine.inOut"},0);tl.to("#p6",{y:-180,opacity:.15,duration:10,yoyo:true,repeat:12,ease:"sine.inOut"},0);tl.to("#p7",{y:-240,opacity:.15,duration:12,yoyo:true,repeat:12,ease:"sine.inOut"},0);tl.to("#p8",{y:-300,opacity:.15,duration:6,yoyo:true,repeat:12,ease:"sine.inOut"},0);tl.to("#p9",{y:-360,opacity:.15,duration:8,yoyo:true,repeat:12,ease:"sine.inOut"},0);tl.to("#p10",{y:-120,opacity:.15,duration:10,yoyo:true,repeat:12,ease:"sine.inOut"},0);tl.to("#p11",{y:-180,opacity:.15,duration:12,yoyo:true,repeat:12,ease:"sine.inOut"},0);tl.to("#p12",{y:-240,opacity:.15,duration:6,yoyo:true,repeat:12,ease:"sine.inOut"},0);tl.to("#p13",{y:-300,opacity:.15,duration:8,yoyo:true,repeat:12,ease:"sine.inOut"},0);tl.to("#p14",{y:-360,opacity:.15,duration:10,yoyo:true,repeat:12,ease:"sine.inOut"},0);tl.to("#p15",{y:-120,opacity:.15,duration:12,yoyo:true,repeat:12,ease:"sine.inOut"},0);tl.to("#p16",{y:-180,opacity:.15,duration:6,yoyo:true,repeat:12,ease:"sine.inOut"},0);tl.to("#p17",{y:-240,opacity:.15,duration:8,yoyo:true,repeat:12,ease:"sine.inOut"},0);tl.to("#p18",{y:-300,opacity:.15,duration:10,yoyo:true,repeat:12,ease:"sine.inOut"},0);tl.to("#p19",{y:-360,opacity:.15,duration:12,yoyo:true,repeat:12,ease:"sine.inOut"},0);tl.to("#p20",{y:-120,opacity:.15,duration:6,yoyo:true,repeat:12,ease:"sine.inOut"},0);tl.to("#p21",{y:-180,opacity:.15,duration:8,yoyo:true,repeat:12,ease:"sine.inOut"},0);tl.to("#p22",{y:-240,opacity:.15,duration:10,yoyo:true,repeat:12,ease:"sine.inOut"},0);tl.to("#p23",{y:-300,opacity:.15,duration:12,yoyo:true,repeat:12,ease:"sine.inOut"},0);tl.to("#p24",{y:-360,opacity:.15,duration:6,yoyo:true,repeat:12,ease:"sine.inOut"},0);tl.to("#p25",{y:-120,opacity:.15,duration:8,yoyo:true,repeat:12,ease:"sine.inOut"},0);tl.fromTo("#sc1",{opacity:0,filter:"blur(16px)",scale:1.06},{opacity:1,filter:"blur(0px)",scale:1,duration:.5,ease:"power2.out"},0.00);tl.to("#sc1",{opacity:0,filter:"blur(12px)",scale:.96,duration:.4,ease:"power2.in"},4.11);tl.fromTo("#cap0",{y:60,opacity:0},{y:0,opacity:1,duration:.45,ease:"back.out(1.8)"},0.10);tl.to("#cap0",{opacity:0,duration:.25},4.21);tl.fromTo("#sc2",{opacity:0,filter:"blur(16px)",scale:1.06},{opacity:1,filter:"blur(0px)",scale:1,duration:.5,ease:"power2.out"},4.51);tl.to("#sc2",{opacity:0,filter:"blur(12px)",scale:.96,duration:.4,ease:"power2.in"},9.68);tl.fromTo("#cap1",{y:60,opacity:0},{y:0,opacity:1,duration:.45,ease:"back.out(1.8)"},4.61);tl.to("#cap1",{opacity:0,duration:.25},9.78);tl.fromTo("#sc3",{opacity:0,filter:"blur(16px)",scale:1.06},{opacity:1,filter:"blur(0px)",scale:1,duration:.5,ease:"power2.out"},10.08);tl.to("#sc3",{opacity:0,filter:"blur(12px)",scale:.96,duration:.4,ease:"power2.in"},14.28);tl.fromTo("#cap2",{y:60,opacity:0},{y:0,opacity:1,duration:.45,ease:"back.out(1.8)"},10.18);tl.to("#cap2",{opacity:0,duration:.25},14.38);tl.fromTo("#sc4",{opacity:0,filter:"blur(16px)",scale:1.06},{opacity:1,filter:"blur(0px)",scale:1,duration:.5,ease:"power2.out"},14.68);tl.to("#sc4",{opacity:0,filter:"blur(12px)",scale:.96,duration:.4,ease:"power2.in"},19.30);tl.fromTo("#cap3",{y:60,opacity:0},{y:0,opacity:1,duration:.45,ease:"back.out(1.8)"},14.78);tl.to("#cap3",{opacity:0,duration:.25},19.40);tl.fromTo("#sc5",{opacity:0,filter:"blur(16px)",scale:1.06},{opacity:1,filter:"blur(0px)",scale:1,duration:.5,ease:"power2.out"},19.70);tl.to("#sc5",{opacity:0,filter:"blur(12px)",scale:.96,duration:.4,ease:"power2.in"},23.98);tl.fromTo("#cap4",{y:60,opacity:0},{y:0,opacity:1,duration:.45,ease:"back.out(1.8)"},19.80);tl.to("#cap4",{opacity:0,duration:.25},24.08);tl.fromTo("#sc6",{opacity:0,filter:"blur(16px)",scale:1.06},{opacity:1,filter:"blur(0px)",scale:1,duration:.5,ease:"power2.out"},24.38);tl.to("#sc6",{opacity:0,filter:"blur(12px)",scale:.96,duration:.4,ease:"power2.in"},34.10);tl.fromTo("#cap5",{y:60,opacity:0},{y:0,opacity:1,duration:.45,ease:"back.out(1.8)"},24.48);tl.to("#cap5",{opacity:0,duration:.25},29.05);tl.fromTo("#cap6",{y:60,opacity:0},{y:0,opacity:1,duration:.45,ease:"back.out(1.8)"},29.45);tl.to("#cap6",{opacity:0,duration:.25},34.20);tl.fromTo("#sc7",{opacity:0,filter:"blur(16px)",scale:1.06},{opacity:1,filter:"blur(0px)",scale:1,duration:.5,ease:"power2.out"},34.50);tl.fromTo("#cap7",{y:60,opacity:0},{y:0,opacity:1,duration:.45,ease:"back.out(1.8)"},34.60);tl.to("#cap7",{opacity:0,duration:.25},40.44);tl.fromTo("#big1",{scale:1.7,opacity:0},{scale:1,opacity:1,duration:.5,ease:"power4.out"},0.05);tl.fromTo("#term1",{y:300,opacity:0,rotateX:14},{y:0,opacity:1,rotateX:0,duration:.8,ease:"power3.out"},0.30);tl.fromTo("#code1",{y:0},{y:-640,duration:3.91,ease:"none"},0.50);tl.fromTo("#scan1",{y:-90},{y:640,duration:1.6,yoyo:true,repeat:6,ease:"sine.inOut"},0.60);tl.fromTo("#warn1",{scale:2.2,opacity:0,rotate:-8},{scale:1,opacity:1,rotate:-3,duration:.35,ease:"power4.in"},1.60);tl.to("#warn1",{scale:1.08,duration:.45,yoyo:true,repeat:8,ease:"sine.inOut"},2.10);tl.to("#term1",{scale:1.05,duration:3.11,ease:"sine.inOut"},1.20);tl.fromTo("#big2",{y:-90,opacity:0},{y:0,opacity:1,duration:.55,ease:"back.out(1.7)"},4.56);tl.fromTo("#d2m1",{y:160,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.6,ease:"back.out(1.5)"},4.76);tl.fromTo("#d2m1code",{y:0},{y:-520,duration:4.77,ease:"none"},5.11);tl.fromTo("#d2m2",{y:160,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.6,ease:"back.out(1.5)"},5.06);tl.fromTo("#d2m2code",{y:0},{y:-520,duration:4.77,ease:"none"},5.11);tl.fromTo("#d2m3",{y:160,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.6,ease:"back.out(1.5)"},5.36);tl.fromTo("#d2m3code",{y:0},{y:-520,duration:4.77,ease:"none"},5.11);tl.fromTo("#d2hood",{y:260,opacity:0},{y:0,opacity:1,duration:.8,ease:"power3.out"},5.21);tl.to("#d2hood",{y:-16,x:10,duration:1.15,yoyo:true,repeat:8,ease:"sine.inOut"},6.11);tl.to("#d2m1,#d2m3",{y:-12,duration:1.3,yoyo:true,repeat:6,ease:"sine.inOut"},6.31);tl.fromTo("#big4",{y:-90,opacity:0},{y:0,opacity:1,duration:.55,ease:"back.out(1.7)"},14.73);tl.fromTo("#d4m1",{y:160,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.6,ease:"back.out(1.5)"},14.93);tl.fromTo("#d4m1code",{y:0},{y:-520,duration:4.22,ease:"none"},15.28);tl.fromTo("#d4m2",{y:160,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.6,ease:"back.out(1.5)"},15.23);tl.fromTo("#d4m2code",{y:0},{y:-520,duration:4.22,ease:"none"},15.28);tl.fromTo("#d4m3",{y:160,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.6,ease:"back.out(1.5)"},15.53);tl.fromTo("#d4m3code",{y:0},{y:-520,duration:4.22,ease:"none"},15.28);tl.fromTo("#d4hood",{y:260,opacity:0},{y:0,opacity:1,duration:.8,ease:"power3.out"},15.38);tl.to("#d4hood",{y:-16,x:10,duration:1.15,yoyo:true,repeat:8,ease:"sine.inOut"},16.28);tl.to("#d4m1,#d4m3",{y:-12,duration:1.3,yoyo:true,repeat:6,ease:"sine.inOut"},16.48);tl.fromTo("#warn4a",{scale:2,opacity:0,rotate:-8},{scale:1,opacity:1,rotate:-3,duration:.35,ease:"power4.in"},16.08);tl.fromTo("#warn4b",{scale:2,opacity:0,rotate:8},{scale:1,opacity:1,rotate:3,duration:.35,ease:"power4.in"},16.58);tl.to("#warn4a,#warn4b",{scale:1.08,duration:.45,yoyo:true,repeat:8,ease:"sine.inOut"},17.08);tl.fromTo("#big3",{scale:1.6,opacity:0},{scale:1,opacity:1,duration:.45,ease:"power4.out"},10.13);tl.fromTo("#term3",{y:-160,opacity:0},{y:0,opacity:1,duration:.6,ease:"power3.out"},10.38);tl.fromTo("#app0",{y:220,opacity:0,scale:.8},{y:0,opacity:1,scale:1,duration:.55,ease:"back.out(1.6)"},10.88);tl.fromTo("#app1",{y:220,opacity:0,scale:.8},{y:0,opacity:1,scale:1,duration:.55,ease:"back.out(1.6)"},11.23);tl.fromTo("#app2",{y:220,opacity:0,scale:.8},{y:0,opacity:1,scale:1,duration:.55,ease:"back.out(1.6)"},11.58);tl.fromTo("#pkt3a",{x:0,y:0,opacity:1},{x:-290,y:150,duration:.7,ease:"power2.in"},11.98);tl.to("#pkt3a",{opacity:0,duration:.12},12.68);tl.fromTo("#pkt3b",{x:0,y:0,opacity:1},{x:0,y:150,duration:.7,ease:"power2.in"},12.13);tl.to("#pkt3b",{opacity:0,duration:.12},12.83);tl.fromTo("#pkt3c",{x:0,y:0,opacity:1},{x:300,y:150,duration:.7,ease:"power2.in"},12.28);tl.to("#pkt3c",{opacity:0,duration:.12},12.98);tl.fromTo("#pkt3a",{x:0,y:0,opacity:1},{x:-290,y:150,duration:.7,ease:"power2.in"},13.48);tl.to("#pkt3a",{opacity:0,duration:.12},14.18);tl.fromTo("#pkt3b",{x:0,y:0,opacity:1},{x:0,y:150,duration:.7,ease:"power2.in"},13.63);tl.to("#pkt3b",{opacity:0,duration:.12},14.33);tl.fromTo("#pkt3c",{x:0,y:0,opacity:1},{x:300,y:150,duration:.7,ease:"power2.in"},13.78);tl.to("#pkt3c",{opacity:0,duration:.12},14.48);tl.fromTo("#pkt3a",{x:0,y:0,opacity:1},{x:-290,y:150,duration:.7,ease:"power2.in"},14.98);tl.to("#pkt3a",{opacity:0,duration:.12},15.68);tl.fromTo("#pkt3b",{x:0,y:0,opacity:1},{x:0,y:150,duration:.7,ease:"power2.in"},15.13);tl.to("#pkt3b",{opacity:0,duration:.12},15.83);tl.fromTo("#pkt3c",{x:0,y:0,opacity:1},{x:300,y:150,duration:.7,ease:"power2.in"},15.28);tl.to("#pkt3c",{opacity:0,duration:.12},15.98);tl.to("#app0,#app1,#app2",{scale:1.045,duration:.5,yoyo:true,repeat:8,ease:"sine.inOut"},12.28);tl.fromTo("#big5",{y:-90,opacity:0},{y:0,opacity:1,duration:.55,ease:"back.out(1.7)"},19.75);tl.fromTo("#shield5",{scale:.4,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:0,duration:.7,ease:"back.out(1.6)"},20.05);tl.to("#shield5",{y:-24,scale:1.05,duration:1.2,yoyo:true,repeat:6,ease:"sine.inOut"},20.90);tl.fromTo("#card5",{y:240,opacity:0},{y:0,opacity:1,duration:.65,ease:"power3.out"},20.60);tl.fromTo("#big6",{y:-90,opacity:0},{y:0,opacity:1,duration:.55,ease:"back.out(1.7)"},24.43);tl.fromTo("#card6",{x:-760,opacity:0},{x:0,opacity:1,duration:.65,ease:"power3.out"},24.78);tl.fromTo("#term6",{y:220,opacity:0},{y:0,opacity:1,duration:.65,ease:"power3.out"},25.48);tl.to("#card6,#term6",{y:-13,duration:1.25,yoyo:true,repeat:8,ease:"sine.inOut"},26.28);tl.fromTo("#big7",{scale:.55,opacity:0},{scale:1,opacity:1,duration:.7,ease:"back.out(1.6)"},34.70);tl.fromTo("#sub7",{y:55,opacity:0},{y:0,opacity:1,duration:.5},35.35);tl.fromTo("#sub7b",{y:55,opacity:0},{y:0,opacity:1,duration:.5},35.85);tl.to("#big7",{scale:1.06,duration:1.1,yoyo:true,repeat:4,ease:"sine.inOut"},35.70);window.__timelines["main"]=tl;</script></body></html>

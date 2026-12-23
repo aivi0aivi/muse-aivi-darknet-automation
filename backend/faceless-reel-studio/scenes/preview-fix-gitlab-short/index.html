@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="hi" data-resolution="portrait"><head><meta charset="UTF-8"/>
+<meta name="viewport" content="width=1080, height=1920"/>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:Cond;src:url(fonts/NotoSansDisplay-CondensedBold.ttf)}
+@font-face{font-family:Sans;src:url(fonts/NotoSans-Regular.ttf)}
+@font-face{font-family:SansB;src:url(fonts/NotoSans-Bold.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#020617;font-family:Sans,sans-serif}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;color:#F8FAFC;
+background:radial-gradient(1200px 800px at 90% 0%,rgba(239,68,68,.38) 0%,rgba(2,6,23,0) 55%),
+radial-gradient(1100px 900px at 0% 100%,rgba(37,99,235,.45) 0%,rgba(2,6,23,0) 55%),#020617}
+#progress{position:absolute;top:0;left:0;height:12px;width:1080px;background:linear-gradient(90deg,#EF4444,#38BDF8);box-shadow:0 0 24px #EF4444;transform-origin:left;z-index:60}
+#badge{position:absolute;top:40px;left:56px;z-index:60;font-family:SansB;font-size:38px;letter-spacing:2px;text-shadow:0 0 18px #38BDF8}
+#badge i{display:inline-block;width:22px;height:22px;border-radius:50%;background:#EF4444;box-shadow:0 0 18px #EF4444;margin-right:14px}
+#topic{position:absolute;top:36px;right:56px;z-index:60;font-family:SansB;font-size:30px;color:#FCA5A5;background:rgba(127,29,29,.6);border:2px solid #EF4444;padding:12px 28px;border-radius:999px}
+.scene{position:absolute;inset:0;opacity:0}
+.title{position:absolute;font-family:Cond,sans-serif;color:#F8FAFC;letter-spacing:1px;
+text-shadow:0 0 30px rgba(56,189,248,.75),0 0 64px rgba(239,68,68,.4);z-index:20}
+.winwrap{position:absolute;z-index:10}
+.win{position:relative;width:100%;height:100%;background:rgba(8,15,34,.96);border:4px solid #38BDF8;border-radius:36px;
+box-shadow:0 0 60px rgba(37,99,235,.55),0 0 100px rgba(239,68,68,.28),inset 0 0 50px rgba(56,189,248,.10);overflow:hidden}
+.win.v1{border-radius:20px}.win.v2{border-radius:48px}
+.whead{display:flex;align-items:center;gap:13px;padding:20px 30px;border-bottom:3px solid rgba(56,189,248,.45);background:rgba(15,23,42,.9)}
+.dot{width:24px;height:24px;border-radius:50%}
+.urlbar{flex:1;font-family:SansB;font-size:31px;color:#7DD3FC;background:rgba(2,6,23,.85);border:2px solid rgba(56,189,248,.5);border-radius:999px;padding:10px 28px;white-space:nowrap;overflow:hidden}
+.live{font-family:SansB;font-size:25px;color:#fff;border-radius:999px;padding:11px 24px;white-space:nowrap}
+.wbody{display:flex;gap:34px;padding:36px;height:calc(100% - 92px)}
+.side{display:flex;flex-direction:column;gap:16px}
+.sitem{font-family:SansB;font-size:31px;color:#94A3B8;border:3px solid rgba(56,189,248,.3);border-radius:18px;padding:20px 24px;background:rgba(15,23,42,.8)}
+.sitem.on{background:rgba(37,99,235,.35)}
+.main{display:flex;flex-direction:column;gap:18px;min-width:0;height:100%}
+.main>*{flex:none}
+.capspace{height:150px;flex:none}
+.main.wide{flex:1}
+.row{display:flex;justify-content:space-between;align-items:center;gap:24px;font-family:SansB;color:#E2E8F0;
+background:rgba(15,23,42,.88);border:3px solid rgba(56,189,248,.35);border-radius:20px}
+.row.hot{background:rgba(127,29,29,.45);box-shadow:0 0 34px rgba(239,68,68,.45)}
+.rval{white-space:nowrap}.mono{font-family:monospace}
+.ptitle{font-family:SansB;color:#F8FAFC;text-shadow:0 0 22px rgba(56,189,248,.7)}
+.searchbar{font-family:SansB;font-size:38px;background:rgba(2,6,23,.9);border:3px solid #38BDF8;border-radius:999px;padding:22px 34px;display:flex;justify-content:space-between;align-items:center}
+.tag{font-size:26px;color:#fff;border-radius:999px;padding:9px 22px;font-family:SansB;white-space:nowrap}
+.btnrow{display:flex;gap:24px;margin-top:auto;padding-top:10px}
+.btn{flex:1;text-align:center;font-family:SansB;font-size:37px;color:#fff;border-radius:999px;padding:24px 18px;box-shadow:0 0 36px rgba(239,68,68,.4)}
+.btn.ghost{background:rgba(2,6,23,.7);border:3px solid}
+.bars{display:flex;align-items:flex-end;gap:12px;height:150px;margin-top:auto;padding-top:16px}
+.bar{flex:1;border-radius:10px 10px 0 0;opacity:.85}
+.field .flab{font-family:SansB;font-size:32px;color:#94A3B8;margin-bottom:12px}
+.field .fval{font-size:36px;color:#F8FAFC;background:rgba(2,6,23,.9);border:3px solid;border-radius:18px;padding:22px 28px;word-break:break-all}
+.swaparrow{text-align:center;font-family:SansB;font-size:40px;color:#FDE047;text-shadow:0 0 24px rgba(253,224,71,.8)}
+.promptbox,.loginbox,.alertbox,.endbox{display:flex;flex-direction:column;gap:22px;background:rgba(15,23,42,.75);border:3px dashed rgba(253,224,71,.6);border-radius:30px;padding:36px}
+.term{background:#010409;border:3px solid rgba(56,189,248,.5);border-radius:24px;padding:34px;display:flex;flex-direction:column;gap:20px}
+.tline{font-family:monospace;font-weight:bold}
+.bignum{font-family:Cond,sans-serif;line-height:1;text-shadow:0 0 44px rgba(239,68,68,.65)}
+.bigsub{font-family:SansB;font-size:40px;color:#CBD5E1}
+.gaugewrap{display:flex;flex-direction:column;gap:16px;align-items:center;text-align:center}
+.gauge{width:760px;max-width:92%}
+.progwrap{height:36px;background:rgba(2,6,23,.9);border:3px solid rgba(56,189,248,.5);border-radius:999px;overflow:hidden}
+.progfill{height:100%;transform-origin:left;border-radius:999px}
+.flowrow{display:flex;align-items:center;gap:20px}
+.fnode{flex:1;text-align:center;font-family:SansB;background:rgba(37,99,235,.3);border:3px solid #38BDF8;border-radius:24px;box-shadow:0 0 34px rgba(56,189,248,.5)}
+.hotnode{background:rgba(220,38,38,.35)!important;border-color:#F87171!important;box-shadow:0 0 40px rgba(239,68,68,.65)!important}
+.farr{font-size:52px;color:#FDE047}
+.flowcol{display:flex;flex-direction:column;align-items:stretch;gap:8px}
+.fstep{text-align:center;font-family:SansB;background:rgba(37,99,235,.3);border:3px solid #38BDF8;border-radius:24px}
+.fdown{text-align:center;font-size:44px;color:#FDE047;line-height:1}
+.dropzone{border:5px dashed #38BDF8;border-radius:32px;text-align:center;background:rgba(37,99,235,.16)}
+.dztext{font-family:SansB;font-size:46px}.dzsub{font-size:33px;color:#94A3B8;margin-top:10px}
+.rack{display:flex;flex-direction:column;gap:20px}
+.rackrow{display:flex;align-items:center;gap:26px;font-family:SansB;font-size:38px;background:rgba(15,23,42,.9);border:3px solid rgba(56,189,248,.4);border-radius:20px;padding:26px 30px}
+.rackrow .rlab{flex:1}.led{width:30px;height:30px;border-radius:50%;box-shadow:0 0 20px currentColor}
+.profrow{display:flex;align-items:center;gap:28px}
+.avatar{width:120px;height:120px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:SansB;font-size:64px;color:#fff}
+.pname{font-family:SansB;font-size:48px}.psub{font-size:33px;color:#94A3B8;margin-top:8px}
+.alerttitle{font-family:Cond,sans-serif;font-size:76px;color:#F87171;text-shadow:0 0 34px rgba(239,68,68,.7)}
+.endtitle{font-family:Cond,sans-serif;text-shadow:0 0 40px rgba(56,189,248,.7)}
+.endbox{align-items:center;text-align:center}.endbox .btnrow,.endbox .row{width:100%}
+.scan{position:absolute;left:0;right:0;height:5px;background:linear-gradient(90deg,transparent,#38BDF8,#EF4444,transparent);opacity:.55;pointer-events:none}
+.caption{position:absolute;left:0;right:0;text-align:center;z-index:40}
+.caption span{display:inline-block;background:#020617;border:3px solid rgba(56,189,248,.65);color:#F8FAFC;
+font-family:SansB;line-height:1.32;padding:18px 42px;border-radius:28px;max-width:940px;box-shadow:0 0 34px rgba(2,6,23,.8)}
+.caption b{color:#FDE047}
+
+.title{top:196px;left:40px;width:1000px;text-align:center;line-height:1.05}
+.t2{color:#F87171}
+.winwrap{left:36px;top:452px;width:1008px;height:1396px}
+.caption{top:1268px;padding:0 36px}
+.side{display:none}.main{flex:1}.row{font-size:37px;padding:21px 24px}.ptitle{font-size:48px}
+.bignum{font-size:190px}.bignum.huge{font-size:210px}.tline{font-size:34px}
+.fnode{font-size:30px;padding:20px 16px}.fstep{font-size:46px;padding:30px}
+.dropzone{padding:42px}.dzicon{font-size:104px}.capspace{height:192px}.endtitle{font-size:104px}
+.wbody{padding:30px}.field .fval{font-size:30px}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="15" data-width="1080" data-height="1920">
+<div id="progress"></div><div id="badge"><i></i>AIVI DARKNET</div><div id="topic">GITLAB EXIFTOOL</div>
+
+<section class="scene clip" id="sc1" data-start="0.00" data-duration="4.31" data-track-index="0">
+  <div class="title" id="ti1" style="font-size:116px">PHOTO SE<br><span class="t2">HACK?</span></div>
+  <div class="winwrap" id="ww1"><div class="win v1" style="border-color:#EF4444"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">gitlab / photo upload</span><span class="live" style="background:#EF4444">● LIVE DEMO</span></div><div class="wbody"><div class="side"><div class="sitem" style="">Project</div><div class="sitem" style="">Issues</div><div class="sitem on" style="border-color:#EF4444;color:#F8FAFC">Uploads</div><div class="sitem" style="">Settings</div></div><div class="main"><div class="dropzone"><div class="dzicon">🖼</div><div class="dztext">photo.jpg yahan chhodo</div><div class="dzsub">upload hote hi metadata safai chalti hai</div></div><div class="row r1 " style=""><span class="rlab">Photo ke andar jaankari</span><span class="rval" style="color:#FDE047">EXIF DATA</span></div><div class="capspace"></div><div class="row r1  hot" style="border-color:#EF4444"><span class="rlab">Khaas banayi photo</span><span class="rval" style="color:#EF4444">CHHUPA CODE?</span></div><div class="row r1 " style=""><span class="rlab">Safai ke samay code chala</span><span class="rval" style="color:#EF4444">SERVER KHATRA</span></div><div class="btnrow"><span class="btn pulse" style="background:#22C55E">Update karo</span><span class="btn ghost" style="border-color:#FDE047;color:#FDE047">Khula signup band</span></div></div></div><div class="scan scan1"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Ek <b>photo upload</b> ki, aur server par code chal gaya?</span></div>
+</section>
+<section class="scene clip" id="sc2" data-start="4.31" data-duration="4.51" data-track-index="0">
+  <div class="title" id="ti2" style="font-size:116px">PHOTO BHI<br><span class="t2">KHATRA</span></div>
+  <div class="winwrap" id="ww2"><div class="win v2" style="border-color:#EF4444"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">gitlab / photo upload</span><span class="live" style="background:#EF4444">● LIVE DEMO</span></div><div class="wbody"><div class="side"><div class="sitem" style="">Project</div><div class="sitem" style="">Issues</div><div class="sitem on" style="border-color:#EF4444;color:#F8FAFC">Uploads</div><div class="sitem" style="">Settings</div></div><div class="main"><div class="dropzone"><div class="dzicon">🖼</div><div class="dztext">photo.jpg yahan chhodo</div><div class="dzsub">upload hote hi metadata safai chalti hai</div></div><div class="row r2 " style=""><span class="rlab">Photo ke andar jaankari</span><span class="rval" style="color:#FDE047">EXIF DATA</span></div><div class="capspace"></div><div class="row r2 " style=""><span class="rlab">Khaas banayi photo</span><span class="rval" style="color:#EF4444">CHHUPA CODE?</span></div><div class="row r2  hot" style="border-color:#EF4444"><span class="rlab">Safai ke samay code chala</span><span class="rval" style="color:#EF4444">SERVER KHATRA</span></div><div class="btnrow"><span class="btn pulse" style="background:#22C55E">Update karo</span><span class="btn ghost" style="border-color:#FDE047;color:#FDE047">Khula signup band</span></div></div></div><div class="scan scan2"></div></div></div>
+  <div class="caption"><span style="font-size:38px">Socho, <b>tasveer</b> jaisi simple file bhi khatra ban jaye.</span></div>
+</section>
+<section class="scene clip" id="sc3" data-start="8.82" data-duration="4.27" data-track-index="0">
+  <div class="title" id="ti3" style="font-size:116px">GITLAB KI<br><span class="t2">KHABAR</span></div>
+  <div class="winwrap" id="ww3"><div class="win v0" style="border-color:#38BDF8"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">server room / device status</span><span class="live" style="background:#38BDF8">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="rack"><div class="rackrow r3"><span class="led" style="background:#22C55E"></span><span class="rlab">GitLab server</span><span class="rval" style="color:#22C55E">CHAL RAHA</span></div><div class="rackrow r3"><span class="led" style="background:#22C55E"></span><span class="rlab">ExifTool safai</span><span class="rval" style="color:#22C55E">CHAL RAHA</span></div><div class="rackrow r3"><span class="led" style="background:#22C55E"></span><span class="rlab">Photo uploads</span><span class="rval" style="color:#22C55E">CHAL RAHA</span></div><div class="rackrow r3"><span class="led" style="background:#EF4444"></span><span class="rlab">Office network</span><span class="rval" style="color:#EF4444">KHATRA</span></div></div><div class="bars"><span class="bar" style="height:80%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:55%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:92%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:48%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:70%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:85%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:52%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:66%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:95%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:58%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:74%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:88%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:44%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:38%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span></div><div class="btnrow"><span class="btn pulse" style="background:#38BDF8">Haal check karo</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Update plan banao</span></div></div></div><div class="scan scan3"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Ye khabar <b>GitLab</b> use karne wali teams ke liye hai.</span></div>
+</section>
+<section class="scene clip" id="sc4" data-start="13.09" data-duration="5.19" data-track-index="0">
+  <div class="title" id="ti4" style="font-size:116px">EXIFTOOL KYA<br><span class="t2">HAI</span></div>
+  <div class="winwrap" id="ww4"><div class="win v1" style="border-color:#38BDF8"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">exiftool / metadata panel</span><span class="live" style="background:#38BDF8">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="ptitle">🧾 {esc(key.title())} — metadata panel</div><div class="row r4 " style=""><span class="rlab">Camera / GPS jaankari</span><span class="rval" style="color:#38BDF8">EXIF</span></div><div class="capspace"></div><div class="row r4 " style=""><span class="rlab">Comment field</span><span class="rval" style="color:#EF4444">CHHUPA CODE!</span></div><div class="row r4 " style=""><span class="rlab">Safai tool ExifTool</span><span class="rval" style="color:#EF4444">KHAMI YAHAN</span></div><div class="row r4 " style=""><span class="rlab">CVE-2026-151084</span><span class="rval" style="color:#EF4444">CRITICAL</span></div><div class="row r4  hot" style="border-color:#38BDF8"><span class="rlab">Fix ExifTool 13.68+</span><span class="rval" style="color:#22C55E">UPDATE</span></div><div class="btnrow"><span class="btn pulse" style="background:#38BDF8">Version check karo</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Backup pehle lo</span></div></div></div><div class="scan scan4"></div></div></div>
+  <div class="caption"><span style="font-size:38px">GitLab photo ki <b>jaankari saaf</b> karne ke liye ek tool chalata hai.</span></div>
+</section>
+<section class="scene clip" id="sc5" data-start="18.28" data-duration="4.60" data-track-index="0">
+  <div class="title" id="ti5" style="font-size:116px">TOOL MEIN<br><span class="t2">KHAMI</span></div>
+  <div class="winwrap" id="ww5"><div class="win v2" style="border-color:#38BDF8"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">exiftool / metadata panel</span><span class="live" style="background:#38BDF8">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="ptitle">🧾 {esc(key.title())} — metadata panel</div><div class="row r5  hot" style="border-color:#38BDF8"><span class="rlab">Camera / GPS jaankari</span><span class="rval" style="color:#38BDF8">EXIF</span></div><div class="capspace"></div><div class="row r5 " style=""><span class="rlab">Comment field</span><span class="rval" style="color:#EF4444">CHHUPA CODE!</span></div><div class="row r5 " style=""><span class="rlab">Safai tool ExifTool</span><span class="rval" style="color:#EF4444">KHAMI YAHAN</span></div><div class="row r5 " style=""><span class="rlab">CVE-2026-151084</span><span class="rval" style="color:#EF4444">CRITICAL</span></div><div class="row r5 " style=""><span class="rlab">Fix ExifTool 13.68+</span><span class="rval" style="color:#22C55E">UPDATE</span></div><div class="btnrow"><span class="btn pulse" style="background:#38BDF8">Version check karo</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Backup pehle lo</span></div></div></div><div class="scan scan5"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Usi tool, <b>ExifTool</b>, mein ek gambhir khami mili hai.</span></div>
+</section>
+<section class="scene clip" id="sc6" data-start="22.88" data-duration="6.92" data-track-index="0">
+  <div class="title" id="ti6" style="font-size:116px">CVE<br><span class="t2">NUMBER</span></div>
+  <div class="winwrap" id="ww6"><div class="win v0" style="border-color:#38BDF8"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">exiftool / metadata panel</span><span class="live" style="background:#38BDF8">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="ptitle">🧾 {esc(key.title())} — metadata panel</div><div class="row r6 " style=""><span class="rlab">Camera / GPS jaankari</span><span class="rval" style="color:#38BDF8">EXIF</span></div><div class="capspace"></div><div class="row r6  hot" style="border-color:#38BDF8"><span class="rlab">Comment field</span><span class="rval" style="color:#EF4444">CHHUPA CODE!</span></div><div class="row r6 " style=""><span class="rlab">Safai tool ExifTool</span><span class="rval" style="color:#EF4444">KHAMI YAHAN</span></div><div class="row r6 " style=""><span class="rlab">CVE-2026-151084</span><span class="rval" style="color:#EF4444">CRITICAL</span></div><div class="row r6 " style=""><span class="rlab">Fix ExifTool 13.68+</span><span class="rval" style="color:#22C55E">UPDATE</span></div><div class="btnrow"><span class="btn pulse" style="background:#38BDF8">Version check karo</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Backup pehle lo</span></div></div></div><div class="scan scan6"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Is khami ka number hai <b>CVE-2026-151084</b>.</span></div>
+</section>
+<section class="scene clip" id="sc7" data-start="29.80" data-duration="4.81" data-track-index="0">
+  <div class="title" id="ti7" style="font-size:116px">CHHUPA<br><span class="t2">CODE</span></div>
+  <div class="winwrap" id="ww7"><div class="win v1" style="border-color:#EF4444"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">exiftool / metadata panel</span><span class="live" style="background:#EF4444">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="ptitle">🧾 {esc(key.title())} — metadata panel</div><div class="row r7 " style=""><span class="rlab">Camera / GPS jaankari</span><span class="rval" style="color:#38BDF8">EXIF</span></div><div class="capspace"></div><div class="row r7 " style=""><span class="rlab">Comment field</span><span class="rval" style="color:#EF4444">CHHUPA CODE!</span></div><div class="row r7  hot" style="border-color:#EF4444"><span class="rlab">Safai tool ExifTool</span><span class="rval" style="color:#EF4444">KHAMI YAHAN</span></div><div class="row r7 " style=""><span class="rlab">CVE-2026-151084</span><span class="rval" style="color:#EF4444">CRITICAL</span></div><div class="row r7 " style=""><span class="rlab">Fix ExifTool 13.68+</span><span class="rval" style="color:#22C55E">UPDATE</span></div><div class="btnrow"><span class="btn pulse" style="background:#38BDF8">Version check karo</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Backup pehle lo</span></div></div></div><div class="scan scan7"></div></div></div>
+  <div class="caption"><span style="font-size:38px">Khaas banayi gayi photo ki jaankari mein <b>chhupa code</b> ho sakta tha.</span></div>
+</section>
+<section class="scene clip" id="sc8" data-start="34.61" data-duration="4.01" data-track-index="0">
+  <div class="title" id="ti8" style="font-size:116px">SAFAI MEIN<br><span class="t2">CODE CHALA</span></div>
+  <div class="winwrap" id="ww8"><div class="win v2" style="border-color:#EF4444"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">exiftool / metadata panel</span><span class="live" style="background:#EF4444">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="ptitle">🧾 {esc(key.title())} — metadata panel</div><div class="row r8 " style=""><span class="rlab">Camera / GPS jaankari</span><span class="rval" style="color:#38BDF8">EXIF</span></div><div class="capspace"></div><div class="row r8 " style=""><span class="rlab">Comment field</span><span class="rval" style="color:#EF4444">CHHUPA CODE!</span></div><div class="row r8 " style=""><span class="rlab">Safai tool ExifTool</span><span class="rval" style="color:#EF4444">KHAMI YAHAN</span></div><div class="row r8  hot" style="border-color:#EF4444"><span class="rlab">CVE-2026-151084</span><span class="rval" style="color:#EF4444">CRITICAL</span></div><div class="row r8 " style=""><span class="rlab">Fix ExifTool 13.68+</span><span class="rval" style="color:#22C55E">UPDATE</span></div><div class="btnrow"><span class="btn pulse" style="background:#38BDF8">Version check karo</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Backup pehle lo</span></div></div></div><div class="scan scan8"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Aur safai ke samay wahi <b>chhupa code</b> chal sakta tha.</span></div>
+</section>
+<section class="scene clip" id="sc9" data-start="38.62" data-duration="4.18" data-track-index="0">
+  <div class="title" id="ti9" style="font-size:116px">SERVER KHATRE<br><span class="t2">MEIN</span></div>
+  <div class="winwrap" id="ww9"><div class="win v0" style="border-color:#38BDF8"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">gitlab / photo upload</span><span class="live" style="background:#38BDF8">● LIVE DEMO</span></div><div class="wbody"><div class="side"><div class="sitem" style="">Project</div><div class="sitem" style="">Issues</div><div class="sitem on" style="border-color:#38BDF8;color:#F8FAFC">Uploads</div><div class="sitem" style="">Settings</div></div><div class="main"><div class="dropzone"><div class="dzicon">🖼</div><div class="dztext">photo.jpg yahan chhodo</div><div class="dzsub">upload hote hi metadata safai chalti hai</div></div><div class="row r9  hot" style="border-color:#38BDF8"><span class="rlab">Photo ke andar jaankari</span><span class="rval" style="color:#FDE047">EXIF DATA</span></div><div class="capspace"></div><div class="row r9 " style=""><span class="rlab">Khaas banayi photo</span><span class="rval" style="color:#EF4444">CHHUPA CODE?</span></div><div class="row r9 " style=""><span class="rlab">Safai ke samay code chala</span><span class="rval" style="color:#EF4444">SERVER KHATRA</span></div><div class="btnrow"><span class="btn pulse" style="background:#22C55E">Update karo</span><span class="btn ghost" style="border-color:#FDE047;color:#FDE047">Khula signup band</span></div></div></div><div class="scan scan9"></div></div></div>
+  <div class="caption"><span style="font-size:38px">Matlab photo daalne wala <b>server</b> tak pahunch sakta tha.</span></div>
+</section>
+<section class="scene clip" id="sc10" data-start="42.80" data-duration="4.64" data-track-index="0">
+  <div class="title" id="ti10" style="font-size:116px">KISKO<br><span class="t2">KHATRA</span></div>
+  <div class="winwrap" id="ww10"><div class="win v1" style="border-color:#EF4444"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">server room / device status</span><span class="live" style="background:#EF4444">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="rack"><div class="rackrow r10"><span class="led" style="background:#22C55E"></span><span class="rlab">GitLab server</span><span class="rval" style="color:#22C55E">CHAL RAHA</span></div><div class="rackrow r10"><span class="led" style="background:#22C55E"></span><span class="rlab">ExifTool safai</span><span class="rval" style="color:#22C55E">CHAL RAHA</span></div><div class="rackrow r10"><span class="led" style="background:#EF4444"></span><span class="rlab">Photo uploads</span><span class="rval" style="color:#EF4444">KHATRA</span></div><div class="rackrow r10"><span class="led" style="background:#22C55E"></span><span class="rlab">Office network</span><span class="rval" style="color:#22C55E">CHAL RAHA</span></div></div><div class="bars"><span class="bar" style="height:66%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:95%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:58%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:74%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:88%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:44%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:38%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:62%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:45%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:80%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:55%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:92%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:48%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span><span class="bar" style="height:70%;background:linear-gradient(180deg,#EF4444,#2563EB)"></span></div><div class="btnrow"><span class="btn pulse" style="background:#38BDF8">Haal check karo</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Update plan banao</span></div></div></div><div class="scan scan10"></div></div></div>
+  <div class="caption"><span style="font-size:38px">Khatra unko hai jo apna <b>GitLab server</b> khud chalate hain.</span></div>
+</section>
+<section class="scene clip" id="sc11" data-start="47.44" data-duration="4.14" data-track-index="0">
+  <div class="title" id="ti11" style="font-size:116px">GITLAB.COM<br><span class="t2">SAFE</span></div>
+  <div class="winwrap" id="ww11"><div class="win v2" style="border-color:#22C55E"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">device / software update</span><span class="live" style="background:#22C55E">● LIVE DEMO</span></div><div class="wbody"><div class="side"><div class="sitem" style="">Version</div><div class="sitem" style="">Backup</div><div class="sitem on" style="border-color:#22C55E;color:#F8FAFC">Update</div><div class="sitem" style="">Test</div></div><div class="main"><div class="ptitle">⬆ Update panel</div><div class="row r11 " style=""><span class="rlab">19.6 line</span><span class="rval" style="color:#FDE047">19.6.4 lagao</span></div><div class="capspace"></div><div class="row r11 " style=""><span class="rlab">19.5 line</span><span class="rval" style="color:#22C55E">19.5.11 lagao</span></div><div class="row r11 " style=""><span class="rlab">19.4 line</span><span class="rval" style="color:#FDE047">19.4.13 lagao</span></div><div class="row r11  hot" style="border-color:#22C55E"><span class="rlab">ExifTool</span><span class="rval" style="color:#22C55E">13.68 ya naya</span></div><div class="progwrap"><div class="progfill fill11" style="background:linear-gradient(90deg,#22C55E,#38BDF8)"></div></div><div class="btnrow"><span class="btn pulse" style="background:#FDE047">Backup pehle</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Phir update</span></div></div></div><div class="scan scan11"></div></div></div>
+  <div class="caption"><span style="font-size:44px"><b>GitLab.com</b> pehle se theek kiya ja chuka hai.</span></div>
+</section>
+<section class="scene clip" id="sc12" data-start="51.58" data-duration="4.77" data-track-index="0">
+  <div class="title" id="ti12" style="font-size:116px">CRITICAL<br><span class="t2">KHAMI</span></div>
+  <div class="winwrap" id="ww12"><div class="win v0" style="border-color:#EF4444"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">cisco advisory / severity score</span><span class="live" style="background:#EF4444">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="gaugewrap"><svg viewBox="0 0 640 360" class="gauge"><path d="M70 320 A260 260 0 0 1 570 320" fill="none" stroke="#38BDF8" stroke-width="52"/><path d="M430 110 A260 260 0 0 1 570 320" fill="none" stroke="#EF4444" stroke-width="52"/><line x1="320" y1="320" x2="500" y2="150" stroke="#FDE047" stroke-width="20" stroke-linecap="round"/><circle cx="320" cy="320" r="34" fill="#F8FAFC"/></svg><div class="bignum" style="color:#EF4444">CRITICAL</div><div class="bigsub">CVSS score — sabse ooncha khatra</div><div class="row r12  hot" style="border-color:#EF4444"><span class="rlab">Asli hamlo mein istemal</span><span class="rval" style="color:#EF4444">HAAN</span></div><div class="capspace"></div><div class="row r12 " style=""><span class="rlab">Halke mein mat lo</span><span class="rval" style="color:#FDE047">TURANT ACTION</span></div></div></div></div><div class="scan scan12"></div></div></div>
+  <div class="caption"><span style="font-size:38px">GitLab ne ise <b>Critical</b>, yani sabse gambhir, bataya hai.</span></div>
+</section>
+<section class="scene clip" id="sc13" data-start="56.35" data-duration="4.18" data-track-index="0">
+  <div class="title" id="ti13" style="font-size:116px">FIX AA<br><span class="t2">GAYA</span></div>
+  <div class="winwrap" id="ww13"><div class="win v1" style="border-color:#22C55E"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">device / software update</span><span class="live" style="background:#22C55E">● LIVE DEMO</span></div><div class="wbody"><div class="side"><div class="sitem" style="">Version</div><div class="sitem" style="">Backup</div><div class="sitem on" style="border-color:#22C55E;color:#F8FAFC">Update</div><div class="sitem" style="">Test</div></div><div class="main"><div class="ptitle">⬆ Update panel</div><div class="row r13 " style=""><span class="rlab">19.6 line</span><span class="rval" style="color:#FDE047">19.6.4 lagao</span></div><div class="capspace"></div><div class="row r13  hot" style="border-color:#22C55E"><span class="rlab">19.5 line</span><span class="rval" style="color:#22C55E">19.5.11 lagao</span></div><div class="row r13 " style=""><span class="rlab">19.4 line</span><span class="rval" style="color:#FDE047">19.4.13 lagao</span></div><div class="row r13 " style=""><span class="rlab">ExifTool</span><span class="rval" style="color:#22C55E">13.68 ya naya</span></div><div class="progwrap"><div class="progfill fill13" style="background:linear-gradient(90deg,#22C55E,#38BDF8)"></div></div><div class="btnrow"><span class="btn pulse" style="background:#FDE047">Backup pehle</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Phir update</span></div></div></div><div class="scan scan13"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Acchi baat, <b>theek kiya gaya version</b> aa chuka hai.</span></div>
+</section>
+<section class="scene clip" id="sc14" data-start="60.53" data-duration="4.35" data-track-index="0">
+  <div class="title" id="ti14" style="font-size:116px">FIX<br><span class="t2">19.6.4</span></div>
+  <div class="winwrap" id="ww14"><div class="win v2" style="border-color:#22C55E"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">device / software update</span><span class="live" style="background:#22C55E">● LIVE DEMO</span></div><div class="wbody"><div class="side"><div class="sitem" style="">Version</div><div class="sitem" style="">Backup</div><div class="sitem on" style="border-color:#22C55E;color:#F8FAFC">Update</div><div class="sitem" style="">Test</div></div><div class="main"><div class="ptitle">⬆ Update panel</div><div class="row r14 " style=""><span class="rlab">19.6 line</span><span class="rval" style="color:#FDE047">19.6.4 lagao</span></div><div class="capspace"></div><div class="row r14 " style=""><span class="rlab">19.5 line</span><span class="rval" style="color:#22C55E">19.5.11 lagao</span></div><div class="row r14  hot" style="border-color:#22C55E"><span class="rlab">19.4 line</span><span class="rval" style="color:#FDE047">19.4.13 lagao</span></div><div class="row r14 " style=""><span class="rlab">ExifTool</span><span class="rval" style="color:#22C55E">13.68 ya naya</span></div><div class="progwrap"><div class="progfill fill14" style="background:linear-gradient(90deg,#22C55E,#38BDF8)"></div></div><div class="btnrow"><span class="btn pulse" style="background:#FDE047">Backup pehle</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Phir update</span></div></div></div><div class="scan scan14"></div></div></div>
+  <div class="caption"><span style="font-size:44px">19.6 wali line ke liye <b>19.6.4</b> lagao.</span></div>
+</section>
+<section class="scene clip" id="sc15" data-start="64.88" data-duration="4.64" data-track-index="0">
+  <div class="title" id="ti15" style="font-size:116px">FIX<br><span class="t2">19.5.11</span></div>
+  <div class="winwrap" id="ww15"><div class="win v0" style="border-color:#22C55E"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">device / software update</span><span class="live" style="background:#22C55E">● LIVE DEMO</span></div><div class="wbody"><div class="side"><div class="sitem" style="">Version</div><div class="sitem" style="">Backup</div><div class="sitem on" style="border-color:#22C55E;color:#F8FAFC">Update</div><div class="sitem" style="">Test</div></div><div class="main"><div class="ptitle">⬆ Update panel</div><div class="row r15 " style=""><span class="rlab">19.6 line</span><span class="rval" style="color:#FDE047">19.6.4 lagao</span></div><div class="capspace"></div><div class="row r15 " style=""><span class="rlab">19.5 line</span><span class="rval" style="color:#22C55E">19.5.11 lagao</span></div><div class="row r15 " style=""><span class="rlab">19.4 line</span><span class="rval" style="color:#FDE047">19.4.13 lagao</span></div><div class="row r15  hot" style="border-color:#22C55E"><span class="rlab">ExifTool</span><span class="rval" style="color:#22C55E">13.68 ya naya</span></div><div class="progwrap"><div class="progfill fill15" style="background:linear-gradient(90deg,#22C55E,#38BDF8)"></div></div><div class="btnrow"><span class="btn pulse" style="background:#FDE047">Backup pehle</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Phir update</span></div></div></div><div class="scan scan15"></div></div></div>
+  <div class="caption"><span style="font-size:44px">19.5 wali line ke liye <b>19.5.11</b> hai.</span></div>
+</section>
+<section class="scene clip" id="sc16" data-start="69.52" data-duration="4.23" data-track-index="0">
+  <div class="title" id="ti16" style="font-size:116px">FIX<br><span class="t2">19.4.13</span></div>
+  <div class="winwrap" id="ww16"><div class="win v1" style="border-color:#22C55E"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">device / software update</span><span class="live" style="background:#22C55E">● LIVE DEMO</span></div><div class="wbody"><div class="side"><div class="sitem" style="">Version</div><div class="sitem" style="">Backup</div><div class="sitem on" style="border-color:#22C55E;color:#F8FAFC">Update</div><div class="sitem" style="">Test</div></div><div class="main"><div class="ptitle">⬆ Update panel</div><div class="row r16  hot" style="border-color:#22C55E"><span class="rlab">19.6 line</span><span class="rval" style="color:#FDE047">19.6.4 lagao</span></div><div class="capspace"></div><div class="row r16 " style=""><span class="rlab">19.5 line</span><span class="rval" style="color:#22C55E">19.5.11 lagao</span></div><div class="row r16 " style=""><span class="rlab">19.4 line</span><span class="rval" style="color:#FDE047">19.4.13 lagao</span></div><div class="row r16 " style=""><span class="rlab">ExifTool</span><span class="rval" style="color:#22C55E">13.68 ya naya</span></div><div class="progwrap"><div class="progfill fill16" style="background:linear-gradient(90deg,#22C55E,#38BDF8)"></div></div><div class="btnrow"><span class="btn pulse" style="background:#FDE047">Backup pehle</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Phir update</span></div></div></div><div class="scan scan16"></div></div></div>
+  <div class="caption"><span style="font-size:44px">19.4 wali line ke liye <b>19.4.13</b> hai.</span></div>
+</section>
+<section class="scene clip" id="sc17" data-start="73.75" data-duration="4.72" data-track-index="0">
+  <div class="title" id="ti17" style="font-size:116px">EXIFTOOL<br><span class="t2">13.68</span></div>
+  <div class="winwrap" id="ww17"><div class="win v2" style="border-color:#38BDF8"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">exiftool / metadata panel</span><span class="live" style="background:#38BDF8">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="ptitle">🧾 {esc(key.title())} — metadata panel</div><div class="row r17 " style=""><span class="rlab">Camera / GPS jaankari</span><span class="rval" style="color:#38BDF8">EXIF</span></div><div class="capspace"></div><div class="row r17 " style=""><span class="rlab">Comment field</span><span class="rval" style="color:#EF4444">CHHUPA CODE!</span></div><div class="row r17  hot" style="border-color:#38BDF8"><span class="rlab">Safai tool ExifTool</span><span class="rval" style="color:#EF4444">KHAMI YAHAN</span></div><div class="row r17 " style=""><span class="rlab">CVE-2026-151084</span><span class="rval" style="color:#EF4444">CRITICAL</span></div><div class="row r17 " style=""><span class="rlab">Fix ExifTool 13.68+</span><span class="rval" style="color:#22C55E">UPDATE</span></div><div class="btnrow"><span class="btn pulse" style="background:#38BDF8">Version check karo</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Backup pehle lo</span></div></div></div><div class="scan scan17"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Saath mein ExifTool <b>13.68</b> ya usse naya hona chahiye.</span></div>
+</section>
+<section class="scene clip" id="sc18" data-start="78.47" data-duration="3.34" data-track-index="0">
+  <div class="title" id="ti18" style="font-size:116px">PEHLE<br><span class="t2">BACKUP</span></div>
+  <div class="winwrap" id="ww18"><div class="win v0" style="border-color:#22C55E"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">device / software update</span><span class="live" style="background:#22C55E">● LIVE DEMO</span></div><div class="wbody"><div class="side"><div class="sitem" style="">Version</div><div class="sitem" style="">Backup</div><div class="sitem on" style="border-color:#22C55E;color:#F8FAFC">Update</div><div class="sitem" style="">Test</div></div><div class="main"><div class="ptitle">⬆ Update panel</div><div class="row r18 " style=""><span class="rlab">19.6 line</span><span class="rval" style="color:#FDE047">19.6.4 lagao</span></div><div class="capspace"></div><div class="row r18 " style=""><span class="rlab">19.5 line</span><span class="rval" style="color:#22C55E">19.5.11 lagao</span></div><div class="row r18  hot" style="border-color:#22C55E"><span class="rlab">19.4 line</span><span class="rval" style="color:#FDE047">19.4.13 lagao</span></div><div class="row r18 " style=""><span class="rlab">ExifTool</span><span class="rval" style="color:#22C55E">13.68 ya naya</span></div><div class="progwrap"><div class="progfill fill18" style="background:linear-gradient(90deg,#22C55E,#38BDF8)"></div></div><div class="btnrow"><span class="btn pulse" style="background:#FDE047">Backup pehle</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Phir update</span></div></div></div><div class="scan scan18"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Update se pehle server ka <b>backup</b> zaroor lo.</span></div>
+</section>
+<section class="scene clip" id="sc19" data-start="81.81" data-duration="3.42" data-track-index="0">
+  <div class="title" id="ti19" style="font-size:116px">VERSION CHECK<br><span class="t2">KARO</span></div>
+  <div class="winwrap" id="ww19"><div class="win v1" style="border-color:#22C55E"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">device / software update</span><span class="live" style="background:#22C55E">● LIVE DEMO</span></div><div class="wbody"><div class="side"><div class="sitem" style="">Version</div><div class="sitem" style="">Backup</div><div class="sitem on" style="border-color:#22C55E;color:#F8FAFC">Update</div><div class="sitem" style="">Test</div></div><div class="main"><div class="ptitle">⬆ Update panel</div><div class="row r19 " style=""><span class="rlab">19.6 line</span><span class="rval" style="color:#FDE047">19.6.4 lagao</span></div><div class="capspace"></div><div class="row r19 " style=""><span class="rlab">19.5 line</span><span class="rval" style="color:#22C55E">19.5.11 lagao</span></div><div class="row r19 " style=""><span class="rlab">19.4 line</span><span class="rval" style="color:#FDE047">19.4.13 lagao</span></div><div class="row r19  hot" style="border-color:#22C55E"><span class="rlab">ExifTool</span><span class="rval" style="color:#22C55E">13.68 ya naya</span></div><div class="progwrap"><div class="progfill fill19" style="background:linear-gradient(90deg,#22C55E,#38BDF8)"></div></div><div class="btnrow"><span class="btn pulse" style="background:#FDE047">Backup pehle</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Phir update</span></div></div></div><div class="scan scan19"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Phir apna <b>GitLab version</b> check karke dekho.</span></div>
+</section>
+<section class="scene clip" id="sc20" data-start="85.23" data-duration="4.10" data-track-index="0">
+  <div class="title" id="ti20" style="font-size:116px">PURANA ACCOUNT<br><span class="t2">BAND</span></div>
+  <div class="winwrap" id="ww20"><div class="win v2" style="border-color:#22C55E"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">admin / user accounts</span><span class="live" style="background:#22C55E">● LIVE DEMO</span></div><div class="wbody"><div class="side"><div class="sitem on" style="border-color:#22C55E;color:#F8FAFC">Users</div><div class="sitem" style="">Groups</div><div class="sitem" style="">Signup</div><div class="sitem" style="">Permissions</div></div><div class="main"><div class="row r20  hot" style="border-color:#22C55E"><span class="rlab">Purana / anjaan khaata</span><span class="rval" style="color:#EF4444">BAND KARO</span></div><div class="capspace"></div><div class="row r20 " style=""><span class="rlab">Khula signup</span><span class="rval" style="color:#FDE047">BAND RAKHO</span></div><div class="row r20 " style=""><span class="rlab">Naya admin bana?</span><span class="rval" style="color:#EF4444">JAANCHO</span></div><div class="row r20 " style=""><span class="rlab">Zimmedar banda</span><span class="rval" style="color:#22C55E">TAY KARO</span></div><div class="btnrow"><span class="btn pulse" style="background:#38BDF8">Account list milao</span><span class="btn ghost" style="border-color:#FDE047;color:#FDE047">Signup band karo</span></div><div class="bars"><span class="bar" style="height:55%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span><span class="bar" style="height:92%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span><span class="bar" style="height:48%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span><span class="bar" style="height:70%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span><span class="bar" style="height:85%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span><span class="bar" style="height:52%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span><span class="bar" style="height:66%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span><span class="bar" style="height:95%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span><span class="bar" style="height:58%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span><span class="bar" style="height:74%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span><span class="bar" style="height:88%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span><span class="bar" style="height:44%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span><span class="bar" style="height:38%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span><span class="bar" style="height:62%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span></div></div></div><div class="scan scan20"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Jo purane ya <b>anjaan khaate</b> hain, unhein band karo.</span></div>
+</section>
+<section class="scene clip" id="sc21" data-start="89.33" data-duration="3.55" data-track-index="0">
+  <div class="title" id="ti21" style="font-size:116px">KHULA SIGNUP<br><span class="t2">BAND</span></div>
+  <div class="winwrap" id="ww21"><div class="win v0" style="border-color:#38BDF8"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">admin / user accounts</span><span class="live" style="background:#38BDF8">● LIVE DEMO</span></div><div class="wbody"><div class="side"><div class="sitem on" style="border-color:#38BDF8;color:#F8FAFC">Users</div><div class="sitem" style="">Groups</div><div class="sitem" style="">Signup</div><div class="sitem" style="">Permissions</div></div><div class="main"><div class="row r21 " style=""><span class="rlab">Purana / anjaan khaata</span><span class="rval" style="color:#EF4444">BAND KARO</span></div><div class="capspace"></div><div class="row r21  hot" style="border-color:#38BDF8"><span class="rlab">Khula signup</span><span class="rval" style="color:#FDE047">BAND RAKHO</span></div><div class="row r21 " style=""><span class="rlab">Naya admin bana?</span><span class="rval" style="color:#EF4444">JAANCHO</span></div><div class="row r21 " style=""><span class="rlab">Zimmedar banda</span><span class="rval" style="color:#22C55E">TAY KARO</span></div><div class="btnrow"><span class="btn pulse" style="background:#38BDF8">Account list milao</span><span class="btn ghost" style="border-color:#FDE047;color:#FDE047">Signup band karo</span></div><div class="bars"><span class="bar" style="height:92%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:48%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:70%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:85%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:52%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:66%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:95%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:58%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:74%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:88%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:44%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:38%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:62%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span><span class="bar" style="height:45%;background:linear-gradient(180deg,#38BDF8,#2563EB)"></span></div></div></div><div class="scan scan21"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Sabke liye khula <b>naya khaata</b> banana bhi band rakho.</span></div>
+</section>
+<section class="scene clip" id="sc22" data-start="92.88" data-duration="4.73" data-track-index="0">
+  <div class="title" id="ti22" style="font-size:116px">LOG BHI<br><span class="t2">DEKHO</span></div>
+  <div class="winwrap" id="ww22"><div class="win v1" style="border-color:#22C55E"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">exiftool / metadata panel</span><span class="live" style="background:#22C55E">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="ptitle">🧾 {esc(key.title())} — metadata panel</div><div class="row r22 " style=""><span class="rlab">Camera / GPS jaankari</span><span class="rval" style="color:#38BDF8">EXIF</span></div><div class="capspace"></div><div class="row r22 " style=""><span class="rlab">Comment field</span><span class="rval" style="color:#EF4444">CHHUPA CODE!</span></div><div class="row r22  hot" style="border-color:#22C55E"><span class="rlab">Safai tool ExifTool</span><span class="rval" style="color:#EF4444">KHAMI YAHAN</span></div><div class="row r22 " style=""><span class="rlab">CVE-2026-151084</span><span class="rval" style="color:#EF4444">CRITICAL</span></div><div class="row r22 " style=""><span class="rlab">Fix ExifTool 13.68+</span><span class="rval" style="color:#22C55E">UPDATE</span></div><div class="btnrow"><span class="btn pulse" style="background:#38BDF8">Version check karo</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Backup pehle lo</span></div></div></div><div class="scan scan22"></div></div></div>
+  <div class="caption"><span style="font-size:38px">Server ke <b>log</b> mein photo safai ki galti dikhe toh dhyaan do.</span></div>
+</section>
+<section class="scene clip" id="sc23" data-start="97.61" data-duration="4.77" data-track-index="0">
+  <div class="title" id="ti23" style="font-size:116px">SHAK HO<br><span class="t2">TOH</span></div>
+  <div class="winwrap" id="ww23"><div class="win v2" style="border-color:#22C55E"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">server room / device status</span><span class="live" style="background:#22C55E">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="rack"><div class="rackrow r23"><span class="led" style="background:#22C55E"></span><span class="rlab">GitLab server</span><span class="rval" style="color:#22C55E">CHAL RAHA</span></div><div class="rackrow r23"><span class="led" style="background:#22C55E"></span><span class="rlab">ExifTool safai</span><span class="rval" style="color:#22C55E">CHAL RAHA</span></div><div class="rackrow r23"><span class="led" style="background:#22C55E"></span><span class="rlab">Photo uploads</span><span class="rval" style="color:#22C55E">CHAL RAHA</span></div><div class="rackrow r23"><span class="led" style="background:#EF4444"></span><span class="rlab">Office network</span><span class="rval" style="color:#EF4444">KHATRA</span></div></div><div class="bars"><span class="bar" style="height:70%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span><span class="bar" style="height:85%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span><span class="bar" style="height:52%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span><span class="bar" style="height:66%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span><span class="bar" style="height:95%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span><span class="bar" style="height:58%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span><span class="bar" style="height:74%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span><span class="bar" style="height:88%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span><span class="bar" style="height:44%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span><span class="bar" style="height:38%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span><span class="bar" style="height:62%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span><span class="bar" style="height:45%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span><span class="bar" style="height:80%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span><span class="bar" style="height:55%;background:linear-gradient(180deg,#22C55E,#2563EB)"></span></div><div class="btnrow"><span class="btn pulse" style="background:#38BDF8">Haal check karo</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Update plan banao</span></div></div></div><div class="scan scan23"></div></div></div>
+  <div class="caption"><span style="font-size:38px"><b>Shak</b> ho toh server ko safe maan kar mat baitho, jaanch karwao.</span></div>
+</section>
+<section class="scene clip" id="sc24" data-start="102.38" data-duration="4.22" data-track-index="0">
+  <div class="title" id="ti24" style="font-size:116px">SEEKH SAAF<br><span class="t2">HAI</span></div>
+  <div class="winwrap" id="ww24"><div class="win v0" style="border-color:#38BDF8"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">gitlab / photo upload</span><span class="live" style="background:#38BDF8">● LIVE DEMO</span></div><div class="wbody"><div class="side"><div class="sitem" style="">Project</div><div class="sitem" style="">Issues</div><div class="sitem on" style="border-color:#38BDF8;color:#F8FAFC">Uploads</div><div class="sitem" style="">Settings</div></div><div class="main"><div class="dropzone"><div class="dzicon">🖼</div><div class="dztext">photo.jpg yahan chhodo</div><div class="dzsub">upload hote hi metadata safai chalti hai</div></div><div class="row r24  hot" style="border-color:#38BDF8"><span class="rlab">Photo ke andar jaankari</span><span class="rval" style="color:#FDE047">EXIF DATA</span></div><div class="capspace"></div><div class="row r24 " style=""><span class="rlab">Khaas banayi photo</span><span class="rval" style="color:#EF4444">CHHUPA CODE?</span></div><div class="row r24 " style=""><span class="rlab">Safai ke samay code chala</span><span class="rval" style="color:#EF4444">SERVER KHATRA</span></div><div class="btnrow"><span class="btn pulse" style="background:#22C55E">Update karo</span><span class="btn ghost" style="border-color:#FDE047;color:#FDE047">Khula signup band</span></div></div></div><div class="scan scan24"></div></div></div>
+  <div class="caption"><span style="font-size:38px">Seekh saaf hai, <b>photo jaisi file</b> bhi bharose se mat lo.</span></div>
+</section>
+<section class="scene clip" id="sc25" data-start="106.60" data-duration="3.38" data-track-index="0">
+  <div class="title" id="ti25" style="font-size:116px">UPDATE HI<br><span class="t2">BACHAO</span></div>
+  <div class="winwrap" id="ww25"><div class="win v1" style="border-color:#22C55E"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">device / software update</span><span class="live" style="background:#22C55E">● LIVE DEMO</span></div><div class="wbody"><div class="side"><div class="sitem" style="">Version</div><div class="sitem" style="">Backup</div><div class="sitem on" style="border-color:#22C55E;color:#F8FAFC">Update</div><div class="sitem" style="">Test</div></div><div class="main"><div class="ptitle">⬆ Update panel</div><div class="row r25 " style=""><span class="rlab">19.6 line</span><span class="rval" style="color:#FDE047">19.6.4 lagao</span></div><div class="capspace"></div><div class="row r25  hot" style="border-color:#22C55E"><span class="rlab">19.5 line</span><span class="rval" style="color:#22C55E">19.5.11 lagao</span></div><div class="row r25 " style=""><span class="rlab">19.4 line</span><span class="rval" style="color:#FDE047">19.4.13 lagao</span></div><div class="row r25 " style=""><span class="rlab">ExifTool</span><span class="rval" style="color:#22C55E">13.68 ya naya</span></div><div class="progwrap"><div class="progfill fill25" style="background:linear-gradient(90deg,#22C55E,#38BDF8)"></div></div><div class="btnrow"><span class="btn pulse" style="background:#FDE047">Backup pehle</span><span class="btn ghost" style="border-color:#22C55E;color:#22C55E">Phir update</span></div></div></div><div class="scan scan25"></div></div></div>
+  <div class="caption"><span style="font-size:44px">Samay par <b>update</b> hi sabse bada bachaav hai.</span></div>
+</section>
+<section class="scene clip" id="sc26" data-start="109.98" data-duration="4.77" data-track-index="0">
+  <div class="title" id="ti26" style="font-size:116px">COMMENT<br><span class="t2">KARO</span></div>
+  <div class="winwrap" id="ww26"><div class="win v2" style="border-color:#22C55E"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">aivi darknet / subscribe</span><span class="live" style="background:#22C55E">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="endbox"><div class="endtitle">AIVI <span style="color:#EF4444">DARKNET</span></div><div class="bigsub">Roz aasan Hinglish mein cyber security</div><div class="btnrow"><span class="btn pulse" style="background:#EF4444">▶ SUBSCRIBE karo</span><span class="btn ghost" style="border-color:#38BDF8;color:#38BDF8">💬 Comment karo</span></div><div class="row r26  hot" style="border-color:#22C55E"><span class="rlab">Long video</span><span class="rval" style="color:#38BDF8">MAIN CHANNEL</span></div><div class="capspace"></div><div class="row r26 " style=""><span class="rlab">Shorts</span><span class="rval" style="color:#22C55E">ETHICAL CHANNEL</span></div></div></div></div><div class="scan scan26"></div></div></div>
+  <div class="caption"><span style="font-size:38px">Team GitLab khud chalati hai toh comment mein likho <b>UPDATE</b>.</span></div>
+</section>
+<section class="scene clip" id="sc27" data-start="114.75" data-duration="7.27" data-track-index="0">
+  <div class="title" id="ti27" style="font-size:116px">AIVI<br><span class="t2">DARKNET</span></div>
+  <div class="winwrap" id="ww27"><div class="win v0" style="border-color:#38BDF8"><div class="whead"><span class="dot" style="background:#EF4444"></span><span class="dot" style="background:#FACC15"></span><span class="dot" style="background:#22C55E"></span><span class="urlbar">aivi darknet / subscribe</span><span class="live" style="background:#38BDF8">● LIVE DEMO</span></div><div class="wbody"><div class="main wide"><div class="endbox"><div class="endtitle">AIVI <span style="color:#EF4444">DARKNET</span></div><div class="bigsub">Roz aasan Hinglish mein cyber security</div><div class="btnrow"><span class="btn pulse" style="background:#EF4444">▶ SUBSCRIBE karo</span><span class="btn ghost" style="border-color:#38BDF8;color:#38BDF8">💬 Comment karo</span></div><div class="row r27 " style=""><span class="rlab">Long video</span><span class="rval" style="color:#38BDF8">MAIN CHANNEL</span></div><div class="capspace"></div><div class="row r27  hot" style="border-color:#38BDF8"><span class="rlab">Shorts</span><span class="rval" style="color:#22C55E">ETHICAL CHANNEL</span></div></div></div></div><div class="scan scan27"></div></div></div>
+  <div class="caption"><span style="font-size:38px">Aisi aasan bhasha mein seekhne ke liye <b>AIVI DARKNET</b> subscribe karo.</span></div>
+</section>
+</div>
+<script>
+window.__timelines=window.__timelines||{};
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#progress",{scaleX:0},{scaleX:1,duration:122.02,ease:"none"},0);
+
+tl.fromTo("#sc1",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},0.00);
+tl.fromTo("#ti1",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},0.02);
+tl.fromTo("#ww1",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},0.12);
+tl.fromTo(".r1",{x:-50,opacity:0},{x:0,opacity:1,duration:.35,stagger:.08,ease:"power2.out"},0.15);
+tl.to("#ww1",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},0.80);
+tl.fromTo(".scan1",{top:"6%"},{top:"88%",duration:3.51,yoyo:true,repeat:1,ease:"sine.inOut"},0.40);
+tl.fromTo(".fill1",{scaleX:.08},{scaleX:.92,duration:3.31,ease:"sine.inOut"},0.50);tl.to("#sc1",{opacity:0,x:-60,duration:.38,ease:"power2.in"},4.13);
+tl.fromTo("#sc2",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},4.11);
+tl.fromTo("#ti2",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},4.33);
+tl.fromTo("#ww2",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},4.43);
+tl.fromTo(".r2",{x:-50,opacity:0},{x:0,opacity:1,duration:.35,stagger:.08,ease:"power2.out"},4.46);
+tl.to("#ww2",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},5.11);
+tl.fromTo(".scan2",{top:"6%"},{top:"88%",duration:3.71,yoyo:true,repeat:1,ease:"sine.inOut"},4.71);
+tl.fromTo(".fill2",{scaleX:.08},{scaleX:.92,duration:3.51,ease:"sine.inOut"},4.81);tl.to("#sc2",{opacity:0,x:-60,duration:.38,ease:"power2.in"},8.64);
+tl.fromTo("#sc3",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},8.62);
+tl.fromTo("#ti3",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},8.84);
+tl.fromTo("#ww3",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},8.94);
+tl.fromTo(".r3",{x:-50,opacity:0},{x:0,opacity:1,duration:.35,stagger:.08,ease:"power2.out"},8.97);
+tl.to("#ww3",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},9.62);
+tl.fromTo(".scan3",{top:"6%"},{top:"88%",duration:3.47,yoyo:true,repeat:1,ease:"sine.inOut"},9.22);
+tl.fromTo(".fill3",{scaleX:.08},{scaleX:.92,duration:3.27,ease:"sine.inOut"},9.32);tl.to("#sc3",{opacity:0,x:-60,duration:.38,ease:"power2.in"},12.91);
+tl.fromTo("#sc4",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},12.89);
+tl.fromTo("#ti4",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},13.11);
+tl.fromTo("#ww4",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},13.21);
+tl.fromTo(".r4",{x:-50,opacity:0},{x:0,opacity:1,duration:.35,stagger:.08,ease:"power2.out"},13.24);
+tl.to("#ww4",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},13.89);
+tl.fromTo(".scan4",{top:"6%"},{top:"88%",duration:4.39,yoyo:true,repeat:1,ease:"sine.inOut"},13.49);
+tl.fromTo(".fill4",{scaleX:.08},{scaleX:.92,duration:4.19,ease:"sine.inOut"},13.59);tl.to("#sc4",{opacity:0,x:-60,duration:.38,ease:"power2.in"},18.10);
+tl.fromTo("#sc5",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},18.08);
+tl.fromTo("#ti5",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},18.30);
+tl.fromTo("#ww5",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},18.40);
+tl.fromTo(".r5",{x:-50,opacity:0},{x:0,opacity:1,duration:.35,stagger:.08,ease:"power2.out"},18.43);
+tl.to("#ww5",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},19.08);
+tl.fromTo(".scan5",{top:"6%"},{top:"88%",duration:3.80,yoyo:true,repeat:1,ease:"sine.inOut"},18.68);
+tl.fromTo(".fill5",{scaleX:.08},{scaleX:.92,duration:3.60,ease:"sine.inOut"},18.78);tl.to("#sc5",{opacity:0,x:-60,duration:.38,ease:"power2.in"},22.70);
+tl.fromTo("#sc6",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},22.68);
+tl.fromTo("#ti6",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},22.90);
+tl.fromTo("#ww6",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},23.00);
+tl.fromTo(".r6",{x:-50,opacity:0},{x:0,opacity:1,duration:.35,stagger:.08,ease:"power2.out"},23.03);
+tl.to("#ww6",{y:-10,duration:1.3,yoyo:true,repeat:5,ease:"sine.inOut"},23.68);
+tl.fromTo(".scan6",{top:"6%"},{top:"88%",duration:6.12,yoyo:true,repeat:1,ease:"sine.inOut"},23.28);
+tl.fromTo(".fill6",{scaleX:.08},{scaleX:.92,duration:5.92,ease:"sine.inOut"},23.38);tl.to("#sc6",{opacity:0,x:-60,duration:.38,ease:"power2.in"},29.62);
+tl.fromTo("#sc7",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},29.60);
+tl.fromTo("#ti7",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},29.82);
+tl.fromTo("#ww7",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},29.92);
+tl.fromTo(".r7",{x:-50,opacity:0},{x:0,opacity:1,duration:.35,stagger:.08,ease:"power2.out"},29.95);
+tl.to("#ww7",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},30.60);
+tl.fromTo(".scan7",{top:"6%"},{top:"88%",duration:4.01,yoyo:true,repeat:1,ease:"sine.inOut"},30.20);
+tl.fromTo(".fill7",{scaleX:.08},{scaleX:.92,duration:3.81,ease:"sine.inOut"},30.30);tl.to("#sc7",{opacity:0,x:-60,duration:.38,ease:"power2.in"},34.43);
+tl.fromTo("#sc8",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},34.41);
+tl.fromTo("#ti8",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},34.63);
+tl.fromTo("#ww8",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},34.73);
+tl.fromTo(".r8",{x:-50,opacity:0},{x:0,opacity:1,duration:.35,stagger:.08,ease:"power2.out"},34.76);
+tl.to("#ww8",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},35.41);
+tl.fromTo(".scan8",{top:"6%"},{top:"88%",duration:3.21,yoyo:true,repeat:1,ease:"sine.inOut"},35.01);
+tl.fromTo(".fill8",{scaleX:.08},{scaleX:.92,duration:3.01,ease:"sine.inOut"},35.11);tl.to("#sc8",{opacity:0,x:-60,duration:.38,ease:"power2.in"},38.44);
+tl.fromTo("#sc9",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},38.42);
+tl.fromTo("#ti9",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},38.64);
+tl.fromTo("#ww9",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},38.74);
+tl.fromTo(".r9",{x:-50,opacity:0},{x:0,opacity:1,duration:.35,stagger:.08,ease:"power2.out"},38.77);
+tl.to("#ww9",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},39.42);
+tl.fromTo(".scan9",{top:"6%"},{top:"88%",duration:3.38,yoyo:true,repeat:1,ease:"sine.inOut"},39.02);
+tl.fromTo(".fill9",{scaleX:.08},{scaleX:.92,duration:3.18,ease:"sine.inOut"},39.12);tl.to("#sc9",{opacity:0,x:-60,duration:.38,ease:"power2.in"},42.62);
+tl.fromTo("#sc10",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},42.60);
+tl.fromTo("#ti10",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},42.82);
+tl.fromTo("#ww10",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},42.92);
+tl.fromTo(".r10",{x:-50,opacity:0},{x:0,opacity:1,duration:.35,stagger:.08,ease:"power2.out"},42.95);
+tl.to("#ww10",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},43.60);
+tl.fromTo(".scan10",{top:"6%"},{top:"88%",duration:3.84,yoyo:true,repeat:1,ease:"sine.inOut"},43.20);
+tl.fromTo(".fill10",{scaleX:.08},{scaleX:.92,duration:3.64,ease:"sine.inOut"},43.30);tl.to("#sc10",{opacity:0,x:-60,duration:.38,ease:"power2.in"},47.26);
+tl.fromTo("#sc11",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},47.24);
+tl.fromTo("#ti11",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},47.46);
+tl.fromTo("#ww11",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},47.56);
+tl.fromTo(".r11",{x:-50,opacity:0},{x:0,opacity:1,duration:.35,stagger:.08,ease:"power2.out"},47.59);
+tl.to("#ww11",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},48.24);
+tl.fromTo(".scan11",{top:"6%"},{top:"88%",duration:3.34,yoyo:true,repeat:1,ease:"sine.inOut"},47.84);
+tl.fromTo(".fill11",{scaleX:.08},{scaleX:.92,duration:3.14,ease:"sine.inOut"},47.94);tl.to("#sc11",{opacity:0,x:-60,duration:.38,ease:"power2.in"},51.40);
+tl.fromTo("#sc12",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},51.38);
+tl.fromTo("#ti12",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},51.60);
+tl.fromTo("#ww12",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},51.70);
+tl.fromTo(".r12",{x:-50,opacity:0},{x:0,opacity:1,duration:.35,stagger:.08,ease:"power2.out"},51.73);
+tl.to("#ww12",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},52.38);
+tl.fromTo(".scan12",{top:"6%"},{top:"88%",duration:3.97,yoyo:true,repeat:1,ease:"sine.inOut"},51.98);
+tl.fromTo(".fill12",{scaleX:.08},{scaleX:.92,duration:3.77,ease:"sine.inOut"},52.08);tl.to("#sc12",{opacity:0,x:-60,duration:.38,ease:"power2.in"},56.17);
+tl.fromTo("#sc13",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},56.15);
+tl.fromTo("#ti13",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},56.37);
+tl.fromTo("#ww13",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},56.47);
+tl.fromTo(".r13",{x:-50,opacity:0},{x:0,opacity:1,duration:.35,stagger:.08,ease:"power2.out"},56.50);
+tl.to("#ww13",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},57.15);
+tl.fromTo(".scan13",{top:"6%"},{top:"88%",duration:3.38,yoyo:true,repeat:1,ease:"sine.inOut"},56.75);
+tl.fromTo(".fill13",{scaleX:.08},{scaleX:.92,duration:3.18,ease:"sine.inOut"},56.85);tl.to("#sc13",{opacity:0,x:-60,duration:.38,ease:"power2.in"},60.35);
+tl.fromTo("#sc14",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},60.33);
+tl.fromTo("#ti14",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},60.55);
+tl.fromTo("#ww14",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},60.65);
+tl.fromTo(".r14",{x:-50,opacity:0},{x:0,opacity:1,duration:.35,stagger:.08,ease:"power2.out"},60.68);
+tl.to("#ww14",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},61.33);
+tl.fromTo(".scan14",{top:"6%"},{top:"88%",duration:3.55,yoyo:true,repeat:1,ease:"sine.inOut"},60.93);
+tl.fromTo(".fill14",{scaleX:.08},{scaleX:.92,duration:3.35,ease:"sine.inOut"},61.03);tl.to("#sc14",{opacity:0,x:-60,duration:.38,ease:"power2.in"},64.70);
+tl.fromTo("#sc15",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},64.68);
+tl.fromTo("#ti15",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},64.90);
+tl.fromTo("#ww15",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},65.00);
+tl.fromTo(".r15",{x:-50,opacity:0},{x:0,opacity:1,duration:.35,stagger:.08,ease:"power2.out"},65.03);
+tl.to("#ww15",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},65.68);
+tl.fromTo(".scan15",{top:"6%"},{top:"88%",duration:3.84,yoyo:true,repeat:1,ease:"sine.inOut"},65.28);
+tl.fromTo(".fill15",{scaleX:.08},{scaleX:.92,duration:3.64,ease:"sine.inOut"},65.38);tl.to("#sc15",{opacity:0,x:-60,duration:.38,ease:"power2.in"},69.34);
+tl.fromTo("#sc16",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},69.32);
+tl.fromTo("#ti16",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},69.54);
+tl.fromTo("#ww16",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},69.64);
+tl.fromTo(".r16",{x:-50,opacity:0},{x:0,opacity:1,duration:.35,stagger:.08,ease:"power2.out"},69.67);
+tl.to("#ww16",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},70.32);
+tl.fromTo(".scan16",{top:"6%"},{top:"88%",duration:3.43,yoyo:true,repeat:1,ease:"sine.inOut"},69.92);
+tl.fromTo(".fill16",{scaleX:.08},{scaleX:.92,duration:3.23,ease:"sine.inOut"},70.02);tl.to("#sc16",{opacity:0,x:-60,duration:.38,ease:"power2.in"},73.57);
+tl.fromTo("#sc17",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},73.55);
+tl.fromTo("#ti17",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},73.77);
+tl.fromTo("#ww17",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},73.87);
+tl.fromTo(".r17",{x:-50,opacity:0},{x:0,opacity:1,duration:.35,stagger:.08,ease:"power2.out"},73.90);
+tl.to("#ww17",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},74.55);
+tl.fromTo(".scan17",{top:"6%"},{top:"88%",duration:3.92,yoyo:true,repeat:1,ease:"sine.inOut"},74.15);
+tl.fromTo(".fill17",{scaleX:.08},{scaleX:.92,duration:3.72,ease:"sine.inOut"},74.25);tl.to("#sc17",{opacity:0,x:-60,duration:.38,ease:"power2.in"},78.29);
+tl.fromTo("#sc18",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},78.27);
+tl.fromTo("#ti18",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},78.49);
+tl.fromTo("#ww18",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},78.59);
+tl.fromTo(".r18",{x:-50,opacity:0},{x:0,opacity:1,duration:.35,stagger:.08,ease:"power2.out"},78.62);
+tl.to("#ww18",{y:-10,duration:1.3,yoyo:true,repeat:2,ease:"sine.inOut"},79.27);
+tl.fromTo(".scan18",{top:"6%"},{top:"88%",duration:2.54,yoyo:true,repeat:1,ease:"sine.inOut"},78.87);
+tl.fromTo(".fill18",{scaleX:.08},{scaleX:.92,duration:2.34,ease:"sine.inOut"},78.97);tl.to("#sc18",{opacity:0,x:-60,duration:.38,ease:"power2.in"},81.63);
+tl.fromTo("#sc19",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},81.61);
+tl.fromTo("#ti19",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},81.83);
+tl.fromTo("#ww19",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},81.93);
+tl.fromTo(".r19",{x:-50,opacity:0},{x:0,opacity:1,duration:.35,stagger:.08,ease:"power2.out"},81.96);
+tl.to("#ww19",{y:-10,duration:1.3,yoyo:true,repeat:2,ease:"sine.inOut"},82.61);
+tl.fromTo(".scan19",{top:"6%"},{top:"88%",duration:2.62,yoyo:true,repeat:1,ease:"sine.inOut"},82.21);
+tl.fromTo(".fill19",{scaleX:.08},{scaleX:.92,duration:2.42,ease:"sine.inOut"},82.31);tl.to("#sc19",{opacity:0,x:-60,duration:.38,ease:"power2.in"},85.05);
+tl.fromTo("#sc20",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},85.03);
+tl.fromTo("#ti20",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},85.25);
+tl.fromTo("#ww20",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},85.35);
+tl.fromTo(".r20",{x:-50,opacity:0},{x:0,opacity:1,duration:.35,stagger:.08,ease:"power2.out"},85.38);
+tl.to("#ww20",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},86.03);
+tl.fromTo(".scan20",{top:"6%"},{top:"88%",duration:3.30,yoyo:true,repeat:1,ease:"sine.inOut"},85.63);
+tl.fromTo(".fill20",{scaleX:.08},{scaleX:.92,duration:3.10,ease:"sine.inOut"},85.73);tl.to("#sc20",{opacity:0,x:-60,duration:.38,ease:"power2.in"},89.15);
+tl.fromTo("#sc21",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},89.13);
+tl.fromTo("#ti21",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},89.35);
+tl.fromTo("#ww21",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},89.45);
+tl.fromTo(".r21",{x:-50,opacity:0},{x:0,opacity:1,duration:.35,stagger:.08,ease:"power2.out"},89.48);
+tl.to("#ww21",{y:-10,duration:1.3,yoyo:true,repeat:2,ease:"sine.inOut"},90.13);
+tl.fromTo(".scan21",{top:"6%"},{top:"88%",duration:2.75,yoyo:true,repeat:1,ease:"sine.inOut"},89.73);
+tl.fromTo(".fill21",{scaleX:.08},{scaleX:.92,duration:2.55,ease:"sine.inOut"},89.83);tl.to("#sc21",{opacity:0,x:-60,duration:.38,ease:"power2.in"},92.70);
+tl.fromTo("#sc22",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},92.68);
+tl.fromTo("#ti22",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},92.90);
+tl.fromTo("#ww22",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},93.00);
+tl.fromTo(".r22",{x:-50,opacity:0},{x:0,opacity:1,duration:.35,stagger:.08,ease:"power2.out"},93.03);
+tl.to("#ww22",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},93.68);
+tl.fromTo(".scan22",{top:"6%"},{top:"88%",duration:3.93,yoyo:true,repeat:1,ease:"sine.inOut"},93.28);
+tl.fromTo(".fill22",{scaleX:.08},{scaleX:.92,duration:3.73,ease:"sine.inOut"},93.38);tl.to("#sc22",{opacity:0,x:-60,duration:.38,ease:"power2.in"},97.43);
+tl.fromTo("#sc23",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},97.41);
+tl.fromTo("#ti23",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},97.63);
+tl.fromTo("#ww23",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},97.73);
+tl.fromTo(".r23",{x:-50,opacity:0},{x:0,opacity:1,duration:.35,stagger:.08,ease:"power2.out"},97.76);
+tl.to("#ww23",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},98.41);
+tl.fromTo(".scan23",{top:"6%"},{top:"88%",duration:3.97,yoyo:true,repeat:1,ease:"sine.inOut"},98.01);
+tl.fromTo(".fill23",{scaleX:.08},{scaleX:.92,duration:3.77,ease:"sine.inOut"},98.11);tl.to("#sc23",{opacity:0,x:-60,duration:.38,ease:"power2.in"},102.20);
+tl.fromTo("#sc24",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},102.18);
+tl.fromTo("#ti24",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},102.40);
+tl.fromTo("#ww24",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},102.50);
+tl.fromTo(".r24",{x:-50,opacity:0},{x:0,opacity:1,duration:.35,stagger:.08,ease:"power2.out"},102.53);
+tl.to("#ww24",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},103.18);
+tl.fromTo(".scan24",{top:"6%"},{top:"88%",duration:3.42,yoyo:true,repeat:1,ease:"sine.inOut"},102.78);
+tl.fromTo(".fill24",{scaleX:.08},{scaleX:.92,duration:3.22,ease:"sine.inOut"},102.88);tl.to("#sc24",{opacity:0,x:-60,duration:.38,ease:"power2.in"},106.42);
+tl.fromTo("#sc25",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},106.40);
+tl.fromTo("#ti25",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},106.62);
+tl.fromTo("#ww25",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},106.72);
+tl.fromTo(".r25",{x:-50,opacity:0},{x:0,opacity:1,duration:.35,stagger:.08,ease:"power2.out"},106.75);
+tl.to("#ww25",{y:-10,duration:1.3,yoyo:true,repeat:2,ease:"sine.inOut"},107.40);
+tl.fromTo(".scan25",{top:"6%"},{top:"88%",duration:2.58,yoyo:true,repeat:1,ease:"sine.inOut"},107.00);
+tl.fromTo(".fill25",{scaleX:.08},{scaleX:.92,duration:2.38,ease:"sine.inOut"},107.10);tl.to("#sc25",{opacity:0,x:-60,duration:.38,ease:"power2.in"},109.80);
+tl.fromTo("#sc26",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},109.78);
+tl.fromTo("#ti26",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},110.00);
+tl.fromTo("#ww26",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},110.10);
+tl.fromTo(".r26",{x:-50,opacity:0},{x:0,opacity:1,duration:.35,stagger:.08,ease:"power2.out"},110.13);
+tl.to("#ww26",{y:-10,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},110.78);
+tl.fromTo(".scan26",{top:"6%"},{top:"88%",duration:3.97,yoyo:true,repeat:1,ease:"sine.inOut"},110.38);
+tl.fromTo(".fill26",{scaleX:.08},{scaleX:.92,duration:3.77,ease:"sine.inOut"},110.48);tl.to("#sc26",{opacity:0,x:-60,duration:.38,ease:"power2.in"},114.57);
+tl.fromTo("#sc27",{opacity:0,x:60},{opacity:1,x:0,duration:.4,ease:"power2.out"},114.55);
+tl.fromTo("#ti27",{y:-46,opacity:0,scale:.85},{y:0,opacity:1,scale:1,duration:.45,ease:"back.out(1.9)"},114.77);
+tl.fromTo("#ww27",{y:70,opacity:0,scale:.97},{y:0,opacity:1,scale:1,duration:.5,ease:"power3.out"},114.87);
+tl.fromTo(".r27",{x:-50,opacity:0},{x:0,opacity:1,duration:.35,stagger:.08,ease:"power2.out"},114.90);
+tl.to("#ww27",{y:-10,duration:1.3,yoyo:true,repeat:5,ease:"sine.inOut"},115.55);
+tl.fromTo(".scan27",{top:"6%"},{top:"88%",duration:6.47,yoyo:true,repeat:1,ease:"sine.inOut"},115.15);
+tl.fromTo(".fill27",{scaleX:.08},{scaleX:.92,duration:6.27,ease:"sine.inOut"},115.25);
+window.__timelines["main"]=tl;tl.seek(0);
+</script></body></html>

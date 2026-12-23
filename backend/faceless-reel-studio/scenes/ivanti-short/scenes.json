@@ -1,0 +1,254 @@
+[
+ {
+  "sentence": "पासवर्ड नहीं, ऐप की चाबी चोरी हुई!",
+  "subtitle": "Password nahi, app ki chabi chori hui!",
+  "cap": "Password nahi, <b>app ki chabi</b> chori hui!",
+  "title": "APP KI CHABI CHORI",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"APP KI CHABI CHORI\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: glowing app key pulled out of a terminal lock by a red neon hook, key swings and sparks fly. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "key",
+  "kind": "key+warn+r0"
+ },
+ {
+  "sentence": "किसी कर्मचारी ने लॉगिन ही नहीं किया।",
+  "subtitle": "Kisi employee ne login hi nahi kiya.",
+  "cap": "Kisi employee ne <b>login hi nahi</b> kiya.",
+  "title": "LOGIN HI NAHI KIYA",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"LOGIN HI NAHI KIYA\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: empty office chair slides away from a dark terminal while data streams flow behind it. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "user",
+  "kind": "user+info+r1"
+ },
+ {
+  "sentence": "फिर भी हमलावर मेलबॉक्स तक पहुँच गया!",
+  "subtitle": "Phir bhi attacker mailbox tak pahunch gaya!",
+  "cap": "Phir bhi attacker <b>mailbox tak</b> pahunch gaya!",
+  "title": "PHIR BHI MAILBOX TAK",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"PHIR BHI MAILBOX TAK\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: red neon path draws itself across the frame from an app icon into an opening mailbox. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "mail",
+  "kind": "mail+arrow+r2"
+ },
+ {
+  "sentence": "ये है इवांटी स्टॉर्म-तीन चार दो नौ अभियान।",
+  "subtitle": "Ye hai Ivanti Storm-3429 campaign.",
+  "cap": "Ye hai Ivanti <b>Storm-3429</b> campaign.",
+  "title": "STORM-3429",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"STORM-3429\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: neon storm cloud swirls over a server building, number 3429 counts up and glows. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "cloud",
+  "kind": "cloud+info+r0"
+ },
+ {
+  "sentence": "ये गतिविधि उन्नीस दिसंबर से चल रही थी।",
+  "subtitle": "Ye activity 19 December se chal rahi thi.",
+  "cap": "Ye activity <b>19 December</b> se chal rahi thi.",
+  "title": "19 DECEMBER SE",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"19 DECEMBER SE\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: calendar pages flip fast and stop on 19 December with a red ring pulsing around the date. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "calendar",
+  "kind": "calendar+arrow+r1"
+ },
+ {
+  "sentence": "निशाना बने ऐप इंटीग्रेशन और सर्विस प्रिंसिपल।",
+  "subtitle": "Nishana bane app integration aur service principal.",
+  "cap": "Nishana bane <b>app integration</b> aur service principal.",
+  "title": "NISHANA: APP INTEGRATION",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"NISHANA: APP INTEGRATION\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: crosshair locks onto connected app nodes one by one, each node flashes red. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "target",
+  "kind": "target+info+r2"
+ },
+ {
+  "sentence": "ये इंटीग्रेशन एंट्रा आईडी के अंदर बने थे।",
+  "subtitle": "Ye integration Entra ID ke andar bane the.",
+  "cap": "Ye integration <b>Entra ID</b> ke andar bane the.",
+  "title": "ENTRA ID KE ANDAR",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"ENTRA ID KE ANDAR\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: camera zooms through a glowing identity gate into a tenant map of connected apps. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "door",
+  "kind": "door+arrow+r0"
+ },
+ {
+  "sentence": "चाबियों से माइक्रोसॉफ्ट ग्राफ तक पहुँच बनी।",
+  "subtitle": "Chabiyon se Microsoft Graph tak pahunch bani.",
+  "cap": "Chabiyon se <b>Microsoft Graph</b> tak pahunch bani.",
+  "title": "GRAPH TAK PAHUNCH",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"GRAPH TAK PAHUNCH\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: key turns in a lock and a web of mail, calendar and file nodes lights up in sequence. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "graph",
+  "kind": "graph+info+r1"
+ },
+ {
+  "sentence": "मेलबॉक्स खोजे गए, ईमेल के अंदर झाँका गया।",
+  "subtitle": "Mailbox search hue, email ke andar jhaanka gaya.",
+  "cap": "<b>Mailbox search</b> hue, email ke andar jhaanka gaya.",
+  "title": "MAILBOX SEARCH",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"MAILBOX SEARCH\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: magnifying scan line sweeps over envelope rows, envelopes open one after another. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "search",
+  "kind": "search+arrow+r2"
+ },
+ {
+  "sentence": "लंबे समय तक टिके रहने का रास्ता भी बना।",
+  "subtitle": "Lambe samay tak tike rehne ka raasta bhi bana.",
+  "cap": "<b>Lambe samay tak tike rehne</b> ka raasta bhi bana.",
+  "title": "PERSISTENCE",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"PERSISTENCE\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: a second hidden door builds itself brick by brick behind the main gate. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "ghost",
+  "kind": "ghost+info+r0"
+ },
+ {
+  "sentence": "इवांटी ने अपनी क्लाउड सेवा ऑफलाइन कर दी।",
+  "subtitle": "Ivanti ne apni cloud service offline kar di.",
+  "cap": "Ivanti ne apni cloud service <b>offline kar di</b>.",
+  "title": "SERVICE OFFLINE",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"SERVICE OFFLINE\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: server lights switch off row by row, a big offline switch flips down. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "server",
+  "kind": "server+arrow+r1"
+ },
+ {
+  "sentence": "संदिग्ध लॉगिन हांगकांग, चीन और सिंगापुर से दिखे।",
+  "subtitle": "Suspicious login Hong Kong, China, Singapore se dikhe.",
+  "cap": "Suspicious login <b>Hong Kong, China, Singapore</b> se dikhe.",
+  "title": "TEEN JAGAH SE LOGIN",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"TEEN JAGAH SE LOGIN\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: world map with three red pins dropping in and arcs connecting to one server. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "pin",
+  "kind": "pin+info+r2"
+ },
+ {
+  "sentence": "सिर्फ़ कुछ ग्राहक प्रभावित हो सकते हैं।",
+  "subtitle": "Sirf kuch customers affected ho sakte hain.",
+  "cap": "Sirf <b>kuch customers</b> affected ho sakte hain.",
+  "title": "KUCH CUSTOMERS",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"KUCH CUSTOMERS\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: crowd of building icons, only a handful glow red while the rest stay blue. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "store",
+  "kind": "store+arrow+r0"
+ },
+ {
+  "sentence": "ज़ीरो-डे कमज़ोरी का कोई सबूत नहीं है।",
+  "subtitle": "Zero-day ka saboot nahi hai.",
+  "cap": "<b>Zero-day ka saboot nahi</b> hai.",
+  "title": "ZERO-DAY SABOOT NAHI",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"ZERO-DAY SABOOT NAHI\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: cracked-door icon gets a cross mark, then a key icon slides in beside it. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "cross",
+  "kind": "cross+info+r1"
+ },
+ {
+  "sentence": "दरवाज़ा नहीं टूटा, चाबी का गलत इस्तेमाल हुआ।",
+  "subtitle": "Darwaza nahi toota, chabi ka galat istemal hua.",
+  "cap": "Darwaza nahi toota, <b>chabi ka galat istemal</b> hua.",
+  "title": "DARWAZA NAHI, CHABI",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"DARWAZA NAHI, CHABI\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: intact neon door opens smoothly as a copied key turns in its lock. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "lock",
+  "kind": "lock+warn+r2"
+ },
+ {
+  "sentence": "सर्विस प्रिंसिपल मतलब ऐप की अपनी पहचान।",
+  "subtitle": "Service principal matlab app ki apni pehchan.",
+  "cap": "Service principal matlab <b>app ki apni pehchan</b>.",
+  "title": "SERVICE PRINCIPAL KYA?",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"SERVICE PRINCIPAL KYA?\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: app icon grows an ID card badge that stamps itself with a check mark. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "card",
+  "kind": "card+info+r0"
+ },
+ {
+  "sentence": "चाबी जिसके पास, सिस्टम उसे असली ऐप समझता है।",
+  "subtitle": "Chabi jiske paas, system use asli app samajhta hai.",
+  "cap": "Chabi jiske paas, system use <b>asli app samajhta</b> hai.",
+  "title": "CHABI = ASLI APP?",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"CHABI = ASLI APP?\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: two identical app figures, gate scanner turns green for the one holding the key. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "check",
+  "kind": "check+arrow+r1"
+ },
+ {
+  "sentence": "माइक्रोसॉफ्ट ने इसे संदिग्ध एआई-सहायता वाला अभियान कहा।",
+  "subtitle": "Microsoft ne ise suspected AI-assisted campaign kaha.",
+  "cap": "Microsoft ne ise <b>suspected AI-assisted</b> campaign kaha.",
+  "title": "AI-ASSISTED?",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"AI-ASSISTED?\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: robot arm speeds up a conveyor of recon steps, question mark badge pops above it. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "robot",
+  "kind": "robot+info+r2"
+ },
+ {
+  "sentence": "एआई ने चाबी नहीं बनाई, इस्तेमाल तेज़ किया।",
+  "subtitle": "AI ne chabi nahi banayi, istemal tez kiya.",
+  "cap": "AI ne chabi nahi banayi, <b>istemal tez kiya</b>.",
+  "title": "AI NE TEZ KIYA",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"AI NE TEZ KIYA\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: speedometer needle climbs while a key races along a neon track. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "bolt",
+  "kind": "bolt+arrow+r0"
+ },
+ {
+  "sentence": "टू-फ़ैक्टर इंसान को बचाता है, ऐप सीक्रेट को नहीं।",
+  "subtitle": "Two-factor insaan ko bachata hai, app secret ko nahi.",
+  "cap": "Two-factor insaan ko bachata hai, <b>app secret ko nahi</b>.",
+  "title": "2FA APP KO NAHI",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"2FA APP KO NAHI\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: shield covers a person icon, then slides away leaving an exposed app key blinking. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "shield",
+  "kind": "shield+info+r1"
+ },
+ {
+  "sentence": "पुराने ऐप हटाए नहीं, तो चाबियाँ ज़िंदा रहती हैं।",
+  "subtitle": "Purane app hataye nahi, to chabiyan zinda rehti hain.",
+  "cap": "Purane app hataye nahi, to <b>chabiyan zinda</b> rehti hain.",
+  "title": "PURANI CHABI ZINDA",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"PURANI CHABI ZINDA\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: dusty old app icons fade but their keys keep glowing and pulsing. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "key",
+  "kind": "key+arrow+r2"
+ },
+ {
+  "sentence": "आज ही अपने ऐप इंटीग्रेशन की सूची बनाओ।",
+  "subtitle": "Aaj hi app integration ki list banao.",
+  "cap": "Aaj hi <b>app integration ki list</b> banao.",
+  "title": "AAJ HI KARO",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"AAJ HI KARO\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: checklist writes itself line by line, each app row gets ticked. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "list",
+  "kind": "list+info+r0"
+ },
+ {
+  "sentence": "जो ऐप इस्तेमाल नहीं हो रहा, उसे हटाओ।",
+  "subtitle": "Jo app use nahi ho raha, use hatao.",
+  "cap": "Jo app use nahi ho raha, <b>use hatao</b>.",
+  "title": "UNUSED APP HATAO",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"UNUSED APP HATAO\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: unused app icons get dragged into a delete bin, bin lid slams shut. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "stop",
+  "kind": "stop+arrow+r1"
+ },
+ {
+  "sentence": "हर ऐप को सिर्फ़ उतनी पहुँच दो जितनी ज़रूरी है।",
+  "subtitle": "Har app ko sirf utni pahunch do jitni zaroori hai.",
+  "cap": "Har app ko <b>sirf utni pahunch</b> do jitni zaroori hai.",
+  "title": "SIRF UTNI PAHUNCH",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"SIRF UTNI PAHUNCH\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: permission sliders slide down one by one until only the needed one stays up. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "gear",
+  "kind": "gear+info+r2"
+ },
+ {
+  "sentence": "चाबी कोड या चैट में नहीं, वॉल्ट में रखो।",
+  "subtitle": "Chabi code ya chat mein nahi, vault mein rakho.",
+  "cap": "Chabi code ya chat mein nahi, <b>vault mein rakho</b>.",
+  "title": "CHABI VAULT MEIN",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"CHABI VAULT MEIN\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: keys fly from chat bubbles into a heavy vault door that locks with a spin. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "box",
+  "kind": "box+arrow+r0"
+ },
+ {
+  "sentence": "सर्विस प्रिंसिपल के लॉगिन पर नज़र रखो।",
+  "subtitle": "Service principal ke login par nazar rakho.",
+  "cap": "Service principal ke <b>login par nazar</b> rakho.",
+  "title": "LOGIN PAR NAZAR",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"LOGIN PAR NAZAR\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: radar sweep circles a login log, one strange entry flashes amber. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "eye",
+  "kind": "eye+info+r1"
+ },
+ {
+  "sentence": "शक हो तो चाबी बंद करके नई बनाओ।",
+  "subtitle": "Shak ho to chabi band karke nayi banao.",
+  "cap": "Shak ho to chabi band karke <b>nayi banao</b>.",
+  "title": "SHAK HO TOH BADLO",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"SHAK HO TOH BADLO\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: old key snaps, a fresh key forges itself glowing and slots into the lock. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "update",
+  "kind": "update+arrow+r2"
+ },
+ {
+  "sentence": "पूरी जानकारी हमारी लंबी वीडियो में देखो, कमेंट में लिखो इंटीग्रेशन।",
+  "subtitle": "Poori jaankari long video mein dekho, comment mein likho INTEGRATION.",
+  "cap": "Poori jaankari long video mein dekho, comment mein likho <b>INTEGRATION</b>.",
+  "title": "POORI BAAT LONG VIDEO MEIN",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + IVANTI STORM-3429 tag, bada bold title \"POORI BAAT LONG VIDEO MEIN\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: phone frame zooms in, comment box types INTEGRATION letter by letter, subscribe badge pops. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "phone",
+  "kind": "phone+info+r0"
+ }
+]

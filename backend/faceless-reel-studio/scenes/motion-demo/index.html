@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:Cond;src:url(fonts/NotoSansDisplay-CondensedBold.ttf)}
+@font-face{font-family:SerifIt;src:url(fonts/NotoSerifDisplay-Italic.ttf)}
+@font-face{font-family:Sans;src:url(fonts/NotoSans-Regular.ttf)}
+@font-face{font-family:SansB;src:url(fonts/NotoSans-Bold.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#FFF6E9;font-family:Sans,sans-serif}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(900px 700px at 85% 8%,#FFE8C2 0%,#FFF6E9 55%),#FFF6E9;color:#1F1B16}
+.clip{position:absolute;inset:0}
+#progress{position:absolute;top:0;left:0;height:14px;width:1080px;background:#F97316;transform-origin:left;z-index:50}
+#badge{position:absolute;top:56px;left:56px;z-index:50;font-family:SansB;font-size:34px;letter-spacing:2px}
+#badge i{display:inline-block;width:22px;height:22px;border-radius:50%;background:#F97316;margin-right:14px}
+#topic{position:absolute;top:56px;right:56px;z-index:50;font-family:SansB;font-size:30px;color:#B45309;background:#FDE68A;padding:12px 26px;border-radius:999px}
+.decor{position:absolute;border:5px dashed #F5C97B;border-radius:50%;opacity:.7}
+.big{font-family:Cond;text-transform:uppercase;line-height:.95;letter-spacing:-1px}
+.serif{font-family:SerifIt;font-style:italic}
+.orange{color:#F97316}.red{color:#EF4444}.green{color:#16A34A}
+.card{position:absolute;background:#fff;border-radius:36px;box-shadow:0 30px 60px rgba(120,72,20,.18);padding:36px}
+.pill{display:inline-block;border-radius:999px;padding:14px 34px;font-family:SansB}
+.caption{position:absolute;top:1300px;left:70px;right:70px;text-align:center;z-index:40}
+.caption span{display:inline-block;background:#1F1B16;color:#FFF6E9;font-family:SansB;font-size:44px;line-height:1.25;padding:22px 38px;border-radius:28px}
+.caption b{color:#FACC15}
+.scene{position:absolute;inset:0;opacity:0}
+.center{text-align:center}
+.lock{font-size:90px}
+.dots{font-family:SansB;letter-spacing:10px;font-size:54px}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="40.5" data-width="1080" data-height="1920">
+<div id="progress"></div>
+<div id="badge"><i></i>AIVI DARKNET</div>
+<div id="topic">PASSWORD SAFETY</div>
+<div class="decor" style="width:520px;height:520px;right:-220px;top:220px"></div>
+<div class="decor" style="width:360px;height:360px;left:-170px;bottom:300px"></div>
+
+<!-- S1 hook -->
+<section class="scene clip" id="sc1" data-start="0" data-duration="3.9" data-track-index="0">
+  <div class="center" style="margin-top:300px">
+    <div class="big" id="s1a" style="font-size:150px">Ek hi</div>
+    <div class="big orange" id="s1b" style="font-size:215px">Password</div>
+    <div class="serif" id="s1c" style="font-size:96px;margin-top:18px">har jagah use karte ho?</div>
+  </div>
+  <div class="card" id="s1key" style="left:290px;top:1030px;width:500px;text-align:center;transform:rotate(-3deg)">
+    <div style="font-size:120px">🔑</div>
+    <div class="dots">••••••••</div>
+    <div style="font-family:SansB;font-size:36px;color:#B45309;margin-top:10px">EK CHHAABI • SAARE TAALE</div>
+  </div>
+  <div class="caption"><span>Ek hi <b>password</b>, har jagah?</span></div>
+</section>
+
+<!-- S2 leak -->
+<section class="scene clip" id="sc2" data-start="3.884" data-duration="4.77" data-track-index="0">
+  <div class="center" style="margin-top:260px">
+    <div class="serif" id="s2a" style="font-size:100px">socho zara…</div>
+    <div class="big" id="s2b" style="font-size:150px;margin-top:10px">Password <span class="red">Leak!</span></div>
+  </div>
+  <div class="card" id="s2browser" style="left:140px;top:760px;width:800px;transform:rotate(2deg)">
+    <div style="display:flex;gap:14px;align-items:center"><span style="width:26px;height:26px;border-radius:50%;background:#EF4444"></span><span style="width:26px;height:26px;border-radius:50%;background:#FACC15"></span><span style="width:26px;height:26px;border-radius:50%;background:#22C55E"></span><span style="margin-left:18px;background:#FFF1DC;border-radius:999px;padding:10px 30px;font-family:SansB;font-size:34px">koi-website.com</span></div>
+    <div style="margin-top:44px;font-family:SansB;font-size:42px">Login</div>
+    <div style="margin-top:22px;background:#FFF6E9;border:3px solid #F5C97B;border-radius:20px;padding:24px 30px;font-size:40px">tum@email.com</div>
+    <div style="margin-top:20px;background:#FFF6E9;border:3px solid #EF4444;border-radius:20px;padding:24px 30px" class="dots">••••••••</div>
+  </div>
+  <div id="s2stamp" class="pill" style="position:absolute;right:90px;top:1180px;background:#EF4444;color:#fff;font-size:54px;transform:rotate(-10deg)">LEAK HO GAYA!</div>
+  <div class="caption"><span>Ek website se password <b>leak</b> ho gaya</span></div>
+</section>
+
+<!-- S3 hacker tries email -->
+<section class="scene clip" id="sc3" data-start="8.653" data-duration="4.64" data-track-index="0">
+  <div class="center" style="margin-top:260px">
+    <div class="big" id="s3a" style="font-size:140px">Hacker wahi</div>
+    <div class="big orange" id="s3b" style="font-size:170px">Email par</div>
+    <div class="serif" id="s3c" style="font-size:84px">try karega…</div>
+  </div>
+  <div class="card" id="s3hacker" style="left:90px;top:880px;width:400px;text-align:center;transform:rotate(-4deg)">
+    <div style="font-size:150px">🥷</div>
+    <div style="font-family:SansB;font-size:38px">HACKER</div>
+  </div>
+  <div class="card" id="s3mail" style="right:90px;top:880px;width:430px;text-align:center;transform:rotate(3deg)">
+    <div style="font-size:130px">✉️</div>
+    <div class="dots" style="font-size:44px">••••••••</div>
+    <div id="s3lock" class="lock">🔒</div>
+  </div>
+  <div class="caption"><span>Hacker wahi password <b>email</b> par try karega</span></div>
+</section>
+
+<!-- S4 all accounts -->
+<section class="scene clip" id="sc4" data-start="13.289" data-duration="5.06" data-track-index="0">
+  <div class="center" style="margin-top:250px">
+    <div class="big" id="s4a" style="font-size:150px">Ek-ek karke</div>
+    <div class="big red" id="s4b" style="font-size:185px">Saare Account</div>
+    <div class="serif" id="s4c" style="font-size:88px">khul jayenge!</div>
+  </div>
+  <div class="card s4card" style="left:80px;top:900px;width:290px;text-align:center;transform:rotate(-4deg)"><div style="font-size:110px">🏦</div><div style="font-family:SansB;font-size:40px">BANK</div><div class="lock s4lock">🔓</div></div>
+  <div class="card s4card" style="left:395px;top:850px;width:290px;text-align:center;transform:rotate(2deg)"><div style="font-size:110px">📸</div><div style="font-family:SansB;font-size:40px">INSTAGRAM</div><div class="lock s4lock">🔓</div></div>
+  <div class="card s4card" style="right:80px;top:900px;width:290px;text-align:center;transform:rotate(5deg)"><div style="font-size:110px">🛒</div><div style="font-family:SansB;font-size:40px">SHOPPING</div><div class="lock s4lock">🔓</div></div>
+  <div class="caption"><span>Bank, Instagram — <b>saare account</b> khulenge</span></div>
+</section>
+
+<!-- S5 master key -->
+<section class="scene clip" id="sc5" data-start="18.352" data-duration="5.14" data-track-index="0">
+  <div class="center" style="margin-top:260px">
+    <div class="serif" id="s5a" style="font-size:92px">email toh hai</div>
+    <div class="big orange" id="s5b" style="font-size:195px">Master Chaabi</div>
+  </div>
+  <div class="card" id="s5key" style="left:240px;top:800px;width:600px;text-align:center;transform:rotate(-2deg)">
+    <div style="font-size:170px">🗝️</div>
+    <div style="font-family:SansB;font-size:44px">RESET PASSWORD?</div>
+    <div class="pill" style="background:#F97316;color:#fff;font-size:42px;margin-top:24px">HAAN, BHEJO ✉️</div>
+  </div>
+  <div class="caption"><span>Email se har password <b>reset</b> ho sakta hai</span></div>
+</section>
+
+<!-- S6 solution -->
+<section class="scene clip" id="sc6" data-start="23.495" data-duration="4.64" data-track-index="0">
+  <div class="center" style="margin-top:260px">
+    <div class="big green" id="s6a" style="font-size:185px">Hal Aasan Hai</div>
+    <div class="serif" id="s6b" style="font-size:88px">bas do kaam karo</div>
+  </div>
+  <div class="card" id="s6list" style="left:130px;top:800px;width:820px;transform:rotate(-1.5deg)">
+    <div class="s6row" style="font-family:SansB;font-size:52px;padding:26px 10px">✅ Har account ka <span class="orange">alag</span> password</div>
+    <div class="s6row" style="font-family:SansB;font-size:52px;padding:26px 10px;border-top:3px dashed #F5C97B">✅ <span class="orange">Lamba</span> password — 14+ characters</div>
+  </div>
+  <div class="caption"><span>Har account ka <b>alag, lamba</b> password rakho</span></div>
+</section>
+
+<!-- S7 manager + 2FA -->
+<section class="scene clip" id="sc7" data-start="28.134" data-duration="4.55" data-track-index="0">
+  <div class="center" style="margin-top:250px">
+    <div class="big" id="s7a" style="font-size:150px">Password Manager</div>
+    <div class="big orange" id="s7b" style="font-size:170px">+ 2-Factor ON</div>
+  </div>
+  <div class="card" id="s7vault" style="left:90px;top:880px;width:420px;text-align:center;transform:rotate(-3deg)">
+    <div style="font-size:140px">🛡️</div>
+    <div style="font-family:SansB;font-size:40px" class="green">SAFE VAULT</div>
+  </div>
+  <div class="card" id="s7phone" style="right:90px;top:880px;width:420px;text-align:center;transform:rotate(3deg)">
+    <div style="font-size:120px">📱</div>
+    <div class="dots" style="font-size:58px;color:#F97316">4 8 2 9</div>
+    <div style="font-family:SansB;font-size:38px">OTP CODE</div>
+  </div>
+  <div class="caption"><span>Password manager + <b>2-factor</b> on kar do</span></div>
+</section>
+
+<!-- S8 CTA -->
+<section class="scene clip" id="sc8" data-start="32.686" data-duration="7.81" data-track-index="0">
+  <div class="center" style="margin-top:280px">
+    <div class="serif" id="s8a" style="font-size:96px">tum kitne account mein</div>
+    <div class="big orange" id="s8b" style="font-size:190px">Ek Hi Password</div>
+    <div class="big" id="s8c" style="font-size:130px">use karte ho?</div>
+  </div>
+  <div class="card" id="s8comment" style="left:190px;top:1020px;width:700px;text-align:center;transform:rotate(-2deg)">
+    <div style="font-size:110px">💬</div>
+    <div style="font-family:SansB;font-size:52px">Comment mein batao 👇</div>
+  </div>
+  <div id="s8end" class="center" style="position:absolute;left:0;right:0;top:1450px">
+    <div class="pill" style="background:#1F1B16;color:#FFF6E9;font-size:48px">● AIVI DARKNET — Follow karo</div>
+  </div>
+  <div class="caption"><span>Tum kitne account mein <b>ek hi password</b> use karte ho?</span></div>
+</section>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({paused:true});
+const starts=[0.3,3.884,8.653,13.289,18.352,23.495,28.134,32.686];
+tl.fromTo("#progress",{scaleX:0},{scaleX:1,duration:40.5,ease:"none"},0);
+for(let i=1;i<=8;i++){
+  const s=starts[i-1]-0.3;
+  tl.fromTo("#sc"+i,{opacity:0,filter:"blur(14px)",scale:1.04},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},s);
+  if(i<8) tl.to("#sc"+i,{opacity:0,filter:"blur(12px)",scale:.97,duration:.35,ease:"power2.in"},starts[i]-0.35);
+}
+function slam(sel,t){tl.fromTo(sel,{y:90,opacity:0,scale:.7},{y:0,opacity:1,scale:1,duration:.55,ease:"back.out(1.9)"},t);}
+function pop(sel,t){tl.fromTo(sel,{scale:.5,opacity:0},{scale:1,opacity:1,duration:.5,ease:"back.out(2.2)"},t);}
+function slide(sel,t,x){tl.fromTo(sel,{x:x,opacity:0},{x:0,opacity:1,duration:.6,ease:"power3.out"},t);}
+// S1
+slam("#s1a",0.3); slam("#s1b",0.75); slide("#s1c",1.25,-120); pop("#s1key",1.7);
+tl.to("#s1key",{y:-18,duration:1.1,yoyo:true,repeat:1,ease:"sine.inOut"},2.2);
+// S2
+slide("#s2a",3.9,-140); slam("#s2b",4.6); slide("#s2browser",5.3,160);
+tl.fromTo("#s2stamp",{scale:2.2,opacity:0,rotate:-24},{scale:1,opacity:1,rotate:-10,duration:.4,ease:"power4.in"},6.6);
+// S3
+slam("#s3a",8.7); slam("#s3b",9.3); slide("#s3c",9.9,120); slide("#s3hacker",10.2,-200); slide("#s3mail",10.5,200);
+tl.to("#s3lock",{x:-10,duration:.07,yoyo:true,repeat:7},11.4);
+// S4
+slam("#s4a",13.35); slam("#s4b",14.0); slide("#s4c",14.7,-120);
+document.querySelectorAll(".s4card").forEach((el,i)=>{tl.fromTo(el,{y:220,opacity:0},{y:0,opacity:1,duration:.55,ease:"back.out(1.6)"},15.1+i*0.55);});
+tl.to(".s4lock",{scale:1.35,duration:.3,yoyo:true,repeat:1,stagger:.55},15.4);
+// S5
+slide("#s5a",18.4,-140); slam("#s5b",19.1); pop("#s5key",20.0);
+tl.to("#s5key",{rotate:1.5,duration:1.2,yoyo:true,repeat:2,ease:"sine.inOut"},20.6);
+// S6
+slam("#s6a",23.55); slide("#s6b",24.3,120); slide("#s6list",24.9,0);
+tl.fromTo(".s6row",{x:-80,opacity:0},{x:0,opacity:1,duration:.5,stagger:.6,ease:"power3.out"},25.3);
+// S7
+slam("#s7a",28.2); slam("#s7b",28.9); pop("#s7vault",29.7); pop("#s7phone",30.2);
+tl.to("#s7vault",{y:-16,duration:1,yoyo:true,repeat:1,ease:"sine.inOut"},30.7);
+// S8
+slide("#s8a",32.75,-140); slam("#s8b",33.5); slam("#s8c",34.2); pop("#s8comment",35.0);
+tl.to("#s8comment",{y:-16,duration:1.1,yoyo:true,repeat:3,ease:"sine.inOut"},35.6);
+pop("#s8end",37.6);
+window.__timelines["main"]=tl;
+tl.seek(0);
+</script>
+</body>
+</html>

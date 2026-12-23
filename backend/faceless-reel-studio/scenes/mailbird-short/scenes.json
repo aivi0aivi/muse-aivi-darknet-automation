@@ -1,0 +1,254 @@
+[
+ {
+  "sentence": "ऑफिशियल डाउनलोड किया, फिर भी मैलवेयर आ गया?",
+  "subtitle": "Official download kiya, phir bhi malware aa gaya?",
+  "cap": "Official download kiya, phir bhi <b>malware</b> aa gaya?",
+  "title": "OFFICIAL PHIR BHI MALWARE?",
+  "visual": "Cream background, upar AIVI DARKNET badge + MAILBIRD ALERT tag, bada bold title \"OFFICIAL PHIR BHI MALWARE?\" poora dikhe. Beech ek bada laptop download progress bar 100% par rukta hai, phir uske peeche laal saaya wala chhupa dabba khul kar bahar aata hai — kinetic zoom aur shake motion.",
+  "obj": "auto",
+  "kind": "mb-download-malware"
+ },
+ {
+  "sentence": "हम सोचते हैं, ऑफिशियल जगह से लिया तो सब सुरक्षित होगा।",
+  "subtitle": "Hum sochte hain, official jagah se liya toh sab safe hoga.",
+  "cap": "Hum sochte hain, <b>official</b> jagah se liya toh sab safe hoga.",
+  "title": "OFFICIAL = SAFE?",
+  "visual": "Cream frame mein bada hara tick wala shield card beech mein pop hota hai, aas-paas \"official\" wale chhote badge ghumte hain, phir ek badge par sawaal ka nishaan ban jata hai — badge pop motion.",
+  "obj": "auto",
+  "kind": "mb-official-badges"
+ },
+ {
+  "sentence": "मेलबर्ड एक ईमेल ऐप है, जो कई लोग रोज़ इस्तेमाल करते हैं।",
+  "subtitle": "Mailbird ek email app hai, jo kai log roz use karte hain.",
+  "cap": "Mailbird ek <b>email app</b> hai, jo kai log roz use karte hain.",
+  "title": "MAILBIRD EMAIL APP",
+  "visual": "Bada phone frame poora frame bharta hai, andar email inbox ki list upar scroll hoti hai, naye mail ke card ek-ek karke slide-in hote hain.",
+  "obj": "auto",
+  "kind": "mb-inbox-slide"
+ },
+ {
+  "sentence": "खबर है कि मेलबर्ड नेक्स्ट के एक वर्शन की कुछ कॉपी में गड़बड़ मिली।",
+  "subtitle": "Khabar hai ki Mailbird Next ke ek version ki kuch copy mein gadbad mili.",
+  "cap": "Khabar hai ki Mailbird Next ke ek <b>version</b> ki kuch copy mein gadbad mili.",
+  "title": "VERSION MEIN GADBAD",
+  "visual": "Badi version plate \"4.38.2\" beech mein slam hoti hai, uske neeche kuch copy wale dabbe alag rang mein chamakte hain, baaki saaf rehte hain — plate slam motion.",
+  "obj": "auto",
+  "kind": "mb-version-plate"
+ },
+ {
+  "sentence": "वर्शन चार पॉइंट अड़तीस पॉइंट दो की कुछ विंडोज़ कॉपी में मैलवेयर छिपा था।",
+  "subtitle": "Version 4.38.2 ki kuch Windows copy mein malware chhupa tha.",
+  "cap": "Version <b>4.38.2</b> ki kuch Windows copy mein malware chhupa tha.",
+  "title": "4.38.2 WINDOWS COPY",
+  "visual": "Windows laptop ka bada frame, uske andar installer dabba khulta hai aur andar se kaala keeda jaisa saaya nikal kar screen ke kone ki taraf rengta hai — crawl motion.",
+  "obj": "auto",
+  "kind": "mb-installer-keeda"
+ },
+ {
+  "sentence": "ये गड़बड़ इंस्टॉलर और ऐप के अंदर वाले अपडेट, दोनों रास्तों में मिली।",
+  "subtitle": "Ye gadbad installer aur app ke andar wale update, dono raaston mein mili.",
+  "cap": "Ye gadbad <b>installer</b> aur app ke andar wale update, dono raaston mein mili.",
+  "title": "INSTALLER + UPDATE",
+  "visual": "Do bade raaste frame mein bante hain — ek download teer, ek ghumta update gol chakkar — dono ek hi laal nishaan wale dabbe par milte hain, line draw motion.",
+  "obj": "auto",
+  "kind": "mb-do-raaste"
+ },
+ {
+  "sentence": "मतलब, सही जगह से लिया गया सॉफ़्टवेयर भी कभी-कभी धोखा दे सकता है।",
+  "subtitle": "Matlab, sahi jagah se liya gaya software bhi kabhi-kabhi dhokha de sakta hai.",
+  "cap": "Matlab, sahi jagah se liya gaya <b>software</b> bhi kabhi-kabhi dhokha de sakta hai.",
+  "title": "SAHI JAGAH, PHIR BHI?",
+  "visual": "Bada gift dabba khulta hai, andar se pehle phool jaisa tick, phir usi ke peeche se kaala saaya uth khada hota hai — reveal motion, title \"SAHI JAGAH, PHIR BHI?\".",
+  "obj": "auto",
+  "kind": "mb-gift-saaya"
+ },
+ {
+  "sentence": "लेकिन रुको, हर मेलबर्ड यूज़र संक्रमित नहीं हुआ है।",
+  "subtitle": "Lekin ruko, har Mailbird user infected nahi hua hai.",
+  "cap": "Lekin ruko, har Mailbird user <b>infected</b> nahi hua hai.",
+  "title": "SAB NAHI!",
+  "visual": "Badi bheed wale user card frame mein aate hain, sirf kuch card par laal nishaan lagta hai, baaki hare rehte hain — card stamp motion, title \"SAB NAHI!\".",
+  "obj": "auto",
+  "kind": "mb-user-stamp"
+ },
+ {
+  "sentence": "वो वर्शन इस्तेमाल करना मतलब पक्का संक्रमण नहीं है।",
+  "subtitle": "Woh version use karna matlab pakka infection nahi hai.",
+  "cap": "Woh version use karna matlab <b>pakka infection</b> nahi hai.",
+  "title": "PAKKA INFECTION NAHI",
+  "visual": "Bada sawaal-chinh card beech mein ghumta hai, ek taraf \"version hai\" dusri taraf \"pakka nahi\" wala tarazu barabar ruk jata hai — balance sway motion.",
+  "obj": "auto",
+  "kind": "mb-tarazu"
+ },
+ {
+  "sentence": "मैक और मोबाइल वाले यूज़र इस गड़बड़ से प्रभावित नहीं बताए गए।",
+  "subtitle": "Mac aur mobile wale user is gadbad se affected nahi bataye gaye.",
+  "cap": "<b>Mac aur mobile</b> wale user is gadbad se affected nahi bataye gaye.",
+  "title": "MAC/MOBILE SAFE",
+  "visual": "Bada Mac laptop aur phone side-by-side frame bharte hain, dono par hara suraksha ghaira banta hai aur laal saaya bahar ruk jata hai — ring draw motion.",
+  "obj": "auto",
+  "kind": "mb-mac-mobile-ring"
+ },
+ {
+  "sentence": "खतरा ख़ास तौर पर विंडोज़ वाली कुछ कॉपी तक सीमित रहा।",
+  "subtitle": "Khatra khaas taur par Windows wali kuch copy tak seemit raha.",
+  "cap": "Khatra khaas taur par <b>Windows</b> wali kuch copy tak seemit raha.",
+  "title": "WINDOWS COPY TAK",
+  "visual": "Bada naksha jaisa frame, sirf ek chhota hissa laal ghare mein aata hai, baaki poora hissa saaf cream rehta hai — zoom-in motion usi hisse par.",
+  "obj": "auto",
+  "kind": "mb-windows-hissa"
+ },
+ {
+  "sentence": "घबराना नहीं है, बस दो मिनट में अपना वर्शन जाँच लो।",
+  "subtitle": "Ghabrana nahi hai, bas do minute mein apna version check kar lo.",
+  "cap": "Ghabrana nahi hai, bas do minute mein apna <b>version check</b> kar lo.",
+  "title": "VERSION CHECK KARO",
+  "visual": "Badi ghadi ka kata do minute par rukta hai, saath mein bada magnifying glass version number par zoom karta hai — clock tick aur zoom motion.",
+  "obj": "auto",
+  "kind": "mb-ghadi-magnifier"
+ },
+ {
+  "sentence": "ऐप खोलो और सेटिंग में जाकर वर्शन नंबर देखो।",
+  "subtitle": "App kholo aur Settings mein jaakar version number dekho.",
+  "cap": "App kholo aur <b>Settings</b> mein jaakar version number dekho.",
+  "title": "SETTINGS MEIN DEKHO",
+  "visual": "Bada phone frame, ungli wala cursor Settings gear par tap karta hai, screen slide hokar About wala hissa dikhati hai jahan version number bada chamakta hai — tap aur slide motion.",
+  "obj": "auto",
+  "kind": "mb-settings-gear"
+ },
+ {
+  "sentence": "अगर चार पॉइंट अड़तीस पॉइंट दो दिखे, तो वहीं रुक जाओ।",
+  "subtitle": "Agar 4.38.2 dikhe, toh wahin ruk jao.",
+  "cap": "Agar <b>4.38.2</b> dikhe, toh wahin ruk jao.",
+  "title": "4.38.2? RUK JAO",
+  "visual": "Version number bada hokar frame bharta hai, uske saamne laal stop wala haath pop hota hai aur peeche ki harkat tham jati hai — freeze motion.",
+  "obj": "auto",
+  "kind": "mb-version-stop"
+ },
+ {
+  "sentence": "कंपनी ने नया पैच वर्शन चार पॉइंट उनतालीस पॉइंट एक निकाला है।",
+  "subtitle": "Company ne naya patch 4.39.1 nikala hai.",
+  "cap": "Company ne naya <b>patch 4.39.1</b> nikala hai.",
+  "title": "PATCH 4.39.1",
+  "visual": "Nayi hari version plate \"4.39.1\" purani plate ke upar slide karke baith jati hai, kinaron par roshni ki lehar daudti hai — slide aur shine motion.",
+  "obj": "auto",
+  "kind": "mb-patch-plate"
+ },
+ {
+  "sentence": "ये पैच छिपे मैलवेयर को पहचान सकता है।",
+  "subtitle": "Ye patch chhupe malware ko pehchan sakta hai.",
+  "cap": "Ye patch chhupe <b>malware ko pehchan</b> sakta hai.",
+  "title": "MALWARE PEHCHANO",
+  "visual": "Bada scanner ki roshni wali patti screen par upar se neeche jaati hai, chhupa kaala saaya laal ghare mein pakda jata hai — scan sweep motion.",
+  "obj": "auto",
+  "kind": "mb-scanner-pakda"
+ },
+ {
+  "sentence": "पहचान के बाद ये आपको बता भी देता है।",
+  "subtitle": "Pehchan ke baad ye aapko bata bhi deta hai.",
+  "cap": "Pehchan ke baad ye aapko <b>bata bhi</b> deta hai.",
+  "title": "PATCH BATATA HAI",
+  "visual": "Bada ghanti wala alert card frame ke beech pop hota hai, ghanti hilti hai aur saath mein saaf sa sandesh card khul jata hai — bell shake motion.",
+  "obj": "auto",
+  "kind": "mb-ghanti-alert"
+ },
+ {
+  "sentence": "और उस गड़बड़ को हटा भी देता है।",
+  "subtitle": "Aur us gadbad ko hata bhi deta hai.",
+  "cap": "Aur us gadbad ko <b>hata bhi</b> deta hai.",
+  "title": "GADBAD HATAO",
+  "visual": "Laal ghare wala saaya dustbin ki taraf khinch kar gayab hota hai, peeche saaf hari screen chamak uthti hai — pull and fade motion.",
+  "obj": "auto",
+  "kind": "mb-gadbad-trash"
+ },
+ {
+  "sentence": "अपडेट हमेशा ऑफिशियल जगह से ही लो।",
+  "subtitle": "Update hamesha official jagah se hi lo.",
+  "cap": "Update hamesha <b>official jagah</b> se hi lo.",
+  "title": "OFFICIAL UPDATE HI",
+  "visual": "Bada browser frame, address bar mein official naam type hota hai, phir hara tick ke saath download teer neeche aata hai — typing aur drop motion.",
+  "obj": "auto",
+  "kind": "mb-browser-type"
+ },
+ {
+  "sentence": "किसी अनजान साइट से पैच के नाम पर कुछ मत उतारो।",
+  "subtitle": "Kisi anjaan site se patch ke naam par kuch mat utaaro.",
+  "cap": "Kisi <b>anjaan site</b> se patch ke naam par kuch mat utaaro.",
+  "title": "ANJAAN PATCH NAHI",
+  "visual": "Andheri gali jaisi chhoti site ka darwaza frame mein aata hai, us par bada laal cross slam hota hai aur darwaza band ho jata hai — cross slam motion.",
+  "obj": "auto",
+  "kind": "mb-anjaan-darwaza"
+ },
+ {
+  "sentence": "शक हो तो पूरे कंप्यूटर का सुरक्षा स्कैन भी चला लो।",
+  "subtitle": "Shak ho toh poore computer ka security scan bhi chala lo.",
+  "cap": "Shak ho toh poore computer ka <b>security scan</b> bhi chala lo.",
+  "title": "SECURITY SCAN",
+  "visual": "Bada laptop frame, uske chaaron taraf scan wala gol ghaira ghumta hai, andar ke folder ek-ek karke hare hote jate hain — rotating scan motion.",
+  "obj": "auto",
+  "kind": "mb-security-scan"
+ },
+ {
+  "sentence": "अगर ईमेल में अजीब हरकत दिखे, तो उसे हल्के में मत लो।",
+  "subtitle": "Agar email mein ajeeb harkat dikhe, toh use halke mein mat lo.",
+  "cap": "Agar email mein <b>ajeeb harkat</b> dikhe, toh use halke mein mat lo.",
+  "title": "AJEEB HARKAT?",
+  "visual": "Bada inbox frame, ek anjaan bheja gaya mail laal chamak ke saath alag uth khada hota hai, baaki mail peeche dhundhle ho jate hain — lift and glow motion.",
+  "obj": "auto",
+  "kind": "mb-ajeeb-mail"
+ },
+ {
+  "sentence": "ऐसे में दूसरे साफ़ डिवाइस से पासवर्ड बदल लो।",
+  "subtitle": "Aise mein dusre saaf device se password badal lo.",
+  "cap": "Aise mein dusre <b>saaf device</b> se password badal lo.",
+  "title": "PASSWORD BADLO",
+  "visual": "Do phone frame mein aate hain — purana dhundhla, naya saaf chamakta — naye par nayi chaabi banti hai aur taala band ho jata hai — key forge motion.",
+  "obj": "auto",
+  "kind": "mb-saaf-password"
+ },
+ {
+  "sentence": "ईमेल खाता सबसे ख़ास होता है, क्योंकि बाकी खाते उसी से खुलते हैं।",
+  "subtitle": "Email khata sabse khaas hota hai, kyunki baaki khate usi se khulte hain.",
+  "cap": "<b>Email khata</b> sabse khaas hota hai, kyunki baaki khate usi se khulte hain.",
+  "title": "EMAIL SABSE KHAAS",
+  "visual": "Beech bada email dabba, usse judi linein chaaron taraf ke chhote khata card tak jaati hain, har card ek-ek karke roshan hota hai — connection line motion.",
+  "obj": "auto",
+  "kind": "mb-email-khate"
+ },
+ {
+  "sentence": "सीख यही है, ऑफिशियल डाउनलोड के बाद भी वर्शन जाँचना आदत बनाओ।",
+  "subtitle": "Seekh yahi hai, official download ke baad bhi version jaanchna aadat banao.",
+  "cap": "Seekh yahi hai, official download ke baad bhi <b>version jaanchna</b> aadat banao.",
+  "title": "VERSION JAANCH AADAT",
+  "visual": "Badi checklist plate frame bharti hai, teen khano par ek-ek karke hara tick lagta hai, aakhir mein poori plate chamak uthti hai — checklist tick motion.",
+  "obj": "auto",
+  "kind": "mb-checklist-aadat"
+ },
+ {
+  "sentence": "अपडेट की खबर आए तो उसे टालो मत, उसी दिन कर लो।",
+  "subtitle": "Update ki khabar aaye toh use taalo mat, usi din kar lo.",
+  "cap": "Update ki khabar aaye toh use <b>taalo mat</b>, usi din kar lo.",
+  "title": "UPDATE TAALO MAT",
+  "visual": "Bada calendar page palat-ta hai, aaj ki tareekh par laal ghaira banta hai aur update wala teer usi din par ruk jata hai — page flip motion.",
+  "obj": "auto",
+  "kind": "mb-calendar-aaj"
+ },
+ {
+  "sentence": "ऐसी ही आसान सुरक्षा जानकारी के लिए मुख्य चैनल ए आई वी आई डार्कनेट भी देखो।",
+  "subtitle": "Aisi hi aasan security jaankari ke liye main channel @AIVIDARKNET bhi dekho.",
+  "cap": "Aisi hi aasan security jaankari ke liye main channel <b>@AIVIDARKNET</b> bhi dekho.",
+  "title": "MAIN CHANNEL DEKHO",
+  "visual": "Cream frame mein bada play button pop hota hai, uske chaaron taraf lambe video wale card ghum kar beech mein rukte hain — orbit motion, title \"MAIN CHANNEL DEKHO\".",
+  "obj": "auto",
+  "kind": "mb-play-orbit"
+ },
+ {
+  "sentence": "सुरक्षित रहो, और अगली जानकारी में फिर मिलते हैं।",
+  "subtitle": "Surakshit raho, aur agli jaankari mein phir milte hain.",
+  "cap": "<b>Surakshit raho</b>, aur agli jaankari mein phir milte hain.",
+  "title": "SURAKSHIT RAHO",
+  "visual": "Bada hara shield card beech mein shaanti se chamakta hai, aas-paas chhote sitare jaise bindu uthte hain, frame dheere se band hota hai — gentle glow motion.",
+  "obj": "auto",
+  "kind": "mb-shield-sitare"
+ }
+]

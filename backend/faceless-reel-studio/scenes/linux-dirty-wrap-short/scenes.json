@@ -1,0 +1,254 @@
+[
+ {
+  "sentence": "साधारण यूज़र एक सेकंड में रूट बन गया!",
+  "subtitle": "Normal user ek second mein root ban gaya!",
+  "cap": "Normal user <b>ek second</b> mein root ban gaya!",
+  "title": "NORMAL USER, ROOT BAN GAYA",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"NORMAL USER, ROOT BAN GAYA\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: a small user avatar in a terminal suddenly grows a glowing root crown as a timer hits one second. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "admin",
+  "kind": "admin+arrow+r0"
+ },
+ {
+  "sentence": "इसका नाम है लिनक्स डर्टी रैप।",
+  "subtitle": "Iska naam hai Linux Dirty Wrap.",
+  "cap": "Iska naam hai <b>Linux Dirty Wrap</b>.",
+  "title": "LINUX DIRTY WRAP",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"LINUX DIRTY WRAP\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: neon letters DIRTY WRAP wrap around a Linux penguin terminal like a glowing ribbon. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "chains",
+  "kind": "chains+info+r1"
+ },
+ {
+  "sentence": "इसकी पहचान है सीवीई दो हज़ार छब्बीस एक चार पाँच नौ तीन शून्य।",
+  "subtitle": "Iski pehchan hai CVE-2026-145930.",
+  "cap": "Iski pehchan hai <b>CVE-2026-145930</b>.",
+  "title": "CVE-2026-145930",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"CVE-2026-145930\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: a CVE ID card scans into a terminal and stamps red WARNING across the frame. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "tag",
+  "kind": "tag+arrow+r2"
+ },
+ {
+  "sentence": "ध्यान दो, पहले मशीन पर लोकल एक्सेस चाहिए।",
+  "subtitle": "Dhyan do, pehle machine par local access chahiye.",
+  "cap": "Dhyan do, pehle machine par <b>local access</b> chahiye.",
+  "title": "PEHLE LOCAL ACCESS CHAHIYE",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"PEHLE LOCAL ACCESS CHAHIYE\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: a user login door opens first, then a second locked root door appears behind it. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "door",
+  "kind": "door+info+r0"
+ },
+ {
+  "sentence": "ये इंटरनेट से सीधा हमला नहीं है।",
+  "subtitle": "Ye internet se seedha hamla nahi hai.",
+  "cap": "Ye internet se <b>seedha hamla nahi</b> hai.",
+  "title": "INTERNET SE SEEDHA NAHI",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"INTERNET SE SEEDHA NAHI\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: a globe connection line stops at a firewall wall and fades out. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "globe",
+  "kind": "globe+arrow+r1"
+ },
+ {
+  "sentence": "कमज़ोरी कर्नेल के टीएलएस हिस्से में है।",
+  "subtitle": "Kamzori kernel ke kTLS hisse mein hai.",
+  "cap": "Kamzori kernel ke <b>kTLS hisse</b> mein hai.",
+  "title": "KAMZORI KTLS MEIN",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"KAMZORI KTLS MEIN\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: a kernel core zooms in and one glowing TLS ring cracks open. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "lock",
+  "kind": "lock+info+r2"
+ },
+ {
+  "sentence": "प्रोग्राम एन्क्रिप्शन का काम कर्नेल को देता है।",
+  "subtitle": "Program encryption ka kaam kernel ko deta hai.",
+  "cap": "Program encryption ka kaam <b>kernel ko deta</b> hai.",
+  "title": "ENCRYPTION KERNEL KO DIYA",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"ENCRYPTION KERNEL KO DIYA\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: an app hands a glowing encrypted parcel to a kernel machine that seals it. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "gear",
+  "kind": "gear+arrow+r0"
+ },
+ {
+  "sentence": "डेटा के टुकड़े एक गोल घेरे में रखे जाते हैं।",
+  "subtitle": "Data ke tukde ek gol ghere mein rakhe jate hain.",
+  "cap": "Data ke tukde <b>ek gol ghere</b> mein rakhe jate hain.",
+  "title": "DATA KE TUKDE, EK RING",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"DATA KE TUKDE, EK RING\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: data blocks travel around a circular ring track like a train loop. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "tunnel",
+  "kind": "tunnel+info+r1"
+ },
+ {
+  "sentence": "एक जगह कर्सर गलत स्लॉट पर रह जाता है।",
+  "subtitle": "Ek jagah cursor galat slot par reh jata hai.",
+  "cap": "Ek jagah cursor <b>galat slot</b> par reh jata hai.",
+  "title": "CURSOR GALAT JAGAH",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"CURSOR GALAT JAGAH\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: a blinking cursor hops to an empty slot while the ring keeps rotating. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "target",
+  "kind": "target+warn+r2"
+ },
+ {
+  "sentence": "फिर डेटा घूमकर पहले टुकड़े पर लिख देता है।",
+  "subtitle": "Phir data ghoomkar pehle tukde par likh deta hai.",
+  "cap": "Phir data ghoomkar <b>pehle tukde par</b> likh deta hai.",
+  "title": "DATA GHUM KAR WAPAS",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"DATA GHUM KAR WAPAS\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: a data stream wraps around the ring and overwrites the first block in red. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "update",
+  "kind": "update+info+r0"
+ },
+ {
+  "sentence": "इसी घूमकर लिखने से नाम पड़ा रैप।",
+  "subtitle": "Isi ghoomkar likhne se naam pada Wrap.",
+  "cap": "Isi ghoomkar likhne se naam pada <b>Wrap</b>.",
+  "title": "ISILIYE NAAM WRAP",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"ISILIYE NAAM WRAP\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: a ribbon of code wraps fully around a cylinder and locks with a flash. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "link",
+  "kind": "link+arrow+r1"
+ },
+ {
+  "sentence": "मेमोरी वाली फ़ाइल कॉपी बदल जाती है।",
+  "subtitle": "Memory wali file copy badal jati hai.",
+  "cap": "Memory wali file copy <b>badal jati</b> hai.",
+  "title": "PAGE CACHE BADAL GAYA",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"PAGE CACHE BADAL GAYA\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: a file page in RAM flips its text while the disk copy below stays unchanged. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "doc",
+  "kind": "doc+info+r2"
+ },
+ {
+  "sentence": "निशाना बना रूट वाला एसयू प्रोग्राम।",
+  "subtitle": "Nishana bana root wala su program.",
+  "cap": "Nishana bana root wala <b>su program</b>.",
+  "title": "SU PROGRAM NISHANA",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"SU PROGRAM NISHANA\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: the letters su glow on a terminal door as red code rewrites its first bytes. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "code",
+  "kind": "code+arrow+r0"
+ },
+ {
+  "sentence": "फिर एसयू चलाते ही रूट शेल मिल जाता है।",
+  "subtitle": "Phir su chalate hi root shell mil jata hai.",
+  "cap": "Phir su chalate hi <b>root shell</b> mil jata hai.",
+  "title": "AGLA SU, ROOT SHELL",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"AGLA SU, ROOT SHELL\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: a terminal prompt changes from a normal user sign to a glowing root hash. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "admin",
+  "kind": "admin+info+r1"
+ },
+ {
+  "sentence": "डिस्क वाली असली फ़ाइल नहीं बदलती।",
+  "subtitle": "Disk wali asli file nahi badalti.",
+  "cap": "Disk wali asli file <b>nahi badalti</b>.",
+  "title": "DISK PAR FILE SAFE",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"DISK PAR FILE SAFE\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: a hard disk icon stays green and clean while the RAM copy above flashes red. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "shield",
+  "kind": "shield+ok+r2"
+ },
+ {
+  "sentence": "रीबूट करने से असली फ़ाइल वापस आ जाती है।",
+  "subtitle": "Reboot karne se asli file wapas aa jati hai.",
+  "cap": "Reboot karne se asli file <b>wapas aa jati</b> hai.",
+  "title": "REBOOT SE ASLI WAPAS",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"REBOOT SE ASLI WAPAS\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: a power cycle animation clears red memory blocks and restores a clean green file. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "update",
+  "kind": "update+info+r0"
+ },
+ {
+  "sentence": "ये कमज़ोरी दो हज़ार अठारह से मौजूद थी।",
+  "subtitle": "Ye kamzori 2018 se maujood thi.",
+  "cap": "Ye kamzori <b>2018 se</b> maujood thi.",
+  "title": "2018 SE KAMZORI",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"2018 SE KAMZORI\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: calendar pages flip back to 2018 and a kernel version tag 4.20 glows. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "calendar",
+  "kind": "calendar+arrow+r1"
+ },
+ {
+  "sentence": "कर्नेल चार दशमलव दो शून्य से असर शुरू हुआ।",
+  "subtitle": "Kernel 4.20 se asar shuru hua.",
+  "cap": "Kernel <b>4.20 se</b> asar shuru hua.",
+  "title": "KERNEL 4.20 SE",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"KERNEL 4.20 SE\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: a version timeline lights up from 4.20 forward in red. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "graph",
+  "kind": "graph+info+r2"
+ },
+ {
+  "sentence": "छह बड़े लिनक्स परिवारों पर रूट मिला।",
+  "subtitle": "6 bade Linux parivaron par root mila.",
+  "cap": "<b>6 bade Linux</b> parivaron par root mila.",
+  "title": "6 DISTRO FAMILY",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"6 DISTRO FAMILY\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: six server towers light up one by one with distro family labels. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "server",
+  "kind": "server+arrow+r0"
+ },
+ {
+  "sentence": "उबंटू, डेबियन और रेड हैट भी शामिल हैं।",
+  "subtitle": "Ubuntu, Debian, RHEL bhi shamil hain.",
+  "cap": "<b>Ubuntu, Debian, RHEL</b> bhi shamil hain.",
+  "title": "UBUNTU DEBIAN RHEL",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"UBUNTU DEBIAN RHEL\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: three distro server cards flip over showing a red root badge. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "card",
+  "kind": "card+info+r1"
+ },
+ {
+  "sentence": "इसका स्कोर सात दशमलव आठ बताया गया है।",
+  "subtitle": "Iska score 7.8 bataya gaya hai.",
+  "cap": "Iska score <b>7.8</b> bataya gaya hai.",
+  "title": "CVSS 7.8",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"CVSS 7.8\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: a severity gauge needle sweeps up and stops at 7.8 in amber-red. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "gauge",
+  "kind": "gauge+arrow+r2"
+ },
+ {
+  "sentence": "काम करने वाला एक्सप्लॉइट सार्वजनिक हो चुका है।",
+  "subtitle": "Kaam karne wala exploit public ho chuka hai.",
+  "cap": "Kaam karne wala exploit <b>public ho chuka</b> hai.",
+  "title": "PUBLIC EXPLOIT AA GAYA",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"PUBLIC EXPLOIT AA GAYA\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: a sealed envelope bursts open and code pages scatter across the terminal. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "download",
+  "kind": "download+warn+r0"
+ },
+ {
+  "sentence": "सत्रह दिसंबर तक हमले की रिपोर्ट नहीं थी।",
+  "subtitle": "17 December tak hamle ki report nahi thi.",
+  "cap": "17 December tak <b>hamle ki report nahi</b> thi.",
+  "title": "HAMLE KI REPORT NAHI",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"HAMLE KI REPORT NAHI\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: an empty incident board shows a green zero while a clock ticks. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "check",
+  "kind": "check+arrow+r1"
+ },
+ {
+  "sentence": "अच्छी बात, फिक्स आ चुका है।",
+  "subtitle": "Achhi baat, fix aa chuka hai.",
+  "cap": "Achhi baat, <b>fix aa chuka</b> hai.",
+  "title": "FIX AA CHUKA HAI",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"FIX AA CHUKA HAI\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: a green patch shield slides over the cracked TLS ring and seals it. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "shield",
+  "kind": "shield+ok+r2"
+ },
+ {
+  "sentence": "अपने डिस्ट्रो का कर्नेल अपडेट लगाओ।",
+  "subtitle": "Apne distro ka kernel update lagao.",
+  "cap": "Apne distro ka <b>kernel update</b> lagao.",
+  "title": "DISTRO UPDATE KARO",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"DISTRO UPDATE KARO\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: an update progress bar fills and a kernel version number ticks upward. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "gear",
+  "kind": "gear+ok+r0"
+ },
+ {
+  "sentence": "अपडेट के बाद रीबूट ज़रूर करो।",
+  "subtitle": "Update ke baad reboot zaroor karo.",
+  "cap": "Update ke baad <b>reboot zaroor</b> karo.",
+  "title": "UPDATE KE BAAD REBOOT",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"UPDATE KE BAAD REBOOT\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: a server restarts, red warnings clear, and a green check pops. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "check",
+  "kind": "check+arrow+r1"
+ },
+ {
+  "sentence": "शेयर्ड सर्वर और कंटेनर पर ख़तरा ज़्यादा है।",
+  "subtitle": "Shared server aur container par khatra zyada hai.",
+  "cap": "Shared server aur container par <b>khatra zyada</b> hai.",
+  "title": "SHARED SERVER PAR KHATRA",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"SHARED SERVER PAR KHATRA\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: many small user boxes on one server, one box breaks out toward the root core. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "box",
+  "kind": "box+warn+r2"
+ },
+ {
+  "sentence": "तुम कौन सा लिनक्स चलाते हो, कमेंट में लिनक्स लिखो।",
+  "subtitle": "Tum kaun sa Linux chalate ho, comment mein likho LINUX.",
+  "cap": "Tum kaun sa Linux chalate ho, comment mein likho <b>LINUX</b>.",
+  "title": "COMMENT MEIN LINUX",
+  "visual": "Dark neon terminal frame — black/dark navy background, red-blue neon glow, upar AIVI DARKNET + LINUX DIRTY WRAP tag, bada bold title \"COMMENT MEIN LINUX\" poora dikhe, kata/overlap nahi. Full-frame word-related animation: a phone frame zooms in, comment box types LINUX letter by letter, subscribe badge pops. Motion lazmi hai, static icon nahi chalega; template 2 scene se zyada repeat nahi, card ke andar duplicate subtitle text nahi, khaali transition frame nahi. Subtitle Indian Hinglish, 65-72% height safe zone, key word peela highlight, subtitle ke peeche panel text nahi. Neeche footer/box bilkul nahi.",
+  "obj": "phone",
+  "kind": "phone+info+r0"
+ }
+]
