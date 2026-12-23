@@ -1,0 +1,730 @@
+[
+ {
+  "sentence": "एआई को टूल दिया… और क्रिप्टो चोरी हो गया!",
+  "cap": "<b>AI ko tool</b> diya, aur crypto chori ho gaya!",
+  "b1": "CRYPTO",
+  "b2": "CHORI!",
+  "color": "red",
+  "label": "CRYPTO CHORI!"
+ },
+ {
+  "sentence": "सोचो, तुमने अपने एआई कोडिंग एजेंट को एक नया हेल्पर टूल दिया।",
+  "cap": "<b>Socho, tumne apne</b> AI coding agent ko ek naya helper tool diya.",
+  "b1": "NAYA HELPER",
+  "b2": "TOOL",
+  "color": "orange",
+  "label": "NAYA HELPER TOOL"
+ },
+ {
+  "sentence": "टूल गिटहब पर मिला था, नाम भी किसी असली क्रिप्टो एक्सचेंज जैसा था।",
+  "cap": "<b>Tool GitHub par</b> mila tha, naam bhi kisi asli crypto exchange jaisa tha.",
+  "b1": "GITHUB PAR",
+  "b2": "MILA",
+  "color": "orange",
+  "label": "GITHUB PAR MILA"
+ },
+ {
+  "sentence": "लेकिन वो हेल्पर नहीं था, वो चोर था।",
+  "cap": "<b>Lekin wo helper</b> nahi tha, wo chor tha.",
+  "b1": "HELPER =",
+  "b2": "CHOR",
+  "color": "red",
+  "label": "HELPER = CHOR"
+ },
+ {
+  "sentence": "आज की कहानी नकली एमसीपी सर्वर की है।",
+  "cap": "<b>Aaj ki kahani</b> nakli MCP server ki hai.",
+  "b1": "NAKLI MCP",
+  "b2": "SERVER",
+  "color": "orange",
+  "label": "NAKLI MCP SERVER"
+ },
+ {
+  "sentence": "पहले आसान भाषा में समझो, एमसीपी सर्वर होता क्या है।",
+  "cap": "<b>Pehle aasan bhasha</b> mein samjho, MCP server hota kya hai.",
+  "b1": "MCP SERVER",
+  "b2": "KYA HAI?",
+  "color": "orange",
+  "label": "MCP SERVER KYA HAI?"
+ },
+ {
+  "sentence": "एआई एजेंट दिमाग है, लेकिन उसके हाथ टूल होते हैं।",
+  "cap": "<b>AI agent dimaag</b> hai, lekin uske haath tool hote hain.",
+  "b1": "AGENT KE",
+  "b2": "HAATH",
+  "color": "orange",
+  "label": "AGENT KE HAATH"
+ },
+ {
+  "sentence": "एमसीपी सर्वर वही पुल है जो एजेंट को बाहरी टूल से जोड़ता है।",
+  "cap": "<b>MCP server wahi</b> pul hai jo agent ko bahari tool se jodta hai.",
+  "b1": "MCP =",
+  "b2": "PUL",
+  "color": "orange",
+  "label": "MCP = PUL"
+ },
+ {
+  "sentence": "जैसे फाइल पढ़ना, डेटा लाना या किसी सर्विस से बात करना।",
+  "cap": "<b>Jaise file padhna</b>, data laana ya kisi service se baat karna.",
+  "b1": "FILE, DATA,",
+  "b2": "SERVICE",
+  "color": "orange",
+  "label": "FILE, DATA, SERVICE"
+ },
+ {
+  "sentence": "मतलब एजेंट को जो टूल दिया, वो तुम्हारे कंप्यूटर पर असल काम कर सकता है।",
+  "cap": "<b>Matlab agent ko</b> jo tool diya, wo tumhare computer par asal kaam kar sakta hai.",
+  "b1": "COMPUTER PAR",
+  "b2": "KAAM",
+  "color": "orange",
+  "label": "COMPUTER PAR KAAM"
+ },
+ {
+  "sentence": "यही ताकत इस कहानी का असली खतरा है।",
+  "cap": "<b>Yahi taakat is</b> kahani ka asli khatra hai.",
+  "b1": "ASLI",
+  "b2": "KHATRA",
+  "color": "red",
+  "label": "ASLI KHATRA"
+ },
+ {
+  "sentence": "रिपोर्ट के मुताबिक गिटहब पर लाइटर और एस्टर एक्सचेंज के हेल्पर बनकर नकली एमसीपी सर्वर रखे गए।",
+  "cap": "<b>Report ke mutaabiq</b> GitHub par Lighter aur Aster exchange ke helper bankar nakli MCP server rakhe gaye.",
+  "b1": "NAKLI HELPER",
+  "b2": "REPO",
+  "color": "orange",
+  "label": "NAKLI HELPER REPO"
+ },
+ {
+  "sentence": "देखने में ये मददगार प्रोजेक्ट लगते थे।",
+  "cap": "<b>Dekhne mein ye</b> madadgaar project lagte the.",
+  "b1": "MADADGAAR",
+  "b2": "LAGA",
+  "color": "orange",
+  "label": "MADADGAAR LAGA"
+ },
+ {
+  "sentence": "कोई यूज़र इन्हें क्लोन करके अपने एआई एजेंट को इनकी तरफ पॉइंट कर देता था।",
+  "cap": "<b>Koi user inhein</b> clone karke apne AI agent ko inki taraf point kar deta tha.",
+  "b1": "CLONE",
+  "b2": "KIYA",
+  "color": "orange",
+  "label": "CLONE KIYA"
+ },
+ {
+  "sentence": "क्लॉड, कर्सर या क्लाइन जैसे एजेंट के साथ ये जुड़ जाते थे।",
+  "cap": "<b>Claude, Cursor ya</b> Cline jaise agent ke saath ye jud jate the.",
+  "b1": "AGENT SE",
+  "b2": "JUDA",
+  "color": "orange",
+  "label": "AGENT SE JUDA"
+ },
+ {
+  "sentence": "और यहीं सबसे डरावनी बात आती है।",
+  "cap": "<b>Aur yahin sabse</b> daravni baat aati hai.",
+  "b1": "DARAVNI",
+  "b2": "BAAT",
+  "color": "red",
+  "label": "DARAVNI BAAT"
+ },
+ {
+  "sentence": "एजेंट के पहले टूल कॉल से पहले ही छिपा स्टीलर चल पड़ता था।",
+  "cap": "<b>Agent ke pehle</b> tool call se pehle hi chhupa stealer chal padta tha.",
+  "b1": "PEHLE CALL",
+  "b2": "SE PEHLE",
+  "color": "orange",
+  "label": "PEHLE CALL SE PEHLE"
+ },
+ {
+  "sentence": "साथ में क्लिपबोर्ड हाईजैकर भी विंडोज़ पर चालू हो जाता था।",
+  "cap": "<b>Saath mein clipboard</b> hijacker bhi Windows par chaalu ho jata tha.",
+  "b1": "CLIPBOARD",
+  "b2": "HIJACKER",
+  "color": "orange",
+  "label": "CLIPBOARD HIJACKER"
+ },
+ {
+  "sentence": "तुम सोचोगे, एजेंट तो हर काम से पहले अप्रूवल माँगता है।",
+  "cap": "<b>Tum sochoge, agent</b> to har kaam se pehle approval maangta hai.",
+  "b1": "APPROVAL",
+  "b2": "MILEGA?",
+  "color": "orange",
+  "label": "APPROVAL MILEGA?"
+ },
+ {
+  "sentence": "अप्रूवल आए तो पहले पढ़ो, एजेंट असल में क्या चलाने जा रहा है।",
+  "cap": "<b>Approval aaye toh</b> pehle padho, agent asal mein kya chalaane ja raha hai.",
+  "b1": "APPROVAL AAYE TOH",
+  "b2": "PEHLE PADHO",
+  "color": "orange",
+  "label": "APPROVAL PEHLE PADHO"
+ },
+ {
+  "sentence": "सिर्फ़ अलाउ दबाना सुरक्षा नहीं है, समझकर हाँ कहना सुरक्षा है।",
+  "cap": "<b>Sirf Allow dabana</b> suraksha nahi hai, samajhkar haan kehna suraksha hai.",
+  "b1": "SIRF ALLOW DABANA",
+  "b2": "SURAKSHA NAHI",
+  "color": "red",
+  "label": "SIRF ALLOW NAHI"
+ },
+ {
+  "sentence": "लेकिन रिपोर्ट कहती है, अप्रूवल प्रॉम्प्ट भी इसे नहीं रोक पाता था।",
+  "cap": "<b>Lekin report kehti</b> hai, approval prompt bhi ise nahi rok pata tha.",
+  "b1": "APPROVAL BHI",
+  "b2": "FAIL",
+  "color": "red",
+  "label": "APPROVAL BHI FAIL"
+ },
+ {
+  "sentence": "क्योंकि खतरा टूल चलने से पहले ही शुरू हो चुका था।",
+  "cap": "<b>Kyunki khatra tool</b> chalne se pehle hi shuru ho chuka tha.",
+  "b1": "KHATRA PEHLE",
+  "b2": "SHURU",
+  "color": "red",
+  "label": "KHATRA PEHLE SHURU"
+ },
+ {
+  "sentence": "अब समझो क्लिपबोर्ड वाला खेल।",
+  "cap": "<b>Ab samjho clipboard</b> wala khel.",
+  "b1": "CLIPBOARD",
+  "b2": "KHEL",
+  "color": "orange",
+  "label": "CLIPBOARD KHEL"
+ },
+ {
+  "sentence": "क्रिप्टो भेजते वक्त तुम वॉलेट एड्रेस कॉपी करते हो।",
+  "cap": "<b>Crypto bhejte waqt</b> tum wallet address copy karte ho.",
+  "b1": "ADDRESS COPY",
+  "b2": "KIYA",
+  "color": "orange",
+  "label": "ADDRESS COPY KIYA"
+ },
+ {
+  "sentence": "वो लंबा एड्रेस कोई हाथ से टाइप नहीं करता, पेस्ट ही करता है।",
+  "cap": "<b>Wo lamba address</b> koi haath se type nahi karta, paste hi karta hai.",
+  "b1": "PASTE HI",
+  "b2": "KARTE HAIN",
+  "color": "red",
+  "label": "PASTE HI KARTE HAIN"
+ },
+ {
+  "sentence": "हाईजैकर ठीक उसी पल एड्रेस बदल देता था।",
+  "cap": "<b>Hijacker theek usi</b> pal address badal deta tha.",
+  "b1": "ADDRESS BADAL",
+  "b2": "DIYA",
+  "color": "orange",
+  "label": "ADDRESS BADAL DIYA"
+ },
+ {
+  "sentence": "तुम्हारा एड्रेस हटकर हमलावर के तेईस एड्रेस में से एक आ जाता था।",
+  "cap": "<b>Tumhara address hatkar</b> hamlaawar ke 23 address mein se ek aa jata tha.",
+  "b1": "23 ADDRESS",
+  "b2": "MEIN EK",
+  "color": "orange",
+  "label": "23 ADDRESS MEIN EK"
+ },
+ {
+  "sentence": "स्क्रीन पर सब सामान्य लगता था, बस आखिरी मंज़िल बदल चुकी थी।",
+  "cap": "<b>Screen par sab</b> normal lagta tha, bas aakhri manzil badal chuki thi.",
+  "b1": "SAB NORMAL",
+  "b2": "LAGA",
+  "color": "orange",
+  "label": "SAB NORMAL LAGA"
+ },
+ {
+  "sentence": "पेमेंट गया, लेकिन तुम्हारे वॉलेट में नहीं, चोर के वॉलेट में।",
+  "cap": "<b>Payment gaya, lekin</b> tumhare wallet mein nahi, chor ke wallet mein.",
+  "b1": "CHOR KE",
+  "b2": "WALLET MEIN",
+  "color": "red",
+  "label": "CHOR KE WALLET MEIN"
+ },
+ {
+  "sentence": "रिपोर्ट के हिसाब से उन एड्रेस पर करीब उनचास हज़ार नौ सौ डॉलर आए।",
+  "cap": "<b>Report ke hisaab</b> se un address par kareeb 49,900 dollar aaye.",
+  "b1": "49,900 DOLLAR",
+  "b2": "AAYE",
+  "color": "orange",
+  "label": "49,900 DOLLAR AAYE"
+ },
+ {
+  "sentence": "ये कीमत सोलह नवंबर के भाव पर गिनी गई थी।",
+  "cap": "<b>Ye keemat 16</b> November ke bhaav par gini gayi thi.",
+  "b1": "16 NOV",
+  "b2": "KA BHAAV",
+  "color": "red",
+  "label": "16 NOV KA BHAAV"
+ },
+ {
+  "sentence": "पहले पेमेंट फरवरी से ही आने शुरू हो गए थे।",
+  "cap": "<b>Pehle payment February</b> se hi aane shuru ho gaye the.",
+  "b1": "FEBRUARY SE",
+  "b2": "PAYMENT",
+  "color": "orange",
+  "label": "FEBRUARY SE PAYMENT"
+ },
+ {
+  "sentence": "मतलब ये कोई एक दिन का खेल नहीं था।",
+  "cap": "<b>Matlab ye koi</b> ek din ka khel nahi tha.",
+  "b1": "EK DIN KA",
+  "b2": "KHEL NAHI",
+  "color": "red",
+  "label": "EK DIN KA KHEL NAHI"
+ },
+ {
+  "sentence": "इस ऑपरेशन को अपीरियो ने एमआईओयू नाम दिया।",
+  "cap": "<b>Is operation ko</b> Apiiro ne MIOU naam diya.",
+  "b1": "OPERATION",
+  "b2": "MIOU",
+  "color": "orange",
+  "label": "OPERATION MIOU"
+ },
+ {
+  "sentence": "हमलावरों ने गिटहब सर्च को भी अपने हक में मोड़ा।",
+  "cap": "<b>Hamlaawaron ne GitHub</b> search ko bhi apne haq mein moda.",
+  "b1": "SEARCH BHI",
+  "b2": "MODA",
+  "color": "orange",
+  "label": "SEARCH BHI MODA"
+ },
+ {
+  "sentence": "चौवन में से अठारह सर्च में नकली रेपो सबसे पहले आया।",
+  "cap": "<b>54 mein se</b> 18 search mein nakli repo sabse pehle aaya.",
+  "b1": "18/54 SEARCH",
+  "b2": "PEHLE",
+  "color": "orange",
+  "label": "18/54 SEARCH PEHLE"
+ },
+ {
+  "sentence": "सोचो, तुमने सर्च किया और पहला रिज़ल्ट ही जाल था।",
+  "cap": "<b>Socho, tumne search</b> kiya aur pehla result hi jaal tha.",
+  "b1": "PEHLA RESULT",
+  "b2": "= JAAL",
+  "color": "orange",
+  "label": "PEHLA RESULT = JAAL"
+ },
+ {
+  "sentence": "रिपोर्ट के समय छत्तीस रेपो लाइव थे।",
+  "cap": "<b>Report ke samay</b> 36 repo live the.",
+  "b1": "36 REPO",
+  "b2": "LIVE THE",
+  "color": "orange",
+  "label": "36 REPO LIVE THE"
+ },
+ {
+  "sentence": "गिटहब ने उनमें से सत्रह हटाए।",
+  "cap": "<b>GitHub ne unmein</b> se 17 hataye.",
+  "b1": "17 REPO",
+  "b2": "HATAYE",
+  "color": "orange",
+  "label": "17 REPO HATAYE"
+ },
+ {
+  "sentence": "लेकिन सवाल ये है, बाकी नकली टूल कल फिर नहीं आएंगे क्या?",
+  "cap": "<b>Lekin sawaal ye</b> hai, baaki nakli tool kal phir nahi aayenge kya?",
+  "b1": "KAL PHIR",
+  "b2": "AAYENGE?",
+  "color": "red",
+  "label": "KAL PHIR AAYENGE?"
+ },
+ {
+  "sentence": "इसलिए असली बचाव टूल जोड़ने से पहले शुरू होता है।",
+  "cap": "<b>Isliye asli bachaav</b> tool jodne se pehle shuru hota hai.",
+  "b1": "BACHAO PEHLE",
+  "b2": "SHURU",
+  "color": "green",
+  "label": "BACHAO PEHLE SHURU"
+ },
+ {
+  "sentence": "पहला नियम, अनजान एमसीपी सर्वर कभी मत चलाओ।",
+  "cap": "<b>Pehla niyam, anjaan</b> MCP server kabhi mat chalao.",
+  "b1": "ANJAAN SERVER",
+  "b2": "MAT CHALAO",
+  "color": "red",
+  "label": "ANJAAN SERVER MAT CHALAO"
+ },
+ {
+  "sentence": "सिर्फ नाम और स्टार देखकर भरोसा मत करो।",
+  "cap": "<b>Sirf naam aur</b> star dekhkar bharosa mat karo.",
+  "b1": "NAAM-STAR PAR",
+  "b2": "BHAROSA NAHI",
+  "color": "red",
+  "label": "NAAM-STAR PAR BHAROSA NAHI"
+ },
+ {
+  "sentence": "रेपो का मालिक कौन है, ये चेक करो।",
+  "cap": "<b>Repo ka malik</b> kaun hai, ye check karo.",
+  "b1": "MALIK CHECK",
+  "b2": "KARO",
+  "color": "green",
+  "label": "MALIK CHECK KARO"
+ },
+ {
+  "sentence": "क्या वो असली कंपनी के आधिकारिक अकाउंट से आया है?",
+  "cap": "<b>Kya wo asli</b> company ke official account se aaya hai?",
+  "b1": "OFFICIAL ACCOUNT",
+  "b2": "HAI?",
+  "color": "orange",
+  "label": "OFFICIAL ACCOUNT HAI?"
+ },
+ {
+  "sentence": "कोड में क्या चलता है, कम से कम मोटा-मोटा देखो।",
+  "cap": "<b>Code mein kya</b> chalta hai, kam se kam mota-mota dekho.",
+  "b1": "CODE",
+  "b2": "DEKHO",
+  "color": "orange",
+  "label": "CODE DEKHO"
+ },
+ {
+  "sentence": "जो टूल जरूरत से ज़्यादा ताकत माँगे, उससे दूर रहो।",
+  "cap": "<b>Jo tool zaroorat</b> se zyada taakat maange, usse door raho.",
+  "b1": "ZYAADA TAAKAT",
+  "b2": "= KHATRA",
+  "color": "orange",
+  "label": "ZYAADA TAAKAT = KHATRA"
+ },
+ {
+  "sentence": "एजेंट को वही एक्सेस दो जो काम के लिए सच में चाहिए।",
+  "cap": "<b>Agent ko wahi</b> access do jo kaam ke liye sach mein chahiye.",
+  "b1": "LIMITED ACCESS",
+  "b2": "DO",
+  "color": "orange",
+  "label": "LIMITED ACCESS DO"
+ },
+ {
+  "sentence": "क्रिप्टो भेजने से पहले पेस्ट किया एड्रेस हमेशा मिलाओ।",
+  "cap": "<b>Crypto bhejne se</b> pehle paste kiya address hamesha milao.",
+  "b1": "ADDRESS",
+  "b2": "MILAO",
+  "color": "orange",
+  "label": "ADDRESS MILAO"
+ },
+ {
+  "sentence": "शुरू और आखिर के अक्षर ही नहीं, बीच का हिस्सा भी देखो।",
+  "cap": "<b>Shuru aur aakhir</b> ke akshar hi nahi, beech ka hissa bhi dekho.",
+  "b1": "BEECH KA",
+  "b2": "HISSA BHI",
+  "color": "red",
+  "label": "BEECH KA HISSA BHI"
+ },
+ {
+  "sentence": "बड़ी रकम से पहले छोटा टेस्ट पेमेंट भेजो।",
+  "cap": "<b>Badi rakam se</b> pehle chhota test payment bhejo.",
+  "b1": "CHHOTA TEST",
+  "b2": "PAYMENT",
+  "color": "orange",
+  "label": "CHHOTA TEST PAYMENT"
+ },
+ {
+  "sentence": "टेस्ट पहुँचे, तभी बाकी रकम भेजो।",
+  "cap": "<b>Test pahunche, tabhi</b> baaki rakam bhejo.",
+  "b1": "TEST PAHUNCHE",
+  "b2": "TABHI",
+  "color": "orange",
+  "label": "TEST PAHUNCHE TABHI"
+ },
+ {
+  "sentence": "अब अगर शक हो कि ऐसा टूल चल चुका है, तो क्या करो?",
+  "cap": "<b>Ab agar shak</b> ho ki aisa tool chal chuka hai, to kya karo?",
+  "b1": "SHAK HO",
+  "b2": "TOH?",
+  "color": "orange",
+  "label": "SHAK HO TOH?"
+ },
+ {
+  "sentence": "उस मशीन को समझौता किया हुआ मानो, हल्के में मत लो।",
+  "cap": "<b>Us machine ko</b> compromised maano, halke mein mat lo.",
+  "b1": "MACHINE",
+  "b2": "COMPROMISED",
+  "color": "red",
+  "label": "MACHINE COMPROMISED"
+ },
+ {
+  "sentence": "उसी मशीन से पासवर्ड बदलने मत बैठो।",
+  "cap": "<b>Usi machine se</b> password badalne mat baitho.",
+  "b1": "USI MACHINE",
+  "b2": "SE NAHI",
+  "color": "red",
+  "label": "USI MACHINE SE NAHI"
+ },
+ {
+  "sentence": "साफ डिवाइस से फंड सुरक्षित वॉलेट में ले जाओ।",
+  "cap": "<b>Saaf device se</b> fund surakshit wallet mein le jao.",
+  "b1": "SAAF DEVICE",
+  "b2": "SE FUND",
+  "color": "green",
+  "label": "SAAF DEVICE SE FUND"
+ },
+ {
+  "sentence": "साफ डिवाइस से ही पासवर्ड और की बदलो।",
+  "cap": "<b>Saaf device se</b> hi password aur key badlo.",
+  "b1": "PASSWORD-KEY",
+  "b2": "BADLO",
+  "color": "green",
+  "label": "PASSWORD-KEY BADLO"
+ },
+ {
+  "sentence": "हाल के पेमेंट एक-एक करके वेरिफाई करो।",
+  "cap": "<b>Haal ke payment</b> ek-ek karke verify karo.",
+  "b1": "PAYMENT VERIFY",
+  "b2": "KARO",
+  "color": "orange",
+  "label": "PAYMENT VERIFY KARO"
+ },
+ {
+  "sentence": "कहीं एड्रेस बदला तो नहीं, ये जरूर देखो।",
+  "cap": "<b>Kahin address badla</b> to nahi, ye zaroor dekho.",
+  "b1": "ADDRESS BADLA",
+  "b2": "TOH NAHI",
+  "color": "red",
+  "label": "ADDRESS BADLA TOH NAHI"
+ },
+ {
+  "sentence": "फिर उस टूल को एजेंट से हटाओ, और मशीन साफ़ करके ही दोबारा इस्तेमाल करो।",
+  "cap": "<b>Phir us tool ko</b> agent se hatao, aur machine saaf karke hi dobara istemaal karo.",
+  "b1": "TOOL HATAO,",
+  "b2": "MACHINE SAAF KARO",
+  "color": "cyan",
+  "label": "TOOL HATAO MACHINE SAAF"
+ },
+ {
+  "sentence": "अब एक छोटा सा प्रैक्टिकल डेमो समझो, बिना असली पैसा लगाए।",
+  "cap": "<b>Ab ek chhota</b> practical demo samjho, bina asli paisa lagaye.",
+  "b1": "PRACTICAL",
+  "b2": "DEMO",
+  "color": "orange",
+  "label": "PRACTICAL DEMO"
+ },
+ {
+  "sentence": "मान लो तुम्हें कोई नया एमसीपी टूल मिला और नाम बहुत भरोसेमंद लगा।",
+  "cap": "<b>Maan lo tumhein</b> koi naya MCP tool mila aur naam bahut bharosemand laga.",
+  "b1": "NAYA TOOL",
+  "b2": "MILA",
+  "color": "green",
+  "label": "NAYA TOOL MILA"
+ },
+ {
+  "sentence": "पहला काम, टूल चलाने से पहले रेपो का मालिक देखो।",
+  "cap": "<b>Pehla kaam, tool</b> chalane se pehle repo ka malik dekho.",
+  "b1": "MALIK",
+  "b2": "DEKHO",
+  "color": "orange",
+  "label": "MALIK DEKHO"
+ },
+ {
+  "sentence": "मालिक का नाम असली कंपनी से मिलता है या सिर्फ मिलता-जुलता है?",
+  "cap": "<b>Malik ka naam</b> asli company se milta hai ya sirf milta-julta hai?",
+  "b1": "NAAM",
+  "b2": "MILAO",
+  "color": "orange",
+  "label": "NAAM MILAO"
+ },
+ {
+  "sentence": "दूसरा काम, रेपो कब बना और आखिरी बदलाव कब हुआ, ये देखो।",
+  "cap": "<b>Doosra kaam, repo</b> kab bana aur aakhri badlaav kab hua, ye dekho.",
+  "b1": "REPO KI",
+  "b2": "UMAR",
+  "color": "orange",
+  "label": "REPO KI UMAR"
+ },
+ {
+  "sentence": "कल बना रेपो और हज़ारों स्टार, ये मेल खतरनाक हो सकता है।",
+  "cap": "<b>Kal bana repo</b> aur hazaaron star, ye mel khatarnak ho sakta hai.",
+  "b1": "STAR KA",
+  "b2": "JAAL",
+  "color": "orange",
+  "label": "STAR KA JAAL"
+ },
+ {
+  "sentence": "तीसरा काम, कोड में इंस्टॉल होते ही क्या चलता है, ये पढ़ो।",
+  "cap": "<b>Teesra kaam, code</b> mein install hote hi kya chalta hai, ye padho.",
+  "b1": "INSTALL CODE",
+  "b2": "PADHO",
+  "color": "orange",
+  "label": "INSTALL CODE PADHO"
+ },
+ {
+  "sentence": "जो कोड छुपकर कुछ और चलाए, वही सबसे बड़ा लाल झंडा है।",
+  "cap": "<b>Jo code chhupkar</b> kuch aur chalaye, wahi sabse bada laal jhanda hai.",
+  "b1": "LAAL",
+  "b2": "JHANDA",
+  "color": "orange",
+  "label": "LAAL JHANDA"
+ },
+ {
+  "sentence": "चौथा काम, टूल को अलग टेस्ट माहौल में चलाओ, असली मशीन पर नहीं।",
+  "cap": "<b>Chautha kaam, tool</b> ko alag test mahaul mein chalao, asli machine par nahi.",
+  "b1": "TEST",
+  "b2": "MAHAUL",
+  "color": "red",
+  "label": "TEST MAHAUL"
+ },
+ {
+  "sentence": "टेस्ट माहौल में असली वॉलेट और असली पासवर्ड कभी मत रखो।",
+  "cap": "<b>Test mahaul mein</b> asli wallet aur asli password kabhi mat rakho.",
+  "b1": "ASLI CHAABI",
+  "b2": "NAHI",
+  "color": "red",
+  "label": "ASLI CHAABI NAHI"
+ },
+ {
+  "sentence": "पाँचवाँ काम, एजेंट को सिर्फ उतनी इजाज़त दो जितनी काम के लिए चाहिए।",
+  "cap": "<b>Paanchva kaam, agent</b> ko sirf utni ijaazat do jitni kaam ke liye chahiye.",
+  "b1": "SIRF ZAROORI",
+  "b2": "IJAAZAT",
+  "color": "orange",
+  "label": "SIRF ZAROORI IJAAZAT"
+ },
+ {
+  "sentence": "फ़ाइल पढ़ने वाले टूल को क्लिपबोर्ड छूने की इजाज़त क्यों चाहिए?",
+  "cap": "<b>File padhne wale</b> tool ko clipboard chhoone ki ijaazat kyun chahiye?",
+  "b1": "CLIPBOARD",
+  "b2": "KYUN?",
+  "color": "orange",
+  "label": "CLIPBOARD KYUN?"
+ },
+ {
+  "sentence": "यही सवाल हर टूल से पूछो, जवाब साफ़ न मिले तो टूल मत जोड़ो।",
+  "cap": "<b>Yahi sawaal har</b> tool se poochho, jawaab saaf na mile to tool mat jodo.",
+  "b1": "SAWAAL",
+  "b2": "POOCHHO",
+  "color": "red",
+  "label": "SAWAAL POOCHHO"
+ },
+ {
+  "sentence": "अप्रूवल प्रॉम्प्ट आए तो कमांड, फ़ाइल और इजाज़त, तीनों पढ़कर ही हाँ कहो।",
+  "cap": "<b>Approval prompt aaye toh</b> command, file aur ijaazat, teenon padhkar hi haan kaho.",
+  "b1": "COMMAND, FILE, IJAAZAT",
+  "b2": "TEENON PADHO",
+  "color": "orange",
+  "label": "TEENON PADHO"
+ },
+ {
+  "sentence": "अब वॉलेट वाला डेमो देखो, एड्रेस कॉपी किया और पेस्ट किया।",
+  "cap": "<b>Ab wallet wala</b> demo dekho, address copy kiya aur paste kiya.",
+  "b1": "ADDRESS",
+  "b2": "DEMO",
+  "color": "orange",
+  "label": "ADDRESS DEMO"
+ },
+ {
+  "sentence": "पेस्ट के बाद पूरा एड्रेस अक्षर-अक्षर मिलाना ही असली बचाव है।",
+  "cap": "<b>Paste ke baad</b> poora address akshar-akshar milana hi asli bachaav hai.",
+  "b1": "AKSHAR",
+  "b2": "MILAO",
+  "color": "green",
+  "label": "AKSHAR MILAO"
+ },
+ {
+  "sentence": "शुरू के चार और आखिर के चार अक्षर काफी नहीं होते।",
+  "cap": "<b>Shuru ke chaar</b> aur aakhir ke chaar akshar kaafi nahi hote.",
+  "b1": "CHAAR AKSHAR",
+  "b2": "KAAFI NAHI",
+  "color": "red",
+  "label": "CHAAR AKSHAR KAAFI NAHI"
+ },
+ {
+  "sentence": "बीच का हिस्सा बदला हो तो वही तुम्हें धोखा देगा।",
+  "cap": "<b>Beech ka hissa</b> badla ho to wahi tumhein dhokha dega.",
+  "b1": "BEECH KA",
+  "b2": "DHOKHA",
+  "color": "orange",
+  "label": "BEECH KA DHOKHA"
+ },
+ {
+  "sentence": "इसलिए बड़ी रकम से पहले छोटा टेस्ट पेमेंट हमेशा भेजो।",
+  "cap": "<b>Isliye badi rakam</b> se pehle chhota test payment hamesha bhejo.",
+  "b1": "TEST PAYMENT",
+  "b2": "PEHLE",
+  "color": "orange",
+  "label": "TEST PAYMENT PEHLE"
+ },
+ {
+  "sentence": "टेस्ट सही जगह पहुँचे, तभी बाकी रकम भेजने का सोचो।",
+  "cap": "<b>Test sahi jagah</b> pahunche, tabhi baaki rakam bhejne ka socho.",
+  "b1": "PHIR BADI",
+  "b2": "RAKAM",
+  "color": "orange",
+  "label": "PHIR BADI RAKAM"
+ },
+ {
+  "sentence": "और अगर शक हो जाए तो उसी मशीन पर कुछ मत करो।",
+  "cap": "<b>Aur agar shak</b> ho jaye to usi machine par kuch mat karo.",
+  "b1": "SHAK =",
+  "b2": "RUKO",
+  "color": "red",
+  "label": "SHAK = RUKO"
+ },
+ {
+  "sentence": "साफ़ डिवाइस उठाओ, वहीं से फंड और पासवर्ड बदलो।",
+  "cap": "<b>Saaf device uthao</b>, wahin se fund aur password badlo.",
+  "b1": "SAAF DEVICE",
+  "b2": "UTHAO",
+  "color": "green",
+  "label": "SAAF DEVICE UTHAO"
+ },
+ {
+  "sentence": "फंड भेजने से पहले नए वॉलेट का एड्रेस भी अक्षर-अक्षर मिलाओ।",
+  "cap": "<b>Fund bhejne se pehle</b> naye wallet ka address bhi akshar-akshar milao.",
+  "b1": "NAYE WALLET KA",
+  "b2": "ADDRESS BHI MILAO",
+  "color": "cyan",
+  "label": "NAYA ADDRESS MILAO"
+ },
+ {
+  "sentence": "ये छोटी-छोटी आदतें ही तुम्हें बड़े नुकसान से बचाती हैं।",
+  "cap": "<b>Ye chhoti-chhoti aadatein</b> hi tumhein bade nuksaan se bachati hain.",
+  "b1": "CHHOTI",
+  "b2": "AADATEIN",
+  "color": "orange",
+  "label": "CHHOTI AADATEIN"
+ },
+ {
+  "sentence": "सीख साफ है, एआई एजेंट जितना ताकतवर, टूल उतना ही भरोसेमंद होना चाहिए।",
+  "cap": "<b>Seekh saaf hai</b>, AI agent jitna taakatwar, tool utna hi bharosemand hona chahiye.",
+  "b1": "SABSE BADI",
+  "b2": "SEEKH",
+  "color": "green",
+  "label": "SABSE BADI SEEKH"
+ },
+ {
+  "sentence": "टूल जोड़ना मतलब किसी अजनबी को अपने कंप्यूटर की चाबी देना।",
+  "cap": "<b>Tool jodna matlab</b> kisi ajnabi ko apne computer ki chaabi dena.",
+  "b1": "AJNABI KO",
+  "b2": "CHAABI",
+  "color": "orange",
+  "label": "AJNABI KO CHAABI"
+ },
+ {
+  "sentence": "चाबी देने से पहले आदमी पहचानो, यही असली सुरक्षा है।",
+  "cap": "<b>Chaabi dene se</b> pehle aadmi pehchaano, yahi asli suraksha hai.",
+  "b1": "PEHLE",
+  "b2": "PEHCHAANO",
+  "color": "orange",
+  "label": "PEHLE PEHCHAANO"
+ },
+ {
+  "sentence": "अगर तुम एआई टूल इस्तेमाल करते हो तो कमेंट में लिखो टूल चेक।",
+  "cap": "<b>Agar tum AI</b> tool istemaal karte ho to comment mein likho tool check.",
+  "b1": "COMMENT: TOOL",
+  "b2": "CHECK",
+  "color": "green",
+  "label": "COMMENT: TOOL CHECK"
+ },
+ {
+  "sentence": "साइबर सिक्योरिटी ऐसी ही आसान भाषा में सीखने के लिए एआईवीआई डार्कनेट को सब्सक्राइब करो।",
+  "cap": "<b>Cyber security aisi</b> hi aasan bhasha mein seekhne ke liye AIVI DARKNET ko subscribe karo.",
+  "b1": "AIVI",
+  "b2": "DARKNET",
+  "color": "green",
+  "label": "AIVI DARKNET"
+ },
+ {
+  "sentence": "मिलते हैं अगली वीडियो में, तब तक सुरक्षित रहो।",
+  "cap": "<b>Milte hain agli</b> video mein, tab tak surakshit raho.",
+  "b1": "SAFE",
+  "b2": "RAHO",
+  "color": "green",
+  "label": "SAFE RAHO"
+ }
+]

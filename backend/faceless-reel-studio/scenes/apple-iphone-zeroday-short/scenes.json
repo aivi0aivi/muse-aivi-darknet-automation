@@ -1,0 +1,254 @@
+[
+ {
+  "sentence": "आईफोन है? अपडेट आज ही कर लो, ऐपल ने ज़ीरो-डे वाला फिक्स निकाला है!",
+  "subtitle": "iPhone hai? Update aaj hi kar lo, Apple ne zero-day wala fix nikala hai!",
+  "cap": "iPhone hai? <b>Update</b> aaj hi kar lo, Apple ne zero-day wala fix nikala hai!",
+  "title": "UPDATE AAJ HI!",
+  "visual": "Bada iPhone, UPDATE button dabta-chamakta, ZERO-DAY FIX badge pop, tick stamp.",
+  "obj": "auto",
+  "kind": "ap-update-button-phone"
+ },
+ {
+  "sentence": "ये खबर हर आईफोन वाले के काम की है, इसलिए दो मिनट ध्यान से सुनो।",
+  "subtitle": "Ye khabar har iPhone wale ke kaam ki hai, isliye do minute dhyaan se suno.",
+  "cap": "Ye khabar har <b>iPhone</b> wale ke kaam ki hai, isliye do minute dhyaan se suno.",
+  "title": "HAR iPHONE WALA",
+  "visual": "Teen iPhone line mein, beech wala bada spotlight ring ke saath, side wale dim.",
+  "obj": "auto",
+  "kind": "ap-teen-phone-spotlight"
+ },
+ {
+  "sentence": "ऐपल ने आईओएस का नया अपडेट निकाला है, वर्शन सत्ताईस पॉइंट तीन पॉइंट एक।",
+  "subtitle": "Apple ne iOS ka naya update nikala hai, version 27.3.1.",
+  "cap": "Apple ne iOS ka naya update nikala hai, version <b>27.3.1</b>.",
+  "title": "NAYA UPDATE",
+  "visual": "27.3.1 bada kinetic number slam, peeche iPhone outline dim.",
+  "obj": "auto",
+  "kind": "ap-version-slam-2731"
+ },
+ {
+  "sentence": "आईपैड वालों के लिए भी यही फिक्स आईपैडओएस सत्ताईस पॉइंट तीन पॉइंट एक में आया है।",
+  "subtitle": "iPad walon ke liye bhi yahi fix iPadOS 27.3.1 mein aaya hai.",
+  "cap": "iPad walon ke liye bhi yahi fix <b>iPadOS 27.3.1</b> mein aaya hai.",
+  "title": "iPAD BHI",
+  "visual": "Bada iPad frame, screen par 27.3.1 badge chamakta stamp.",
+  "obj": "auto",
+  "kind": "ap-ipad-badge"
+ },
+ {
+  "sentence": "खामी का नाम है सीवीई दो हज़ार छब्बीस एक चार पाँच चार पाँच नौ।",
+  "subtitle": "Khami ka naam hai CVE-2026-145459.",
+  "cap": "Khami ka naam hai <b>CVE-2026-145459</b>.",
+  "title": "KHAMI KA NAAM",
+  "visual": "Bada CVE card kinetic pop, laal warning dot pulse.",
+  "obj": "auto",
+  "kind": "ap-cve-card"
+ },
+ {
+  "sentence": "इसका स्कोर दस में से सात है, मतलब खामी हल्की नहीं है।",
+  "subtitle": "Iska score 7.0 hai, matlab khami halki nahi hai.",
+  "cap": "Iska score <b>7.0</b> hai, matlab khami halki nahi hai.",
+  "title": "SCORE 7.0",
+  "visual": "Counter 0 se 7.0, score meter 70% bharta orange-laal zone tak.",
+  "obj": "auto",
+  "kind": "ap-score-meter-counter"
+ },
+ {
+  "sentence": "ये खामी मोबाइल बैकअप वाले हिस्से में थी।",
+  "subtitle": "Ye khami MobileBackup wale hisse mein thi.",
+  "cap": "Ye khami <b>MobileBackup</b> wale hisse mein thi.",
+  "title": "MOBILE BACKUP",
+  "visual": "iPhone ke paas bada backup folder card slide-in, laal nishan pill.",
+  "obj": "auto",
+  "kind": "ap-backup-folder"
+ },
+ {
+  "sentence": "ख़ास तरीक़े से बनाई गई डेटाबेस फ़ाइल प्रोसेस होने पर ग़लत कोड चल सकता था।",
+  "subtitle": "Khaas banayi gayi database file process hone par galat code chal sakta tha.",
+  "cap": "Khaas banayi gayi <b>database file</b> process hone par galat code chal sakta tha.",
+  "title": "GALAT CODE",
+  "visual": "Database file card phone ki taraf travel, laal code lakeerein draw.",
+  "obj": "auto",
+  "kind": "ap-database-file-travel"
+ },
+ {
+  "sentence": "आसान भाषा में, फ़ाइल के बहाने फ़ोन के अंदर हुक्म चलने का रास्ता बन सकता था।",
+  "subtitle": "Aasan bhasha mein, file ke bahane phone ke andar hukm chalne ka raasta ban sakta tha.",
+  "cap": "Aasan bhasha mein, file ke bahane phone ke andar <b>hukm</b> chalne ka raasta ban sakta tha.",
+  "title": "ANDAR KA RAASTA",
+  "visual": "File darwaza khulta, neeche dashed raasta draw, dot travel.",
+  "obj": "auto",
+  "kind": "ap-file-darwaza-raasta"
+ },
+ {
+  "sentence": "अब सबसे ज़रूरी बात, हर आईफोन हैक नहीं हुआ है।",
+  "subtitle": "Ab sabse zaroori baat, har iPhone hack nahi hua hai.",
+  "cap": "Ab sabse zaroori baat, <b>har iPhone hack nahi</b> hua hai.",
+  "title": "HAR iPHONE NAHI",
+  "visual": "Bade iPhone par bada green tick stamp, side phone dim.",
+  "obj": "auto",
+  "kind": "ap-har-iphone-tick"
+ },
+ {
+  "sentence": "ऐपल के मुताबिक़ ये खामी कुछ ख़ास चुने हुए लोगों के ख़िलाफ़ इस्तेमाल हुई हो सकती है।",
+  "subtitle": "Apple ke mutabik ye khami kuch khaas chune hue logo ke khilaf istemal hui ho sakti hai.",
+  "cap": "Apple ke mutabik ye khami kuch <b>khaas chune hue logo</b> ke khilaf istemal hui ho sakti hai.",
+  "title": "KHAAS LOG",
+  "visual": "Phone bheed mein ek par spotlight ring shrink, baaki dim.",
+  "obj": "auto",
+  "kind": "ap-khaas-spotlight-bheed"
+ },
+ {
+  "sentence": "वो भी बहुत ही पेचीदा हमले में, और पुराने वर्शन पर।",
+  "subtitle": "Wo bhi bahut hi pechida hamle mein, aur purane version par.",
+  "cap": "Wo bhi bahut hi <b>pechida hamle</b> mein, aur purane version par.",
+  "title": "PECHIDA HAMLA",
+  "visual": "Uljhi taaron ke ghumte ghare, purana version pill dim.",
+  "obj": "auto",
+  "kind": "ap-pechida-guthhi"
+ },
+ {
+  "sentence": "हमले की पूरी जानकारी ऐपल ने नहीं दी है, इसलिए अंदाज़ा नहीं लगाएँगे।",
+  "subtitle": "Hamle ki poori jaankari Apple ne nahi di hai, isliye andaza nahi lagayenge.",
+  "cap": "Hamle ki poori jaankari Apple ne <b>nahi di</b> hai, isliye andaza nahi lagayenge.",
+  "title": "JAANKARI NAHI",
+  "visual": "Band lifafa card, sawal nishan bounce.",
+  "obj": "auto",
+  "kind": "ap-band-lifafa"
+ },
+ {
+  "sentence": "डरने की बात नहीं है, काम की बात सिर्फ़ अपडेट है।",
+  "subtitle": "Darne ki baat nahi hai, kaam ki baat sirf update hai.",
+  "cap": "Darne ki baat nahi hai, kaam ki baat sirf <b>update</b> hai.",
+  "title": "SIRF UPDATE",
+  "visual": "Laal rang ghata, bada update teer uthta, tick stamp.",
+  "obj": "auto",
+  "kind": "ap-sirf-update-teer"
+ },
+ {
+  "sentence": "साथ में दो और खामियाँ भी ठीक हुई हैं, एक प्राइवेट रिले से जुड़ी, एक सर्टिफिकेट से।",
+  "subtitle": "Saath mein do aur khamiyan bhi theek hui hain, ek Private Relay, ek certificate se judi.",
+  "cap": "Saath mein do aur khamiyan bhi theek hui hain, ek <b>Private Relay</b>, ek certificate se judi.",
+  "title": "DO AUR FIX",
+  "visual": "Private Relay + Certificate card dono taraf, beech bada tick.",
+  "obj": "auto",
+  "kind": "ap-do-badge-tick"
+ },
+ {
+  "sentence": "पुराना आईफोन है तो भी चिंता मत करो, पुराने वर्शन के अपडेट भी आए हैं।",
+  "subtitle": "Purana iPhone hai toh bhi chinta mat karo, purane version ke update bhi aaye hain.",
+  "cap": "Purana iPhone hai toh bhi chinta mat karo, <b>purane version</b> ke update bhi aaye hain.",
+  "title": "PURANA BHI",
+  "visual": "Purana iPhone card bada, UPDATE badge stamp lagta.",
+  "obj": "auto",
+  "kind": "ap-purana-badge"
+ },
+ {
+  "sentence": "जैसे आईओएस अठारह पॉइंट सात पॉइंट तेरह वाला अपडेट भी आया है।",
+  "subtitle": "Jaise iOS 18.7.13 wala update bhi aaya hai.",
+  "cap": "Jaise <b>iOS 18.7.13</b> wala update bhi aaya hai.",
+  "title": "YE BHI AAYA",
+  "visual": "18.7.13 bada number slam, neeche meter bharta.",
+  "obj": "auto",
+  "kind": "ap-purana-version-meter"
+ },
+ {
+  "sentence": "अब प्रैक्टिकल बात, अपडेट चेक कैसे करें।",
+  "subtitle": "Ab practical baat, update check kaise karein.",
+  "cap": "Ab practical baat, <b>update check</b> kaise karein.",
+  "title": "UPDATE CHECK",
+  "visual": "Bada settings gear ghumta, ring expand.",
+  "obj": "auto",
+  "kind": "ap-gear-check"
+ },
+ {
+  "sentence": "सेटिंग्स खोलो, फिर जनरल में जाओ।",
+  "subtitle": "Settings kholo, phir General mein jao.",
+  "cap": "<b>Settings</b> kholo, phir General mein jao.",
+  "title": "SETTINGS KHOLO",
+  "visual": "Settings screen, General row par highlight ghaira shrink.",
+  "obj": "auto",
+  "kind": "ap-settings-general"
+ },
+ {
+  "sentence": "वहाँ सॉफ़्टवेयर अपडेट पर टैप करो।",
+  "subtitle": "Wahan Software Update par tap karo.",
+  "cap": "Wahan <b>Software Update</b> par tap karo.",
+  "title": "TAP KARO",
+  "visual": "Software Update button bada pulse, tap ripple, cursor travel.",
+  "obj": "auto",
+  "kind": "ap-software-update-tap"
+ },
+ {
+  "sentence": "नया अपडेट दिखे तो डाउनलोड करके इंस्टॉल कर लो।",
+  "subtitle": "Naya update dikhe toh download karke install kar lo.",
+  "cap": "Naya update dikhe toh <b>download</b> karke install kar lo.",
+  "title": "INSTALL KARO",
+  "visual": "Download meter 100% bharta, counter %, tick stamp.",
+  "obj": "auto",
+  "kind": "ap-download-bar-counter"
+ },
+ {
+  "sentence": "अपडेट से पहले बैकअप ले लो, ताकि फ़ोटो और डेटा सुरक्षित रहे।",
+  "subtitle": "Update se pehle backup le lo, taaki photo aur data surakshit rahe.",
+  "cap": "Update se pehle <b>backup</b> le lo, taaki photo aur data surakshit rahe.",
+  "title": "PEHLE BACKUP",
+  "visual": "Photo/file icon cloud backup dabbe mein travel.",
+  "obj": "auto",
+  "kind": "ap-backup-cloud-travel"
+ },
+ {
+  "sentence": "फ़ोन चार्ज पर लगाकर और वाई-फ़ाई से जोड़कर अपडेट करो।",
+  "subtitle": "Phone charge par lagakar aur Wi-Fi se jodkar update karo.",
+  "cap": "Phone <b>charge</b> par lagakar aur Wi-Fi se jodkar update karo.",
+  "title": "CHARGE + WI-FI",
+  "visual": "Battery meter bharta, Wi-Fi chamakta, plug bounce.",
+  "obj": "auto",
+  "kind": "ap-charge-wifi-meter"
+ },
+ {
+  "sentence": "ऑटो अपडेट ऑन कर दो, ताकि अगला फिक्स खुद आ जाए।",
+  "subtitle": "Auto-update on kar do, taaki agla fix khud aa jaye.",
+  "cap": "<b>Auto-update on</b> kar do, taaki agla fix khud aa jaye.",
+  "title": "AUTO ON",
+  "visual": "Bada toggle knob travel karke ON, calendar tick card.",
+  "obj": "auto",
+  "kind": "ap-auto-toggle"
+ },
+ {
+  "sentence": "घर में माँ-पापा का आईफोन है तो उनका भी अपडेट चेक कर दो।",
+  "subtitle": "Ghar mein maa-papa ka iPhone hai toh unka bhi update check kar do.",
+  "cap": "Ghar mein maa-papa ka iPhone hai toh unka bhi <b>update check</b> kar do.",
+  "title": "UNKA BHI",
+  "visual": "Maa-Papa ke do phone, dono par tick stamp.",
+  "obj": "auto",
+  "kind": "ap-maa-papa-phone"
+ },
+ {
+  "sentence": "सीख यही है, अपडेट टालना ही सबसे बड़ी खामी बन जाता है।",
+  "subtitle": "Seekh yahi hai, update taalna hi sabse badi khami ban jata hai.",
+  "cap": "Seekh yahi hai, <b>update taalna</b> hi sabse badi khami ban jata hai.",
+  "title": "SEEKH",
+  "visual": "Taala hua calendar flip, peeche update teer uthta.",
+  "obj": "auto",
+  "kind": "ap-calendar-taalna"
+ },
+ {
+  "sentence": "ऐसे ही आसान साइबर सुरक्षा के लिए चैनल को फ़ॉलो करो, लंबे वीडियो मुख्य चैनल पर मिलेंगे।",
+  "subtitle": "Aise hi aasan cyber security ke liye channel ko follow karo, lambe video main channel par milenge.",
+  "cap": "Aise hi aasan cyber security ke liye channel ko <b>follow</b> karo, lambe video main channel par milenge.",
+  "title": "FOLLOW KARO",
+  "visual": "Follow button dabta pulse, bell ring, lambe video frame rise.",
+  "obj": "auto",
+  "kind": "ap-follow-button"
+ },
+ {
+  "sentence": "आज ही अपडेट करो, सुरक्षित रहो, फिर मिलते हैं।",
+  "subtitle": "Aaj hi update karo, surakshit raho, phir milte hain.",
+  "cap": "Aaj hi <b>update</b> karo, surakshit raho, phir milte hain.",
+  "title": "SURAKSHIT RAHO",
+  "visual": "Bada iPhone tick chamakta, shield pulse, haath wave.",
+  "obj": "auto",
+  "kind": "ap-surakshit-phone"
+ }
+]

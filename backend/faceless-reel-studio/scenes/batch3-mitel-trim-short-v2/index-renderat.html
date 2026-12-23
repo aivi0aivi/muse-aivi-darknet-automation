@@ -1,0 +1,385 @@
+<!doctype html><html lang="hi"><head><meta charset="UTF-8"/>
+<meta name="viewport" content="width=1080, height=1920"/>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:Cond;src:url(fonts/NotoSansDisplay-CondensedBold.ttf)}
+@font-face{font-family:SansB;src:url(fonts/NotoSans-Bold.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#02030a;font-family:SansB,sans-serif;color:#eaf9ff}
+#bg{position:absolute;inset:0;background:radial-gradient(ellipse 900px 700px at 15% 30%,rgba(0,90,255,.35),transparent 60%),radial-gradient(ellipse 900px 700px at 88% 62%,rgba(255,30,60,.30),transparent 60%),linear-gradient(180deg,#03061a,#010208 60%,#05010d)}
+#grid{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,229,255,.07) 0 2px,transparent 2px 90px),repeating-linear-gradient(90deg,rgba(0,229,255,.07) 0 2px,transparent 2px 90px)}
+#progress{position:absolute;top:0;left:0;height:10px;width:1080px;background:linear-gradient(90deg,#00e5ff,#ff2a3c);transform-origin:left;z-index:60;box-shadow:0 0 18px #00e5ff}
+#badge{position:absolute;top:50px;left:56px;z-index:60;font-size:36px;letter-spacing:3px;color:#aef3ff;text-shadow:0 0 16px #00c8ff}
+#badge i{display:inline-block;width:20px;height:20px;border-radius:50%;background:#ff2a3c;box-shadow:0 0 16px #ff2a3c;margin-right:14px}
+#topic{position:absolute;top:122px;left:56px;z-index:60;font-size:30px;color:#7df3ff;border:2px solid rgba(0,229,255,.6);padding:10px 26px;border-radius:999px;background:rgba(0,40,70,.55)}
+#title{position:absolute;top:205px;left:30px;right:30px;text-align:center;z-index:55;font-family:Cond;text-transform:uppercase;line-height:.98;font-size:108px;text-shadow:0 0 26px rgba(0,200,255,.8),0 6px 30px #000}
+#title .red{color:#ff4657;text-shadow:0 0 26px rgba(255,42,60,.95),0 6px 30px #000}
+#title .cyan{color:#3df2ff}
+.scene{position:absolute;left:0;right:0;top:470px;height:810px;z-index:40;display:none;padding:0 56px}
+#caption{position:absolute;top:1315px;left:0;right:0;text-align:center;z-index:55;padding:0 44px}
+#caption span{display:inline-block;background:rgba(2,12,26,.9);border:2px solid rgba(0,229,255,.45);font-size:47px;line-height:1.28;padding:20px 36px;border-radius:26px;max-width:960px;box-shadow:0 0 26px rgba(0,180,255,.3)}
+#caption b{color:#ffe93c}
+.panel{background:rgba(3,18,38,.94);border:3px solid rgba(0,229,255,.55);border-radius:34px;box-shadow:0 0 44px rgba(0,180,255,.35),inset 0 0 60px rgba(0,80,160,.25);padding:38px 42px}
+.red-card{border-color:rgba(255,60,80,.75);box-shadow:0 0 44px rgba(255,40,60,.4)}
+.phead{font-size:46px;color:#7df3ff;margin-bottom:26px}
+.red{color:#ff5566}.cyan{color:#3df2ff}.yellow{color:#ffe93c}.ok{color:#37f5c8}
+.strip{margin-top:26px;text-align:center;font-size:43px;line-height:1.28;padding:20px 28px;border-radius:26px;background:rgba(0,50,90,.75);border:2px solid rgba(0,229,255,.5)}
+.red-strip{background:rgba(90,0,18,.72);border-color:rgba(255,60,80,.7)}
+.ok-strip{background:rgba(0,70,45,.72);border-color:rgba(55,245,200,.6)}
+.desk{display:flex;gap:36px;align-items:stretch}
+.console{flex:1.35;background:linear-gradient(160deg,#0a1a3a,#160a2e);border:4px solid rgba(0,229,255,.7);border-radius:40px;padding:26px;box-shadow:0 0 54px rgba(0,180,255,.45);position:relative}
+.cscreen{background:#02140f;border:3px solid #37f5c8;border-radius:22px;padding:20px 24px;font-family:monospace;font-size:36px;line-height:1.45;color:#37f5c8}
+.kpad{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.kp{background:rgba(255,255,255,.1);border:2px solid rgba(0,229,255,.45);border-radius:16px;text-align:center;font-size:38px;padding:12px 0}
+.handset{position:absolute;right:-24px;top:-64px;font-size:120px;text-shadow:0 0 40px rgba(0,220,255,.9);transform:rotate(-18deg)}
+.door{flex:1;background:linear-gradient(180deg,#2a0512,#12020a);border:5px solid #ff2a3c;border-radius:26px;box-shadow:0 0 54px rgba(255,40,60,.55),inset 0 0 70px rgba(255,0,40,.35);position:relative;text-align:center;padding-top:110px}
+.doorlight{width:44px;height:44px;border-radius:50%;background:#ff2a3c;box-shadow:0 0 40px #ff2a3c;margin:0 auto 40px}
+.doorword{font-family:Cond;font-size:84px;line-height:1;color:#ff4657;text-shadow:0 0 30px rgba(255,42,60,.9)}
+.knob{width:34px;height:34px;border-radius:50%;background:#ffe93c;box-shadow:0 0 26px #ffe93c;position:absolute;right:34px;top:55%}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tile{background:rgba(0,60,110,.65);border:2px solid rgba(0,229,255,.5);border-radius:18px;text-align:center;font-size:42px;padding:24px 0}
+.tile.live{background:rgba(120,0,24,.8);border-color:#ff4657;color:#ffd7dc;box-shadow:0 0 24px rgba(255,40,60,.45)}
+.labcross{text-align:center;font-family:Cond;font-size:76px;color:#5b7a94;text-decoration:line-through;text-decoration-color:#ff2a3c;text-decoration-thickness:10px}
+.alertlist{margin-top:34px}
+.alert{font-size:43px;line-height:1.4;padding:12px 0;border-bottom:2px dashed rgba(255,90,110,.4)}
+.dot{display:inline-block;width:26px;height:26px;border-radius:50%;background:#ff2a3c;box-shadow:0 0 22px #ff2a3c;margin-right:22px}
+.calendar{margin:28px auto 0;width:560px;text-align:center;background:rgba(3,18,38,.95);border:4px solid #ffe93c;border-radius:34px;overflow:hidden;box-shadow:0 0 44px rgba(255,220,0,.4)}
+.cal-top{background:#c4002e;font-size:42px;letter-spacing:3px;padding:20px}
+.cal-day{font-family:Cond;font-size:104px;line-height:1.05;color:#ffe93c}
+.cal-yr{font-size:54px;padding-bottom:26px;color:#7df3ff}
+.hub{width:620px;margin:0 auto;text-align:center;background:rgba(3,18,38,.95);border:4px solid rgba(0,229,255,.7);border-radius:36px;padding:30px;font-size:48px;box-shadow:0 0 48px rgba(0,180,255,.45)}
+.hub-ic{font-size:80px}
+.linkline{width:8px;height:64px;margin:0 auto;background:repeating-linear-gradient(180deg,#00e5ff 0 14px,transparent 14px 28px)}
+.trio{display:flex;gap:28px}
+.tcard{flex:1;text-align:center;font-size:46px;line-height:1.3;padding:36px 16px}
+.tcard small{display:block;font-size:34px;color:#9fd8f2;margin-top:10px}
+.tic{font-size:78px;display:block;margin-bottom:16px}
+.upload .filechip{font-size:52px;background:rgba(255,220,0,.12);border:3px dashed #ffe93c;border-radius:22px;padding:28px;text-align:center}
+.arrow{color:#ffe93c}
+.termline,.term .type{font-family:monospace;font-size:44px;line-height:1.6;color:#37f5c8;margin-top:24px}
+.gauge{margin:38px auto 0;width:700px;text-align:center;background:rgba(90,0,18,.8);border:4px solid #ff4657;border-radius:36px;padding:30px;font-size:42px;box-shadow:0 0 48px rgba(255,40,60,.5)}
+.gauge-num{font-family:Cond;font-size:170px;line-height:1;color:#ff4657;text-shadow:0 0 36px rgba(255,42,60,.9)}
+.parts{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.part{background:rgba(0,60,110,.6);border:2px solid rgba(0,229,255,.45);border-radius:22px;text-align:center;font-size:38px;padding:24px 4px}
+.ava{display:flex;align-items:center;justify-content:center;width:84px;height:84px;border-radius:50%;background:linear-gradient(135deg,#0077ff,#00e5ff);font-size:44px;margin:0 auto 12px;box-shadow:0 0 26px rgba(0,200,255,.6)}
+.confid{margin-top:30px;font-size:46px;text-align:center}
+.confid b{color:#ffe93c;font-size:58px}
+.term{margin-top:32px;font-family:monospace;font-size:44px;line-height:1.6;color:#37f5c8}
+.code .codeline{font-family:monospace;font-size:48px;line-height:1.7;padding:14px 20px;border-radius:16px}
+.code .hl{background:rgba(255,40,60,.18);border:2px solid rgba(255,60,80,.65)}
+.folder{background:linear-gradient(180deg,#3a2a05,#1c1402);border:4px solid #ffe93c;border-radius:36px;padding:36px;box-shadow:0 0 48px rgba(255,220,0,.35)}
+.ftab{font-size:50px;color:#ffe93c;margin-bottom:30px}
+.slides{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.slide{background:#0a1a3a;border:3px solid rgba(0,229,255,.55);border-radius:22px;text-align:center;font-size:40px;line-height:1.5;padding:44px 6px}
+.slide.evil{background:rgba(120,0,24,.85);border-color:#ff4657;color:#ffd7dc;box-shadow:0 0 34px rgba(255,40,60,.6)}
+.credlist{margin-top:32px;font-size:48px;line-height:1.85}
+.credlist span{float:right;font-size:40px}
+.flow{display:flex;align-items:center;gap:18px;margin-top:50px}
+.fstep{flex:1;text-align:center;font-size:48px;line-height:1.3;padding:44px 10px}
+.fstep small{display:block;font-size:34px;color:#9fd8f2;margin-top:10px}
+.farrow{font-size:76px;color:#ffe93c;text-shadow:0 0 26px rgba(255,220,0,.8)}
+.duo{display:flex;gap:32px}
+.dcard{flex:1;text-align:center;font-size:50px;line-height:1.4;padding:42px 24px;position:relative}
+.bar{height:34px;background:rgba(255,255,255,.14);border-radius:999px;margin-top:28px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#00c896,#37f5c8);border-radius:999px}
+.redbar i{background:linear-gradient(90deg,#ff2a3c,#ff7a3c)}
+.bigbar{height:44px}
+.dust{position:absolute;top:26px;right:26px;background:#ff2a3c;border-radius:14px;font-size:38px;padding:8px 22px;transform:rotate(6deg);box-shadow:0 0 28px rgba(255,40,60,.7)}
+.ask,.verq{font-size:44px;color:#ffe93c;margin-top:18px}
+.vcheck{margin-top:34px}
+.vrow{font-size:48px;line-height:1.7;border-bottom:2px dashed rgba(0,229,255,.35);padding:12px 0}
+.vrow span{float:right}
+.checklist .chk{font-size:54px;line-height:1.55;padding:20px 0;border-bottom:2px dashed rgba(0,229,255,.3)}
+.box{display:inline-block;width:48px;height:48px;border:4px solid #37f5c8;border-radius:12px;margin-right:28px;vertical-align:-6px}
+.verpanel{text-align:center}
+.vold{font-size:52px;color:#9fd8f2}
+.varrow{font-size:52px;color:#ffe93c;margin:28px 0}
+.vnew{font-family:Cond;font-size:118px;line-height:1.05;color:#37f5c8;text-shadow:0 0 34px rgba(55,245,200,.75)}
+.vnew span{font-size:56px;font-family:SansB}
+.scan{margin-top:34px;font-size:46px;color:#ffe93c}
+.dlrow{font-size:50px;margin-top:30px;text-align:center}
+.confirm{text-align:center;margin-top:44px}
+.stamp2{display:inline-block;border:7px solid #37f5c8;color:#37f5c8;font-family:Cond;font-size:96px;padding:10px 48px;transform:rotate(-6deg);border-radius:18px;text-shadow:0 0 28px rgba(55,245,200,.8);box-shadow:0 0 36px rgba(55,245,200,.4)}
+.awv{margin-top:32px}
+.awvrow{display:flex;gap:20px;justify-content:space-between;font-size:42px}
+.awvrow span{background:rgba(0,60,110,.65);border:2px solid rgba(0,229,255,.5);border-radius:18px;padding:22px 26px}
+.awvrow .gate{background:rgba(120,0,24,.8);border-color:#ff4657;color:#ffd7dc}
+.folder.small .slides{grid-template-columns:repeat(3,1fr)}
+.pwchange{margin-top:32px}
+.field{background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.35);border-radius:20px;padding:26px;font-size:44px;margin:22px 0}
+.field.new{border-color:#37f5c8;color:#37f5c8}
+.devrow{display:flex;gap:26px;align-items:center;margin-top:40px}
+.dev{flex:1;text-align:center;font-size:100px;padding:40px 8px}
+.dev small{display:block;font-size:36px;margin-top:14px}
+.bigdev{flex:1.5;font-size:150px}
+.patchbtn{margin-top:24px;background:linear-gradient(90deg,#ff2a3c,#ff7a3c);border-radius:18px;font-size:44px;padding:20px 6px;box-shadow:0 0 34px rgba(255,60,60,.65)}
+.comment{text-align:center}
+.ctype{font-family:Cond;font-size:190px;line-height:1.1;color:#ffe93c;text-shadow:0 0 40px rgba(255,220,0,.85);min-height:210px}
+.shareflow{display:flex;justify-content:center;align-items:center;gap:30px;font-size:50px;margin-top:44px}
+.subbtn{width:820px;margin:52px auto 0;text-align:center;font-family:Cond;font-size:80px;padding:34px 0;border-radius:28px;background:linear-gradient(90deg,#ff2a3c,#c4002e);box-shadow:0 0 54px rgba(255,42,60,.7)}
+
+#root{position:relative;width:1080px;height:1920px;overflow:hidden}
+.scene{top:0;left:0;right:0;height:1920px;display:block;padding:0}
+.visual{position:absolute;left:56px;right:56px;top:460px;height:825px;display:flex;flex-direction:column;justify-content:center}
+.visual>*{width:100%}
+
+#root{position:relative;width:1080px;height:1920px;overflow:hidden}
+.scene{top:0;left:0;right:0;height:1920px;display:block;padding:0}
+.visual{position:absolute;left:56px;right:56px;top:460px;height:825px;display:flex;flex-direction:column;justify-content:center}
+.visual>*{width:100%}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="135.16" data-width="1080" data-height="1920">
+<div id="bg"></div><div id="grid"></div><div id="progress"></div>
+<div id="badge"><i></i>AIVI DARKNET</div><div id="topic">OFFICE PHONE HACK • MITEL</div>
+
+<section class="scene clip" id="sc0" data-start="0.0" data-duration="3.21" data-track-index="0">
+<div id="title" class="ttl" style="font-size:98px">OFFICE PHONE<br><span class='red'>HACKER KA DARWAZA?</span></div>
+<div class="visual">
+ <div class="desk r" data-d="0">
+   <div class="console">
+     <div class="cscreen"><div class="cline cyan">MiCollab</div><div class="cline">Conference: READY</div><div class="cline red">⚠ Bahar se access khula</div></div>
+     <div class="kpad"><div class='kp'>1</div><div class='kp'>2</div><div class='kp'>3</div><div class='kp'>4</div><div class='kp'>5</div><div class='kp'>6</div><div class='kp'>7</div><div class='kp'>8</div><div class='kp'>9</div><div class='kp'>*</div><div class='kp'>0</div><div class='kp'>#</div></div>
+     <div class="handset">☎</div>
+   </div>
+   <div class="door r" data-d=".3"><div class="doorlight"></div><div class="doorword">HACKER<br>ANDAR?</div><div class="knob"></div></div>
+ </div>
+ <div class="strip red-strip r" data-d=".55">Office desk ka phone = company ke andar ka rasta</div></div>
+<div id="caption" class="cap"><span>Office phone = <b>hacker ka darwaza!</b></span></div>
+</section>
+<section class="scene clip" id="sc1" data-start="3.21" data-duration="7.85" data-track-index="0">
+<div id="title" class="ttl" style="font-size:98px">15 KAMZORIYAN<br><span class='red'>8 LIVE EXPLOIT!</span></div>
+<div class="visual">
+ <div class="panel r" data-d="0"><div class="phead">Mitel MiCollab + MiVoice Business</div>
+ <div class="tiles"><div class='tile live r' data-d='0.08'>01 LIVE</div><div class='tile live r' data-d='0.11'>02 LIVE</div><div class='tile live r' data-d='0.14'>03 LIVE</div><div class='tile live r' data-d='0.17'>04 LIVE</div><div class='tile live r' data-d='0.20'>05 LIVE</div><div class='tile live r' data-d='0.23'>06 LIVE</div><div class='tile live r' data-d='0.26'>07 LIVE</div><div class='tile live r' data-d='0.29'>08 LIVE</div><div class='tile  r' data-d='0.32'>09</div><div class='tile  r' data-d='0.35'>10</div><div class='tile  r' data-d='0.38'>11</div><div class='tile  r' data-d='0.41'>12</div><div class='tile  r' data-d='0.44'>13</div><div class='tile  r' data-d='0.47'>14</div><div class='tile  r' data-d='0.50'>15</div></div>
+ <div class="strip red-strip r" data-d=".6">15 kamzoriyan — 8 ka attackers asal fayda utha rahe hain</div></div></div>
+<div id="caption" class="cap"><span>Mitel mein kul <b>15 kamzoriyan</b>, 8 ka asal fayda uth raha hai.</span></div>
+</section>
+<section class="scene clip" id="sc2" data-start="11.06" data-duration="7.5" data-track-index="0">
+<div id="title" class="ttl" style="font-size:98px">LAB THEORY NAHI<br><span class='red'>HAMLE SACH MEIN!</span></div>
+<div class="visual">
+ <div class="labcross r" data-d="0">LAB THEORY ✕</div>
+ <div class="alertlist panel red-card r" data-d=".18">
+   <div class="alert"><span class="dot"></span>Live hamla chal raha hai</div>
+   <div class="alert"><span class="dot"></span>8 flaws asal mein exploit ho rahe</div>
+   <div class="alert"><span class="dot"></span>Theory nahi — sach mein ho raha hai</div>
+ </div>
+ <div class="calendar r" data-d=".45"><div class="cal-top">CISA DEADLINE</div><div class="cal-day">21 DEC</div><div class="cal-yr">2026</div></div></div>
+<div id="caption" class="cap"><span>Ye lab theory nahi, <b>hamle sach mein</b> ho rahe hain. CISA deadline <b>21 Dec 2026</b>.</span></div>
+</section>
+<section class="scene clip" id="sc3" data-start="18.56" data-duration="6.37" data-track-index="0">
+<div id="title" class="ttl" style="font-size:98px">SIRF CALL NAHI<br><span class='cyan'>CONFERENCE + LOGIN</span></div>
+<div class="visual">
+ <div class="hub r" data-d="0"><div class="hub-ic">☎</div><div>Office Phone System</div></div>
+ <div class="linkline"></div>
+ <div class="trio">
+   <div class="tcard panel r" data-d=".2"><span class="tic">🎥</span>Conference<br><small>meeting room</small></div>
+   <div class="tcard panel r" data-d=".38"><span class="tic">📇</span>Directory<br><small>saare contacts</small></div>
+   <div class="tcard panel red-card r" data-d=".56"><span class="tic">🔐</span>Login<br><small>company account</small></div>
+ </div>
+ <div class="strip r" data-d=".72">Ek phone system, teen bade darwaze</div></div>
+<div id="caption" class="cap"><span>Ye sirf call nahi, <b>conference, directory aur login</b> se juda hai.</span></div>
+</section>
+<section class="scene clip" id="sc4" data-start="24.93" data-duration="9.28" data-track-index="0">
+<div id="title" class="ttl" style="font-size:108px">CVE-2026-146868<br><span class='red'>CVSS 9.9!</span></div>
+<div class="visual">
+ <div class="upload panel red-card r" data-d="0">
+   <div class="phead">File Upload</div>
+   <div class="filechip r" data-d=".15">📄 khaas-file <span class="arrow">⬆ upload</span></div>
+   <div class="termline type" data-d=".35" data-text="> upload ke baad code chal gaya..."></div>
+   <div class="termline red type" data-d=".58" data-text="> system hacker ke kabze mein ⚠"></div>
+ </div>
+ <div class="gauge r" data-d=".3"><div class="gauge-num">9.9</div><div>CVSS — SABSE KHATARNAAK</div></div></div>
+<div id="caption" class="cap"><span>Sabse badi khami <b>CVE-2026-146868, CVSS 9.9!</b> File upload se code chal sakta hai.</span></div>
+</section>
+<section class="scene clip" id="sc5" data-start="34.21" data-duration="12.13" data-track-index="0">
+<div id="title" class="ttl" style="font-size:108px">BINA LOGIN<br><span class='red'>GHUSPAITH!</span></div>
+<div class="visual">
+ <div class="conf panel r" data-d="0"><div class="phead">🎥 Live Conference — bina login?</div>
+ <div class="parts"><div class='part r' data-d='0.10'><span class='ava'>S</span>Sales</div><div class='part r' data-d='0.16'><span class='ava'>H</span>HR</div><div class='part r' data-d='0.22'><span class='ava'>S</span>Support</div><div class='part r' data-d='0.28'><span class='ava'>B</span>Boss</div><div class='part r' data-d='0.34'><span class='ava'>I</span>IT</div><div class='part r' data-d='0.40'><span class='ava'>A</span>Accounts</div><div class='part r' data-d='0.46'><span class='ava'>T</span>Team</div><div class='part r' data-d='0.52'><span class='ava'>G</span>Guest</div></div>
+ <div class="confid r" data-d=".5">Active Conference ID: <b>4821</b> <span class="red">(ye pata hona chahiye)</span></div></div>
+ <div class="term panel red-card r" data-d=".62"><div class="type" data-d=".65" data-text="> command injection ghus gaya"></div><div class="red">CVSS 9.0 — CVE-2026-146888</div></div></div>
+<div id="caption" class="cap"><span>Dusri khami <b>CVE-2026-146888, CVSS 9.0</b> — conference mein bina login command injection.</span></div>
+</section>
+<section class="scene clip" id="sc6" data-start="46.34" data-duration="7.01" data-track-index="0">
+<div id="title" class="ttl" style="font-size:108px">HARD-CODED<br><span class='red'>CHHUPA RASTA</span></div>
+<div class="visual">
+ <div class="code panel r" data-d="0"><div class="phead">System ke andar ka code</div>
+ <div class="codeline">username = <span class="yellow">"admin"</span></div>
+ <div class="codeline hl r" data-d=".25">password = <span class="yellow">"****"</span> <span class="red">← andar hi likha hai!</span></div>
+ <div class="codeline">access = <span class="cyan">hamesha khula</span></div></div>
+ <div class="strip red-strip r" data-d=".55">Hard-coded credentials — CVSS 6.5, chhupa hua rasta</div></div>
+<div id="caption" class="cap"><span>Ek flaw mein <b>hard-coded credentials</b>, CVSS 6.5 — chhupa hua rasta.</span></div>
+</section>
+<section class="scene clip" id="sc7" data-start="53.35" data-duration="5.99" data-track-index="0">
+<div id="title" class="ttl" style="font-size:98px">SLIDES FOLDER MEIN<br><span class='red'>WEB SHELL!</span></div>
+<div class="visual">
+ <div class="folder r" data-d="0"><div class="ftab">📁 Conference Slides</div>
+ <div class="slides">
+   <div class="slide r" data-d=".15">Slide 1<br>📊</div>
+   <div class="slide r" data-d=".3">Slide 2<br>📈</div>
+   <div class="slide evil r" data-d=".48">web-shell<br>⚠ ajnabi file</div>
+   <div class="slide r" data-d=".62">Slide 3<br>🗂</div>
+ </div></div>
+ <div class="strip red-strip r" data-d=".72">Lupovis ke hisaab se slides folder mein web shells daale gaye</div></div>
+<div id="caption" class="cap"><span>Conference slides folder mein <b>web shell</b> daal diya gaya.</span></div>
+</section>
+<section class="scene clip" id="sc8" data-start="59.34" data-duration="6.41" data-track-index="0">
+<div id="title" class="ttl" style="font-size:108px">WEB SHELL =<br><span class='red'>PICHLA DARWAZA</span></div>
+<div class="visual">
+ <div class="term panel red-card r" data-d="0"><div class="phead red">Web Shell Terminal — pichla darwaza</div>
+ <div class="type" data-d=".12" data-text="$ shell khul gaya..."></div>
+ <div class="type yellow" data-d=".38" data-text="> domain credentials dhoondho"></div>
+ <div class="type" data-d=".6" data-text="> data nikaalne ki koshish..."></div></div>
+ <div class="credlist panel r" data-d=".55">
+   <div>👤 admin login <span class="red">nishana</span></div>
+   <div>👤 staff login <span class="red">nishana</span></div>
+   <div>🗄 company data <span class="red">nishana</span></div>
+ </div></div>
+<div id="caption" class="cap"><span>Web shell matlab <b>chhupa pichla darwaza</b> — domain credentials aur data ki koshish.</span></div>
+</section>
+<section class="scene clip" id="sc9" data-start="65.75" data-duration="5.95" data-track-index="0">
+<div id="title" class="ttl" style="font-size:88px">PHONE SE SHURUAAT<br><span class='red'>DATA TAK NISHANA</span></div>
+<div class="visual">
+ <div class="flow">
+   <div class="fstep panel r" data-d="0"><span class="tic">☎</span>Office Phone<small>shuruaat yahan</small></div>
+   <div class="farrow r" data-d=".22">➜</div>
+   <div class="fstep panel red-card r" data-d=".35"><span class="tic">🔐</span>Login<small>credentials</small></div>
+   <div class="farrow r" data-d=".55">➜</div>
+   <div class="fstep panel red-card r" data-d=".68"><span class="tic">🗄</span>Data<small>poori company</small></div>
+ </div>
+ <div class="strip red-strip r" data-d=".8">Chhota phone, bada nishana!</div></div>
+<div id="caption" class="cap"><span>Shuruaat phone se, nishana <b>login aur data!</b></span></div>
+</section>
+<section class="scene clip" id="sc10" data-start="71.7" data-duration="5.15" data-track-index="0">
+<div id="title" class="ttl" style="font-size:88px">LAPTOP UPDATE, PAR<br><span class='red'>PHONE PATCH BHOOL?</span></div>
+<div class="visual">
+ <div class="duo">
+  <div class="dcard panel r" data-d="0"><span class="tic">💻</span>Laptop<div class="ok">✔ Update ho gaya</div><div class="bar"><i style="width:100%"></i></div></div>
+  <div class="dcard panel red-card r" data-d=".3"><span class="tic">☎</span>Office Phone<div class="red">✕ Patch bhool gaye</div><div class="bar redbar"><i style="width:18%"></i></div><div class="dust">PATCH?</div></div>
+ </div>
+ <div class="strip r" data-d=".62">Jo roz dikhta nahi, uska update reh jata hai</div></div>
+<div id="caption" class="cap"><span>Laptop update hota hai, <b>office phone ka patch bhool</b> jate hain.</span></div>
+</section>
+<section class="scene clip" id="sc11" data-start="76.85" data-duration="4.55" data-track-index="0">
+<div id="title" class="ttl" style="font-size:108px">AB FIX<br><span class='cyan'>CHECKLIST SUNO</span></div>
+<div class="visual">
+ <div class="checklist panel r" data-d="0"><div class="phead cyan">✔ Fix Checklist</div>
+  <div class="chk r" data-d=".15"><span class="box"></span>Version check karo</div>
+  <div class="chk r" data-d=".32"><span class="box"></span>Patch lagwao</div>
+  <div class="chk r" data-d=".49"><span class="box"></span>AWV internet par band</div>
+  <div class="chk r" data-d=".66"><span class="box"></span>Folder + password check</div>
+ </div>
+ <div class="strip ok-strip r" data-d=".8">Ghabrana nahi — ek-ek step follow karo</div></div>
+<div id="caption" class="cap"><span>Ab <b>fix checklist</b> suno, ghabrana nahi.</span></div>
+</section>
+<section class="scene clip" id="sc12" data-start="81.4" data-duration="5.87" data-track-index="0">
+<div id="title" class="ttl" style="font-size:98px">IT SE POOCHHO<br><span class='cyan'>VERSION KYA HAI?</span></div>
+<div class="visual">
+ <div class="duo">
+  <div class="dcard panel r" data-d="0"><span class="tic">🧑‍💻</span>Office IT Wala<div class="ask">“Bhai, ek sawaal hai”</div></div>
+  <div class="dcard panel r" data-d=".28"><span class="tic">☎</span>Mitel hai kya?<div class="verq">Version = <span class="yellow">?</span></div></div>
+ </div>
+ <div class="vcheck panel r" data-d=".55"><div class="phead">Version Check Screen</div>
+ <div class="vrow">MiCollab version <span class="yellow">check karo</span></div>
+ <div class="vrow">MiVoice version <span class="yellow">check karo</span></div></div></div>
+<div id="caption" class="cap"><span>Pehle IT se poochho — Mitel hai kya, <b>version kya hai?</b></span></div>
+</section>
+<section class="scene clip" id="sc13" data-start="87.27" data-duration="7.93" data-track-index="0">
+<div id="title" class="ttl" style="font-size:108px">MiCOLLAB FIX<br><span class='cyan'>10.3.0.105+</span></div>
+<div class="visual">
+ <div class="verpanel panel r" data-d="0"><div class="phead">MiCollab Update</div>
+ <div class="vold r" data-d=".15">Purana version <span class="red">✕ khatra</span></div>
+ <div class="varrow r" data-d=".35">⬇ patch lagao ⬇</div>
+ <div class="vnew r" data-d=".52">10.3 HF1<br><span>10.3.0.105 ya upar ✔</span></div>
+ <div class="bar bigbar r" data-d=".68"><i style="width:100%"></i></div></div></div>
+<div id="caption" class="cap"><span>MiCollab fix: <b>10.3 HF1, yani 10.3.0.105 ya upar</b>.</span></div>
+</section>
+<section class="scene clip" id="sc14" data-start="95.2" data-duration="7.42" data-track-index="0">
+<div id="title" class="ttl" style="font-size:108px">MiVOICE FIX<br><span class='cyan'>R2.1.0.9-6+</span></div>
+<div class="visual">
+ <div class="verpanel panel r" data-d="0"><div class="phead">MiVoice Business Update</div>
+ <div class="vold r" data-d=".15">Purana version <span class="red">✕ khatra</span></div>
+ <div class="varrow r" data-d=".35">⬇ patch lagao ⬇</div>
+ <div class="vnew r" data-d=".52">SVI R2.1.0.9-6<br><span>ya usse upar ✔</span></div>
+ <div class="scan r" data-d=".7">🔍 Version number dhyaan se mila kar dekho</div></div></div>
+<div id="caption" class="cap"><span>MiVoice Business fix: <b>SVI R2.1.0.9-6 ya upar</b>, check zaroor karo.</span></div>
+</section>
+<section class="scene clip" id="sc15" data-start="102.62" data-duration="5.27" data-track-index="0">
+<div id="title" class="ttl" style="font-size:98px">DOWNLOAD KAAFI NAHI<br><span class='cyan'>CONFIRM KARO!</span></div>
+<div class="visual">
+ <div class="dl panel r" data-d="0"><div class="phead">Patch Download</div>
+ <div class="bar bigbar"><i style="width:100%"></i></div>
+ <div class="dlrow">Download pura ✔ <span class="yellow">par ruko…</span></div></div>
+ <div class="confirm r" data-d=".35"><div class="stamp2">CONFIRM KARO</div>
+ <div class="strip ok-strip">Admin se poochho — fix sach mein lag gaya kya?</div></div></div>
+<div id="caption" class="cap"><span>Download kaafi nahi, admin se <b>confirm karo</b> fix sach mein laga.</span></div>
+</section>
+<section class="scene clip" id="sc16" data-start="107.89" data-duration="6.58" data-track-index="0">
+<div id="title" class="ttl" style="font-size:98px">BACKUP + PATCH<br><span class='cyan'>AWV BAND RAKHO</span></div>
+<div class="visual">
+ <div class="trio">
+  <div class="tcard panel r" data-d="0"><span class="tic">🗄</span>Backup<small>pehle copy rakho</small><div class="ok">✔</div></div>
+  <div class="tcard panel r" data-d=".22"><span class="tic">🕐</span>Maintenance<small>window mein patch</small><div class="ok">✔</div></div>
+  <div class="tcard panel red-card r" data-d=".44"><span class="tic">🌐</span>Internet<small>AWV khula mat rakho</small><div class="red">✕ BAND</div></div>
+ </div>
+ <div class="awv panel r" data-d=".58"><div class="phead">AWV Panel — Audio • Web • Video Conferencing</div>
+ <div class="awvrow"><span>🎙 Audio</span><span>💻 Web</span><span>🎥 Video</span><span class="gate">🚧 Gate Band</span></div></div></div>
+<div id="caption" class="cap"><span>Backup lo, maintenance window mein patch lagao, <b>AWV internet par khula</b> mat rakho.</span></div>
+</section>
+<section class="scene clip" id="sc17" data-start="114.47" data-duration="6.79" data-track-index="0">
+<div id="title" class="ttl" style="font-size:98px">FOLDER CHECK KARO<br><span class='cyan'>PASSWORD BADLO</span></div>
+<div class="visual">
+ <div class="folder small r" data-d="0"><div class="ftab">🔍 Slides Folder Scan</div>
+ <div class="slides">
+   <div class="slide">Slide ✔</div><div class="slide evil r" data-d=".3">ajnabi file?<br>⚠ check</div><div class="slide">Slide ✔</div>
+ </div></div>
+ <div class="pwchange panel r" data-d=".5"><div class="phead">Domain Password Badlo</div>
+ <div class="field">Purana password: ••••••••</div>
+ <div class="field new r" data-d=".68">Naya password: •••••••••••• ✔</div></div></div>
+<div id="caption" class="cap"><span>Slides folder check karo, <b>ajnabi file</b> toh nahi? Shak ho toh domain password badalwao.</span></div>
+</section>
+<section class="scene clip" id="sc18" data-start="121.26" data-duration="5.45" data-track-index="0">
+<div id="title" class="ttl" style="font-size:98px">JO DIKHTA NAHI<br><span class='red'>WAHI BHOOLTE HAIN</span></div>
+<div class="visual">
+ <div class="devrow">
+  <div class="dev panel r" data-d="0">💻<small>Laptop</small></div>
+  <div class="dev panel r" data-d=".15">📱<small>Mobile</small></div>
+  <div class="dev panel red-card bigdev r" data-d=".35">☎<small>Office Phone</small><div class="patchbtn">PATCH PEHLE!</div></div>
+  <div class="dev panel r" data-d=".55">🖥<small>PC</small></div>
+ </div>
+ <div class="strip red-strip r" data-d=".72">Jo device roz dikhta nahi, usi ka patch pehle bhoolte hain</div></div>
+<div id="caption" class="cap"><span>Seekh simple hai — jo device dikhta nahi, <b>uska patch pehle bhoolte hain</b>.</span></div>
+</section>
+<section class="scene clip" id="sc19" data-start="126.71" data-duration="8.45" data-track-index="0">
+<div id="title" class="ttl" style="font-size:108px">COMMENT MEIN<br><span class='cyan'>PATCH LIKHO!</span></div>
+<div class="visual">
+ <div class="comment panel r" data-d="0"><div class="phead">💬 Comment karo</div>
+ <div class="ctype type" data-d=".15" data-text="PATCH"></div></div>
+ <div class="shareflow r" data-d=".45"><span>📤 Video bhejo</span><span class="farrow">➜</span><span>🧑‍💻 Office IT wala</span></div>
+ <div class="subbtn r" data-d=".65">AIVI DARKNET ▶ SUBSCRIBE</div></div>
+<div id="caption" class="cap"><span>Comment mein <b>PATCH</b> likho, IT wale ko bhejo, <b>AIVI DARKNET</b> ke saath safe raho!</span></div>
+</section>
+</div>
+<script>
+const STARTS=[0.0, 3.21, 11.06, 18.56, 24.93, 34.21, 46.34, 53.35, 59.34, 65.75, 71.7, 76.85, 81.4, 87.27, 95.2, 102.62, 107.89, 114.47, 121.26, 126.71], TOTAL=135.16;
+window.__timelines=window.__timelines||{};
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#progress",{scaleX:0},{scaleX:1,duration:TOTAL,ease:"none"},0);
+document.querySelectorAll('.scene').forEach((sc,i)=>{
+  const st=STARTS[i], dur=(i+1<STARTS.length?STARTS[i+1]:TOTAL)-st;
+  tl.fromTo(sc.querySelector('.ttl'),{scale:.86,opacity:0},{scale:1,opacity:1,duration:.4,ease:"power3.out"},st);
+  tl.fromTo(sc.querySelector('.cap span'),{opacity:0,y:26},{opacity:1,y:0,duration:.35,ease:"power2.out"},st+.08);
+  tl.fromTo(sc.querySelector('.visual'),{scale:1},{scale:1.03,duration:dur,ease:"none"},st);
+  sc.querySelectorAll('.r').forEach(el=>{
+    const d=parseFloat(el.dataset.d||0);
+    tl.fromTo(el,{opacity:0,y:56,scale:.92},
+      {opacity:1,y:0,scale:1,duration:Math.min(.85,.2*dur+.25),ease:"power3.out"},st+d*dur*.92);
+  });
+  sc.querySelectorAll('.type').forEach(el=>{
+    const d=parseFloat(el.dataset.d||0), full=el.dataset.text, o={n:0};
+    tl.to(o,{n:full.length,duration:Math.max(.5,dur*.18),ease:"none",
+      onUpdate:()=>{const n=Math.floor(o.n);el.textContent=full.slice(0,n)+(n<full.length&&n>0?'▌':'');}},st+d*dur*.92);
+  });
+});
+window.__timelines["main"]=tl; tl.seek(0);
+</script></body></html>

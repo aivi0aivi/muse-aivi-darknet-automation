@@ -1,0 +1,8 @@
+{
+ "name": "batch3-mitel-trim-short-v2",
+ "private": true,
+ "type": "module",
+ "scripts": {
+  "render": "npx --yes hyperframes@0.10.56 render"
+ }
+}
