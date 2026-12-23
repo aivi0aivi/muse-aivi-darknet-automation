@@ -20,6 +20,15 @@ Instagram @aivi0aivi
 > (Roman Hindi mixed with English, with some Devanagari TTS text), because
 > that is the content language of the AIVI DARKNET channels.
 
+> **Safety warning in Muse is expected.** This is a code repository,
+> so Muse may show an execution-risk / safety warning and ask for your
+> confirmation before it runs any setup or code. That is normal Muse
+> behaviour, not an error in this repository. Only confirm if you trust
+> the source of the code you are about to run; if you do, tell Muse
+> clearly to continue the setup. If you do not trust it, stop there —
+> nothing in this repository should ever ask you to paste a password,
+> API key or token into chat.
+
 ## How to use this repository with Muse
 
 1. Connect GitHub in Muse and select this repository, or simply give
@@ -42,6 +51,8 @@ Instagram @aivi0aivi
    Never put any secret, password or API key in the repository.
    Wherever a credential is needed, ask me for it securely.
    First make a small demo and show it to me, then run a full batch.
+   If a safety warning appears, stop and ask me; I will confirm
+   only if I trust the source.
    ```
 
 3. Add your own credentials (see [SETUP.md](SETUP.md)): create your own
@@ -108,6 +119,10 @@ skills/                     agent_content_production skill definition
 ### Video studio (`backend/faceless-reel-studio`)
 - Requirements: Python 3, FFmpeg, Node.js, HyperFrames
   (`npx hyperframes`), faster-whisper (for captions)
+- Internet is needed while rendering/QA-checking scenes: the scene
+  pages load the GSAP animation library from a public CDN
+  (`cdn.jsdelivr.net`). In a fully offline or locked-down headless
+  browser the scenes will not animate and the QA gate may fail them.
 - Each video's scene code lives in `scenes/<video-name>/` — `build.py`
   builds the composition, `index.html` holds the animated scenes
 - Always run the QA gate before rendering:
