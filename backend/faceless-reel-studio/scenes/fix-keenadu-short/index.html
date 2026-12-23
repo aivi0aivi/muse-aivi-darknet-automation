@@ -1,0 +1,635 @@
+<!doctype html>
+<html lang="hi" data-resolution="portrait"><head><meta charset="UTF-8"/>
+<meta name="viewport" content="width=1080, height=1920"/>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:Cond;src:url(fonts/NotoSansDisplay-CondensedBold.ttf)}
+@font-face{font-family:DevCond;src:url(fonts/NotoSansDevanagari-ExtraCondensedBold.ttf)}
+@font-face{font-family:SerifIt;src:url(fonts/NotoSerifDisplay-Italic.ttf)}
+@font-face{font-family:Sans;src:url(fonts/NotoSans-Regular.ttf)}
+@font-face{font-family:SansB;src:url(fonts/NotoSans-Bold.ttf)}
+@font-face{font-family:Dev;src:url(fonts/NotoSansDevanagari-Regular.ttf)}
+@font-face{font-family:DevB;src:url(fonts/NotoSansDevanagari-Bold.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#FFF6E9;font-family:Sans,Dev,sans-serif}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(1100px 800px at 88% 5%,#FFE8C2 0%,#FFF6E9 55%),#FFF6E9;color:#1F1B16}
+.clip{position:absolute;inset:0}
+#progress{position:absolute;top:0;left:0;height:12px;width:1080px;background:#F97316;transform-origin:left;z-index:50}
+#badge{position:absolute;top:52px;left:60px;z-index:50;font-family:SansB;font-size:36px;letter-spacing:2px}
+#badge i{display:inline-block;width:22px;height:22px;border-radius:50%;background:#F97316;margin-right:14px}
+.decor{position:absolute;border:5px dashed #F5C97B;border-radius:50%;opacity:.65}
+.scene{position:absolute;inset:0;opacity:0}
+.kick{font-size:72px;color:#B45309;margin-bottom:12px}
+.big{font-family:Cond,DevCond,DevB,sans-serif;line-height:1.04;letter-spacing:0}
+.serif{font-family:SerifIt,Dev,serif;font-style:italic}
+.card{background:#fff;border-radius:42px;box-shadow:0 34px 70px rgba(120,72,20,.20);text-align:center;position:absolute}
+.emoji{font-size:150px;line-height:1.12}
+.cardlabel{font-family:SansB,DevB;font-size:44px;margin-top:48px;letter-spacing:1px}
+.cardsub{font-family:Sans,Dev;font-size:35px;color:#6B5B45;margin-top:42px;line-height:1.3}
+.minibars{margin-top:24px;display:flex;flex-direction:column;gap:12px;align-items:center}
+.minibar{display:block;height:14px;width:62%;border-radius:999px;background:linear-gradient(90deg,#F97316,#FACC15);transform-origin:left}
+.minibar:nth-child(2){width:48%;background:linear-gradient(90deg,#FACC15,#22C55E)}
+.minibar:nth-child(3){width:56%;background:linear-gradient(90deg,#EF4444,#F97316)}
+.pill{display:inline-block;border-radius:999px;padding:15px 38px;font-family:SansB,DevB;color:#fff;font-size:40px;margin-top:28px}
+.beats{display:flex;align-items:center;gap:22px;margin-top:38px}
+.beat{width:34px;height:34px;border-radius:50%;background:#F97316;opacity:.25;display:inline-block}
+.beatbar{height:14px;width:470px;border-radius:999px;background:linear-gradient(90deg,#F97316,#FACC15);transform-origin:left;display:inline-block}
+.caption span{display:inline-block;background:#1F1B16;color:#FFF6E9;font-family:SansB,DevB;line-height:1.3;padding:18px 40px;border-radius:28px;max-width:920px}
+.caption b{color:#FACC15}
+
+.textside{position:absolute;left:64px;top:245px;width:952px}
+.card{position:absolute;left:125px;top:700px;width:830px;padding:26px 40px 30px}
+.emoji{font-size:122px}
+.minibars{margin-top:16px}
+.pill{margin-top:20px}
+.caption{position:absolute;top:1330px;left:0;right:0;text-align:center;z-index:40;padding:0 48px}
+.scenenum{position:absolute;right:56px;top:150px;font-family:Cond;font-size:72px;color:#F5C97B;z-index:5}
+#topic{position:absolute;top:132px;left:56px;z-index:50;font-family:SansB,DevB;font-size:30px;color:#B45309;background:#FDE68A;padding:12px 28px;border-radius:999px}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="101.76" data-width="1080" data-height="1920">
+<div id="progress"></div><div id="badge"><i></i>AIVI DARKNET</div><div id="topic">KEENADU TABLET</div>
+<div class="decor" id="decor1" style="width:560px;height:560px;right:-260px;top:150px"></div>
+<div class="decor" id="decor2" style="width:420px;height:420px;left:-210px;bottom:90px"></div>
+
+<section class="scene clip" id="sc1" data-start="0.00" data-duration="2.58" data-track-index="0">
+  <div class="scenenum">1</div>
+  <div class="textside">
+    <div class="serif kick" id="k1">socho zara…</div>
+    <div class="big" id="b1a" style="font-size:158px">FACTORY</div>
+    <div class="big" id="b1b" style="font-size:158px;color:#EF4444"></div>
+    <div class="beats"><span class="beat" id="beat1a"></span><span class="beat" id="beat1b"></span><span class="beat" id="beat1c"></span><span class="beatbar" id="beatbar1"></span></div>
+  </div>
+  <div class="card" id="card1" style="transform:rotate(-3deg)">
+    <div class="emoji">🏭</div>
+    <div class="cardlabel">FACTORY SE HACK?</div>
+    <div class="cardsub">टैबलेट फ़ैक्टरी से ही हैक?</div>
+    <div class="minibars"><span class="minibar" id="mb1a"></span><span class="minibar" id="mb1b"></span><span class="minibar" id="mb1c"></span></div>
+    <div class="pill" id="pill1" style="background:#EF4444">WARNING</div>
+  </div>
+  <div class="caption"><span style="font-size:46px">टैबलेट फ़ैक्टरी से ही हैक?</span></div>
+</section>
+<section class="scene clip" id="sc2" data-start="2.58" data-duration="2.66" data-track-index="0">
+  <div class="scenenum">2</div>
+  <div class="textside">
+    <div class="serif kick" id="k2">asal baat ye hai</div>
+    <div class="big" id="b2a" style="font-size:158px">रिसेट भी</div>
+    <div class="big" id="b2b" style="font-size:158px;color:#EF4444">नहीं!</div>
+    <div class="beats"><span class="beat" id="beat2a"></span><span class="beat" id="beat2b"></span><span class="beat" id="beat2c"></span><span class="beatbar" id="beatbar2"></span></div>
+  </div>
+  <div class="card" id="card2" style="transform:rotate(2deg)">
+    <div class="emoji">🏭</div>
+    <div class="cardlabel">RESET KAAM NAHI</div>
+    <div class="cardsub">फ़ैक्टरी रिसेट भी काम नहीं करेगा!</div>
+    <div class="minibars"><span class="minibar" id="mb2a"></span><span class="minibar" id="mb2b"></span><span class="minibar" id="mb2c"></span></div>
+    <div class="pill" id="pill2" style="background:#EF4444">WARNING</div>
+  </div>
+  <div class="caption"><span style="font-size:46px">फ़ैक्टरी रिसेट भी काम नहीं करेगा!</span></div>
+</section>
+<section class="scene clip" id="sc3" data-start="5.24" data-duration="6.71" data-track-index="0">
+  <div class="scenenum">3</div>
+  <div class="textside">
+    <div class="serif kick" id="k3">dhyaan se suno</div>
+    <div class="big" id="b3a" style="font-size:158px">चेतावनी</div>
+    <div class="big" id="b3b" style="font-size:158px;color:#EF4444"></div>
+    <div class="beats"><span class="beat" id="beat3a"></span><span class="beat" id="beat3b"></span><span class="beat" id="beat3c"></span><span class="beatbar" id="beatbar3"></span></div>
+  </div>
+  <div class="card" id="card3" style="transform:rotate(-2deg)">
+    <div class="emoji">⚠️</div>
+    <div class="cardlabel">GERMANY WARNING</div>
+    <div class="cardsub">जर्मनी की साइबर एजेंसी ने ऐसे टैबलेटों की स्क्रीन पर ख़ुद…</div>
+    <div class="minibars"><span class="minibar" id="mb3a"></span><span class="minibar" id="mb3b"></span><span class="minibar" id="mb3c"></span></div>
+    <div class="pill" id="pill3" style="background:#EF4444">WARNING</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">जर्मनी की साइबर एजेंसी ने ऐसे टैबलेटों की स्क्रीन पर ख़ुद <b>चेतावनी</b> दिखानी शुरू कर दी है।</span></div>
+</section>
+<section class="scene clip" id="sc4" data-start="11.95" data-duration="5.23" data-track-index="0">
+  <div class="scenenum">4</div>
+  <div class="textside">
+    <div class="serif kick" id="k4">sach ye hai</div>
+    <div class="big" id="b4a" style="font-size:158px">15</div>
+    <div class="big" id="b4b" style="font-size:158px;color:#EF4444">सेकंड</div>
+    <div class="beats"><span class="beat" id="beat4a"></span><span class="beat" id="beat4b"></span><span class="beat" id="beat4c"></span><span class="beatbar" id="beatbar4"></span></div>
+  </div>
+  <div class="card" id="card4" style="transform:rotate(3deg)">
+    <div class="emoji">⚠️</div>
+    <div class="cardlabel">15 SECOND BANNER</div>
+    <div class="cardsub">ये बैनर पंद्रह सेकंड बंद नहीं होता और आठ घंटे बाद फिर आ जाता है।</div>
+    <div class="minibars"><span class="minibar" id="mb4a"></span><span class="minibar" id="mb4b"></span><span class="minibar" id="mb4c"></span></div>
+    <div class="pill" id="pill4" style="background:#EF4444">WARNING</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">ये बैनर पंद्रह सेकंड बंद नहीं होता और आठ घंटे बाद फिर आ जाता है।</span></div>
+</section>
+<section class="scene clip" id="sc5" data-start="17.18" data-duration="6.37" data-track-index="0">
+  <div class="scenenum">5</div>
+  <div class="textside">
+    <div class="serif kick" id="k5">ab samjho</div>
+    <div class="big" id="b5a" style="font-size:129px">फ़र्मवेयर</div>
+    <div class="big" id="b5b" style="font-size:158px;color:#EF4444"></div>
+    <div class="beats"><span class="beat" id="beat5a"></span><span class="beat" id="beat5b"></span><span class="beat" id="beat5c"></span><span class="beatbar" id="beatbar5"></span></div>
+  </div>
+  <div class="card" id="card5" style="transform:rotate(-3deg)">
+    <div class="emoji">🩹</div>
+    <div class="cardlabel">KEENADU BACKDOOR</div>
+    <div class="cardsub">ये केनाडू नाम का बैकडोर है, जो सस्ते टैबलेटों में फ़र्मवेयर के…</div>
+    <div class="minibars"><span class="minibar" id="mb5a"></span><span class="minibar" id="mb5b"></span><span class="minibar" id="mb5c"></span></div>
+    <div class="pill" id="pill5" style="background:#EF4444">WARNING</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">ये केनाडू नाम का बैकडोर है, जो सस्ते टैबलेटों में <b>फ़र्मवेयर</b> के अंदर ही बैठा आता है।</span></div>
+</section>
+<section class="scene clip" id="sc6" data-start="23.55" data-duration="4.52" data-track-index="0">
+  <div class="scenenum">6</div>
+  <div class="textside">
+    <div class="serif kick" id="k6">ye point important hai</div>
+    <div class="big" id="b6a" style="font-size:129px">2,20,000+</div>
+    <div class="big" id="b6b" style="font-size:158px;color:#F97316"></div>
+    <div class="beats"><span class="beat" id="beat6a"></span><span class="beat" id="beat6b"></span><span class="beat" id="beat6c"></span><span class="beatbar" id="beatbar6"></span></div>
+  </div>
+  <div class="card" id="card6" style="transform:rotate(2deg)">
+    <div class="emoji">📱</div>
+    <div class="cardlabel">2,20,000+ DEVICES</div>
+    <div class="cardsub">दो लाख बीस हज़ार से ज़्यादा डिवाइसों पर ये मिल चुका है।</div>
+    <div class="minibars"><span class="minibar" id="mb6a"></span><span class="minibar" id="mb6b"></span><span class="minibar" id="mb6c"></span></div>
+    <div class="pill" id="pill6" style="background:#F97316">DHYAAN DO</div>
+  </div>
+  <div class="caption"><span style="font-size:46px">दो लाख बीस हज़ार से ज़्यादा डिवाइसों पर ये मिल चुका है।</span></div>
+</section>
+<section class="scene clip" id="sc7" data-start="28.07" data-duration="6.75" data-track-index="0">
+  <div class="scenenum">7</div>
+  <div class="textside">
+    <div class="serif kick" id="k7">aage badho</div>
+    <div class="big" id="b7a" style="font-size:129px">पहुँचते ही</div>
+    <div class="big" id="b7b" style="font-size:158px;color:#EF4444">नहीं</div>
+    <div class="beats"><span class="beat" id="beat7a"></span><span class="beat" id="beat7b"></span><span class="beat" id="beat7c"></span><span class="beatbar" id="beatbar7"></span></div>
+  </div>
+  <div class="card" id="card7" style="transform:rotate(-2deg)">
+    <div class="emoji">🏭</div>
+    <div class="cardlabel">SCAN-RESET FAIL</div>
+    <div class="cardsub">ये फ़र्मवेयर में बैठा है, इसलिए एंटीवायरस स्कैन और फ़ैक्टरी…</div>
+    <div class="minibars"><span class="minibar" id="mb7a"></span><span class="minibar" id="mb7b"></span><span class="minibar" id="mb7c"></span></div>
+    <div class="pill" id="pill7" style="background:#EF4444">WARNING</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">ये फ़र्मवेयर में बैठा है, इसलिए एंटीवायरस स्कैन और फ़ैक्टरी रिसेट वहाँ तक <b>पहुँचते ही नहीं</b>।</span></div>
+</section>
+<section class="scene clip" id="sc8" data-start="34.82" data-duration="6.12" data-track-index="0">
+  <div class="scenenum">8</div>
+  <div class="textside">
+    <div class="serif kick" id="k8">seedhi baat</div>
+    <div class="big" id="b8a" style="font-size:158px">चुपके</div>
+    <div class="big" id="b8b" style="font-size:158px;color:#F97316">से</div>
+    <div class="beats"><span class="beat" id="beat8a"></span><span class="beat" id="beat8b"></span><span class="beat" id="beat8c"></span><span class="beatbar" id="beatbar8"></span></div>
+  </div>
+  <div class="card" id="card8" style="transform:rotate(3deg)">
+    <div class="emoji">🎥</div>
+    <div class="cardlabel">DATA + CAMERA RISK</div>
+    <div class="cardsub">रिपोर्ट के हिसाब से ये डेटा चुरा सकता है और कैमरा-माइक चुपके से…</div>
+    <div class="minibars"><span class="minibar" id="mb8a"></span><span class="minibar" id="mb8b"></span><span class="minibar" id="mb8c"></span></div>
+    <div class="pill" id="pill8" style="background:#F97316">DHYAAN DO</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">रिपोर्ट के हिसाब से ये डेटा चुरा सकता है और कैमरा-माइक <b>चुपके से</b> ऑन भी कर सकता है।</span></div>
+</section>
+<section class="scene clip" id="sc9" data-start="40.94" data-duration="4.64" data-track-index="0">
+  <div class="scenenum">9</div>
+  <div class="textside">
+    <div class="serif kick" id="k9">socho zara…</div>
+    <div class="big" id="b9a" style="font-size:129px">कुछ माँगती</div>
+    <div class="big" id="b9b" style="font-size:158px;color:#EF4444">नहीं</div>
+    <div class="beats"><span class="beat" id="beat9a"></span><span class="beat" id="beat9b"></span><span class="beat" id="beat9c"></span><span class="beatbar" id="beatbar9"></span></div>
+  </div>
+  <div class="card" id="card9" style="transform:rotate(-3deg)">
+    <div class="emoji">⚠️</div>
+    <div class="cardlabel">ASLI WARNING</div>
+    <div class="cardsub">एक बात याद रखो, असली चेतावनी कुछ माँगती नहीं है।</div>
+    <div class="minibars"><span class="minibar" id="mb9a"></span><span class="minibar" id="mb9b"></span><span class="minibar" id="mb9c"></span></div>
+    <div class="pill" id="pill9" style="background:#EF4444">WARNING</div>
+  </div>
+  <div class="caption"><span style="font-size:46px">एक बात याद रखो, असली चेतावनी <b>कुछ माँगती नहीं</b> है।</span></div>
+</section>
+<section class="scene clip" id="sc10" data-start="45.58" data-duration="5.57" data-track-index="0">
+  <div class="scenenum">10</div>
+  <div class="textside">
+    <div class="serif kick" id="k10">asal baat ye hai</div>
+    <div class="big" id="b10a" style="font-size:158px">असली</div>
+    <div class="big" id="b10b" style="font-size:158px;color:#EF4444">नहीं</div>
+    <div class="beats"><span class="beat" id="beat10a"></span><span class="beat" id="beat10b"></span><span class="beat" id="beat10c"></span><span class="beatbar" id="beatbar10"></span></div>
+  </div>
+  <div class="card" id="card10" style="transform:rotate(2deg)">
+    <div class="emoji">🔑</div>
+    <div class="cardlabel">JHOOTHA POP-UP</div>
+    <div class="cardsub">लिंक, पासवर्ड या बैंकिंग डिटेल माँगने वाला पॉप-अप असली नहीं है।</div>
+    <div class="minibars"><span class="minibar" id="mb10a"></span><span class="minibar" id="mb10b"></span><span class="minibar" id="mb10c"></span></div>
+    <div class="pill" id="pill10" style="background:#EF4444">WARNING</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">लिंक, पासवर्ड या बैंकिंग डिटेल माँगने वाला पॉप-अप <b>असली नहीं</b> है।</span></div>
+</section>
+<section class="scene clip" id="sc11" data-start="51.15" data-duration="3.25" data-track-index="0">
+  <div class="scenenum">11</div>
+  <div class="textside">
+    <div class="serif kick" id="k11">dhyaan se suno</div>
+    <div class="big" id="b11a" style="font-size:158px">साफ़</div>
+    <div class="big" id="b11b" style="font-size:158px;color:#16A34A">अपडेट</div>
+    <div class="beats"><span class="beat" id="beat11a"></span><span class="beat" id="beat11b"></span><span class="beat" id="beat11c"></span><span class="beatbar" id="beatbar11"></span></div>
+  </div>
+  <div class="card" id="card11" style="transform:rotate(-2deg)">
+    <div class="emoji">🩹</div>
+    <div class="cardlabel">SAAF FIRMWARE UPDATE</div>
+    <div class="cardsub">इलाज सिर्फ़ साफ़ फ़र्मवेयर अपडेट है।</div>
+    <div class="minibars"><span class="minibar" id="mb11a"></span><span class="minibar" id="mb11b"></span><span class="minibar" id="mb11c"></span></div>
+    <div class="pill" id="pill11" style="background:#22C55E">SAFE STEP</div>
+  </div>
+  <div class="caption"><span style="font-size:46px">इलाज सिर्फ़ साफ़ फ़र्मवेयर अपडेट है।</span></div>
+</section>
+<section class="scene clip" id="sc12" data-start="54.40" data-duration="5.91" data-track-index="0">
+  <div class="scenenum">12</div>
+  <div class="textside">
+    <div class="serif kick" id="k12">sach ye hai</div>
+    <div class="big" id="b12a" style="font-size:158px">दो</div>
+    <div class="big" id="b12b" style="font-size:158px;color:#16A34A">दिन</div>
+    <div class="beats"><span class="beat" id="beat12a"></span><span class="beat" id="beat12b"></span><span class="beat" id="beat12c"></span><span class="beatbar" id="beatbar12"></span></div>
+  </div>
+  <div class="card" id="card12" style="transform:rotate(3deg)">
+    <div class="emoji">⚠️</div>
+    <div class="cardlabel">DO DIN CHECK</div>
+    <div class="cardsub">साफ़ फ़र्मवेयर के बाद दो दिन चेतावनी ना आए तो डिवाइस साफ़ माना…</div>
+    <div class="minibars"><span class="minibar" id="mb12a"></span><span class="minibar" id="mb12b"></span><span class="minibar" id="mb12c"></span></div>
+    <div class="pill" id="pill12" style="background:#22C55E">SAFE STEP</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">साफ़ फ़र्मवेयर के बाद <b>दो दिन</b> चेतावनी ना आए तो डिवाइस साफ़ माना जाता है।</span></div>
+</section>
+<section class="scene clip" id="sc13" data-start="60.31" data-duration="4.94" data-track-index="0">
+  <div class="scenenum">13</div>
+  <div class="textside">
+    <div class="serif kick" id="k13">ab samjho</div>
+    <div class="big" id="b13a" style="font-size:158px">मत</div>
+    <div class="big" id="b13b" style="font-size:158px;color:#EF4444">करो</div>
+    <div class="beats"><span class="beat" id="beat13a"></span><span class="beat" id="beat13b"></span><span class="beat" id="beat13c"></span><span class="beatbar" id="beatbar13"></span></div>
+  </div>
+  <div class="card" id="card13" style="transform:rotate(-3deg)">
+    <div class="emoji">🔑</div>
+    <div class="cardlabel">BANKING ROKO</div>
+    <div class="cardsub">तब तक ऐसे डिवाइस पर बैंकिंग और पासवर्ड इस्तेमाल मत करो।</div>
+    <div class="minibars"><span class="minibar" id="mb13a"></span><span class="minibar" id="mb13b"></span><span class="minibar" id="mb13c"></span></div>
+    <div class="pill" id="pill13" style="background:#EF4444">WARNING</div>
+  </div>
+  <div class="caption"><span style="font-size:46px">तब तक ऐसे डिवाइस पर बैंकिंग और पासवर्ड इस्तेमाल <b>मत करो</b>।</span></div>
+</section>
+<section class="scene clip" id="sc14" data-start="65.25" data-duration="9.23" data-track-index="0">
+  <div class="scenenum">14</div>
+  <div class="textside">
+    <div class="serif kick" id="k14">ye point important hai</div>
+    <div class="big" id="b14a" style="font-size:158px">शक हो</div>
+    <div class="big" id="b14b" style="font-size:158px;color:#16A34A">तो</div>
+    <div class="beats"><span class="beat" id="beat14a"></span><span class="beat" id="beat14b"></span><span class="beat" id="beat14c"></span><span class="beatbar" id="beatbar14"></span></div>
+  </div>
+  <div class="card" id="card14" style="transform:rotate(2deg)">
+    <div class="emoji">🔑</div>
+    <div class="cardlabel">SHAK HO TOH?</div>
+    <div class="cardsub">शक हो तो वाई-फ़ाई और डेटा बंद करो, पासवर्ड भरोसेमंद डिवाइस से…</div>
+    <div class="minibars"><span class="minibar" id="mb14a"></span><span class="minibar" id="mb14b"></span><span class="minibar" id="mb14c"></span></div>
+    <div class="pill" id="pill14" style="background:#22C55E">SAFE STEP</div>
+  </div>
+  <div class="caption"><span style="font-size:35px"><b>शक हो तो</b> वाई-फ़ाई और डेटा बंद करो, पासवर्ड भरोसेमंद डिवाइस से बदलो और कंपनी से ठीक मॉडल का साफ़ फ़र्मवेयर माँगो।</span></div>
+</section>
+<section class="scene clip" id="sc15" data-start="74.48" data-duration="4.73" data-track-index="0">
+  <div class="scenenum">15</div>
+  <div class="textside">
+    <div class="serif kick" id="k15">practical step</div>
+    <div class="big" id="b15a" style="font-size:158px">NO-NAME</div>
+    <div class="big" id="b15b" style="font-size:158px;color:#16A34A"></div>
+    <div class="beats"><span class="beat" id="beat15a"></span><span class="beat" id="beat15b"></span><span class="beat" id="beat15c"></span><span class="beatbar" id="beatbar15"></span></div>
+  </div>
+  <div class="card" id="card15" style="transform:rotate(-2deg)">
+    <div class="emoji">🩹</div>
+    <div class="cardlabel">BRAND + UPDATE CHECK</div>
+    <div class="cardsub">सस्ता डिवाइस लेते वक़्त ब्रांड और अपडेट ज़रूर चेक करो।</div>
+    <div class="minibars"><span class="minibar" id="mb15a"></span><span class="minibar" id="mb15b"></span><span class="minibar" id="mb15c"></span></div>
+    <div class="pill" id="pill15" style="background:#22C55E">SAFE STEP</div>
+  </div>
+  <div class="caption"><span style="font-size:46px">सस्ता डिवाइस लेते वक़्त ब्रांड और अपडेट ज़रूर चेक करो।</span></div>
+</section>
+<section class="scene clip" id="sc16" data-start="79.21" data-duration="4.39" data-track-index="0">
+  <div class="scenenum">16</div>
+  <div class="textside">
+    <div class="serif kick" id="k16">seedhi baat</div>
+    <div class="big" id="b16a" style="font-size:158px">भरोसेमंद</div>
+    <div class="big" id="b16b" style="font-size:158px;color:#16A34A"></div>
+    <div class="beats"><span class="beat" id="beat16a"></span><span class="beat" id="beat16b"></span><span class="beat" id="beat16c"></span><span class="beatbar" id="beatbar16"></span></div>
+  </div>
+  <div class="card" id="card16" style="transform:rotate(3deg)">
+    <div class="emoji">🏦</div>
+    <div class="cardlabel">BHAROSEMAND DEVICE</div>
+    <div class="cardsub">बैंकिंग के लिए हमेशा भरोसेमंद डिवाइस अलग रखो।</div>
+    <div class="minibars"><span class="minibar" id="mb16a"></span><span class="minibar" id="mb16b"></span><span class="minibar" id="mb16c"></span></div>
+    <div class="pill" id="pill16" style="background:#22C55E">SAFE STEP</div>
+  </div>
+  <div class="caption"><span style="font-size:46px">बैंकिंग के लिए हमेशा <b>भरोसेमंद</b> डिवाइस अलग रखो।</span></div>
+</section>
+<section class="scene clip" id="sc17" data-start="83.60" data-duration="5.53" data-track-index="0">
+  <div class="scenenum">17</div>
+  <div class="textside">
+    <div class="serif kick" id="k17">socho zara…</div>
+    <div class="big" id="b17a" style="font-size:158px">बॉक्स से</div>
+    <div class="big" id="b17b" style="font-size:158px;color:#EF4444">ही</div>
+    <div class="beats"><span class="beat" id="beat17a"></span><span class="beat" id="beat17b"></span><span class="beat" id="beat17c"></span><span class="beatbar" id="beatbar17"></span></div>
+  </div>
+  <div class="card" id="card17" style="transform:rotate(-3deg)">
+    <div class="emoji">📦</div>
+    <div class="cardlabel">GALTI AAPKI NAHI</div>
+    <div class="cardsub">ग़लती ख़रीदने वाले की नहीं है, डिवाइस बॉक्स से ही समझौता करके…</div>
+    <div class="minibars"><span class="minibar" id="mb17a"></span><span class="minibar" id="mb17b"></span><span class="minibar" id="mb17c"></span></div>
+    <div class="pill" id="pill17" style="background:#EF4444">WARNING</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">ग़लती ख़रीदने वाले की नहीं है, डिवाइस <b>बॉक्स से ही</b> समझौता करके आया था।</span></div>
+</section>
+<section class="scene clip" id="sc18" data-start="89.13" data-duration="4.77" data-track-index="0">
+  <div class="scenenum">18</div>
+  <div class="textside">
+    <div class="serif kick" id="k18">asal baat ye hai</div>
+    <div class="big" id="b18a" style="font-size:158px">टैबलेट</div>
+    <div class="big" id="b18b" style="font-size:158px;color:#F97316"></div>
+    <div class="beats"><span class="beat" id="beat18a"></span><span class="beat" id="beat18b"></span><span class="beat" id="beat18c"></span><span class="beatbar" id="beatbar18"></span></div>
+  </div>
+  <div class="card" id="card18" style="transform:rotate(2deg)">
+    <div class="emoji">💬</div>
+    <div class="cardlabel">COMMENT: TABLET</div>
+    <div class="cardsub">अगर आपके पास भी सस्ता टैबलेट है, तो कमेंट में लिखो टैबलेट।</div>
+    <div class="minibars"><span class="minibar" id="mb18a"></span><span class="minibar" id="mb18b"></span><span class="minibar" id="mb18c"></span></div>
+    <div class="pill" id="pill18" style="background:#F97316">COMMENT KARO</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">अगर आपके पास भी सस्ता <b>टैबलेट</b> है, तो कमेंट में लिखो टैबलेट।</span></div>
+</section>
+<section class="scene clip" id="sc19" data-start="93.90" data-duration="7.86" data-track-index="0">
+  <div class="scenenum">19</div>
+  <div class="textside">
+    <div class="serif kick" id="k19">dhyaan se suno</div>
+    <div class="big" id="b19a" style="font-size:129px">सब्सक्राइब</div>
+    <div class="big" id="b19b" style="font-size:158px;color:#16A34A"></div>
+    <div class="beats"><span class="beat" id="beat19a"></span><span class="beat" id="beat19b"></span><span class="beat" id="beat19c"></span><span class="beatbar" id="beatbar19"></span></div>
+  </div>
+  <div class="card" id="card19" style="transform:rotate(-2deg)">
+    <div class="emoji">🎓</div>
+    <div class="cardlabel">AIVI DARKNET</div>
+    <div class="cardsub">साइबर सिक्योरिटी ऐसी ही आसान भाषा में सीखने के लिए एआईवीआई…</div>
+    <div class="minibars"><span class="minibar" id="mb19a"></span><span class="minibar" id="mb19b"></span><span class="minibar" id="mb19c"></span></div>
+    <div class="pill" id="pill19" style="background:#22C55E">AIVI DARKNET</div>
+  </div>
+  <div class="caption"><span style="font-size:40px">साइबर सिक्योरिटी ऐसी ही आसान भाषा में सीखने के लिए एआईवीआई डार्कनेट को <b>सब्सक्राइब</b> करो।</span></div>
+</section>
+</div>
+<script>
+window.__timelines=window.__timelines||{};
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#progress",{scaleX:0},{scaleX:1,duration:101.76,ease:"none"},0);
+tl.to("#decor1",{rotate:360,duration:60,repeat:12,ease:"none"},0);
+tl.to("#decor2",{rotate:-360,duration:45,repeat:14,ease:"none"},0);
+function slam(s,t){tl.fromTo(s,{y:80,opacity:0,scale:.72},{y:0,opacity:1,scale:1,duration:.55,ease:"back.out(1.9)"},t);}
+function pop(s,t){tl.fromTo(s,{scale:.55,opacity:0},{scale:1,opacity:1,duration:.5,ease:"back.out(2.0)"},t);}
+
+tl.fromTo("#sc1",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},0.00);
+slam("#k1",0.05); slam("#b1a",0.35); slam("#b1b",0.80);
+pop("#card1",1.15);
+tl.fromTo("#pill1",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},1.70);
+tl.to("#card1",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},1.80);
+tl.to("#pill1",{scale:1.09,duration:.55,yoyo:true,repeat:3,ease:"sine.inOut"},2.20);
+tl.fromTo("#beatbar1",{scaleX:0},{scaleX:1,duration:1.00,ease:"none"},2.00);
+tl.fromTo("#beat1a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},2.03);
+tl.fromTo("#beat1b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},2.23);
+tl.fromTo("#beat1c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},2.42);
+tl.fromTo("#mb1a",{scaleX:.15},{scaleX:1,duration:1.20,ease:"sine.inOut",yoyo:true,repeat:1},1.50);
+tl.fromTo("#mb1b",{scaleX:.15},{scaleX:1,duration:1.20,ease:"sine.inOut",yoyo:true,repeat:1},1.85);
+tl.fromTo("#mb1c",{scaleX:.15},{scaleX:1,duration:1.20,ease:"sine.inOut",yoyo:true,repeat:1},2.20);tl.to("#sc1",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},2.26);
+tl.fromTo("#sc2",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},2.33);
+slam("#k2",2.63); slam("#b2a",2.93); slam("#b2b",3.38);
+pop("#card2",3.73);
+tl.fromTo("#pill2",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},4.28);
+tl.to("#card2",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},4.38);
+tl.to("#pill2",{scale:1.09,duration:.55,yoyo:true,repeat:3,ease:"sine.inOut"},4.78);
+tl.fromTo("#beatbar2",{scaleX:0},{scaleX:1,duration:1.00,ease:"none"},4.58);
+tl.fromTo("#beat2a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},4.61);
+tl.fromTo("#beat2b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},4.81);
+tl.fromTo("#beat2c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},5.00);
+tl.fromTo("#mb2a",{scaleX:.15},{scaleX:1,duration:1.20,ease:"sine.inOut",yoyo:true,repeat:1},4.08);
+tl.fromTo("#mb2b",{scaleX:.15},{scaleX:1,duration:1.20,ease:"sine.inOut",yoyo:true,repeat:1},4.43);
+tl.fromTo("#mb2c",{scaleX:.15},{scaleX:1,duration:1.20,ease:"sine.inOut",yoyo:true,repeat:1},4.78);tl.to("#sc2",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},4.92);
+tl.fromTo("#sc3",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},4.99);
+slam("#k3",5.29); slam("#b3a",5.59); slam("#b3b",6.04);
+pop("#card3",6.39);
+tl.fromTo("#pill3",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},6.94);
+tl.to("#card3",{y:-18,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},7.04);
+tl.to("#pill3",{scale:1.09,duration:.55,yoyo:true,repeat:9,ease:"sine.inOut"},7.44);
+tl.fromTo("#beatbar3",{scaleX:0},{scaleX:1,duration:4.31,ease:"none"},7.24);
+tl.fromTo("#beat3a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},7.45);
+tl.fromTo("#beat3b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},8.80);
+tl.fromTo("#beat3c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},10.12);
+tl.fromTo("#mb3a",{scaleX:.15},{scaleX:1,duration:4.51,ease:"sine.inOut",yoyo:true,repeat:1},6.74);
+tl.fromTo("#mb3b",{scaleX:.15},{scaleX:1,duration:4.51,ease:"sine.inOut",yoyo:true,repeat:1},7.09);
+tl.fromTo("#mb3c",{scaleX:.15},{scaleX:1,duration:4.51,ease:"sine.inOut",yoyo:true,repeat:1},7.44);tl.to("#sc3",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},11.63);
+tl.fromTo("#sc4",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},11.70);
+slam("#k4",12.00); slam("#b4a",12.30); slam("#b4b",12.75);
+pop("#card4",13.10);
+tl.fromTo("#pill4",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},13.65);
+tl.to("#card4",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},13.75);
+tl.to("#pill4",{scale:1.09,duration:.55,yoyo:true,repeat:6,ease:"sine.inOut"},14.15);
+tl.fromTo("#beatbar4",{scaleX:0},{scaleX:1,duration:2.83,ease:"none"},13.95);
+tl.fromTo("#beat4a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},14.08);
+tl.fromTo("#beat4b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},14.95);
+tl.fromTo("#beat4c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},15.79);
+tl.fromTo("#mb4a",{scaleX:.15},{scaleX:1,duration:3.03,ease:"sine.inOut",yoyo:true,repeat:1},13.45);
+tl.fromTo("#mb4b",{scaleX:.15},{scaleX:1,duration:3.03,ease:"sine.inOut",yoyo:true,repeat:1},13.80);
+tl.fromTo("#mb4c",{scaleX:.15},{scaleX:1,duration:3.03,ease:"sine.inOut",yoyo:true,repeat:1},14.15);tl.to("#sc4",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},16.86);
+tl.fromTo("#sc5",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},16.93);
+slam("#k5",17.23); slam("#b5a",17.53); slam("#b5b",17.98);
+pop("#card5",18.33);
+tl.fromTo("#pill5",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},18.88);
+tl.to("#card5",{y:-18,duration:1.15,yoyo:true,repeat:4,ease:"sine.inOut"},18.98);
+tl.to("#pill5",{scale:1.09,duration:.55,yoyo:true,repeat:8,ease:"sine.inOut"},19.38);
+tl.fromTo("#beatbar5",{scaleX:0},{scaleX:1,duration:3.97,ease:"none"},19.18);
+tl.fromTo("#beat5a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},19.37);
+tl.fromTo("#beat5b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},20.61);
+tl.fromTo("#beat5c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},21.82);
+tl.fromTo("#mb5a",{scaleX:.15},{scaleX:1,duration:4.17,ease:"sine.inOut",yoyo:true,repeat:1},18.68);
+tl.fromTo("#mb5b",{scaleX:.15},{scaleX:1,duration:4.17,ease:"sine.inOut",yoyo:true,repeat:1},19.03);
+tl.fromTo("#mb5c",{scaleX:.15},{scaleX:1,duration:4.17,ease:"sine.inOut",yoyo:true,repeat:1},19.38);tl.to("#sc5",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},23.23);
+tl.fromTo("#sc6",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},23.30);
+slam("#k6",23.60); slam("#b6a",23.90); slam("#b6b",24.35);
+pop("#card6",24.70);
+tl.fromTo("#pill6",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},25.25);
+tl.to("#card6",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},25.35);
+tl.to("#pill6",{scale:1.09,duration:.55,yoyo:true,repeat:5,ease:"sine.inOut"},25.75);
+tl.fromTo("#beatbar6",{scaleX:0},{scaleX:1,duration:2.12,ease:"none"},25.55);
+tl.fromTo("#beat6a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},25.65);
+tl.fromTo("#beat6b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},26.28);
+tl.fromTo("#beat6c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},26.89);
+tl.fromTo("#mb6a",{scaleX:.15},{scaleX:1,duration:2.32,ease:"sine.inOut",yoyo:true,repeat:1},25.05);
+tl.fromTo("#mb6b",{scaleX:.15},{scaleX:1,duration:2.32,ease:"sine.inOut",yoyo:true,repeat:1},25.40);
+tl.fromTo("#mb6c",{scaleX:.15},{scaleX:1,duration:2.32,ease:"sine.inOut",yoyo:true,repeat:1},25.75);tl.to("#sc6",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},27.75);
+tl.fromTo("#sc7",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},27.82);
+slam("#k7",28.12); slam("#b7a",28.42); slam("#b7b",28.87);
+pop("#card7",29.22);
+tl.fromTo("#pill7",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},29.77);
+tl.to("#card7",{y:-18,duration:1.15,yoyo:true,repeat:5,ease:"sine.inOut"},29.87);
+tl.to("#pill7",{scale:1.09,duration:.55,yoyo:true,repeat:9,ease:"sine.inOut"},30.27);
+tl.fromTo("#beatbar7",{scaleX:0},{scaleX:1,duration:4.35,ease:"none"},30.07);
+tl.fromTo("#beat7a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},30.28);
+tl.fromTo("#beat7b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},31.65);
+tl.fromTo("#beat7c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},32.98);
+tl.fromTo("#mb7a",{scaleX:.15},{scaleX:1,duration:4.55,ease:"sine.inOut",yoyo:true,repeat:1},29.57);
+tl.fromTo("#mb7b",{scaleX:.15},{scaleX:1,duration:4.55,ease:"sine.inOut",yoyo:true,repeat:1},29.92);
+tl.fromTo("#mb7c",{scaleX:.15},{scaleX:1,duration:4.55,ease:"sine.inOut",yoyo:true,repeat:1},30.27);tl.to("#sc7",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},34.50);
+tl.fromTo("#sc8",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},34.57);
+slam("#k8",34.87); slam("#b8a",35.17); slam("#b8b",35.62);
+pop("#card8",35.97);
+tl.fromTo("#pill8",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},36.52);
+tl.to("#card8",{y:-18,duration:1.15,yoyo:true,repeat:4,ease:"sine.inOut"},36.62);
+tl.to("#pill8",{scale:1.09,duration:.55,yoyo:true,repeat:8,ease:"sine.inOut"},37.02);
+tl.fromTo("#beatbar8",{scaleX:0},{scaleX:1,duration:3.72,ease:"none"},36.82);
+tl.fromTo("#beat8a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},37.00);
+tl.fromTo("#beat8b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},38.16);
+tl.fromTo("#beat8c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},39.28);
+tl.fromTo("#mb8a",{scaleX:.15},{scaleX:1,duration:3.92,ease:"sine.inOut",yoyo:true,repeat:1},36.32);
+tl.fromTo("#mb8b",{scaleX:.15},{scaleX:1,duration:3.92,ease:"sine.inOut",yoyo:true,repeat:1},36.67);
+tl.fromTo("#mb8c",{scaleX:.15},{scaleX:1,duration:3.92,ease:"sine.inOut",yoyo:true,repeat:1},37.02);tl.to("#sc8",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},40.62);
+tl.fromTo("#sc9",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},40.69);
+slam("#k9",40.99); slam("#b9a",41.29); slam("#b9b",41.74);
+pop("#card9",42.09);
+tl.fromTo("#pill9",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},42.64);
+tl.to("#card9",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},42.74);
+tl.to("#pill9",{scale:1.09,duration:.55,yoyo:true,repeat:5,ease:"sine.inOut"},43.14);
+tl.fromTo("#beatbar9",{scaleX:0},{scaleX:1,duration:2.24,ease:"none"},42.94);
+tl.fromTo("#beat9a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},43.04);
+tl.fromTo("#beat9b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},43.72);
+tl.fromTo("#beat9c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},44.37);
+tl.fromTo("#mb9a",{scaleX:.15},{scaleX:1,duration:2.44,ease:"sine.inOut",yoyo:true,repeat:1},42.44);
+tl.fromTo("#mb9b",{scaleX:.15},{scaleX:1,duration:2.44,ease:"sine.inOut",yoyo:true,repeat:1},42.79);
+tl.fromTo("#mb9c",{scaleX:.15},{scaleX:1,duration:2.44,ease:"sine.inOut",yoyo:true,repeat:1},43.14);tl.to("#sc9",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},45.26);
+tl.fromTo("#sc10",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},45.33);
+slam("#k10",45.63); slam("#b10a",45.93); slam("#b10b",46.38);
+pop("#card10",46.73);
+tl.fromTo("#pill10",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},47.28);
+tl.to("#card10",{y:-18,duration:1.15,yoyo:true,repeat:4,ease:"sine.inOut"},47.38);
+tl.to("#pill10",{scale:1.09,duration:.55,yoyo:true,repeat:7,ease:"sine.inOut"},47.78);
+tl.fromTo("#beatbar10",{scaleX:0},{scaleX:1,duration:3.17,ease:"none"},47.58);
+tl.fromTo("#beat10a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},47.73);
+tl.fromTo("#beat10b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},48.71);
+tl.fromTo("#beat10c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},49.66);
+tl.fromTo("#mb10a",{scaleX:.15},{scaleX:1,duration:3.37,ease:"sine.inOut",yoyo:true,repeat:1},47.08);
+tl.fromTo("#mb10b",{scaleX:.15},{scaleX:1,duration:3.37,ease:"sine.inOut",yoyo:true,repeat:1},47.43);
+tl.fromTo("#mb10c",{scaleX:.15},{scaleX:1,duration:3.37,ease:"sine.inOut",yoyo:true,repeat:1},47.78);tl.to("#sc10",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},50.83);
+tl.fromTo("#sc11",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},50.90);
+slam("#k11",51.20); slam("#b11a",51.50); slam("#b11b",51.95);
+pop("#card11",52.30);
+tl.fromTo("#pill11",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},52.85);
+tl.to("#card11",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},52.95);
+tl.to("#pill11",{scale:1.09,duration:.55,yoyo:true,repeat:3,ease:"sine.inOut"},53.35);
+tl.fromTo("#beatbar11",{scaleX:0},{scaleX:1,duration:1.00,ease:"none"},53.15);
+tl.fromTo("#beat11a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},53.18);
+tl.fromTo("#beat11b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},53.40);
+tl.fromTo("#beat11c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},53.60);
+tl.fromTo("#mb11a",{scaleX:.15},{scaleX:1,duration:1.20,ease:"sine.inOut",yoyo:true,repeat:1},52.65);
+tl.fromTo("#mb11b",{scaleX:.15},{scaleX:1,duration:1.20,ease:"sine.inOut",yoyo:true,repeat:1},53.00);
+tl.fromTo("#mb11c",{scaleX:.15},{scaleX:1,duration:1.20,ease:"sine.inOut",yoyo:true,repeat:1},53.35);tl.to("#sc11",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},54.08);
+tl.fromTo("#sc12",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},54.15);
+slam("#k12",54.45); slam("#b12a",54.75); slam("#b12b",55.20);
+pop("#card12",55.55);
+tl.fromTo("#pill12",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},56.10);
+tl.to("#card12",{y:-18,duration:1.15,yoyo:true,repeat:4,ease:"sine.inOut"},56.20);
+tl.to("#pill12",{scale:1.09,duration:.55,yoyo:true,repeat:7,ease:"sine.inOut"},56.60);
+tl.fromTo("#beatbar12",{scaleX:0},{scaleX:1,duration:3.51,ease:"none"},56.40);
+tl.fromTo("#beat12a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},56.57);
+tl.fromTo("#beat12b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},57.66);
+tl.fromTo("#beat12c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},58.72);
+tl.fromTo("#mb12a",{scaleX:.15},{scaleX:1,duration:3.71,ease:"sine.inOut",yoyo:true,repeat:1},55.90);
+tl.fromTo("#mb12b",{scaleX:.15},{scaleX:1,duration:3.71,ease:"sine.inOut",yoyo:true,repeat:1},56.25);
+tl.fromTo("#mb12c",{scaleX:.15},{scaleX:1,duration:3.71,ease:"sine.inOut",yoyo:true,repeat:1},56.60);tl.to("#sc12",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},59.99);
+tl.fromTo("#sc13",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},60.06);
+slam("#k13",60.36); slam("#b13a",60.66); slam("#b13b",61.11);
+pop("#card13",61.46);
+tl.fromTo("#pill13",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},62.01);
+tl.to("#card13",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},62.11);
+tl.to("#pill13",{scale:1.09,duration:.55,yoyo:true,repeat:5,ease:"sine.inOut"},62.51);
+tl.fromTo("#beatbar13",{scaleX:0},{scaleX:1,duration:2.54,ease:"none"},62.31);
+tl.fromTo("#beat13a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},62.43);
+tl.fromTo("#beat13b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},63.20);
+tl.fromTo("#beat13c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},63.95);
+tl.fromTo("#mb13a",{scaleX:.15},{scaleX:1,duration:2.74,ease:"sine.inOut",yoyo:true,repeat:1},61.81);
+tl.fromTo("#mb13b",{scaleX:.15},{scaleX:1,duration:2.74,ease:"sine.inOut",yoyo:true,repeat:1},62.16);
+tl.fromTo("#mb13c",{scaleX:.15},{scaleX:1,duration:2.74,ease:"sine.inOut",yoyo:true,repeat:1},62.51);tl.to("#sc13",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},64.93);
+tl.fromTo("#sc14",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},65.00);
+slam("#k14",65.30); slam("#b14a",65.60); slam("#b14b",66.05);
+pop("#card14",66.40);
+tl.fromTo("#pill14",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},66.95);
+tl.to("#card14",{y:-18,duration:1.15,yoyo:true,repeat:7,ease:"sine.inOut"},67.05);
+tl.to("#pill14",{scale:1.09,duration:.55,yoyo:true,repeat:13,ease:"sine.inOut"},67.45);
+tl.fromTo("#beatbar14",{scaleX:0},{scaleX:1,duration:6.83,ease:"none"},67.25);
+tl.fromTo("#beat14a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},67.58);
+tl.fromTo("#beat14b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},69.77);
+tl.fromTo("#beat14c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},71.89);
+tl.fromTo("#mb14a",{scaleX:.15},{scaleX:1,duration:7.03,ease:"sine.inOut",yoyo:true,repeat:1},66.75);
+tl.fromTo("#mb14b",{scaleX:.15},{scaleX:1,duration:7.03,ease:"sine.inOut",yoyo:true,repeat:1},67.10);
+tl.fromTo("#mb14c",{scaleX:.15},{scaleX:1,duration:7.03,ease:"sine.inOut",yoyo:true,repeat:1},67.45);tl.to("#sc14",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},74.16);
+tl.fromTo("#sc15",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},74.23);
+slam("#k15",74.53); slam("#b15a",74.83); slam("#b15b",75.28);
+pop("#card15",75.63);
+tl.fromTo("#pill15",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},76.18);
+tl.to("#card15",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},76.28);
+tl.to("#pill15",{scale:1.09,duration:.55,yoyo:true,repeat:5,ease:"sine.inOut"},76.68);
+tl.fromTo("#beatbar15",{scaleX:0},{scaleX:1,duration:2.33,ease:"none"},76.48);
+tl.fromTo("#beat15a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},76.59);
+tl.fromTo("#beat15b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},77.29);
+tl.fromTo("#beat15c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},77.97);
+tl.fromTo("#mb15a",{scaleX:.15},{scaleX:1,duration:2.53,ease:"sine.inOut",yoyo:true,repeat:1},75.98);
+tl.fromTo("#mb15b",{scaleX:.15},{scaleX:1,duration:2.53,ease:"sine.inOut",yoyo:true,repeat:1},76.33);
+tl.fromTo("#mb15c",{scaleX:.15},{scaleX:1,duration:2.53,ease:"sine.inOut",yoyo:true,repeat:1},76.68);tl.to("#sc15",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},78.89);
+tl.fromTo("#sc16",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},78.96);
+slam("#k16",79.26); slam("#b16a",79.56); slam("#b16b",80.01);
+pop("#card16",80.36);
+tl.fromTo("#pill16",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},80.91);
+tl.to("#card16",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},81.01);
+tl.to("#pill16",{scale:1.09,duration:.55,yoyo:true,repeat:4,ease:"sine.inOut"},81.41);
+tl.fromTo("#beatbar16",{scaleX:0},{scaleX:1,duration:1.99,ease:"none"},81.21);
+tl.fromTo("#beat16a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},81.30);
+tl.fromTo("#beat16b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},81.89);
+tl.fromTo("#beat16c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},82.46);
+tl.fromTo("#mb16a",{scaleX:.15},{scaleX:1,duration:2.19,ease:"sine.inOut",yoyo:true,repeat:1},80.71);
+tl.fromTo("#mb16b",{scaleX:.15},{scaleX:1,duration:2.19,ease:"sine.inOut",yoyo:true,repeat:1},81.06);
+tl.fromTo("#mb16c",{scaleX:.15},{scaleX:1,duration:2.19,ease:"sine.inOut",yoyo:true,repeat:1},81.41);tl.to("#sc16",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},83.28);
+tl.fromTo("#sc17",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},83.35);
+slam("#k17",83.65); slam("#b17a",83.95); slam("#b17b",84.40);
+pop("#card17",84.75);
+tl.fromTo("#pill17",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},85.30);
+tl.to("#card17",{y:-18,duration:1.15,yoyo:true,repeat:4,ease:"sine.inOut"},85.40);
+tl.to("#pill17",{scale:1.09,duration:.55,yoyo:true,repeat:7,ease:"sine.inOut"},85.80);
+tl.fromTo("#beatbar17",{scaleX:0},{scaleX:1,duration:3.13,ease:"none"},85.60);
+tl.fromTo("#beat17a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},85.75);
+tl.fromTo("#beat17b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},86.71);
+tl.fromTo("#beat17c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},87.65);
+tl.fromTo("#mb17a",{scaleX:.15},{scaleX:1,duration:3.33,ease:"sine.inOut",yoyo:true,repeat:1},85.10);
+tl.fromTo("#mb17b",{scaleX:.15},{scaleX:1,duration:3.33,ease:"sine.inOut",yoyo:true,repeat:1},85.45);
+tl.fromTo("#mb17c",{scaleX:.15},{scaleX:1,duration:3.33,ease:"sine.inOut",yoyo:true,repeat:1},85.80);tl.to("#sc17",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},88.81);
+tl.fromTo("#sc18",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},88.88);
+slam("#k18",89.18); slam("#b18a",89.48); slam("#b18b",89.93);
+pop("#card18",90.28);
+tl.fromTo("#pill18",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},90.83);
+tl.to("#card18",{y:-18,duration:1.15,yoyo:true,repeat:3,ease:"sine.inOut"},90.93);
+tl.to("#pill18",{scale:1.09,duration:.55,yoyo:true,repeat:5,ease:"sine.inOut"},91.33);
+tl.fromTo("#beatbar18",{scaleX:0},{scaleX:1,duration:2.37,ease:"none"},91.13);
+tl.fromTo("#beat18a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},91.24);
+tl.fromTo("#beat18b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},91.95);
+tl.fromTo("#beat18c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},92.65);
+tl.fromTo("#mb18a",{scaleX:.15},{scaleX:1,duration:2.57,ease:"sine.inOut",yoyo:true,repeat:1},90.63);
+tl.fromTo("#mb18b",{scaleX:.15},{scaleX:1,duration:2.57,ease:"sine.inOut",yoyo:true,repeat:1},90.98);
+tl.fromTo("#mb18c",{scaleX:.15},{scaleX:1,duration:2.57,ease:"sine.inOut",yoyo:true,repeat:1},91.33);tl.to("#sc18",{opacity:0,filter:"blur(12px)",scale:.98,duration:.32,ease:"power2.in"},93.58);
+tl.fromTo("#sc19",{opacity:0,filter:"blur(14px)",scale:1.03},{opacity:1,filter:"blur(0px)",scale:1,duration:.45,ease:"power2.out"},93.65);
+slam("#k19",93.95); slam("#b19a",94.25); slam("#b19b",94.70);
+pop("#card19",95.05);
+tl.fromTo("#pill19",{scale:2,opacity:0,rotate:-14},{scale:1,opacity:1,rotate:-4,duration:.38,ease:"power4.in"},95.60);
+tl.to("#card19",{y:-18,duration:1.15,yoyo:true,repeat:6,ease:"sine.inOut"},95.70);
+tl.to("#pill19",{scale:1.09,duration:.55,yoyo:true,repeat:11,ease:"sine.inOut"},96.10);
+tl.fromTo("#beatbar19",{scaleX:0},{scaleX:1,duration:5.46,ease:"none"},95.90);
+tl.fromTo("#beat19a",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},96.16);
+tl.fromTo("#beat19b",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},97.90);
+tl.fromTo("#beat19c",{scale:.3,opacity:.25},{scale:1.35,opacity:1,duration:.38,yoyo:true,repeat:1,ease:"back.out(2.2)"},99.58);
+tl.fromTo("#mb19a",{scaleX:.15},{scaleX:1,duration:5.66,ease:"sine.inOut",yoyo:true,repeat:1},95.40);
+tl.fromTo("#mb19b",{scaleX:.15},{scaleX:1,duration:5.66,ease:"sine.inOut",yoyo:true,repeat:1},95.75);
+tl.fromTo("#mb19c",{scaleX:.15},{scaleX:1,duration:5.66,ease:"sine.inOut",yoyo:true,repeat:1},96.10);
+window.__timelines["main"]=tl;tl.seek(0);
+</script></body></html>
